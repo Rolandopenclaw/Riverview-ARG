@@ -1,0 +1,137 @@
+import Link from "next/link"
+import { Phone, Mail, MapPin } from "lucide-react"
+
+const services = [
+  { name: "Surplus Recovery", href: "/services/surplus-recovery" },
+  { name: "Tax Deed Surplus", href: "/services/tax-deed-surplus" },
+  { name: "Foreclosure Surplus", href: "/services/foreclosure-surplus" },
+]
+
+const counties = [
+  { name: "Miami-Dade County", href: "/counties/florida/miami-dade" },
+  { name: "Pinellas County", href: "/counties/florida/pinellas" },
+  { name: "Orange County", href: "/counties/florida/orange" },
+  { name: "Broward County", href: "/counties/florida/broward" },
+]
+
+const company = [
+  { name: "About Us", href: "/about" },
+  { name: "How It Works", href: "/how-it-works" },
+  { name: "FAQ", href: "/faq" },
+  { name: "Contact", href: "/contact" },
+]
+
+const legal = [
+  { name: "Privacy Policy", href: "/privacy" },
+  { name: "Terms of Service", href: "/terms" },
+]
+
+export function Footer() {
+  return (
+    <footer className="bg-gray-900" aria-labelledby="footer-heading">
+      <h2 id="footer-heading" className="sr-only">
+        Footer
+      </h2>
+      <div className="mx-auto max-w-7xl px-6 pb-8 pt-16 sm:pt-24 lg:px-8 lg:pt-32">
+        <div className="xl:grid xl:grid-cols-3 xl:gap-8">
+          <div className="space-y-8">
+            <div>
+              <span className="text-2xl font-bold text-white">
+                Riverview Assets Recovery
+              </span>
+              <p className="mt-4 text-sm leading-6 text-gray-300">
+                Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures across all 67 counties.
+              </p>
+            </div>
+            <div className="flex space-x-6">
+              <div className="flex items-center text-gray-300">
+                <Phone className="h-5 w-5 mr-2" />
+                <a href="tel:+1-XXX-XXX-XXXX" className="hover:text-white">
+                  (XXX) XXX-XXXX
+                </a>
+              </div>
+            </div>
+            <div className="flex space-x-6">
+              <div className="flex items-center text-gray-300">
+                <Mail className="h-5 w-5 mr-2" />
+                <a href="mailto:contact@riverviewassetsrecoverygroup.com" className="hover:text-white">
+                  contact@riverviewassetsrecoverygroup.com
+                </a>
+              </div>
+            </div>
+            <div className="flex space-x-6">
+              <div className="flex items-center text-gray-300">
+                <MapPin className="h-5 w-5 mr-2" />
+                <span>Florida, United States</span>
+              </div>
+            </div>
+          </div>
+          <div className="mt-16 grid grid-cols-2 gap-8 xl:col-span-2 xl:mt-0">
+            <div className="md:grid md:grid-cols-2 md:gap-8">
+              <div>
+                <h3 className="text-sm font-semibold leading-6 text-white">Services</h3>
+                <ul role="list" className="mt-6 space-y-4">
+                  {services.map((item) => (
+                    <li key={item.name}>
+                      <Link href={item.href} className="text-sm leading-6 text-gray-300 hover:text-white">
+                        {item.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="mt-10 md:mt-0">
+                <h3 className="text-sm font-semibold leading-6 text-white">Florida Counties</h3>
+                <ul role="list" className="mt-6 space-y-4">
+                  {counties.map((item) => (
+                    <li key={item.name}>
+                      <Link href={item.href} className="text-sm leading-6 text-gray-300 hover:text-white">
+                        {item.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+            <div className="md:grid md:grid-cols-2 md:gap-8">
+              <div>
+                <h3 className="text-sm font-semibold leading-6 text-white">Company</h3>
+                <ul role="list" className="mt-6 space-y-4">
+                  {company.map((item) => (
+                    <li key={item.name}>
+                      <Link href={item.href} className="text-sm leading-6 text-gray-300 hover:text-white">
+                        {item.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="mt-10 md:mt-0">
+                <h3 className="text-sm font-semibold leading-6 text-white">Legal</h3>
+                <ul role="list" className="mt-6 space-y-4">
+                  {legal.map((item) => (
+                    <li key={item.name}>
+                      <Link href={item.href} className="text-sm leading-6 text-gray-300 hover:text-white">
+                        {item.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="mt-16 border-t border-white/10 pt-8 sm:mt-20 lg:mt-24">
+          <div className="text-xs leading-5 text-gray-400">
+            <p className="mb-4">
+              <strong>DISCLAIMER:</strong> Riverview Assets Recovery is not a law firm and does not provide legal advice. 
+              We are a professional service company that assists with surplus funds recovery. Results are not guaranteed, 
+              and fees are contingency-based only upon successful recovery.
+            </p>
+            <p>&copy; {new Date().getFullYear()} Riverview Assets Recovery. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  )
+}

@@ -29,7 +29,7 @@ export function generateSEO({
     "riverview assets recovery"
   ]
 
-  const allKeywords = [...new Set([...defaultKeywords, ...keywords])]
+  const allKeywords = Array.from(new Set([...defaultKeywords, ...keywords]))
 
   return {
     title,

@@ -1,0 +1,83 @@
+import type { Metadata } from "next";
+import localFont from "next/font/local";
+import "./globals.css";
+import { organizationSchema } from "@/lib/seo";
+
+const geistSans = localFont({
+  src: "./fonts/GeistVF.woff",
+  variable: "--font-geist-sans",
+  weight: "100 900",
+});
+
+export const metadata: Metadata = {
+  title: {
+    template: "%s | Riverview Assets Recovery",
+    default: "Recover Your Surplus Funds After Tax Auction or Foreclosure | Riverview Assets Recovery"
+  },
+  description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures across all 67 counties.",
+  keywords: ["surplus funds recovery", "florida surplus funds", "tax deed surplus", "foreclosure surplus", "overage funds", "excess proceeds"],
+  authors: [{ name: "Chris Njonjo", url: "https://riverviewassetsrecoverygroup.com" }],
+  creator: "Riverview Assets Recovery",
+  publisher: "Riverview Assets Recovery",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION,
+  },
+  alternates: {
+    canonical: "https://riverviewassetsrecoverygroup.com",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "https://riverviewassetsrecoverygroup.com",
+    siteName: "Riverview Assets Recovery",
+    title: "Recover Your Surplus Funds After Tax Auction or Foreclosure",
+    description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures.",
+    images: [
+      {
+        url: "/images/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Riverview Assets Recovery - Surplus Funds Recovery Services",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Recover Your Surplus Funds After Tax Auction or Foreclosure",
+    description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures.",
+    images: ["/images/og-image.jpg"],
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationSchema),
+          }}
+        />
+      </head>
+      <body className={`${geistSans.variable} font-sans antialiased`}>
+        {children}
+      </body>
+    </html>
+  );
+}

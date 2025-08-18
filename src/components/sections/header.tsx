@@ -10,7 +10,7 @@ const navigation = [
   { name: "Services", href: "/services" },
   { name: "Counties", href: "/counties/florida" },
   { name: "FAQ", href: "/faq" },
-  { name: "About", href: "/about" },
+  { name: "Blog", href: "/blog" },
   { name: "Contact", href: "/contact" },
 ]
 

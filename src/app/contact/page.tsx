@@ -19,7 +19,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Phone",
-    details: "(XXX) XXX-XXXX",
+    details: "(813) 444-4241",
     description: "Call us for immediate assistance"
   },
   {
@@ -51,7 +51,7 @@ const jsonLd = {
   "mainEntity": {
     "@type": "Organization",
     "name": "Riverview Assets Recovery",
-    "telephone": "+1-XXX-XXX-XXXX",
+    "telephone": "+1-813-444-4241",
     "email": "contact@riverviewassetsrecoverygroup.com",
     "address": {
       "@type": "PostalAddress",

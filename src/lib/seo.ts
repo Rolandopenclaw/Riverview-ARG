@@ -81,8 +81,8 @@ export const organizationSchema = {
   name: "Riverview Assets Recovery",
   description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures.",
   url: "https://riverviewassetsrecoverygroup.com",
-  telephone: "+1-XXX-XXX-XXXX", // TODO: Add actual phone number
-  email: "contact@riverviewassetsrecoverygroup.com", // TODO: Add actual email
+  telephone: "+1-813-444-4241",
+  email: "contact@riverviewassetsrecoverygroup.com",
   address: {
     "@type": "PostalAddress",
     addressRegion: "FL",

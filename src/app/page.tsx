@@ -118,7 +118,7 @@ export default function Home() {
                 </Link>
               </Button>
               <Button variant="outline" size="lg" asChild className="border-white text-white hover:bg-white hover:text-blue-900">
-                <Link href="tel:+1-XXX-XXX-XXXX">
+                <Link href="tel:+1-813-444-4241">
                   <Phone className="mr-2 h-4 w-4" />
                   Call Now
                 </Link>

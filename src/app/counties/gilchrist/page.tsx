@@ -16,83 +16,83 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = generateSEO({
-  title: "Recover Surplus Funds in Flagler County, FL - Palm Coast Recovery Services", 
-  description: "Professional surplus funds recovery in Flagler County, Florida. Expert assistance with tax deed sales, foreclosure surplus, and Palm Coast area procedures. Free consultation available.",
-  path: "/counties/florida/flagler",
+  title: "Recover Surplus Funds in Gilchrist County, FL - Rural Property Recovery Services",
+  description: "Professional surplus funds recovery in Gilchrist County, Florida. Expert assistance with tax deed sales, foreclosure surplus, and rural property procedures. Free consultation available.",
+  path: "/counties/gilchrist",
   keywords: [
-    "Flagler County surplus funds",
-    "Palm Coast surplus recovery", 
-    "Flagler Beach surplus funds",
-    "Flagler County tax deed surplus",
-    "foreclosure surplus Flagler",
-    "surplus funds recovery Palm Coast FL",
-    "Flagler County courthouse surplus"
+    "Gilchrist County surplus funds",
+    "Trenton surplus recovery",
+    "Gilchrist County tax deed surplus", 
+    "foreclosure surplus Gilchrist",
+    "surplus funds recovery rural Florida",
+    "Gilchrist County courthouse surplus",
+    "Bell FL surplus funds"
   ]
 })
 
 const countyInfo = {
-  name: "Flagler County",
-  seat: "Bunnell",
-  population: "115,000",
-  clerk: "Tom Bexley",
-  courthouse: "1769 E Moody Blvd, Bunnell, FL 32110",
-  phone: "(386) 437-7414",
-  website: "flaglerclerk.com",
-  establishedYear: "1917",
-  area: "571 sq miles", 
-  majorCities: ["Palm Coast", "Flagler Beach", "Bunnell", "Beverly Beach"],
-  neighboringCounties: ["St. Johns", "Putnam", "Volusia", "Atlantic Ocean"]
+  name: "Gilchrist County",
+  seat: "Trenton",
+  population: "17,000",
+  clerk: "Todd Newton",
+  courthouse: "112 S Main St, Trenton, FL 32693",
+  phone: "(352) 463-3170",
+  website: "gilchristclerk.com",
+  establishedYear: "1925",
+  area: "349 sq miles",
+  majorCities: ["Trenton", "Bell", "Fanning Springs"],
+  neighboringCounties: ["Alachua", "Levy", "Dixie", "Lafayette"]
 }
 
 const deadlines = {
   taxDeed: "3 years from date of tax deed sale",
-  foreclosure: "Varies - typically 120 days to 2 years",
+  foreclosure: "Varies - typically 120 days to 2 years", 
   sheriffSale: "Contact clerk within 10 days of discovery",
   generalRule: "Act immediately upon discovery"
 }
 
 const faqs = [
   {
-    question: "How long do I have to claim surplus funds in Flagler County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Flagler County deadlines are strictly enforced."
+    question: "How long do I have to claim surplus funds in Gilchrist County?",
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Even in rural Gilchrist County, these deadlines are strictly enforced."
   },
   {
-    question: "Where is the Flagler County Courthouse located?",
-    answer: "The Flagler County Courthouse is located at 1769 E Moody Blvd, Bunnell, FL 32110. The Clerk&apos;s office handles surplus fund claims and can be reached at (386) 437-7414. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    question: "Where is the Gilchrist County Courthouse located?",
+    answer: "The Gilchrist County Courthouse is located at 112 S Main St, Trenton, FL 32693. The Clerk&apos;s office handles surplus fund claims and can be reached at (352) 463-3170. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
-    question: "What makes Flagler County surplus recovery unique?",
-    answer: "Flagler County is one of Florida&apos;s fastest-growing counties, with rapid development in Palm Coast and along the coastline. This growth creates numerous surplus opportunities from both residential development and beachfront properties that have appreciated significantly in value."
+    question: "What makes Gilchrist County surplus recovery unique?",
+    answer: "Gilchrist County is a rural county with agricultural and timberland properties that can generate significant surplus funds. Rural properties often have lower tax assessments but higher market values, especially timber and agricultural land, creating surplus opportunities when sold."
   },
   {
-    question: "Can I claim surplus funds from Palm Coast properties?",
-    answer: "Yes, Palm Coast properties frequently generate surplus funds due to the area&apos;s rapid growth and property value appreciation. As one of Florida&apos;s planned communities, Palm Coast has seen substantial property value increases, often resulting in significant surplus amounts."
+    question: "Can I claim surplus funds from agricultural or timber properties?",
+    answer: "Yes, agricultural and timber properties in Gilchrist County frequently generate surplus funds. These rural properties may have been assessed at agricultural use values but sell at higher market rates, creating substantial surplus amounts for former owners."
   },
   {
-    question: "How much are surplus funds typically worth in Flagler County?",
-    answer: "Surplus amounts vary widely based on location and property type. Palm Coast and Flagler Beach properties often generate higher surplus amounts due to coastal location and development growth. Amounts can range from hundreds to tens of thousands of dollars."
+    question: "How much are surplus funds typically worth in Gilchrist County?",
+    answer: "While Gilchrist County is rural, surplus amounts can still be substantial. Agricultural land, timber properties, and rural residential properties can generate surplus funds ranging from hundreds to thousands of dollars, sometimes more for larger agricultural tracts."
   },
   {
-    question: "What&apos;s the process for claiming surplus from rapidly appreciating properties?",
-    answer: "Rapidly appreciating properties in Flagler County&apos;s growth areas follow standard procedures but often have higher surplus amounts due to increased market values. We handle all aspects of these claims, including properties that have seen significant appreciation since original purchase."
+    question: "What&apos;s the process for claiming surplus from rural properties?",
+    answer: "Rural properties in Gilchrist County follow the same legal procedures as urban properties. However, they may require additional documentation regarding agricultural exemptions, timber rights, or land use classifications. We handle all aspects of rural property surplus recovery."
   }
 ]
 
 const processSteps = [
   {
     step: 1,
-    title: "Growth Area Property Research",
-    description: "We search Flagler County records to identify surplus funds from your former property, including specialized databases for rapidly developing areas."
+    title: "Rural Property Research",
+    description: "We search Gilchrist County records to identify surplus funds from your former property, including agricultural and timber land databases."
   },
   {
     step: 2,
-    title: "Documentation Preparation", 
-    description: "We prepare all required forms and gather necessary supporting documents specific to Flagler County&apos;s streamlined procedures."
+    title: "Documentation Preparation",
+    description: "We prepare all required forms and gather necessary supporting documents, including any agricultural or timber use documentation."
   },
   {
     step: 3,
-    title: "Bunnell Courthouse Filing",
-    description: "We file your claim with the Flagler County Clerk&apos;s office in Bunnell and track the processing status through completion."
+    title: "Trenton Courthouse Filing", 
+    description: "We file your claim with the Gilchrist County Clerk&apos;s office in Trenton and track the processing status through completion."
   },
   {
     step: 4,
@@ -106,9 +106,9 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Service",
-      "name": "Surplus Funds Recovery in Flagler County, FL",
-      "description": "Professional surplus funds recovery services for Flagler County, Florida including tax deed surplus and foreclosure surplus recovery in Palm Coast and coastal areas.",
+      "@type": "Service", 
+      "name": "Surplus Funds Recovery in Gilchrist County, FL",
+      "description": "Professional surplus funds recovery services for Gilchrist County, Florida including tax deed surplus and foreclosure surplus recovery for rural and agricultural properties.",
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
@@ -117,10 +117,10 @@ const jsonLd = {
       },
       "areaServed": {
         "@type": "Place",
-        "name": "Flagler County, Florida"
+        "name": "Gilchrist County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://riverviewassetsrecoverygroup.com/counties/florida/flagler"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/gilchrist"
     },
     {
       "@type": "FAQPage",
@@ -136,7 +136,7 @@ const jsonLd = {
   ]
 }
 
-export default function FlaglerCountyPage() {
+export default function GilchristCountyPage() {
   return (
     <>
       <script
@@ -150,11 +150,11 @@ export default function FlaglerCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
               <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
-                Recover Surplus Funds in Flagler County, FL
+                Recover Surplus Funds in Gilchrist County, FL
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
-                Expert surplus funds recovery services in Flagler County, Florida. Specializing in Palm Coast area 
-                tax deed surplus, foreclosure surplus, and coastal property recovery with local expertise.
+                Expert surplus funds recovery services in Gilchrist County, Florida. Specializing in rural property 
+                tax deed surplus, agricultural land foreclosure surplus, and small county procedures with personalized service.
               </p>
               <div className="mt-10 flex items-center justify-center gap-x-6">
                 <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
@@ -179,10 +179,10 @@ export default function FlaglerCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Flagler County Quick Facts
+                Gilchrist County Quick Facts
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Essential information for surplus funds recovery in Flagler County, one of Florida&apos;s fastest-growing areas.
+                Essential information for surplus funds recovery in Gilchrist County, Florida&apos;s rural heartland.
               </p>
             </div>
 
@@ -226,45 +226,45 @@ export default function FlaglerCountyPage() {
           </div>
         </section>
 
-        {/* Flagler Growth Specifics */}
+        {/* Rural Property Specifics */}
         <section className="py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Why Flagler County Growth Expertise Matters
+                Why Rural Property Expertise Matters
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                As one of Florida&apos;s fastest-growing counties, Flagler County presents unique surplus fund opportunities from rapid development.
+                Gilchrist County&apos;s agricultural and rural properties require specialized knowledge for successful surplus fund recovery.
               </p>
             </div>
 
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Rapid Growth Opportunities
+                  Rural Property Opportunities
                 </h3>
                 <div className="space-y-4">
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Palm Coast Development</h4>
-                      <p className="text-gray-600">Master-planned community with rapidly appreciating property values creating substantial surplus opportunities.</p>
+                      <h4 className="font-semibold text-gray-900">Agricultural Land</h4>
+                      <p className="text-gray-600">Farm and agricultural properties often assessed at use value but sell at higher market rates, creating surplus opportunities.</p>
                     </div>
                   </div>
                   
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Coastal Properties</h4>
-                      <p className="text-gray-600">Flagler Beach and Beverly Beach properties with significant value appreciation due to coastal desirability.</p>
+                      <h4 className="font-semibold text-gray-900">Timber Properties</h4>
+                      <p className="text-gray-600">Forested land and timber properties with valuable timber rights that may exceed tax obligations.</p>
                     </div>
                   </div>
 
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">New Construction Areas</h4>
-                      <p className="text-gray-600">Active development throughout the county creates opportunities for surplus recovery from various property types.</p>
+                      <h4 className="font-semibold text-gray-900">Rural Residential</h4>
+                      <p className="text-gray-600">Country homes and rural residential properties with acreage that appreciate above tax assessments.</p>
                     </div>
                   </div>
                 </div>
@@ -300,7 +300,7 @@ export default function FlaglerCountyPage() {
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Flagler County Courthouse Information
+                  Gilchrist County Courthouse Information
                 </h3>
                 <div className="bg-white rounded-lg p-6 shadow-sm space-y-4">
                   <div className="flex items-start">
@@ -339,10 +339,10 @@ export default function FlaglerCountyPage() {
 
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Major Cities in Flagler County
+                  Major Cities in Gilchrist County
                 </h3>
                 <div className="bg-white rounded-lg p-6 shadow-sm">
-                  <div className="grid grid-cols-2 gap-4">
+                  <div className="grid grid-cols-1 gap-4">
                     {countyInfo.majorCities.map((city) => (
                       <div key={city} className="flex items-center">
                         <MapPin className="h-4 w-4 text-blue-600 mr-2" />
@@ -352,7 +352,7 @@ export default function FlaglerCountyPage() {
                   </div>
                   
                   <div className="mt-6 pt-6 border-t border-gray-200">
-                    <h4 className="font-semibold text-gray-900 mb-3">Neighboring Counties & Areas</h4>
+                    <h4 className="font-semibold text-gray-900 mb-3">Neighboring Counties</h4>
                     <div className="flex flex-wrap gap-2">
                       {countyInfo.neighboringCounties.map((county) => (
                         <span key={county} className="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-sm font-medium text-blue-800">
@@ -378,8 +378,8 @@ export default function FlaglerCountyPage() {
                 Critical Deadline Warning
               </h2>
               <p className="text-lg text-red-800 mb-6">
-                Flagler County surplus fund deadlines are strictly enforced. With rapid property value growth, 
-                missing a deadline means losing potentially substantial surplus amounts permanently.
+                Gilchrist County surplus fund deadlines are strictly enforced regardless of county size. 
+                Rural properties can have substantial surplus - don&apos;t lose your agricultural or timber land surplus!
               </p>
               
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mb-8">
@@ -412,10 +412,10 @@ export default function FlaglerCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Flagler County Surplus Funds FAQ
+                Gilchrist County Surplus Funds FAQ
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Common questions about surplus fund recovery in Flagler County&apos;s rapidly growing market.
+                Common questions about surplus fund recovery in Gilchrist County&apos;s rural and agricultural markets.
               </p>
             </div>
 
@@ -441,10 +441,10 @@ export default function FlaglerCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Our Flagler County Services
+                Our Gilchrist County Services
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Specialized surplus recovery services for all types of property sales in Flagler County&apos;s growth markets.
+                Specialized surplus recovery services for rural and agricultural properties in Gilchrist County.
               </p>
             </div>
 
@@ -453,7 +453,7 @@ export default function FlaglerCountyPage() {
                 <DollarSign className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Tax Deed Surplus Recovery</h3>
                 <p className="text-gray-600 mb-4">
-                  Recover surplus funds from Flagler County tax deed sales. Expert handling of rapidly appreciating properties.
+                  Recover surplus funds from Gilchrist County tax deed sales. Expert handling of agricultural and timber properties.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/tax-deed-surplus">Learn More</Link>
@@ -464,7 +464,7 @@ export default function FlaglerCountyPage() {
                 <Scale className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Foreclosure Surplus Recovery</h3>
                 <p className="text-gray-600 mb-4">
-                  Professional assistance with foreclosure surplus claims in Flagler County, including Palm Coast growth area properties.
+                  Professional assistance with foreclosure surplus claims in Gilchrist County, including rural residential properties.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/foreclosure-surplus">Learn More</Link>
@@ -475,7 +475,7 @@ export default function FlaglerCountyPage() {
                 <Users className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Full Recovery Service</h3>
                 <p className="text-gray-600 mb-4">
-                  Complete surplus fund recovery service covering all types of sales and procedures in Flagler County.
+                  Complete surplus fund recovery service covering all types of sales and procedures in Gilchrist County.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/surplus-recovery">Learn More</Link>
@@ -490,11 +490,11 @@ export default function FlaglerCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold text-white mb-6">
-                Don&apos;t Miss Your Flagler County Growth Opportunity
+                Don&apos;t Let Gilchrist County Keep Your Rural Property Surplus
               </h2>
               <p className="text-blue-100 mb-8 text-lg">
-                If you lost property to tax sale or foreclosure in Flagler County, you may be entitled to surplus funds. 
-                Our growth market experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
+                If you lost agricultural, timber, or rural property to tax sale or foreclosure in Gilchrist County, you may be entitled to surplus funds. 
+                Our rural property experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -513,7 +513,7 @@ export default function FlaglerCountyPage() {
 
               <div className="mt-8 text-sm text-blue-200 space-y-2">
                 <p>✓ No upfront fees - we only get paid when you do</p>
-                <p>✓ Flagler County growth market experts</p>
+                <p>✓ Gilchrist County rural property experts</p>
                 <p>✓ Free consultation and case evaluation</p>
               </div>
             </div>

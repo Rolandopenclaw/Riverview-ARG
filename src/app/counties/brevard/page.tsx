@@ -16,83 +16,83 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = generateSEO({
-  title: "Recover Surplus Funds in Hendry County, FL - Agricultural Recovery Services",
-  description: "Professional surplus funds recovery in Hendry County, Florida. Expert assistance with tax deed sales, foreclosure surplus, and agricultural property procedures. Free consultation available.",
-  path: "/counties/florida/hendry",
+  title: "Recover Surplus Funds in Brevard County, FL - Space Coast Recovery Services",
+  description: "Professional surplus funds recovery in Brevard County, Florida. Expert assistance with tax deed sales, foreclosure surplus, and Space Coast county procedures. Free consultation available.",
+  path: "/counties/brevard",
   keywords: [
-    "Hendry County surplus funds",
-    "LaBelle surplus recovery",
-    "Clewiston surplus funds",
-    "Hendry County tax deed surplus",
-    "foreclosure surplus Hendry",
-    "surplus funds recovery agricultural Florida",
-    "Hendry County courthouse surplus"
+    "Brevard County surplus funds",
+    "Melbourne surplus recovery",
+    "Cocoa Beach surplus funds",
+    "Brevard County tax deed surplus",
+    "foreclosure surplus Brevard",
+    "surplus funds recovery Space Coast FL",
+    "Brevard County courthouse surplus"
   ]
 })
 
 const countyInfo = {
-  name: "Hendry County",
-  seat: "LaBelle", 
-  population: "41,000",
-  clerk: "Barbara S. Butler",
-  courthouse: "25 E Hickpochee Ave, LaBelle, FL 33935",
-  phone: "(863) 675-5217",
-  website: "hendryschools.org", 
-  establishedYear: "1923",
-  area: "1,152 sq miles",
-  majorCities: ["LaBelle", "Clewiston", "Harlem", "Moore Haven"],
-  neighboringCounties: ["Lee", "Collier", "Palm Beach", "Glades", "Charlotte"]
+  name: "Brevard County",
+  seat: "Viera",
+  population: "606,000",
+  clerk: "Rachel M. Sadoff",
+  courthouse: "400 S Street, Viera, FL 32940",
+  phone: "(321) 637-5413",
+  website: "brevardclerk.us",
+  establishedYear: "1844",
+  area: "1,557 sq miles",
+  majorCities: ["Melbourne", "Palm Bay", "Titusville", "Cocoa Beach", "Rockledge", "Satellite Beach"],
+  neighboringCounties: ["Volusia", "Orange", "Osceola", "Indian River", "Atlantic Ocean"]
 }
 
 const deadlines = {
   taxDeed: "3 years from date of tax deed sale",
   foreclosure: "Varies - typically 120 days to 2 years",
-  sheriffSale: "Contact clerk within 10 days of discovery",
+  sheriffSale: "Contact clerk within 10 days of discovery", 
   generalRule: "Act immediately upon discovery"
 }
 
 const faqs = [
   {
-    question: "How long do I have to claim surplus funds in Hendry County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Hendry County deadlines are strictly enforced regardless of property type."
+    question: "How long do I have to claim surplus funds in Brevard County?",
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Brevard County strictly enforces these deadlines."
   },
   {
-    question: "Where is the Hendry County Courthouse located?",
-    answer: "The Hendry County Courthouse is located at 25 E Hickpochee Ave, LaBelle, FL 33935. The Clerk&apos;s office handles surplus fund claims and can be reached at (863) 675-5217. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    question: "Where is the Brevard County Courthouse located?",
+    answer: "The Brevard County Government Center is located at 400 S Street, Viera, FL 32940. The Clerk&apos;s office handles surplus fund claims and can be reached at (321) 637-5413. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
-    question: "What makes Hendry County surplus recovery unique?",
-    answer: "Hendry County is a major agricultural area with significant sugar cane operations, cattle ranches, and citrus groves. Agricultural properties often have large acreages with substantial value differences between agricultural assessments and market value, creating significant surplus opportunities."
+    question: "What makes Brevard County surplus recovery unique?",
+    answer: "Brevard County, known as the Space Coast, has a unique mix of aerospace industry properties, beachfront real estate, and retirement communities. This creates diverse surplus opportunities, especially from high-value coastal properties and commercial space industry facilities."
   },
   {
-    question: "Can I claim surplus funds from sugar cane or agricultural land?",
-    answer: "Yes, sugar cane fields, citrus groves, cattle ranches, and other agricultural properties in Hendry County frequently generate surplus funds. These properties may be assessed at agricultural use values but sell at much higher market rates, especially near Lake Okeechobee development areas."
+    question: "Can I claim surplus funds from Kennedy Space Center area properties?",
+    answer: "Yes, properties near Kennedy Space Center and Canaveral often generate surplus funds when sold for taxes or foreclosure. The proximity to NASA and aerospace contractors can significantly increase property values, leading to substantial surplus amounts."
   },
   {
-    question: "How much are surplus funds typically worth in Hendry County?",
-    answer: "Surplus amounts can be substantial in Hendry County due to large agricultural tracts. Agricultural land near Clewiston and LaBelle, especially near Lake Okeechobee, can generate surplus funds ranging from thousands to tens of thousands of dollars depending on acreage and location."
+    question: "How much are surplus funds typically worth in Brevard County?",
+    answer: "Surplus amounts vary widely. Brevard County&apos;s beachfront properties and aerospace industry real estate often generate higher surplus amounts, ranging from hundreds to tens of thousands of dollars. Coastal properties particularly tend to have significant surplus due to high market values."
   },
   {
-    question: "What&apos;s the process for claiming surplus from large agricultural properties?",
-    answer: "Large agricultural properties in Hendry County may require additional documentation regarding agricultural exemptions, water rights, or land use classifications. We handle all aspects of agricultural property surplus recovery, including properties with complex land use histories."
+    question: "What&apos;s the process for claiming surplus from beach properties in Brevard County?",
+    answer: "Beach and coastal properties follow the same procedures as inland properties, but often require additional documentation due to higher values and potential environmental considerations. We handle all aspects of coastal property surplus recovery in Brevard County."
   }
 ]
 
 const processSteps = [
   {
     step: 1,
-    title: "Agricultural Property Research",
-    description: "We search Hendry County records to identify surplus funds from your former property, including agricultural, sugar cane, and cattle ranch databases."
+    title: "Space Coast Property Research",
+    description: "We search Brevard County records to identify surplus funds from your former property, including specialized aerospace and coastal property databases."
   },
   {
     step: 2,
-    title: "Documentation Preparation",
-    description: "We prepare all required forms and gather necessary supporting documents, including agricultural exemptions and water rights documentation."
+    title: "Documentation Preparation", 
+    description: "We prepare all required forms and gather necessary supporting documents specific to Brevard County&apos;s procedures."
   },
   {
     step: 3,
-    title: "LaBelle Courthouse Filing",
-    description: "We file your claim with the Hendry County Clerk&apos;s office in LaBelle and track the processing status through completion."
+    title: "Viera Courthouse Filing",
+    description: "We file your claim with the Brevard County Clerk&apos;s office in Viera and track the processing status through completion."
   },
   {
     step: 4,
@@ -107,8 +107,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Service",
-      "name": "Surplus Funds Recovery in Hendry County, FL",
-      "description": "Professional surplus funds recovery services for Hendry County, Florida including tax deed surplus and foreclosure surplus recovery for agricultural and large tract properties.",
+      "name": "Surplus Funds Recovery in Brevard County, FL",
+      "description": "Professional surplus funds recovery services for Brevard County, Florida including tax deed surplus and foreclosure surplus recovery on the Space Coast.",
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
@@ -117,10 +117,10 @@ const jsonLd = {
       },
       "areaServed": {
         "@type": "Place",
-        "name": "Hendry County, Florida"
+        "name": "Brevard County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://riverviewassetsrecoverygroup.com/counties/florida/hendry"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/brevard"
     },
     {
       "@type": "FAQPage",
@@ -136,7 +136,7 @@ const jsonLd = {
   ]
 }
 
-export default function HendryCountyPage() {
+export default function BrevardCountyPage() {
   return (
     <>
       <script
@@ -150,11 +150,11 @@ export default function HendryCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
               <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
-                Recover Surplus Funds in Hendry County, FL
+                Recover Surplus Funds in Brevard County, FL
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
-                Expert surplus funds recovery services in Hendry County, Florida. Specializing in agricultural property 
-                tax deed surplus, large tract foreclosure surplus, and Lake Okeechobee area procedures with specialized expertise.
+                Expert surplus funds recovery services in Brevard County, Florida&apos;s Space Coast. Specializing in 
+                tax deed surplus, foreclosure surplus, and coastal property recovery with local expertise.
               </p>
               <div className="mt-10 flex items-center justify-center gap-x-6">
                 <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
@@ -179,10 +179,10 @@ export default function HendryCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Hendry County Quick Facts
+                Brevard County Quick Facts
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Essential information for surplus funds recovery in Hendry County, Florida&apos;s agricultural heartland.
+                Essential information for surplus funds recovery in Brevard County, Florida&apos;s Space Coast.
               </p>
             </div>
 
@@ -226,45 +226,45 @@ export default function HendryCountyPage() {
           </div>
         </section>
 
-        {/* Agricultural Property Specifics */}
+        {/* Space Coast Specifics */}
         <section className="py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Why Agricultural Property Expertise Matters
+                Why Space Coast Expertise Matters
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Hendry County&apos;s large-scale agricultural operations and Lake Okeechobee proximity create unique surplus fund opportunities.
+                Home to Kennedy Space Center and world-famous beaches, Brevard County has unique property markets and surplus opportunities.
               </p>
             </div>
 
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Agricultural Surplus Opportunities
+                  Space Coast Property Markets
                 </h3>
                 <div className="space-y-4">
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Sugar Cane Operations</h4>
-                      <p className="text-gray-600">Large sugar cane fields near Clewiston with substantial acreage that may have significant surplus when sold.</p>
+                      <h4 className="font-semibold text-gray-900">Beachfront Properties</h4>
+                      <p className="text-gray-600">Cocoa Beach, Melbourne Beach, and Satellite Beach properties often have substantial surplus due to high coastal values.</p>
                     </div>
                   </div>
                   
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Cattle Ranches</h4>
-                      <p className="text-gray-600">Large cattle ranching operations with valuable grazing land that appreciates above agricultural assessments.</p>
+                      <h4 className="font-semibold text-gray-900">Aerospace Industry Properties</h4>
+                      <p className="text-gray-600">Commercial and residential properties near Kennedy Space Center and aerospace contractors.</p>
                     </div>
                   </div>
 
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Lake Okeechobee Properties</h4>
-                      <p className="text-gray-600">Properties near Lake Okeechobee with development potential that exceed agricultural use valuations.</p>
+                      <h4 className="font-semibold text-gray-900">Retirement Communities</h4>
+                      <p className="text-gray-600">Active adult communities throughout Brevard County create unique surplus recovery opportunities.</p>
                     </div>
                   </div>
                 </div>
@@ -300,7 +300,7 @@ export default function HendryCountyPage() {
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Hendry County Courthouse Information
+                  Brevard County Government Center
                 </h3>
                 <div className="bg-white rounded-lg p-6 shadow-sm space-y-4">
                   <div className="flex items-start">
@@ -339,7 +339,7 @@ export default function HendryCountyPage() {
 
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Major Cities in Hendry County
+                  Major Cities in Brevard County
                 </h3>
                 <div className="bg-white rounded-lg p-6 shadow-sm">
                   <div className="grid grid-cols-2 gap-4">
@@ -352,7 +352,7 @@ export default function HendryCountyPage() {
                   </div>
                   
                   <div className="mt-6 pt-6 border-t border-gray-200">
-                    <h4 className="font-semibold text-gray-900 mb-3">Neighboring Counties</h4>
+                    <h4 className="font-semibold text-gray-900 mb-3">Neighboring Counties & Areas</h4>
                     <div className="flex flex-wrap gap-2">
                       {countyInfo.neighboringCounties.map((county) => (
                         <span key={county} className="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-sm font-medium text-blue-800">
@@ -378,8 +378,8 @@ export default function HendryCountyPage() {
                 Critical Deadline Warning
               </h2>
               <p className="text-lg text-red-800 mb-6">
-                Hendry County surplus fund deadlines are strictly enforced. Large agricultural properties can have 
-                substantial surplus amounts - don&apos;t lose your agricultural or ranch property surplus to missed deadlines!
+                Brevard County surplus fund deadlines are strictly enforced. Missing a deadline means 
+                permanent loss of your money to the county. Don&apos;t lose your Space Coast property surplus!
               </p>
               
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mb-8">
@@ -412,10 +412,10 @@ export default function HendryCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Hendry County Surplus Funds FAQ
+                Brevard County Surplus Funds FAQ
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Common questions about surplus fund recovery in Hendry County&apos;s agricultural and large tract properties.
+                Common questions about surplus fund recovery in Brevard County, Florida&apos;s Space Coast.
               </p>
             </div>
 
@@ -441,10 +441,10 @@ export default function HendryCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Our Hendry County Services
+                Our Brevard County Services
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Specialized surplus recovery services for agricultural and large tract properties in Hendry County.
+                Specialized surplus recovery services for all types of property sales in Brevard County&apos;s unique markets.
               </p>
             </div>
 
@@ -453,7 +453,7 @@ export default function HendryCountyPage() {
                 <DollarSign className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Tax Deed Surplus Recovery</h3>
                 <p className="text-gray-600 mb-4">
-                  Recover surplus funds from Hendry County tax deed sales. Expert handling of agricultural and large tract properties.
+                  Recover surplus funds from Brevard County tax deed sales. Expert handling of coastal and aerospace properties.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/tax-deed-surplus">Learn More</Link>
@@ -464,7 +464,7 @@ export default function HendryCountyPage() {
                 <Scale className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Foreclosure Surplus Recovery</h3>
                 <p className="text-gray-600 mb-4">
-                  Professional assistance with foreclosure surplus claims in Hendry County, including sugar cane and ranch properties.
+                  Professional assistance with foreclosure surplus claims in Brevard County, including high-value beachfront properties.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/foreclosure-surplus">Learn More</Link>
@@ -475,7 +475,7 @@ export default function HendryCountyPage() {
                 <Users className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Full Recovery Service</h3>
                 <p className="text-gray-600 mb-4">
-                  Complete surplus fund recovery service covering all types of sales and procedures in Hendry County.
+                  Complete surplus fund recovery service covering all types of sales and procedures in Brevard County.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/surplus-recovery">Learn More</Link>
@@ -490,11 +490,11 @@ export default function HendryCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold text-white mb-6">
-                Don&apos;t Let Hendry County Keep Your Agricultural Surplus
+                Don&apos;t Let Brevard County Keep Your Space Coast Surplus
               </h2>
               <p className="text-blue-100 mb-8 text-lg">
-                If you lost agricultural land, sugar cane fields, cattle ranch, or other property to tax sale or foreclosure in Hendry County, 
-                you may be entitled to surplus funds. Our agricultural property experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
+                If you lost property to tax sale or foreclosure in Brevard County, you may be entitled to surplus funds. 
+                Our Space Coast experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -513,7 +513,7 @@ export default function HendryCountyPage() {
 
               <div className="mt-8 text-sm text-blue-200 space-y-2">
                 <p>✓ No upfront fees - we only get paid when you do</p>
-                <p>✓ Hendry County agricultural property experts</p>
+                <p>✓ Brevard County Space Coast experts</p>
                 <p>✓ Free consultation and case evaluation</p>
               </div>
             </div>

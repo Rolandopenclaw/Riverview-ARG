@@ -4,10 +4,17 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, MapPin, Phone } from "lucide-react"
 
+interface County {
+  name: string
+  slug: string
+  population: string
+  highlight?: boolean
+}
+
 export const metadata: Metadata = generateSEO({
   title: "Florida Counties - Surplus Funds Recovery by County",
   description: "Surplus funds recovery services across all 67 Florida counties. Find county-specific procedures, deadlines, and local expertise for tax deed and foreclosure surplus recovery.",
-  path: "/counties/florida",
+  path: "/counties",
   keywords: [
     "florida counties surplus funds",
     "county specific surplus recovery",
@@ -106,7 +113,7 @@ const counties = {
 }
 
 export default function FloridaCountiesPage() {
-  const highlightedCounties = Object.values(counties).flat().filter(county => county.highlight)
+  const highlightedCounties = Object.values(counties).flat().filter((county: County) => county.highlight === true)
 
   return (
     <div className="min-h-screen bg-white">

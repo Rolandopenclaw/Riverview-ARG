@@ -16,31 +16,32 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = generateSEO({
-  title: "Recover Surplus Funds in Alachua County, FL - Expert Recovery Services",
-  description: "Professional surplus funds recovery in Alachua County, Florida. Expert assistance with tax deed sales, foreclosure surplus, and county-specific procedures. Free consultation available.",
-  path: "/counties/florida/alachua",
+  title: "Recover Surplus Funds in Flagler County, FL - Palm Coast Recovery Services", 
+  description: "Professional surplus funds recovery in Flagler County, Florida. Expert assistance with tax deed sales, foreclosure surplus, and Palm Coast area procedures. Free consultation available.",
+  path: "/counties/flagler",
   keywords: [
-    "Alachua County surplus funds",
-    "Gainesville surplus recovery",
-    "Alachua County tax deed surplus",
-    "foreclosure surplus Alachua",
-    "surplus funds recovery Gainesville FL",
-    "Alachua County courthouse surplus"
+    "Flagler County surplus funds",
+    "Palm Coast surplus recovery", 
+    "Flagler Beach surplus funds",
+    "Flagler County tax deed surplus",
+    "foreclosure surplus Flagler",
+    "surplus funds recovery Palm Coast FL",
+    "Flagler County courthouse surplus"
   ]
 })
 
 const countyInfo = {
-  name: "Alachua County",
-  seat: "Gainesville",
-  population: "279,000",
-  clerk: "J.K. &apos;Jess&apos; Irby",
-  courthouse: "201 E University Ave, Gainesville, FL 32601",
-  phone: "(352) 374-3636",
-  website: "alachuaclerk.org",
-  establishedYear: "1824",
-  area: "969 sq miles",
-  majorCities: ["Gainesville", "High Springs", "Newberry", "Archer", "Hawthorne"],
-  neighboringCounties: ["Bradford", "Clay", "Putnam", "Marion", "Levy", "Gilchrist"]
+  name: "Flagler County",
+  seat: "Bunnell",
+  population: "115,000",
+  clerk: "Tom Bexley",
+  courthouse: "1769 E Moody Blvd, Bunnell, FL 32110",
+  phone: "(386) 437-7414",
+  website: "flaglerclerk.com",
+  establishedYear: "1917",
+  area: "571 sq miles", 
+  majorCities: ["Palm Coast", "Flagler Beach", "Bunnell", "Beverly Beach"],
+  neighboringCounties: ["St. Johns", "Putnam", "Volusia", "Atlantic Ocean"]
 }
 
 const deadlines = {
@@ -52,51 +53,51 @@ const deadlines = {
 
 const faqs = [
   {
-    question: "How long do I have to claim surplus funds in Alachua County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Time limits are strictly enforced, so don&apos;t delay."
+    question: "How long do I have to claim surplus funds in Flagler County?",
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Flagler County deadlines are strictly enforced."
   },
   {
-    question: "Where is the Alachua County Courthouse located?",
-    answer: "The Alachua County Courthouse is located at 201 E University Ave, Gainesville, FL 32601. The Clerk&apos;s office handles surplus fund claims and can be reached at (352) 374-3636. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    question: "Where is the Flagler County Courthouse located?",
+    answer: "The Flagler County Courthouse is located at 1769 E Moody Blvd, Bunnell, FL 32110. The Clerk&apos;s office handles surplus fund claims and can be reached at (386) 437-7414. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
-    question: "What documents do I need to claim surplus funds in Alachua County?",
-    answer: "Required documents typically include: valid photo ID, proof of ownership or interest in the property, copies of relevant deeds or liens, and properly completed claim forms. Additional documentation may be required depending on your specific situation and the type of surplus."
+    question: "What makes Flagler County surplus recovery unique?",
+    answer: "Flagler County is one of Florida&apos;s fastest-growing counties, with rapid development in Palm Coast and along the coastline. This growth creates numerous surplus opportunities from both residential development and beachfront properties that have appreciated significantly in value."
   },
   {
-    question: "How much are surplus funds typically worth in Alachua County?",
-    answer: "Surplus amounts vary widely based on property values and debt amounts. In Alachua County, surplus funds can range from a few hundred dollars to tens of thousands. University town properties and commercial properties often generate higher surplus amounts due to increased property values."
+    question: "Can I claim surplus funds from Palm Coast properties?",
+    answer: "Yes, Palm Coast properties frequently generate surplus funds due to the area&apos;s rapid growth and property value appreciation. As one of Florida&apos;s planned communities, Palm Coast has seen substantial property value increases, often resulting in significant surplus amounts."
   },
   {
-    question: "Can I claim surplus funds if I live outside Alachua County?",
-    answer: "Yes, you can claim surplus funds regardless of where you currently live. Many former property owners move away before discovering they have surplus funds available. We assist clients nationwide in recovering their Alachua County surplus funds."
+    question: "How much are surplus funds typically worth in Flagler County?",
+    answer: "Surplus amounts vary widely based on location and property type. Palm Coast and Flagler Beach properties often generate higher surplus amounts due to coastal location and development growth. Amounts can range from hundreds to tens of thousands of dollars."
   },
   {
-    question: "What&apos;s the difference between tax deed and foreclosure surplus in Alachua County?",
-    answer: "Tax deed surplus comes from county tax deed sales when the property sells for more than the taxes owed. Foreclosure surplus results from mortgage foreclosure sales where the sale price exceeds the total debt. Both have different procedures and deadlines in Alachua County."
+    question: "What&apos;s the process for claiming surplus from rapidly appreciating properties?",
+    answer: "Rapidly appreciating properties in Flagler County&apos;s growth areas follow standard procedures but often have higher surplus amounts due to increased market values. We handle all aspects of these claims, including properties that have seen significant appreciation since original purchase."
   }
 ]
 
 const processSteps = [
   {
     step: 1,
-    title: "Property Research",
-    description: "We search Alachua County records to identify surplus funds tied to your former property."
+    title: "Growth Area Property Research",
+    description: "We search Flagler County records to identify surplus funds from your former property, including specialized databases for rapidly developing areas."
   },
   {
     step: 2,
     title: "Documentation Preparation", 
-    description: "We prepare all required forms and gather necessary supporting documents for your claim."
+    description: "We prepare all required forms and gather necessary supporting documents specific to Flagler County&apos;s streamlined procedures."
   },
   {
     step: 3,
-    title: "Clerk Filing",
-    description: "We file your claim with the Alachua County Clerk&apos;s office and track the processing status."
+    title: "Bunnell Courthouse Filing",
+    description: "We file your claim with the Flagler County Clerk&apos;s office in Bunnell and track the processing status through completion."
   },
   {
     step: 4,
     title: "Fund Recovery",
-    description: "Once approved, we ensure you receive your surplus funds promptly and securely."
+    description: "Once approved, we ensure you receive your surplus funds promptly and securely, regardless of your current location."
   }
 ]
 
@@ -106,8 +107,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Service",
-      "name": "Surplus Funds Recovery in Alachua County, FL",
-      "description": "Professional surplus funds recovery services for Alachua County, Florida including tax deed surplus and foreclosure surplus recovery.",
+      "name": "Surplus Funds Recovery in Flagler County, FL",
+      "description": "Professional surplus funds recovery services for Flagler County, Florida including tax deed surplus and foreclosure surplus recovery in Palm Coast and coastal areas.",
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
@@ -116,10 +117,10 @@ const jsonLd = {
       },
       "areaServed": {
         "@type": "Place",
-        "name": "Alachua County, Florida"
+        "name": "Flagler County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://riverviewassetsrecoverygroup.com/counties/florida/alachua"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/flagler"
     },
     {
       "@type": "FAQPage",
@@ -135,7 +136,7 @@ const jsonLd = {
   ]
 }
 
-export default function AlachuaCountyPage() {
+export default function FlaglerCountyPage() {
   return (
     <>
       <script
@@ -149,11 +150,11 @@ export default function AlachuaCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
               <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
-                Recover Surplus Funds in Alachua County, FL
+                Recover Surplus Funds in Flagler County, FL
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
-                Expert surplus funds recovery services in Alachua County, Florida. Specializing in tax deed surplus, 
-                foreclosure surplus, and navigating Alachua County&apos;s specific procedures and deadlines.
+                Expert surplus funds recovery services in Flagler County, Florida. Specializing in Palm Coast area 
+                tax deed surplus, foreclosure surplus, and coastal property recovery with local expertise.
               </p>
               <div className="mt-10 flex items-center justify-center gap-x-6">
                 <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
@@ -178,10 +179,10 @@ export default function AlachuaCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Alachua County Quick Facts
+                Flagler County Quick Facts
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Essential information for surplus funds recovery in Alachua County, Florida.
+                Essential information for surplus funds recovery in Flagler County, one of Florida&apos;s fastest-growing areas.
               </p>
             </div>
 
@@ -225,45 +226,45 @@ export default function AlachuaCountyPage() {
           </div>
         </section>
 
-        {/* Alachua County Specifics */}
+        {/* Flagler Growth Specifics */}
         <section className="py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Why Alachua County Expertise Matters
+                Why Flagler County Growth Expertise Matters
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Home to the University of Florida, Alachua County has unique property dynamics and surplus fund opportunities.
+                As one of Florida&apos;s fastest-growing counties, Flagler County presents unique surplus fund opportunities from rapid development.
               </p>
             </div>
 
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  University Town Dynamics
+                  Rapid Growth Opportunities
                 </h3>
                 <div className="space-y-4">
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Student Housing Properties</h4>
-                      <p className="text-gray-600">High turnover rental properties near UF campus often generate surplus funds from tax deed sales.</p>
+                      <h4 className="font-semibold text-gray-900">Palm Coast Development</h4>
+                      <p className="text-gray-600">Master-planned community with rapidly appreciating property values creating substantial surplus opportunities.</p>
                     </div>
                   </div>
                   
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Investment Property Market</h4>
-                      <p className="text-gray-600">Active real estate investment market means more opportunities for surplus fund recovery.</p>
+                      <h4 className="font-semibold text-gray-900">Coastal Properties</h4>
+                      <p className="text-gray-600">Flagler Beach and Beverly Beach properties with significant value appreciation due to coastal desirability.</p>
                     </div>
                   </div>
 
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Commercial Properties</h4>
-                      <p className="text-gray-600">Gainesville&apos;s commercial district properties often have significant surplus amounts when sold.</p>
+                      <h4 className="font-semibold text-gray-900">New Construction Areas</h4>
+                      <p className="text-gray-600">Active development throughout the county creates opportunities for surplus recovery from various property types.</p>
                     </div>
                   </div>
                 </div>
@@ -299,7 +300,7 @@ export default function AlachuaCountyPage() {
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Alachua County Courthouse Information
+                  Flagler County Courthouse Information
                 </h3>
                 <div className="bg-white rounded-lg p-6 shadow-sm space-y-4">
                   <div className="flex items-start">
@@ -338,7 +339,7 @@ export default function AlachuaCountyPage() {
 
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Major Cities in Alachua County
+                  Major Cities in Flagler County
                 </h3>
                 <div className="bg-white rounded-lg p-6 shadow-sm">
                   <div className="grid grid-cols-2 gap-4">
@@ -351,7 +352,7 @@ export default function AlachuaCountyPage() {
                   </div>
                   
                   <div className="mt-6 pt-6 border-t border-gray-200">
-                    <h4 className="font-semibold text-gray-900 mb-3">Neighboring Counties</h4>
+                    <h4 className="font-semibold text-gray-900 mb-3">Neighboring Counties & Areas</h4>
                     <div className="flex flex-wrap gap-2">
                       {countyInfo.neighboringCounties.map((county) => (
                         <span key={county} className="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-sm font-medium text-blue-800">
@@ -377,8 +378,8 @@ export default function AlachuaCountyPage() {
                 Critical Deadline Warning
               </h2>
               <p className="text-lg text-red-800 mb-6">
-                Alachua County surplus fund deadlines are strictly enforced. Missing a deadline means 
-                permanent loss of your money to the county.
+                Flagler County surplus fund deadlines are strictly enforced. With rapid property value growth, 
+                missing a deadline means losing potentially substantial surplus amounts permanently.
               </p>
               
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mb-8">
@@ -411,10 +412,10 @@ export default function AlachuaCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Alachua County Surplus Funds FAQ
+                Flagler County Surplus Funds FAQ
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Common questions about surplus fund recovery in Alachua County, Florida.
+                Common questions about surplus fund recovery in Flagler County&apos;s rapidly growing market.
               </p>
             </div>
 
@@ -440,10 +441,10 @@ export default function AlachuaCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Our Alachua County Services
+                Our Flagler County Services
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Specialized surplus recovery services for all types of property sales in Alachua County.
+                Specialized surplus recovery services for all types of property sales in Flagler County&apos;s growth markets.
               </p>
             </div>
 
@@ -452,7 +453,7 @@ export default function AlachuaCountyPage() {
                 <DollarSign className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Tax Deed Surplus Recovery</h3>
                 <p className="text-gray-600 mb-4">
-                  Recover surplus funds from Alachua County tax deed sales. We handle all paperwork and county procedures.
+                  Recover surplus funds from Flagler County tax deed sales. Expert handling of rapidly appreciating properties.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/tax-deed-surplus">Learn More</Link>
@@ -463,7 +464,7 @@ export default function AlachuaCountyPage() {
                 <Scale className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Foreclosure Surplus Recovery</h3>
                 <p className="text-gray-600 mb-4">
-                  Professional assistance with foreclosure surplus claims in Alachua County courts and clerk offices.
+                  Professional assistance with foreclosure surplus claims in Flagler County, including Palm Coast growth area properties.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/foreclosure-surplus">Learn More</Link>
@@ -474,7 +475,7 @@ export default function AlachuaCountyPage() {
                 <Users className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Full Recovery Service</h3>
                 <p className="text-gray-600 mb-4">
-                  Complete surplus fund recovery service covering all types of sales and procedures in Alachua County.
+                  Complete surplus fund recovery service covering all types of sales and procedures in Flagler County.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/surplus-recovery">Learn More</Link>
@@ -489,11 +490,11 @@ export default function AlachuaCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold text-white mb-6">
-                Don&apos;t Let Alachua County Keep Your Money
+                Don&apos;t Miss Your Flagler County Growth Opportunity
               </h2>
               <p className="text-blue-100 mb-8 text-lg">
-                If you lost property to tax sale or foreclosure in Alachua County, you may be entitled to surplus funds. 
-                Our experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
+                If you lost property to tax sale or foreclosure in Flagler County, you may be entitled to surplus funds. 
+                Our growth market experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -512,7 +513,7 @@ export default function AlachuaCountyPage() {
 
               <div className="mt-8 text-sm text-blue-200 space-y-2">
                 <p>✓ No upfront fees - we only get paid when you do</p>
-                <p>✓ Alachua County procedure experts</p>
+                <p>✓ Flagler County growth market experts</p>
                 <p>✓ Free consultation and case evaluation</p>
               </div>
             </div>

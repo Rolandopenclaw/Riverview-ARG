@@ -16,83 +16,83 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = generateSEO({
-  title: "Recover Surplus Funds in Gilchrist County, FL - Rural Property Recovery Services",
-  description: "Professional surplus funds recovery in Gilchrist County, Florida. Expert assistance with tax deed sales, foreclosure surplus, and rural property procedures. Free consultation available.",
-  path: "/counties/florida/gilchrist",
+  title: "Recover Surplus Funds in Hendry County, FL - Agricultural Recovery Services",
+  description: "Professional surplus funds recovery in Hendry County, Florida. Expert assistance with tax deed sales, foreclosure surplus, and agricultural property procedures. Free consultation available.",
+  path: "/counties/hendry",
   keywords: [
-    "Gilchrist County surplus funds",
-    "Trenton surplus recovery",
-    "Gilchrist County tax deed surplus", 
-    "foreclosure surplus Gilchrist",
-    "surplus funds recovery rural Florida",
-    "Gilchrist County courthouse surplus",
-    "Bell FL surplus funds"
+    "Hendry County surplus funds",
+    "LaBelle surplus recovery",
+    "Clewiston surplus funds",
+    "Hendry County tax deed surplus",
+    "foreclosure surplus Hendry",
+    "surplus funds recovery agricultural Florida",
+    "Hendry County courthouse surplus"
   ]
 })
 
 const countyInfo = {
-  name: "Gilchrist County",
-  seat: "Trenton",
-  population: "17,000",
-  clerk: "Todd Newton",
-  courthouse: "112 S Main St, Trenton, FL 32693",
-  phone: "(352) 463-3170",
-  website: "gilchristclerk.com",
-  establishedYear: "1925",
-  area: "349 sq miles",
-  majorCities: ["Trenton", "Bell", "Fanning Springs"],
-  neighboringCounties: ["Alachua", "Levy", "Dixie", "Lafayette"]
+  name: "Hendry County",
+  seat: "LaBelle", 
+  population: "41,000",
+  clerk: "Barbara S. Butler",
+  courthouse: "25 E Hickpochee Ave, LaBelle, FL 33935",
+  phone: "(863) 675-5217",
+  website: "hendryschools.org", 
+  establishedYear: "1923",
+  area: "1,152 sq miles",
+  majorCities: ["LaBelle", "Clewiston", "Harlem", "Moore Haven"],
+  neighboringCounties: ["Lee", "Collier", "Palm Beach", "Glades", "Charlotte"]
 }
 
 const deadlines = {
   taxDeed: "3 years from date of tax deed sale",
-  foreclosure: "Varies - typically 120 days to 2 years", 
+  foreclosure: "Varies - typically 120 days to 2 years",
   sheriffSale: "Contact clerk within 10 days of discovery",
   generalRule: "Act immediately upon discovery"
 }
 
 const faqs = [
   {
-    question: "How long do I have to claim surplus funds in Gilchrist County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Even in rural Gilchrist County, these deadlines are strictly enforced."
+    question: "How long do I have to claim surplus funds in Hendry County?",
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Hendry County deadlines are strictly enforced regardless of property type."
   },
   {
-    question: "Where is the Gilchrist County Courthouse located?",
-    answer: "The Gilchrist County Courthouse is located at 112 S Main St, Trenton, FL 32693. The Clerk&apos;s office handles surplus fund claims and can be reached at (352) 463-3170. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    question: "Where is the Hendry County Courthouse located?",
+    answer: "The Hendry County Courthouse is located at 25 E Hickpochee Ave, LaBelle, FL 33935. The Clerk&apos;s office handles surplus fund claims and can be reached at (863) 675-5217. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
-    question: "What makes Gilchrist County surplus recovery unique?",
-    answer: "Gilchrist County is a rural county with agricultural and timberland properties that can generate significant surplus funds. Rural properties often have lower tax assessments but higher market values, especially timber and agricultural land, creating surplus opportunities when sold."
+    question: "What makes Hendry County surplus recovery unique?",
+    answer: "Hendry County is a major agricultural area with significant sugar cane operations, cattle ranches, and citrus groves. Agricultural properties often have large acreages with substantial value differences between agricultural assessments and market value, creating significant surplus opportunities."
   },
   {
-    question: "Can I claim surplus funds from agricultural or timber properties?",
-    answer: "Yes, agricultural and timber properties in Gilchrist County frequently generate surplus funds. These rural properties may have been assessed at agricultural use values but sell at higher market rates, creating substantial surplus amounts for former owners."
+    question: "Can I claim surplus funds from sugar cane or agricultural land?",
+    answer: "Yes, sugar cane fields, citrus groves, cattle ranches, and other agricultural properties in Hendry County frequently generate surplus funds. These properties may be assessed at agricultural use values but sell at much higher market rates, especially near Lake Okeechobee development areas."
   },
   {
-    question: "How much are surplus funds typically worth in Gilchrist County?",
-    answer: "While Gilchrist County is rural, surplus amounts can still be substantial. Agricultural land, timber properties, and rural residential properties can generate surplus funds ranging from hundreds to thousands of dollars, sometimes more for larger agricultural tracts."
+    question: "How much are surplus funds typically worth in Hendry County?",
+    answer: "Surplus amounts can be substantial in Hendry County due to large agricultural tracts. Agricultural land near Clewiston and LaBelle, especially near Lake Okeechobee, can generate surplus funds ranging from thousands to tens of thousands of dollars depending on acreage and location."
   },
   {
-    question: "What&apos;s the process for claiming surplus from rural properties?",
-    answer: "Rural properties in Gilchrist County follow the same legal procedures as urban properties. However, they may require additional documentation regarding agricultural exemptions, timber rights, or land use classifications. We handle all aspects of rural property surplus recovery."
+    question: "What&apos;s the process for claiming surplus from large agricultural properties?",
+    answer: "Large agricultural properties in Hendry County may require additional documentation regarding agricultural exemptions, water rights, or land use classifications. We handle all aspects of agricultural property surplus recovery, including properties with complex land use histories."
   }
 ]
 
 const processSteps = [
   {
     step: 1,
-    title: "Rural Property Research",
-    description: "We search Gilchrist County records to identify surplus funds from your former property, including agricultural and timber land databases."
+    title: "Agricultural Property Research",
+    description: "We search Hendry County records to identify surplus funds from your former property, including agricultural, sugar cane, and cattle ranch databases."
   },
   {
     step: 2,
     title: "Documentation Preparation",
-    description: "We prepare all required forms and gather necessary supporting documents, including any agricultural or timber use documentation."
+    description: "We prepare all required forms and gather necessary supporting documents, including agricultural exemptions and water rights documentation."
   },
   {
     step: 3,
-    title: "Trenton Courthouse Filing", 
-    description: "We file your claim with the Gilchrist County Clerk&apos;s office in Trenton and track the processing status through completion."
+    title: "LaBelle Courthouse Filing",
+    description: "We file your claim with the Hendry County Clerk&apos;s office in LaBelle and track the processing status through completion."
   },
   {
     step: 4,
@@ -106,9 +106,9 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Service", 
-      "name": "Surplus Funds Recovery in Gilchrist County, FL",
-      "description": "Professional surplus funds recovery services for Gilchrist County, Florida including tax deed surplus and foreclosure surplus recovery for rural and agricultural properties.",
+      "@type": "Service",
+      "name": "Surplus Funds Recovery in Hendry County, FL",
+      "description": "Professional surplus funds recovery services for Hendry County, Florida including tax deed surplus and foreclosure surplus recovery for agricultural and large tract properties.",
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
@@ -117,10 +117,10 @@ const jsonLd = {
       },
       "areaServed": {
         "@type": "Place",
-        "name": "Gilchrist County, Florida"
+        "name": "Hendry County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://riverviewassetsrecoverygroup.com/counties/florida/gilchrist"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/hendry"
     },
     {
       "@type": "FAQPage",
@@ -136,7 +136,7 @@ const jsonLd = {
   ]
 }
 
-export default function GilchristCountyPage() {
+export default function HendryCountyPage() {
   return (
     <>
       <script
@@ -150,11 +150,11 @@ export default function GilchristCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
               <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
-                Recover Surplus Funds in Gilchrist County, FL
+                Recover Surplus Funds in Hendry County, FL
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
-                Expert surplus funds recovery services in Gilchrist County, Florida. Specializing in rural property 
-                tax deed surplus, agricultural land foreclosure surplus, and small county procedures with personalized service.
+                Expert surplus funds recovery services in Hendry County, Florida. Specializing in agricultural property 
+                tax deed surplus, large tract foreclosure surplus, and Lake Okeechobee area procedures with specialized expertise.
               </p>
               <div className="mt-10 flex items-center justify-center gap-x-6">
                 <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
@@ -179,10 +179,10 @@ export default function GilchristCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Gilchrist County Quick Facts
+                Hendry County Quick Facts
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Essential information for surplus funds recovery in Gilchrist County, Florida&apos;s rural heartland.
+                Essential information for surplus funds recovery in Hendry County, Florida&apos;s agricultural heartland.
               </p>
             </div>
 
@@ -226,45 +226,45 @@ export default function GilchristCountyPage() {
           </div>
         </section>
 
-        {/* Rural Property Specifics */}
+        {/* Agricultural Property Specifics */}
         <section className="py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Why Rural Property Expertise Matters
+                Why Agricultural Property Expertise Matters
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Gilchrist County&apos;s agricultural and rural properties require specialized knowledge for successful surplus fund recovery.
+                Hendry County&apos;s large-scale agricultural operations and Lake Okeechobee proximity create unique surplus fund opportunities.
               </p>
             </div>
 
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Rural Property Opportunities
+                  Agricultural Surplus Opportunities
                 </h3>
                 <div className="space-y-4">
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Agricultural Land</h4>
-                      <p className="text-gray-600">Farm and agricultural properties often assessed at use value but sell at higher market rates, creating surplus opportunities.</p>
+                      <h4 className="font-semibold text-gray-900">Sugar Cane Operations</h4>
+                      <p className="text-gray-600">Large sugar cane fields near Clewiston with substantial acreage that may have significant surplus when sold.</p>
                     </div>
                   </div>
                   
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Timber Properties</h4>
-                      <p className="text-gray-600">Forested land and timber properties with valuable timber rights that may exceed tax obligations.</p>
+                      <h4 className="font-semibold text-gray-900">Cattle Ranches</h4>
+                      <p className="text-gray-600">Large cattle ranching operations with valuable grazing land that appreciates above agricultural assessments.</p>
                     </div>
                   </div>
 
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Rural Residential</h4>
-                      <p className="text-gray-600">Country homes and rural residential properties with acreage that appreciate above tax assessments.</p>
+                      <h4 className="font-semibold text-gray-900">Lake Okeechobee Properties</h4>
+                      <p className="text-gray-600">Properties near Lake Okeechobee with development potential that exceed agricultural use valuations.</p>
                     </div>
                   </div>
                 </div>
@@ -300,7 +300,7 @@ export default function GilchristCountyPage() {
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Gilchrist County Courthouse Information
+                  Hendry County Courthouse Information
                 </h3>
                 <div className="bg-white rounded-lg p-6 shadow-sm space-y-4">
                   <div className="flex items-start">
@@ -339,10 +339,10 @@ export default function GilchristCountyPage() {
 
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  Major Cities in Gilchrist County
+                  Major Cities in Hendry County
                 </h3>
                 <div className="bg-white rounded-lg p-6 shadow-sm">
-                  <div className="grid grid-cols-1 gap-4">
+                  <div className="grid grid-cols-2 gap-4">
                     {countyInfo.majorCities.map((city) => (
                       <div key={city} className="flex items-center">
                         <MapPin className="h-4 w-4 text-blue-600 mr-2" />
@@ -378,8 +378,8 @@ export default function GilchristCountyPage() {
                 Critical Deadline Warning
               </h2>
               <p className="text-lg text-red-800 mb-6">
-                Gilchrist County surplus fund deadlines are strictly enforced regardless of county size. 
-                Rural properties can have substantial surplus - don&apos;t lose your agricultural or timber land surplus!
+                Hendry County surplus fund deadlines are strictly enforced. Large agricultural properties can have 
+                substantial surplus amounts - don&apos;t lose your agricultural or ranch property surplus to missed deadlines!
               </p>
               
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mb-8">
@@ -412,10 +412,10 @@ export default function GilchristCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Gilchrist County Surplus Funds FAQ
+                Hendry County Surplus Funds FAQ
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Common questions about surplus fund recovery in Gilchrist County&apos;s rural and agricultural markets.
+                Common questions about surplus fund recovery in Hendry County&apos;s agricultural and large tract properties.
               </p>
             </div>
 
@@ -441,10 +441,10 @@ export default function GilchristCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Our Gilchrist County Services
+                Our Hendry County Services
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Specialized surplus recovery services for rural and agricultural properties in Gilchrist County.
+                Specialized surplus recovery services for agricultural and large tract properties in Hendry County.
               </p>
             </div>
 
@@ -453,7 +453,7 @@ export default function GilchristCountyPage() {
                 <DollarSign className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Tax Deed Surplus Recovery</h3>
                 <p className="text-gray-600 mb-4">
-                  Recover surplus funds from Gilchrist County tax deed sales. Expert handling of agricultural and timber properties.
+                  Recover surplus funds from Hendry County tax deed sales. Expert handling of agricultural and large tract properties.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/tax-deed-surplus">Learn More</Link>
@@ -464,7 +464,7 @@ export default function GilchristCountyPage() {
                 <Scale className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Foreclosure Surplus Recovery</h3>
                 <p className="text-gray-600 mb-4">
-                  Professional assistance with foreclosure surplus claims in Gilchrist County, including rural residential properties.
+                  Professional assistance with foreclosure surplus claims in Hendry County, including sugar cane and ranch properties.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/foreclosure-surplus">Learn More</Link>
@@ -475,7 +475,7 @@ export default function GilchristCountyPage() {
                 <Users className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Full Recovery Service</h3>
                 <p className="text-gray-600 mb-4">
-                  Complete surplus fund recovery service covering all types of sales and procedures in Gilchrist County.
+                  Complete surplus fund recovery service covering all types of sales and procedures in Hendry County.
                 </p>
                 <Button asChild variant="outline" className="w-full">
                   <Link href="/services/surplus-recovery">Learn More</Link>
@@ -490,11 +490,11 @@ export default function GilchristCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold text-white mb-6">
-                Don&apos;t Let Gilchrist County Keep Your Rural Property Surplus
+                Don&apos;t Let Hendry County Keep Your Agricultural Surplus
               </h2>
               <p className="text-blue-100 mb-8 text-lg">
-                If you lost agricultural, timber, or rural property to tax sale or foreclosure in Gilchrist County, you may be entitled to surplus funds. 
-                Our rural property experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
+                If you lost agricultural land, sugar cane fields, cattle ranch, or other property to tax sale or foreclosure in Hendry County, 
+                you may be entitled to surplus funds. Our agricultural property experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -513,7 +513,7 @@ export default function GilchristCountyPage() {
 
               <div className="mt-8 text-sm text-blue-200 space-y-2">
                 <p>✓ No upfront fees - we only get paid when you do</p>
-                <p>✓ Gilchrist County rural property experts</p>
+                <p>✓ Hendry County agricultural property experts</p>
                 <p>✓ Free consultation and case evaluation</p>
               </div>
             </div>

@@ -8,10 +8,10 @@ const services = [
 ]
 
 const counties = [
-  { name: "Miami-Dade County", href: "/counties/florida/miami-dade" },
-  { name: "Pinellas County", href: "/counties/florida/pinellas" },
-  { name: "Orange County", href: "/counties/florida/orange" },
-  { name: "Broward County", href: "/counties/florida/broward" },
+  { name: "Miami-Dade County", href: "/counties/miami-dade" },
+  { name: "Pinellas County", href: "/counties/pinellas" },
+  { name: "Orange County", href: "/counties/orange" },
+  { name: "Broward County", href: "/counties/broward" },
 ]
 
 const company = [

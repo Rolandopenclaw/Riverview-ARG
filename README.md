@@ -78,7 +78,7 @@ Forms are configured to integrate with GoHighLevel for:
 ```
 /app
   /(pages) - Main website pages
-  /counties/florida - County-specific landing pages
+  /counties - County-specific landing pages (prepared for multi-state subdomain strategy)
   /api - GoHighLevel integration endpoints
 /components - Reusable UI components
 /lib - Utilities, validations, and SEO helpers

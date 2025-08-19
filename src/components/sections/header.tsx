@@ -8,7 +8,7 @@ import { useState } from "react"
 const navigation = [
   { name: "How It Works", href: "/how-it-works" },
   { name: "Services", href: "/services" },
-  { name: "Counties", href: "/counties/florida" },
+  { name: "Counties", href: "/counties" },
   { name: "FAQ", href: "/faq" },
   { name: "Blog", href: "/blog" },
   { name: "Contact", href: "/contact" },

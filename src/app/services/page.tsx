@@ -317,7 +317,7 @@ export default function ServicesPage() {
                 </div>
                 
                 <Button variant="outline" asChild className="w-full mt-6 border-blue-300 text-blue-700 hover:bg-blue-100">
-                  <Link href="/counties/florida">
+                  <Link href="/counties">
                     View All Counties
                   </Link>
                 </Button>

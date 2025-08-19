@@ -106,7 +106,6 @@ const counties = {
 }
 
 export default function FloridaCountiesPage() {
-  const totalCounties = Object.values(counties).flat().length
   const highlightedCounties = Object.values(counties).flat().filter(county => county.highlight)
 
   return (
@@ -284,7 +283,7 @@ export default function FloridaCountiesPage() {
               County-Specific Pages Coming Soon
             </h2>
             <p className="text-blue-100 mb-8">
-              We're developing detailed guides for each Florida county with specific procedures, 
+              We&apos;re developing detailed guides for each Florida county with specific procedures, 
               deadlines, courthouse information, and local success stories.
             </p>
             
@@ -304,7 +303,7 @@ export default function FloridaCountiesPage() {
             </div>
 
             <p className="mt-6 text-sm text-blue-200">
-              Don't wait for our county pages - if you think you have surplus funds, contact us today!
+              Don&apos;t wait for our county pages - if you think you have surplus funds, contact us today!
             </p>
           </div>
         </div>

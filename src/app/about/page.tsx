@@ -16,23 +16,23 @@ import {
 
 export const metadata: Metadata = generateSEO({
   title: "About Chris Njonjo & Riverview Assets Recovery",
-  description: "Learn about Chris Njonjo, founder of Riverview Assets Recovery. From medicine to real estate investing to technology - bringing expertise and integrity to surplus funds recovery in Florida.",
+  description: "Learn about Chris Njonjo, founder of Riverview Assets Recovery. Real estate investor and technology expert dedicated to helping Florida property owners recover surplus funds with integrity and transparency.",
   path: "/about",
   keywords: [
     "Chris Njonjo",
     "Riverview Assets Recovery founder",
     "surplus funds recovery expert",
     "Florida real estate professional",
-    "medical doctor turned entrepreneur"
+    "technology entrepreneur"
   ]
 })
 
 const journey = [
   {
-    icon: GraduationCap,
-    title: "Medical Foundation",
-    period: "Early Career",
-    description: "Trained as a foreign medical doctor with a strong foundation in critical thinking, problem-solving, and serving communities. This medical background instilled discipline, resilience, and a human-centered approach to problem solving."
+    icon: Heart,
+    title: "Personal Journey",
+    period: "Foundation",
+    description: "Background in medicine instilled a deep commitment to helping others and making a positive impact in people's lives. This caring approach and desire to serve the community remains central to everything we do."
   },
   {
     icon: TrendingUp,
@@ -72,12 +72,12 @@ const values = [
 ]
 
 const credentials = [
-  "Foreign Medical Doctor Training",
   "Real Estate Investment Expert", 
   "Data Analysis & Automation Engineer",
   "n8n & Make (Integromat) Specialist",
   "JavaScript Development",
-  "Workflow Automation Systems"
+  "Workflow Automation Systems",
+  "Florida Property Market Specialist"
 ]
 
 const jsonLd = {
@@ -94,7 +94,7 @@ const jsonLd = {
       "@type": "Organization",
       "name": "Riverview Assets Recovery"
     },
-    "description": "Multi-disciplinary professional with expertise in medicine, real estate investing, and technology automation",
+    "description": "Real estate investor and technology entrepreneur dedicated to helping Florida property owners with surplus funds recovery",
     "sameAs": [
       "https://www.linkedin.com/in/chrisnjonjo/"
     ],
@@ -125,8 +125,8 @@ export default function AboutPage() {
                 About Riverview Assets Recovery
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
-                Founded by Chris Njonjo, we combine medical precision, real estate expertise, 
-                and cutting-edge technology to help Florida property owners recover their rightful surplus funds.
+                Founded by Chris Njonjo, we combine real estate expertise and cutting-edge technology 
+                with a caring, people-first approach to help Florida property owners recover their rightful surplus funds.
               </p>
             </div>
           </div>
@@ -140,26 +140,25 @@ export default function AboutPage() {
                 Meet Chris Njonjo, Founder
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                A multi-disciplinary professional whose journey spans medicine, real estate, and technology, 
-                bringing analytical precision and entrepreneurial vision to surplus recovery.
+                A dedicated entrepreneur whose journey through various fields has shaped a people-first approach 
+                to real estate and technology, bringing integrity and innovation to surplus recovery.
               </p>
             </div>
 
             <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-24 items-center">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                  From Medicine to Technology to Real Estate
+                  A Journey Driven by Purpose
                 </h3>
                 <p className="text-lg text-gray-600 mb-6">
-                  Chris Njonjo&apos;s diverse background allows him to approach challenges with analytical precision, 
-                  entrepreneurial vision, and a deep commitment to empowering others. His journey from medicine 
-                  to real estate investing to technology automation uniquely positions him to serve clients 
-                  with both expertise and empathy.
+                  Chris Njonjo&apos;s diverse background has shaped his deep commitment to empowering others and making a 
+                  positive impact in his community. His experience across different fields has instilled values of caring, 
+                  integrity, and a genuine desire to help people improve their lives.
                 </p>
                 <p className="text-lg text-gray-600 mb-8">
-                  After being inspired by Robert Kiyosaki&apos;s &quot;Rich Dad Poor Dad,&quot; Chris transitioned from 
-                  medicine into real estate investing, focusing on helping homeowners and families reclaim value 
-                  through ethical and transparent practices.
+                  Inspired by Robert Kiyosaki&apos;s &quot;Rich Dad Poor Dad,&quot; Chris discovered real estate investing 
+                  as a way to create meaningful impact. He focuses on helping homeowners and families reclaim value 
+                  through ethical, transparent practices, bringing the same caring approach that has guided his entire journey.
                 </p>
 
                 <div className="mb-8">
@@ -258,7 +257,7 @@ export default function AboutPage() {
                 </p>
                 <p>
                   Our mission is to bridge that gap with transparency, expertise, and technology. We combine 
-                  Chris&apos;s medical training in analytical thinking, real estate investment knowledge, and 
+                  Chris&apos;s caring approach to helping others, real estate investment knowledge, and 
                   automation expertise to create a streamlined, efficient process that serves our clients with integrity.
                 </p>
                 <p className="text-xl font-semibold text-blue-900">

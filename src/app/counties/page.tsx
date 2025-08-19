@@ -113,7 +113,7 @@ const counties = {
 }
 
 export default function FloridaCountiesPage() {
-  const highlightedCounties = Object.values(counties).flat().filter((county: County) => county.highlight === true)
+  const highlightedCounties = Object.values(counties).flat().filter((county: County) => 'highlight' in county && county.highlight)
 
   return (
     <div className="min-h-screen bg-white">
@@ -223,7 +223,7 @@ export default function FloridaCountiesPage() {
                     >
                       <div className="text-sm font-medium text-gray-900">{county.name}</div>
                       <div className="text-xs text-gray-500">{county.population}</div>
-                      {county.highlight && (
+                      {'highlight' in county && county.highlight && (
                         <div className="mt-2">
                           <span className="inline-flex items-center rounded-full bg-blue-100 px-2 py-1 text-xs font-medium text-blue-800">
                             High Volume
@@ -301,7 +301,7 @@ export default function FloridaCountiesPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-              <Button variant="outline" size="lg" asChild className="border-white text-white hover:bg-white hover:text-blue-900">
+              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
                 <Link href="tel:+1-813-444-4241">
                   <Phone className="mr-2 h-4 w-4" />
                   Call for County Information

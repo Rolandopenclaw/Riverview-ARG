@@ -163,7 +163,7 @@ export default function GilchristCountyPage() {
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button variant="outline" size="lg" asChild className="border-white text-white hover:bg-white hover:text-blue-900">
+                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
                   <Link href="tel:+1-813-444-4241">
                     <Phone className="mr-2 h-4 w-4" />
                     Call (813) 444-4241
@@ -504,7 +504,7 @@ export default function GilchristCountyPage() {
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button variant="outline" size="lg" asChild className="border-white text-white hover:bg-white hover:text-blue-900">
+                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
                   <Link href="/contact">
                     Contact Our Experts
                   </Link>

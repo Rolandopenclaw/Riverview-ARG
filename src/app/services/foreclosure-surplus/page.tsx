@@ -99,7 +99,7 @@ export default function ForeclosureSurplusPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-              <Button variant="outline" size="lg" asChild className="border-white text-white hover:bg-white hover:text-blue-900">
+              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
                 <Link href="/contact">Speak with Expert</Link>
               </Button>
             </div>

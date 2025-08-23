@@ -54,27 +54,27 @@ const deadlines = {
 const faqs = [
   {
     question: "How long do I have to claim surplus funds in Flagler County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Flagler County deadlines are strictly enforced."
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Flagler County deadlines are strictly enforced."
   },
   {
     question: "Where is the Flagler County Courthouse located?",
-    answer: "The Flagler County Courthouse is located at 1769 E Moody Blvd, Bunnell, FL 32110. The Clerk&apos;s office handles surplus fund claims and can be reached at (386) 437-7414. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    answer: "The Flagler County Courthouse is located at 1769 E Moody Blvd, Bunnell, FL 32110. The Clerk's office handles surplus fund claims and can be reached at (386) 437-7414. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
     question: "What makes Flagler County surplus recovery unique?",
-    answer: "Flagler County is one of Florida&apos;s fastest-growing counties, with rapid development in Palm Coast and along the coastline. This growth creates numerous surplus opportunities from both residential development and beachfront properties that have appreciated significantly in value."
+    answer: "Flagler County is one of Florida's fastest-growing counties, with rapid development in Palm Coast and along the coastline. This growth creates numerous surplus opportunities from both residential development and beachfront properties that have appreciated significantly in value."
   },
   {
     question: "Can I claim surplus funds from Palm Coast properties?",
-    answer: "Yes, Palm Coast properties frequently generate surplus funds due to the area&apos;s rapid growth and property value appreciation. As one of Florida&apos;s planned communities, Palm Coast has seen substantial property value increases, often resulting in significant surplus amounts."
+    answer: "Yes, Palm Coast properties frequently generate surplus funds due to the area's rapid growth and property value appreciation. As one of Florida's planned communities, Palm Coast has seen substantial property value increases, often resulting in significant surplus amounts."
   },
   {
     question: "How much are surplus funds typically worth in Flagler County?",
     answer: "Surplus amounts vary widely based on location and property type. Palm Coast and Flagler Beach properties often generate higher surplus amounts due to coastal location and development growth. Amounts can range from hundreds to tens of thousands of dollars."
   },
   {
-    question: "What&apos;s the process for claiming surplus from rapidly appreciating properties?",
-    answer: "Rapidly appreciating properties in Flagler County&apos;s growth areas follow standard procedures but often have higher surplus amounts due to increased market values. We handle all aspects of these claims, including properties that have seen significant appreciation since original purchase."
+    question: "What's the process for claiming surplus from rapidly appreciating properties?",
+    answer: "Rapidly appreciating properties in Flagler County's growth areas follow standard procedures but often have higher surplus amounts due to increased market values. We handle all aspects of these claims, including properties that have seen significant appreciation since original purchase."
   }
 ]
 
@@ -87,12 +87,12 @@ const processSteps = [
   {
     step: 2,
     title: "Documentation Preparation", 
-    description: "We prepare all required forms and gather necessary supporting documents specific to Flagler County&apos;s streamlined procedures."
+    description: "We prepare all required forms and gather necessary supporting documents specific to Flagler County's streamlined procedures."
   },
   {
     step: 3,
     title: "Bunnell Courthouse Filing",
-    description: "We file your claim with the Flagler County Clerk&apos;s office in Bunnell and track the processing status through completion."
+    description: "We file your claim with the Flagler County Clerk's office in Bunnell and track the processing status through completion."
   },
   {
     step: 4,
@@ -112,7 +112,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://riverviewassetsrecoverygroup.com",
+        "url": "https://florida.riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -120,7 +120,7 @@ const jsonLd = {
         "name": "Flagler County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://riverviewassetsrecoverygroup.com/counties/flagler"
+      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/flagler"
     },
     {
       "@type": "FAQPage",
@@ -157,13 +157,13 @@ export default function FlaglerCountyPage() {
                 tax deed surplus, foreclosure surplus, and coastal property recovery with local expertise.
               </p>
               <div className="mt-10 flex items-center justify-center gap-x-6">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Your Eligibility
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="tel:+1-813-444-4241">
                     <Phone className="mr-2 h-4 w-4" />
                     Call (813) 444-4241
@@ -182,7 +182,7 @@ export default function FlaglerCountyPage() {
                 Flagler County Quick Facts
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Essential information for surplus funds recovery in Flagler County, one of Florida&apos;s fastest-growing areas.
+                Essential information for surplus funds recovery in Flagler County, one of Florida{"'"}s fastest-growing areas.
               </p>
             </div>
 
@@ -234,7 +234,7 @@ export default function FlaglerCountyPage() {
                 Why Flagler County Growth Expertise Matters
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                As one of Florida&apos;s fastest-growing counties, Flagler County presents unique surplus fund opportunities from rapid development.
+                As one of Florida{"'"}s fastest-growing counties, Flagler County presents unique surplus fund opportunities from rapid development.
               </p>
             </div>
 
@@ -314,7 +314,7 @@ export default function FlaglerCountyPage() {
                   <div className="flex items-start">
                     <Phone className="h-5 w-5 text-blue-600 mt-0.5 mr-3 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900">Clerk&apos;s Office</h4>
+                      <h4 className="font-semibold text-gray-900">Clerk{"'"}s Office</h4>
                       <p className="text-gray-600">{countyInfo.phone}</p>
                     </div>
                   </div>
@@ -392,12 +392,12 @@ export default function FlaglerCountyPage() {
                   <p className="text-red-700 text-sm">{deadlines.foreclosure}</p>
                 </div>
                 <div className="bg-white rounded-lg p-4 border border-red-200">
-                  <h3 className="font-semibold text-red-900 mb-2">Sheriff&apos;s Sales</h3>
+                  <h3 className="font-semibold text-red-900 mb-2">Sheriff{"'"}s Sales</h3>
                   <p className="text-red-700 text-sm">{deadlines.sheriffSale}</p>
                 </div>
               </div>
 
-              <Button size="lg" asChild className="bg-red-600 hover:bg-red-700 text-white">
+              <Button size="lg" variant="cta" asChild className="bg-red-600 hover:bg-red-700">
                 <Link href="/eligibility-checker">
                   Check Your Eligibility Today
                   <ArrowRight className="ml-2 h-4 w-4" />
@@ -415,7 +415,7 @@ export default function FlaglerCountyPage() {
                 Flagler County Surplus Funds FAQ
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Common questions about surplus fund recovery in Flagler County&apos;s rapidly growing market.
+                Common questions about surplus fund recovery in Flagler County{"'"}s rapidly growing market.
               </p>
             </div>
 
@@ -444,7 +444,7 @@ export default function FlaglerCountyPage() {
                 Our Flagler County Services
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Specialized surplus recovery services for all types of property sales in Flagler County&apos;s growth markets.
+                Specialized surplus recovery services for all types of property sales in Flagler County{"'"}s growth markets.
               </p>
             </div>
 
@@ -490,21 +490,21 @@ export default function FlaglerCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold text-white mb-6">
-                Don&apos;t Miss Your Flagler County Growth Opportunity
+                Don{"'"}t Miss Your Flagler County Growth Opportunity
               </h2>
               <p className="text-blue-100 mb-8 text-lg">
                 If you lost property to tax sale or foreclosure in Flagler County, you may be entitled to surplus funds. 
-                Our growth market experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
+                Our growth market experts know the county{"'"}s procedures and can help you recover what{"'"}s rightfully yours.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Free Eligibility Check
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="/contact">
                     Contact Our Experts
                   </Link>

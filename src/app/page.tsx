@@ -111,13 +111,13 @@ export default function Home() {
               recover surplus funds from tax deed sales and foreclosures across all 67 counties.
             </p>
             <div className="mt-10 flex items-center justify-center gap-x-6">
-              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+              <Button size="lg" variant="cta" asChild>
                 <Link href="/eligibility-checker">
                   Check Eligibility Free
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+              <Button size="lg" variant="phone" asChild>
                 <Link href="tel:+1-813-444-4241">
                   <Phone className="mr-2 h-4 w-4" />
                   Call Now
@@ -188,7 +188,7 @@ export default function Home() {
             </div>
           </div>
           <div className="mt-16 text-center">
-            <Button size="lg" asChild>
+            <Button size="lg" variant="outline" asChild>
               <Link href="/how-it-works">
                 Learn More About Our Process
                 <ArrowRight className="ml-2 h-4 w-4" />
@@ -275,13 +275,13 @@ export default function Home() {
               and could reveal thousands of dollars you&apos;re owed.
             </p>
             <div className="mt-10 flex items-center justify-center gap-x-6">
-              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+              <Button size="lg" variant="cta" asChild>
                 <Link href="/eligibility-checker">
                   Start Free Eligibility Check
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+              <Button size="lg" variant="phone" asChild>
                 <Link href="/contact">
                   Contact Us Today
                 </Link>

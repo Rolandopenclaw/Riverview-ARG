@@ -58,10 +58,10 @@ const jsonLd = {
       },
       {
         "@type": "Question", 
-        "name": "Where is the Highlands County Clerk&apos;s Office located?",
+        "name": "Where is the Highlands County Clerk's Office located?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The Highlands County Clerk&apos;s Office is located at 590 S Commerce Ave, Sebring, FL 33870. They handle surplus funds from tax deed sales in Highlands County."
+          "text": "The Highlands County Clerk's Office is located at 590 S Commerce Ave, Sebring, FL 33870. They handle surplus funds from tax deed sales in Highlands County."
         }
       },
       {
@@ -120,13 +120,13 @@ export default function HighlandsCountyPage() {
                 Professional surplus funds recovery services in Highlands County, Florida. We help former property owners in Sebring, Avon Park, Lake Placid, and surrounding areas recover surplus funds from tax deed sales and foreclosure auctions.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Your Eligibility
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="tel:+1-813-444-4241">
                     <Phone className="mr-2 h-4 w-4" />
                     Call (813) 444-4241
@@ -146,10 +146,10 @@ export default function HighlandsCountyPage() {
                   Highlands County Surplus Funds Recovery
                 </h2>
                 <p className="mt-6 text-lg text-gray-600">
-                  Highlands County, located in south-central Florida, is home to approximately 106,000 residents across cities like Sebring, Avon Park, and Lake Placid. The county&apos;s diverse real estate market includes residential properties, agricultural land, citrus groves, and numerous lake properties that can generate significant surplus funds when sold at tax deed auctions.
+                  Highlands County, located in south-central Florida, is home to approximately 106,000 residents across cities like Sebring, Avon Park, and Lake Placid. The county{"'"}s diverse real estate market includes residential properties, agricultural land, citrus groves, and numerous lake properties that can generate significant surplus funds when sold at tax deed auctions.
                 </p>
                 <p className="mt-4 text-lg text-gray-600">
-                  As a rural county with substantial agricultural and recreational properties, Highlands County often sees properties sell for amounts significantly higher than the taxes owed, creating surplus funds that rightfully belong to former property owners. Our specialized knowledge of Highlands County&apos;s procedures ensures efficient recovery of your surplus funds.
+                  As a rural county with substantial agricultural and recreational properties, Highlands County often sees properties sell for amounts significantly higher than the taxes owed, creating surplus funds that rightfully belong to former property owners. Our specialized knowledge of Highlands County{"'"}s procedures ensures efficient recovery of your surplus funds.
                 </p>
                 
                 <div className="mt-8 space-y-4">
@@ -215,7 +215,7 @@ export default function HighlandsCountyPage() {
                   <li><strong>Highlands County</strong> strictly enforces these deadlines</li>
                 </ul>
                 <p className="text-red-700 font-semibold">
-                  Don&apos;t lose your money forever. Contact us immediately for a free consultation.
+                  Don{"'"}t lose your money forever. Contact us immediately for a free consultation.
                 </p>
               </div>
             </div>
@@ -249,7 +249,7 @@ export default function HighlandsCountyPage() {
                 {
                   step: "3",
                   title: "Claim Filing",
-                  description: "Professional filing with the Highlands County Clerk&apos;s Office, ensuring all deadlines are met and procedures followed correctly."
+                  description: "Professional filing with the Highlands County Clerk's Office, ensuring all deadlines are met and procedures followed correctly."
                 },
                 {
                   step: "4",
@@ -275,7 +275,7 @@ export default function HighlandsCountyPage() {
             <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-24">
               <div>
                 <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mb-8">
-                  Highlands County Clerk&apos;s Office
+                  Highlands County Clerk{"'"}s Office
                 </h2>
                 
                 <div className="bg-white border border-gray-200 rounded-lg p-6 mb-6">
@@ -311,7 +311,7 @@ export default function HighlandsCountyPage() {
                 </div>
                 
                 <p className="text-gray-600 text-sm">
-                  The Highlands County Clerk&apos;s Office maintains records of all surplus funds from tax deed sales. 
+                  The Highlands County Clerk{"'"}s Office maintains records of all surplus funds from tax deed sales. 
                   We work directly with their office to ensure proper claim filing and expedited processing.
                 </p>
               </div>
@@ -337,10 +337,10 @@ export default function HighlandsCountyPage() {
                 <div className="mt-8 p-6 bg-blue-50 rounded-lg">
                   <h4 className="font-semibold text-blue-900 mb-2">Highlands County Specialization</h4>
                   <p className="text-blue-800 text-sm">
-                    Our team has specific experience with Highlands County&apos;s agricultural properties, 
+                    Our team has specific experience with Highlands County{"'"}s agricultural properties, 
                     retirement communities, and lake properties. We understand the unique aspects of surplus 
                     recovery in this rural Florida county and maintain direct relationships with the 
-                    Clerk&apos;s Office for efficient processing.
+                    Clerk{"'"}s Office for efficient processing.
                   </p>
                 </div>
               </div>
@@ -367,8 +367,8 @@ export default function HighlandsCountyPage() {
                   answer: "In Highlands County, you typically have 3 years from the date of the tax deed sale to claim surplus funds. For foreclosure surplus, the deadline is usually 60 days from the sale date. These deadlines are strictly enforced, so immediate action is essential."
                 },
                 {
-                  question: "Where is the Highlands County Clerk&apos;s Office located?",
-                  answer: "The Highlands County Clerk&apos;s Office is located at 590 S Commerce Ave, Sebring, FL 33870. They handle surplus funds from tax deed sales in Highlands County. Their phone number is (863) 402-6565, and they&apos;re open Monday through Friday, 8:00 AM to 5:00 PM."
+                  question: "Where is the Highlands County Clerk's Office located?",
+                  answer: "The Highlands County Clerk's Office is located at 590 S Commerce Ave, Sebring, FL 33870. They handle surplus funds from tax deed sales in Highlands County. Their phone number is (863) 402-6565, and they're open Monday through Friday, 8:00 AM to 5:00 PM."
                 },
                 {
                   question: "What types of properties generate surplus funds in Highlands County?",
@@ -384,7 +384,7 @@ export default function HighlandsCountyPage() {
                 },
                 {
                   question: "What makes Highlands County surplus recovery unique?",
-                  answer: "Highlands County has a significant amount of agricultural and rural properties, lake properties, and retirement communities, which often result in substantial surplus amounts when sold at tax deed auctions. The county&apos;s rural nature means properties are often undervalued for tax purposes but sell for much higher amounts at auction."
+                  answer: "Highlands County has a significant amount of agricultural and rural properties, lake properties, and retirement communities, which often result in substantial surplus amounts when sold at tax deed auctions. The county's rural nature means properties are often undervalued for tax purposes but sell for much higher amounts at auction."
                 }
               ].map((faq, index) => (
                 <div key={index} className="bg-white p-6 rounded-lg shadow-sm">
@@ -404,17 +404,17 @@ export default function HighlandsCountyPage() {
                 Recover Your Highlands County Surplus Funds
               </h2>
               <p className="mt-6 text-lg leading-8 text-blue-100 mb-8">
-                Don&apos;t let deadlines pass! Our Highlands County specialists are ready to help you recover surplus funds from tax deed sales and foreclosures. Free consultation and no upfront fees.
+                Don{"'"}t let deadlines pass! Our Highlands County specialists are ready to help you recover surplus funds from tax deed sales and foreclosures. Free consultation and no upfront fees.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Eligibility Now
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="/contact">
                     Get Free Consultation
                   </Link>

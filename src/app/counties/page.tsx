@@ -24,6 +24,15 @@ export const metadata: Metadata = generateSEO({
   ]
 })
 
+// Active counties with live pages
+const activeCounties = new Set([
+  'alachua', 'brevard', 'broward', 'clay', 'collier', 'duval', 'escambia', 'flagler', 
+  'gilchrist', 'hendry', 'highlands', 'hillsborough', 'jackson', 'lake', 'lee', 
+  'leon', 'manatee', 'marion', 'miami-dade', 'monroe', 'okaloosa', 'orange', 
+  'osceola', 'palm-beach', 'pasco', 'pinellas', 'polk', 'santa-rosa', 'sarasota', 
+  'seminole', 'st-johns', 'st-lucie', 'volusia', 'washington'
+])
+
 // County data organized by regions
 const counties = {
   "Southeast Florida": [
@@ -184,15 +193,22 @@ export default function FloridaCountiesPage() {
                   Specialized surplus recovery services with local expertise in {county.name} County procedures and requirements.
                 </p>
                 
-                <Button 
-                  asChild 
-                  className="w-full"
-                  variant="outline"
-                >
-                  <span className="cursor-not-allowed text-gray-400">
+                {activeCounties.has(county.slug) ? (
+                  <Button asChild className="w-full">
+                    <Link href={`/counties/${county.slug}`}>
+                      View County Guide
+                      <ArrowRight className="ml-2 h-4 w-4" />
+                    </Link>
+                  </Button>
+                ) : (
+                  <Button 
+                    className="w-full"
+                    variant="outline"
+                    disabled
+                  >
                     Coming Soon
-                  </span>
-                </Button>
+                  </Button>
+                )}
               </div>
             ))}
           </div>
@@ -216,22 +232,46 @@ export default function FloridaCountiesPage() {
               <div key={region}>
                 <h3 className="text-xl font-bold text-gray-900 mb-6">{region}</h3>
                 <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-                  {regionCounties.map((county) => (
-                    <div 
-                      key={county.slug} 
-                      className="bg-white p-4 rounded-lg border border-gray-200 hover:border-blue-300 transition-colors"
-                    >
-                      <div className="text-sm font-medium text-gray-900">{county.name}</div>
-                      <div className="text-xs text-gray-500">{county.population}</div>
-                      {'highlight' in county && county.highlight && (
-                        <div className="mt-2">
-                          <span className="inline-flex items-center rounded-full bg-blue-100 px-2 py-1 text-xs font-medium text-blue-800">
-                            High Volume
-                          </span>
-                        </div>
-                      )}
-                    </div>
-                  ))}
+                  {regionCounties.map((county) => {
+                    const isActive = activeCounties.has(county.slug)
+                    const CardContent = () => (
+                      <>
+                        <div className="text-sm font-medium text-gray-900">{county.name}</div>
+                        <div className="text-xs text-gray-500">{county.population}</div>
+                        {'highlight' in county && county.highlight && (
+                          <div className="mt-2">
+                            <span className="inline-flex items-center rounded-full bg-blue-100 px-2 py-1 text-xs font-medium text-blue-800">
+                              High Volume
+                            </span>
+                          </div>
+                        )}
+                        {isActive && (
+                          <div className="mt-2">
+                            <span className="inline-flex items-center rounded-full bg-green-100 px-2 py-1 text-xs font-medium text-green-800">
+                              Guide Available
+                            </span>
+                          </div>
+                        )}
+                      </>
+                    )
+
+                    return isActive ? (
+                      <Link
+                        key={county.slug}
+                        href={`/counties/${county.slug}`}
+                        className="bg-white p-4 rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition-all cursor-pointer"
+                      >
+                        <CardContent />
+                      </Link>
+                    ) : (
+                      <div 
+                        key={county.slug} 
+                        className="bg-white p-4 rounded-lg border border-gray-200 opacity-75"
+                      >
+                        <CardContent />
+                      </div>
+                    )
+                  })}
                 </div>
               </div>
             ))}
@@ -282,26 +322,26 @@ export default function FloridaCountiesPage() {
         </div>
       </section>
 
-      {/* Coming Soon Notice */}
+      {/* More County Pages Coming */}
       <section className="py-16 bg-blue-900">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold text-white mb-6">
-              County-Specific Pages Coming Soon
+              More County-Specific Pages Are On The Way!
             </h2>
             <p className="text-blue-100 mb-8">
-              We&apos;re developing detailed guides for each Florida county with specific procedures, 
-              deadlines, courthouse information, and local success stories.
+              We&apos;ve launched detailed guides for 24 Florida counties and are continuously expanding 
+              with more county-specific procedures, deadlines, courthouse information, and local success stories.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+              <Button size="lg" variant="cta" asChild>
                 <Link href="/eligibility-checker">
                   Check Your Eligibility Now
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+              <Button size="lg" variant="phone" asChild>
                 <Link href="tel:+1-813-444-4241">
                   <Phone className="mr-2 h-4 w-4" />
                   Call for County Information

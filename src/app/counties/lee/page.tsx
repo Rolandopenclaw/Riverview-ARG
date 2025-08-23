@@ -58,10 +58,10 @@ const jsonLd = {
       },
       {
         "@type": "Question", 
-        "name": "Where is the Lee County Clerk&apos;s Office located?",
+        "name": "Where is the Lee County Clerk's Office located?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The Lee County Clerk&apos;s Office is located at 2115 Second St, Fort Myers, FL 33901. They handle surplus funds from tax deed sales in Lee County."
+          "text": "The Lee County Clerk's Office is located at 2115 Second St, Fort Myers, FL 33901. They handle surplus funds from tax deed sales in Lee County."
         }
       },
       {
@@ -120,13 +120,13 @@ export default function LeeCountyPage() {
                 Professional surplus funds recovery services in Lee County, Florida. We help former property owners in Fort Myers, Cape Coral, Bonita Springs, Estero, and surrounding areas recover surplus funds from tax deed sales and foreclosure auctions.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Your Eligibility
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="tel:+1-813-444-4241">
                     <Phone className="mr-2 h-4 w-4" />
                     Call (813) 444-4241
@@ -146,7 +146,7 @@ export default function LeeCountyPage() {
                   Lee County Surplus Funds Recovery
                 </h2>
                 <p className="mt-6 text-lg text-gray-600">
-                  Lee County, located in Southwest Florida, is home to approximately 760,000 residents across vibrant cities like Fort Myers, Cape Coral, Bonita Springs, and Estero. The county&apos;s high-value real estate market includes beachfront properties, luxury communities, vacation homes, and commercial properties that can generate substantial surplus funds when sold at tax deed auctions.
+                  Lee County, located in Southwest Florida, is home to approximately 760,000 residents across vibrant cities like Fort Myers, Cape Coral, Bonita Springs, and Estero. The county{"'"}s high-value real estate market includes beachfront properties, luxury communities, vacation homes, and commercial properties that can generate substantial surplus funds when sold at tax deed auctions.
                 </p>
                 <p className="mt-4 text-lg text-gray-600">
                   As a premier destination county with beautiful beaches and upscale communities, Lee County has experienced significant property appreciation over the years. This growth often results in properties selling for amounts far exceeding the taxes owed, creating substantial surplus funds that rightfully belong to former property owners.
@@ -215,7 +215,7 @@ export default function LeeCountyPage() {
                   <li><strong>Lee County</strong> strictly enforces these deadlines</li>
                 </ul>
                 <p className="text-red-700 font-semibold">
-                  Don&apos;t lose your money forever. Contact us immediately for a free consultation.
+                  Don{"'"}t lose your money forever. Contact us immediately for a free consultation.
                 </p>
               </div>
             </div>
@@ -249,7 +249,7 @@ export default function LeeCountyPage() {
                 {
                   step: "3",
                   title: "Claim Filing",
-                  description: "Professional filing with the Lee County Clerk&apos;s Office, ensuring all deadlines are met and procedures followed correctly."
+                  description: "Professional filing with the Lee County Clerk's Office, ensuring all deadlines are met and procedures followed correctly."
                 },
                 {
                   step: "4",
@@ -275,7 +275,7 @@ export default function LeeCountyPage() {
             <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-24">
               <div>
                 <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mb-8">
-                  Lee County Clerk&apos;s Office
+                  Lee County Clerk{"'"}s Office
                 </h2>
                 
                 <div className="bg-white border border-gray-200 rounded-lg p-6 mb-6">
@@ -311,7 +311,7 @@ export default function LeeCountyPage() {
                 </div>
                 
                 <p className="text-gray-600 text-sm">
-                  The Lee County Clerk&apos;s Office maintains records of all surplus funds from tax deed sales. 
+                  The Lee County Clerk{"'"}s Office maintains records of all surplus funds from tax deed sales. 
                   We work directly with their office to ensure proper claim filing and expedited processing.
                 </p>
               </div>
@@ -337,10 +337,10 @@ export default function LeeCountyPage() {
                 <div className="mt-8 p-6 bg-blue-50 rounded-lg">
                   <h4 className="font-semibold text-blue-900 mb-2">Lee County Specialization</h4>
                   <p className="text-blue-800 text-sm">
-                    Our team has specific experience with Lee County&apos;s high-value real estate market, 
+                    Our team has specific experience with Lee County{"'"}s high-value real estate market, 
                     beachfront properties, and luxury communities. We understand the unique aspects of surplus 
                     recovery in this premium Florida county and maintain direct relationships with the 
-                    Clerk&apos;s Office for efficient processing.
+                    Clerk{"'"}s Office for efficient processing.
                   </p>
                 </div>
               </div>
@@ -367,8 +367,8 @@ export default function LeeCountyPage() {
                   answer: "In Lee County, you typically have 3 years from the date of the tax deed sale to claim surplus funds. For foreclosure surplus, the deadline is usually 60 days from the sale date. These deadlines are strictly enforced, so immediate action is essential."
                 },
                 {
-                  question: "Where is the Lee County Clerk&apos;s Office located?",
-                  answer: "The Lee County Clerk&apos;s Office is located at 2115 Second St, Fort Myers, FL 33901. They handle surplus funds from tax deed sales in Lee County. Their phone number is (239) 533-6000, and they&apos;re open Monday through Friday, 8:00 AM to 5:00 PM."
+                  question: "Where is the Lee County Clerk's Office located?",
+                  answer: "The Lee County Clerk's Office is located at 2115 Second St, Fort Myers, FL 33901. They handle surplus funds from tax deed sales in Lee County. Their phone number is (239) 533-6000, and they're open Monday through Friday, 8:00 AM to 5:00 PM."
                 },
                 {
                   question: "What types of properties generate surplus funds in Lee County?",
@@ -376,7 +376,7 @@ export default function LeeCountyPage() {
                 },
                 {
                   question: "How much are typical surplus amounts in Lee County?", 
-                  answer: "Surplus amounts in Lee County vary widely, typically ranging from $3,000 to $100,000 or more. Due to the county&apos;s high property values, especially for beachfront and luxury properties, surplus amounts tend to be among the highest in Florida."
+                  answer: "Surplus amounts in Lee County vary widely, typically ranging from $3,000 to $100,000 or more. Due to the county's high property values, especially for beachfront and luxury properties, surplus amounts tend to be among the highest in Florida."
                 },
                 {
                   question: "Do you charge upfront fees for Lee County surplus recovery?",
@@ -384,7 +384,7 @@ export default function LeeCountyPage() {
                 },
                 {
                   question: "What makes Lee County surplus recovery unique?",
-                  answer: "Lee County has a high-value real estate market with significant property appreciation, especially near beaches and in desirable communities like Bonita Springs and Estero. The county&apos;s status as a premier destination results in substantial surplus amounts when properties are sold at tax deed auctions, often far exceeding the original tax debt."
+                  answer: "Lee County has a high-value real estate market with significant property appreciation, especially near beaches and in desirable communities like Bonita Springs and Estero. The county's status as a premier destination results in substantial surplus amounts when properties are sold at tax deed auctions, often far exceeding the original tax debt."
                 }
               ].map((faq, index) => (
                 <div key={index} className="bg-white p-6 rounded-lg shadow-sm">
@@ -404,17 +404,17 @@ export default function LeeCountyPage() {
                 Recover Your Lee County Surplus Funds
               </h2>
               <p className="mt-6 text-lg leading-8 text-blue-100 mb-8">
-                Don&apos;t let deadlines pass! Our Lee County specialists are ready to help you recover surplus funds from tax deed sales and foreclosures. Free consultation and no upfront fees.
+                Don{"'"}t let deadlines pass! Our Lee County specialists are ready to help you recover surplus funds from tax deed sales and foreclosures. Free consultation and no upfront fees.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Eligibility Now
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="/contact">
                     Get Free Consultation
                   </Link>

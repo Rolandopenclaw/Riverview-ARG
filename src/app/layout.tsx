@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
   description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures across all 67 counties.",
   keywords: ["surplus funds recovery", "florida surplus funds", "tax deed surplus", "foreclosure surplus", "overage funds", "excess proceeds"],
-  authors: [{ name: "Chris Njonjo", url: "https://riverviewassetsrecoverygroup.com" }],
+  authors: [{ name: "Chris Njonjo", url: "https://florida.riverviewassetsrecoverygroup.com" }],
   creator: "Riverview Assets Recovery",
   publisher: "Riverview Assets Recovery",
   robots: {
@@ -36,12 +36,12 @@ export const metadata: Metadata = {
     google: process.env.GOOGLE_SITE_VERIFICATION,
   },
   alternates: {
-    canonical: "https://riverviewassetsrecoverygroup.com",
+    canonical: "https://florida.riverviewassetsrecoverygroup.com",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://riverviewassetsrecoverygroup.com",
+    url: "https://florida.riverviewassetsrecoverygroup.com",
     siteName: "Riverview Assets Recovery",
     title: "Recover Your Surplus Funds After Tax Auction or Foreclosure",
     description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures.",

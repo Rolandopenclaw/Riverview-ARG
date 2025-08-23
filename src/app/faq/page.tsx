@@ -223,13 +223,13 @@ export default function FAQPage() {
                 Our surplus recovery experts are here to help with personalized answers to your specific situation.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild>
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Free Eligibility Check
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button variant="outline" size="lg" asChild>
+                <Button variant="phone" size="lg" asChild>
                   <Link href="tel:+1-813-444-4241">
                     <Phone className="mr-2 h-4 w-4" />
                     Call (813) 444-4241
@@ -253,13 +253,13 @@ export default function FAQPage() {
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Start Free Assessment
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="/contact">
                     Contact Our Experts
                   </Link>

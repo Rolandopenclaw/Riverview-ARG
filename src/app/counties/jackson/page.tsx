@@ -58,10 +58,10 @@ const jsonLd = {
       },
       {
         "@type": "Question", 
-        "name": "Where is the Jackson County Clerk&apos;s Office located?",
+        "name": "Where is the Jackson County Clerk's Office located?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The Jackson County Clerk&apos;s Office is located at 4445 Lafayette St, Marianna, FL 32446. They handle surplus funds from tax deed sales in Jackson County."
+          "text": "The Jackson County Clerk's Office is located at 4445 Lafayette St, Marianna, FL 32446. They handle surplus funds from tax deed sales in Jackson County."
         }
       },
       {
@@ -120,13 +120,13 @@ export default function JacksonCountyPage() {
                 Professional surplus funds recovery services in Jackson County, Florida. We help former property owners in Marianna, Graceville, Sneads, and surrounding areas recover surplus funds from tax deed sales and foreclosure auctions.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Your Eligibility
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="tel:+1-813-444-4241">
                     <Phone className="mr-2 h-4 w-4" />
                     Call (813) 444-4241
@@ -146,10 +146,10 @@ export default function JacksonCountyPage() {
                   Jackson County Surplus Funds Recovery
                 </h2>
                 <p className="mt-6 text-lg text-gray-600">
-                  Jackson County, located in the Florida Panhandle, is home to approximately 49,000 residents across cities like Marianna, Graceville, and Sneads. The county&apos;s primarily rural real estate market includes agricultural properties, timber land, residential homes, and vacant land that can generate significant surplus funds when sold at tax deed auctions.
+                  Jackson County, located in the Florida Panhandle, is home to approximately 49,000 residents across cities like Marianna, Graceville, and Sneads. The county{"'"}s primarily rural real estate market includes agricultural properties, timber land, residential homes, and vacant land that can generate significant surplus funds when sold at tax deed auctions.
                 </p>
                 <p className="mt-4 text-lg text-gray-600">
-                  As a predominantly rural county with substantial agricultural and timber operations, Jackson County often sees properties sell for amounts significantly higher than the taxes owed, creating surplus funds that rightfully belong to former property owners. Our specialized knowledge of Jackson County&apos;s procedures ensures efficient recovery of your surplus funds.
+                  As a predominantly rural county with substantial agricultural and timber operations, Jackson County often sees properties sell for amounts significantly higher than the taxes owed, creating surplus funds that rightfully belong to former property owners. Our specialized knowledge of Jackson County{"'"}s procedures ensures efficient recovery of your surplus funds.
                 </p>
                 
                 <div className="mt-8 space-y-4">
@@ -215,7 +215,7 @@ export default function JacksonCountyPage() {
                   <li><strong>Jackson County</strong> strictly enforces these deadlines</li>
                 </ul>
                 <p className="text-red-700 font-semibold">
-                  Don&apos;t lose your money forever. Contact us immediately for a free consultation.
+                  Don{"'"}t lose your money forever. Contact us immediately for a free consultation.
                 </p>
               </div>
             </div>
@@ -249,7 +249,7 @@ export default function JacksonCountyPage() {
                 {
                   step: "3",
                   title: "Claim Filing",
-                  description: "Professional filing with the Jackson County Clerk&apos;s Office, ensuring all deadlines are met and procedures followed correctly."
+                  description: "Professional filing with the Jackson County Clerk's Office, ensuring all deadlines are met and procedures followed correctly."
                 },
                 {
                   step: "4",
@@ -275,7 +275,7 @@ export default function JacksonCountyPage() {
             <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-24">
               <div>
                 <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mb-8">
-                  Jackson County Clerk&apos;s Office
+                  Jackson County Clerk{"'"}s Office
                 </h2>
                 
                 <div className="bg-white border border-gray-200 rounded-lg p-6 mb-6">
@@ -311,7 +311,7 @@ export default function JacksonCountyPage() {
                 </div>
                 
                 <p className="text-gray-600 text-sm">
-                  The Jackson County Clerk&apos;s Office maintains records of all surplus funds from tax deed sales. 
+                  The Jackson County Clerk{"'"}s Office maintains records of all surplus funds from tax deed sales. 
                   We work directly with their office to ensure proper claim filing and expedited processing.
                 </p>
               </div>
@@ -337,10 +337,10 @@ export default function JacksonCountyPage() {
                 <div className="mt-8 p-6 bg-blue-50 rounded-lg">
                   <h4 className="font-semibold text-blue-900 mb-2">Jackson County Specialization</h4>
                   <p className="text-blue-800 text-sm">
-                    Our team has specific experience with Jackson County&apos;s agricultural properties, 
+                    Our team has specific experience with Jackson County{"'"}s agricultural properties, 
                     timber operations, and rural communities. We understand the unique aspects of surplus 
                     recovery in this Panhandle county and maintain direct relationships with the 
-                    Clerk&apos;s Office for efficient processing.
+                    Clerk{"'"}s Office for efficient processing.
                   </p>
                 </div>
               </div>
@@ -367,8 +367,8 @@ export default function JacksonCountyPage() {
                   answer: "In Jackson County, you typically have 3 years from the date of the tax deed sale to claim surplus funds. For foreclosure surplus, the deadline is usually 60 days from the sale date. These deadlines are strictly enforced, so immediate action is essential."
                 },
                 {
-                  question: "Where is the Jackson County Clerk&apos;s Office located?",
-                  answer: "The Jackson County Clerk&apos;s Office is located at 4445 Lafayette St, Marianna, FL 32446. They handle surplus funds from tax deed sales in Jackson County. Their phone number is (850) 482-9552, and they&apos;re open Monday through Friday, 8:00 AM to 5:00 PM."
+                  question: "Where is the Jackson County Clerk's Office located?",
+                  answer: "The Jackson County Clerk's Office is located at 4445 Lafayette St, Marianna, FL 32446. They handle surplus funds from tax deed sales in Jackson County. Their phone number is (850) 482-9552, and they're open Monday through Friday, 8:00 AM to 5:00 PM."
                 },
                 {
                   question: "What types of properties generate surplus funds in Jackson County?",
@@ -384,7 +384,7 @@ export default function JacksonCountyPage() {
                 },
                 {
                   question: "What makes Jackson County surplus recovery unique?",
-                  answer: "Jackson County is primarily rural with significant agricultural and timber properties, which often result in substantial surplus amounts when sold at tax deed auctions. The county&apos;s rural nature means properties are often undervalued for tax purposes but sell for much higher amounts at auction, especially agricultural and timber land."
+                  answer: "Jackson County is primarily rural with significant agricultural and timber properties, which often result in substantial surplus amounts when sold at tax deed auctions. The county's rural nature means properties are often undervalued for tax purposes but sell for much higher amounts at auction, especially agricultural and timber land."
                 }
               ].map((faq, index) => (
                 <div key={index} className="bg-white p-6 rounded-lg shadow-sm">
@@ -404,17 +404,17 @@ export default function JacksonCountyPage() {
                 Recover Your Jackson County Surplus Funds
               </h2>
               <p className="mt-6 text-lg leading-8 text-blue-100 mb-8">
-                Don&apos;t let deadlines pass! Our Jackson County specialists are ready to help you recover surplus funds from tax deed sales and foreclosures. Free consultation and no upfront fees.
+                Don{"'"}t let deadlines pass! Our Jackson County specialists are ready to help you recover surplus funds from tax deed sales and foreclosures. Free consultation and no upfront fees.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Eligibility Now
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="/contact">
                     Get Free Consultation
                   </Link>

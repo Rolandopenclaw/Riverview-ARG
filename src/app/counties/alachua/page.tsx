@@ -33,7 +33,7 @@ const countyInfo = {
   name: "Alachua County",
   seat: "Gainesville",
   population: "279,000",
-  clerk: "J.K. &apos;Jess&apos; Irby",
+  clerk: "J.K. 'Jess' Irby",
   courthouse: "201 E University Ave, Gainesville, FL 32601",
   phone: "(352) 374-3636",
   website: "alachuaclerk.org",
@@ -53,11 +53,11 @@ const deadlines = {
 const faqs = [
   {
     question: "How long do I have to claim surplus funds in Alachua County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Time limits are strictly enforced, so don&apos;t delay."
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Time limits are strictly enforced, so don't delay."
   },
   {
     question: "Where is the Alachua County Courthouse located?",
-    answer: "The Alachua County Courthouse is located at 201 E University Ave, Gainesville, FL 32601. The Clerk&apos;s office handles surplus fund claims and can be reached at (352) 374-3636. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    answer: "The Alachua County Courthouse is located at 201 E University Ave, Gainesville, FL 32601. The Clerk's office handles surplus fund claims and can be reached at (352) 374-3636. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
     question: "What documents do I need to claim surplus funds in Alachua County?",
@@ -72,7 +72,7 @@ const faqs = [
     answer: "Yes, you can claim surplus funds regardless of where you currently live. Many former property owners move away before discovering they have surplus funds available. We assist clients nationwide in recovering their Alachua County surplus funds."
   },
   {
-    question: "What&apos;s the difference between tax deed and foreclosure surplus in Alachua County?",
+    question: "What's the difference between tax deed and foreclosure surplus in Alachua County?",
     answer: "Tax deed surplus comes from county tax deed sales when the property sells for more than the taxes owed. Foreclosure surplus results from mortgage foreclosure sales where the sale price exceeds the total debt. Both have different procedures and deadlines in Alachua County."
   }
 ]
@@ -91,7 +91,7 @@ const processSteps = [
   {
     step: 3,
     title: "Clerk Filing",
-    description: "We file your claim with the Alachua County Clerk&apos;s office and track the processing status."
+    description: "We file your claim with the Alachua County Clerk's office and track the processing status."
   },
   {
     step: 4,
@@ -111,7 +111,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://riverviewassetsrecoverygroup.com",
+        "url": "https://florida.riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -119,7 +119,7 @@ const jsonLd = {
         "name": "Alachua County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://riverviewassetsrecoverygroup.com/counties/alachua"
+      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/alachua"
     },
     {
       "@type": "FAQPage",
@@ -153,16 +153,16 @@ export default function AlachuaCountyPage() {
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
                 Expert surplus funds recovery services in Alachua County, Florida. Specializing in tax deed surplus, 
-                foreclosure surplus, and navigating Alachua County&apos;s specific procedures and deadlines.
+                foreclosure surplus, and navigating Alachua County{"'"}s specific procedures and deadlines.
               </p>
               <div className="mt-10 flex items-center justify-center gap-x-6">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Your Eligibility
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="tel:+1-813-444-4241">
                     <Phone className="mr-2 h-4 w-4" />
                     Call (813) 444-4241
@@ -263,7 +263,7 @@ export default function AlachuaCountyPage() {
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
                       <h4 className="font-semibold text-gray-900">Commercial Properties</h4>
-                      <p className="text-gray-600">Gainesville&apos;s commercial district properties often have significant surplus amounts when sold.</p>
+                      <p className="text-gray-600">Gainesville{"'"}s commercial district properties often have significant surplus amounts when sold.</p>
                     </div>
                   </div>
                 </div>
@@ -313,7 +313,7 @@ export default function AlachuaCountyPage() {
                   <div className="flex items-start">
                     <Phone className="h-5 w-5 text-blue-600 mt-0.5 mr-3 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900">Clerk&apos;s Office</h4>
+                      <h4 className="font-semibold text-gray-900">Clerk{"'"}s Office</h4>
                       <p className="text-gray-600">{countyInfo.phone}</p>
                     </div>
                   </div>
@@ -391,12 +391,12 @@ export default function AlachuaCountyPage() {
                   <p className="text-red-700 text-sm">{deadlines.foreclosure}</p>
                 </div>
                 <div className="bg-white rounded-lg p-4 border border-red-200">
-                  <h3 className="font-semibold text-red-900 mb-2">Sheriff&apos;s Sales</h3>
+                  <h3 className="font-semibold text-red-900 mb-2">Sheriff{"'"}s Sales</h3>
                   <p className="text-red-700 text-sm">{deadlines.sheriffSale}</p>
                 </div>
               </div>
 
-              <Button size="lg" asChild className="bg-red-600 hover:bg-red-700 text-white">
+              <Button size="lg" variant="cta" asChild className="bg-red-600 hover:bg-red-700">
                 <Link href="/eligibility-checker">
                   Check Your Eligibility Today
                   <ArrowRight className="ml-2 h-4 w-4" />
@@ -489,21 +489,21 @@ export default function AlachuaCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold text-white mb-6">
-                Don&apos;t Let Alachua County Keep Your Money
+                Don{"'"}t Let Alachua County Keep Your Money
               </h2>
               <p className="text-blue-100 mb-8 text-lg">
                 If you lost property to tax sale or foreclosure in Alachua County, you may be entitled to surplus funds. 
-                Our experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
+                Our experts know the county{"'"}s procedures and can help you recover what{"'"}s rightfully yours.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Free Eligibility Check
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="/contact">
                     Contact Our Experts
                   </Link>

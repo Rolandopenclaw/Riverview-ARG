@@ -156,7 +156,7 @@ const jsonLd = {
     "position": index + 1,
     "name": step.title,
     "text": step.description,
-    "url": `https://riverviewassetsrecoverygroup.com/how-it-works/#step-${step.step}`
+    "url": `https://florida.riverviewassetsrecoverygroup.com/how-it-works/#step-${step.step}`
   }))
 }
 
@@ -329,13 +329,13 @@ export default function HowItWorksPage() {
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Start Free Eligibility Check
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="tel:+1-813-444-4241">
                     <Phone className="mr-2 h-4 w-4" />
                     Call (813) 444-4241

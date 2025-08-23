@@ -192,7 +192,7 @@ export default function SurplusRecoveryPage() {
                   of the recovery process while keeping you informed every step of the way.
                 </p>
 
-                <Button asChild size="lg">
+                <Button asChild size="lg" variant="cta">
                   <Link href="/eligibility-checker">
                     Check Your Eligibility
                     <ArrowRight className="ml-2 h-4 w-4" />
@@ -335,10 +335,10 @@ export default function SurplusRecoveryPage() {
                 </div>
 
                 <div className="flex space-x-4">
-                  <Button asChild>
+                  <Button asChild variant="cta">
                     <Link href="/eligibility-checker">Free Eligibility Check</Link>
                   </Button>
-                  <Button variant="outline" asChild>
+                  <Button variant="phone" asChild>
                     <Link href="tel:+1-813-444-4241">
                       <Phone className="mr-2 h-4 w-4" />
                       Call Now
@@ -375,13 +375,13 @@ export default function SurplusRecoveryPage() {
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Start Your Recovery
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="/contact">
                     Get Expert Consultation
                   </Link>

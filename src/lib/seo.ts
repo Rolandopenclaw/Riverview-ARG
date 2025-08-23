@@ -17,7 +17,7 @@ export function generateSEO({
   noIndex = false,
   canonical
 }: SEOProps): Metadata {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://riverviewassetsrecoverygroup.com"
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://florida.riverviewassetsrecoverygroup.com"
   const fullUrl = `${baseUrl}${path}`
   const canonicalUrl = canonical || fullUrl
 
@@ -77,12 +77,12 @@ export function generateSEO({
 export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "@id": "https://riverviewassetsrecoverygroup.com/#organization",
+  "@id": "https://florida.riverviewassetsrecoverygroup.com/#organization",
   name: "Riverview Assets Recovery",
   description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures.",
-  url: "https://riverviewassetsrecoverygroup.com",
+  url: "https://florida.riverviewassetsrecoverygroup.com",
   telephone: "+1-813-444-4241",
-  email: "contact@riverviewassetsrecoverygroup.com",
+  email: "contact@florida.riverviewassetsrecoverygroup.com",
   address: {
     "@type": "PostalAddress",
     addressRegion: "FL",

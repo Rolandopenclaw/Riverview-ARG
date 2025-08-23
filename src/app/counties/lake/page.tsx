@@ -58,10 +58,10 @@ const jsonLd = {
       },
       {
         "@type": "Question", 
-        "name": "Where is the Lake County Clerk&apos;s Office located?",
+        "name": "Where is the Lake County Clerk's Office located?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The Lake County Clerk&apos;s Office is located at 315 W Main St, Tavares, FL 32778. They handle surplus funds from tax deed sales in Lake County."
+          "text": "The Lake County Clerk's Office is located at 315 W Main St, Tavares, FL 32778. They handle surplus funds from tax deed sales in Lake County."
         }
       },
       {
@@ -120,13 +120,13 @@ export default function LakeCountyPage() {
                 Professional surplus funds recovery services in Lake County, Florida. We help former property owners in Clermont, Leesburg, Mount Dora, Eustis, and surrounding areas recover surplus funds from tax deed sales and foreclosure auctions.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Your Eligibility
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="tel:+1-813-444-4241">
                     <Phone className="mr-2 h-4 w-4" />
                     Call (813) 444-4241
@@ -146,10 +146,10 @@ export default function LakeCountyPage() {
                   Lake County Surplus Funds Recovery
                 </h2>
                 <p className="mt-6 text-lg text-gray-600">
-                  Lake County, located in central Florida, is home to approximately 383,000 residents across thriving cities like Clermont, Leesburg, Mount Dora, and Eustis. The county&apos;s diverse real estate market includes lakefront properties, residential communities, vacation homes, and commercial properties that can generate significant surplus funds when sold at tax deed auctions.
+                  Lake County, located in central Florida, is home to approximately 383,000 residents across thriving cities like Clermont, Leesburg, Mount Dora, and Eustis. The county{"'"}s diverse real estate market includes lakefront properties, residential communities, vacation homes, and commercial properties that can generate significant surplus funds when sold at tax deed auctions.
                 </p>
                 <p className="mt-4 text-lg text-gray-600">
-                  As one of Florida&apos;s fastest-growing counties with proximity to Orlando attractions and numerous lakes, Lake County has experienced rapid property appreciation. This growth often results in properties selling for amounts significantly higher than the taxes owed, creating substantial surplus funds that rightfully belong to former property owners.
+                  As one of Florida{"'"}s fastest-growing counties with proximity to Orlando attractions and numerous lakes, Lake County has experienced rapid property appreciation. This growth often results in properties selling for amounts significantly higher than the taxes owed, creating substantial surplus funds that rightfully belong to former property owners.
                 </p>
                 
                 <div className="mt-8 space-y-4">
@@ -215,7 +215,7 @@ export default function LakeCountyPage() {
                   <li><strong>Lake County</strong> strictly enforces these deadlines</li>
                 </ul>
                 <p className="text-red-700 font-semibold">
-                  Don&apos;t lose your money forever. Contact us immediately for a free consultation.
+                  Don{"'"}t lose your money forever. Contact us immediately for a free consultation.
                 </p>
               </div>
             </div>
@@ -249,7 +249,7 @@ export default function LakeCountyPage() {
                 {
                   step: "3",
                   title: "Claim Filing",
-                  description: "Professional filing with the Lake County Clerk&apos;s Office, ensuring all deadlines are met and procedures followed correctly."
+                  description: "Professional filing with the Lake County Clerk's Office, ensuring all deadlines are met and procedures followed correctly."
                 },
                 {
                   step: "4",
@@ -275,7 +275,7 @@ export default function LakeCountyPage() {
             <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-24">
               <div>
                 <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mb-8">
-                  Lake County Clerk&apos;s Office
+                  Lake County Clerk{"'"}s Office
                 </h2>
                 
                 <div className="bg-white border border-gray-200 rounded-lg p-6 mb-6">
@@ -311,7 +311,7 @@ export default function LakeCountyPage() {
                 </div>
                 
                 <p className="text-gray-600 text-sm">
-                  The Lake County Clerk&apos;s Office maintains records of all surplus funds from tax deed sales. 
+                  The Lake County Clerk{"'"}s Office maintains records of all surplus funds from tax deed sales. 
                   We work directly with their office to ensure proper claim filing and expedited processing.
                 </p>
               </div>
@@ -337,10 +337,10 @@ export default function LakeCountyPage() {
                 <div className="mt-8 p-6 bg-blue-50 rounded-lg">
                   <h4 className="font-semibold text-blue-900 mb-2">Lake County Specialization</h4>
                   <p className="text-blue-800 text-sm">
-                    Our team has specific experience with Lake County&apos;s rapidly appreciating real estate market, 
+                    Our team has specific experience with Lake County{"'"}s rapidly appreciating real estate market, 
                     lakefront properties, and growing communities. We understand the unique aspects of surplus 
                     recovery in this dynamic county and maintain direct relationships with the 
-                    Clerk&apos;s Office for efficient processing.
+                    Clerk{"'"}s Office for efficient processing.
                   </p>
                 </div>
               </div>
@@ -367,12 +367,12 @@ export default function LakeCountyPage() {
                   answer: "In Lake County, you typically have 3 years from the date of the tax deed sale to claim surplus funds. For foreclosure surplus, the deadline is usually 60 days from the sale date. These deadlines are strictly enforced, so immediate action is essential."
                 },
                 {
-                  question: "Where is the Lake County Clerk&apos;s Office located?",
-                  answer: "The Lake County Clerk&apos;s Office is located at 315 W Main St, Tavares, FL 32778. They handle surplus funds from tax deed sales in Lake County. Their phone number is (352) 742-4100, and they&apos;re open Monday through Friday, 8:00 AM to 5:00 PM."
+                  question: "Where is the Lake County Clerk's Office located?",
+                  answer: "The Lake County Clerk's Office is located at 315 W Main St, Tavares, FL 32778. They handle surplus funds from tax deed sales in Lake County. Their phone number is (352) 742-4100, and they're open Monday through Friday, 8:00 AM to 5:00 PM."
                 },
                 {
                   question: "What types of properties generate surplus funds in Lake County?",
-                  answer: "In Lake County, surplus funds commonly come from residential properties in Clermont, Leesburg, Mount Dora, and Eustis, lakefront properties on the county&apos;s numerous lakes, vacation homes, commercial properties, and condominiums. Lakefront and vacation properties often generate higher surplus amounts."
+                  answer: "In Lake County, surplus funds commonly come from residential properties in Clermont, Leesburg, Mount Dora, and Eustis, lakefront properties on the county's numerous lakes, vacation homes, commercial properties, and condominiums. Lakefront and vacation properties often generate higher surplus amounts."
                 },
                 {
                   question: "How much are typical surplus amounts in Lake County?", 
@@ -404,17 +404,17 @@ export default function LakeCountyPage() {
                 Recover Your Lake County Surplus Funds
               </h2>
               <p className="mt-6 text-lg leading-8 text-blue-100 mb-8">
-                Don&apos;t let deadlines pass! Our Lake County specialists are ready to help you recover surplus funds from tax deed sales and foreclosures. Free consultation and no upfront fees.
+                Don{"'"}t let deadlines pass! Our Lake County specialists are ready to help you recover surplus funds from tax deed sales and foreclosures. Free consultation and no upfront fees.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Eligibility Now
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="/contact">
                     Get Free Consultation
                   </Link>

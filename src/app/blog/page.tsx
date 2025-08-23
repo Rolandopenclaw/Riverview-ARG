@@ -113,7 +113,7 @@ export default function BlogPage() {
               the surplus funds recovery process. Our blog will feature expert insights, county-specific guides, 
               and real success stories.
             </p>
-            <Button asChild className="bg-blue-600 hover:bg-blue-700">
+            <Button asChild variant="cta">
               <Link href="/eligibility-checker">
                 Check Your Eligibility Now
                 <ArrowRight className="ml-2 h-4 w-4" />
@@ -237,13 +237,13 @@ export default function BlogPage() {
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+              <Button size="lg" variant="cta" asChild>
                 <Link href="/contact">
                   Get Notified When We Launch
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+              <Button size="lg" variant="phone" asChild>
                 <Link href="/eligibility-checker">
                   Check Eligibility Now
                 </Link>

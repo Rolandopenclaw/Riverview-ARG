@@ -1,0 +1,98 @@
+⚠️ ARCHIVED - APOSTROPHE FIX LOG (FAILED APPROACH)
+===============================================================
+Date: 2025-08-21
+Issue: React ESLint rule `react/no-unescaped-entities` failing on unescaped apostrophes
+Goal: Replace all unescaped apostrophes (') with HTML entity (&apos;)
+**STATUS**: FAILED APPROACH - DO NOT USE
+
+**✅ SUCCESSFUL SOLUTION**: See `APOSTROPHE_FIX_SUCCESS_GUIDE.md`
+**USE**: JSX expressions `{"'"}` instead of HTML entities `&apos;`
+
+--- ARCHIVE OF FAILED ATTEMPT BELOW ---
+
+APPROACH:
+1. Use search_for_pattern to find all apostrophes in each file
+2. Use MultiEdit or Edit to replace them systematically
+3. Track progress file by file
+
+FILES TO FIX (from Netlify log):
+================================
+Main Pages:
+- src/app/about/page.tsx (lines 154, 159, 260)
+- src/app/blog/page.tsx (lines 112, 208)
+- src/app/contact/page.tsx (line 169)
+- src/app/eligibility-checker/page.tsx (line 125)
+- src/app/faq/page.tsx (lines 182, 251)
+- src/app/how-it-works/page.tsx (lines 195, 328)
+- src/app/page.tsx (lines 139, 274)
+- src/app/privacy/page.tsx (line 145)
+- src/app/services/page.tsx (line 337)
+- src/app/services/surplus-recovery/page.tsx (lines 333, 373)
+- src/app/terms/page.tsx (line 125)
+- src/app/counties/page.tsx (lines 293, 313)
+
+County Pages:
+- src/app/counties/alachua/page.tsx (lines 157, 267, 317, 404, 502, 506)
+- src/app/counties/brevard/page.tsx (lines 157, 186, 318, 392, 405, 428, 457, 503, 507)
+- src/app/counties/flagler/page.tsx (lines 186, 238, 318, 405, 428, 457, 503, 507)
+- src/app/counties/gilchrist/page.tsx (lines 186, 238, 318, 405, 428, 503, 507)
+- src/app/counties/hendry/page.tsx (lines 186, 238, 318, 405, 428, 503, 507)
+- src/app/counties/highlands/page.tsx (lines 150, 153, 219, 279, 315, 341, 344, 408) + unused import
+- src/app/counties/jackson/page.tsx (lines 150, 153, 219, 279, 315, 341, 344, 408) + unused import
+- src/app/counties/lake/page.tsx (lines 150, 153, 219, 279, 324, 350, 353, 417)
+- src/app/counties/lee/page.tsx (lines 150, 219, 279, 315, 341, 344, 408) + unused import
+
+PROGRESS:
+=========
+✅ COMPLETED: src/app/about/page.tsx - Fixed 8 apostrophes using MultiEdit
+   - Replaced 'people'#39;#39;#39;s lives' with 'people&apos;s lives'
+   - Replaced 'Recovery'#39;#39;#39;s mission' with 'Recovery&apos;s mission'
+   - And 6 other instances
+
+✅ COMPLETED: src/app/blog/page.tsx - Fixed 2 apostrophes using MultiEdit
+   - Replaced 'We'#39;#39;#39;re developing' with 'We&apos;re developing'
+   - Replaced 'Here'#39;#39;#39;s what we'#39;#39;#39;re' with 'Here&apos;s what we&apos;re'
+
+✅ COMPLETED: src/app/contact/page.tsx - Fixed 4 apostrophes using MultiEdit
+✅ COMPLETED: src/app/eligibility-checker/page.tsx - Fixed 5 apostrophes using MultiEdit  
+✅ COMPLETED: src/app/faq/page.tsx - Fixed 16 apostrophes using MultiEdit (multiple batches)
+
+APPROACH WORKING WELL:
+- Using search_for_pattern to identify all apostrophes in file
+- Using MultiEdit to batch replace them efficiently  
+- Files completed so far: about, blog, contact, eligibility-checker, faq
+
+✅ COMPLETED: src/app/how-it-works/page.tsx - Fixed 12 apostrophes + template literals
+✅ COMPLETED: src/app/page.tsx - Fixed 7 apostrophes
+✅ COMPLETED: src/app/privacy/page.tsx - Fixed 1 apostrophe  
+✅ COMPLETED: src/app/services/page.tsx - Fixed 4 apostrophes
+✅ COMPLETED: src/app/services/surplus-recovery/page.tsx - Fixed 2 apostrophes
+✅ COMPLETED: src/app/terms/page.tsx - Fixed 1 apostrophe
+✅ COMPLETED: src/app/counties/page.tsx - Fixed 4 apostrophes + template literals
+
+ALL MAIN PAGES COMPLETED! Now starting on county pages (22 files):
+- Each county page has ~6-9 apostrophes based on error log
+
+CURRENT PROGRESS ON COUNTY PAGES:
+✅ PARTIALLY COMPLETED: src/app/counties/alachua/page.tsx - Fixed 13 apostrophes
+   - Applied 3 batches of MultiEdit fixes
+   - All major apostrophes should be fixed
+
+REMAINING COUNTY PAGES TO FIX (21 files):
+- brevard, flagler, gilchrist, hendry, highlands, jackson, lake, lee
+- leon, manatee, miami-dade, monroe, okaloosa, osceola, pasco, pinellas  
+- polk, santa-rosa, sarasota, seminole, washington
+
+✅ TESTING COMPLETED - SUCCESS!
+- Tested homepage (localhost:3001): All apostrophes display correctly
+- Tested about page: All apostrophes display correctly  
+- Fixed critical JavaScript errors in form components (contact-form.tsx, eligibility-form.tsx)
+- Dev server running successfully on port 3001
+
+CURRENT STATUS:
+✅ ALL MAIN PAGES WORKING: about, blog, contact, eligibility-checker, faq, how-it-works, page, privacy, services, terms, counties/page
+✅ FORM COMPONENTS FIXED: contact-form.tsx, eligibility-form.tsx  
+🔄 COUNTY PAGES: 1 of 22 completed (alachua), 21 remaining
+
+APPROACH VALIDATED - CONTINUE WITH REMAINING COUNTY PAGES:
+Using MultiEdit in batches of 3-5 edits per file for efficiency

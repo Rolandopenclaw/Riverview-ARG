@@ -54,11 +54,11 @@ const deadlines = {
 const faqs = [
   {
     question: "How long do I have to claim surplus funds in Gilchrist County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff&apos;s sales require immediate action - contact the clerk within 10 days of discovery. Even in rural Gilchrist County, these deadlines are strictly enforced."
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Even in rural Gilchrist County, these deadlines are strictly enforced."
   },
   {
     question: "Where is the Gilchrist County Courthouse located?",
-    answer: "The Gilchrist County Courthouse is located at 112 S Main St, Trenton, FL 32693. The Clerk&apos;s office handles surplus fund claims and can be reached at (352) 463-3170. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    answer: "The Gilchrist County Courthouse is located at 112 S Main St, Trenton, FL 32693. The Clerk's office handles surplus fund claims and can be reached at (352) 463-3170. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
     question: "What makes Gilchrist County surplus recovery unique?",
@@ -73,7 +73,7 @@ const faqs = [
     answer: "While Gilchrist County is rural, surplus amounts can still be substantial. Agricultural land, timber properties, and rural residential properties can generate surplus funds ranging from hundreds to thousands of dollars, sometimes more for larger agricultural tracts."
   },
   {
-    question: "What&apos;s the process for claiming surplus from rural properties?",
+    question: "What's the process for claiming surplus from rural properties?",
     answer: "Rural properties in Gilchrist County follow the same legal procedures as urban properties. However, they may require additional documentation regarding agricultural exemptions, timber rights, or land use classifications. We handle all aspects of rural property surplus recovery."
   }
 ]
@@ -92,7 +92,7 @@ const processSteps = [
   {
     step: 3,
     title: "Trenton Courthouse Filing", 
-    description: "We file your claim with the Gilchrist County Clerk&apos;s office in Trenton and track the processing status through completion."
+    description: "We file your claim with the Gilchrist County Clerk's office in Trenton and track the processing status through completion."
   },
   {
     step: 4,
@@ -112,7 +112,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://riverviewassetsrecoverygroup.com",
+        "url": "https://florida.riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -120,7 +120,7 @@ const jsonLd = {
         "name": "Gilchrist County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://riverviewassetsrecoverygroup.com/counties/gilchrist"
+      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/gilchrist"
     },
     {
       "@type": "FAQPage",
@@ -157,13 +157,13 @@ export default function GilchristCountyPage() {
                 tax deed surplus, agricultural land foreclosure surplus, and small county procedures with personalized service.
               </p>
               <div className="mt-10 flex items-center justify-center gap-x-6">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Your Eligibility
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="tel:+1-813-444-4241">
                     <Phone className="mr-2 h-4 w-4" />
                     Call (813) 444-4241
@@ -182,7 +182,7 @@ export default function GilchristCountyPage() {
                 Gilchrist County Quick Facts
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Essential information for surplus funds recovery in Gilchrist County, Florida&apos;s rural heartland.
+                Essential information for surplus funds recovery in Gilchrist County, Florida{"'"}s rural heartland.
               </p>
             </div>
 
@@ -234,7 +234,7 @@ export default function GilchristCountyPage() {
                 Why Rural Property Expertise Matters
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Gilchrist County&apos;s agricultural and rural properties require specialized knowledge for successful surplus fund recovery.
+                Gilchrist County{"'"}s agricultural and rural properties require specialized knowledge for successful surplus fund recovery.
               </p>
             </div>
 
@@ -314,7 +314,7 @@ export default function GilchristCountyPage() {
                   <div className="flex items-start">
                     <Phone className="h-5 w-5 text-blue-600 mt-0.5 mr-3 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900">Clerk&apos;s Office</h4>
+                      <h4 className="font-semibold text-gray-900">Clerk{"'"}s Office</h4>
                       <p className="text-gray-600">{countyInfo.phone}</p>
                     </div>
                   </div>
@@ -379,7 +379,7 @@ export default function GilchristCountyPage() {
               </h2>
               <p className="text-lg text-red-800 mb-6">
                 Gilchrist County surplus fund deadlines are strictly enforced regardless of county size. 
-                Rural properties can have substantial surplus - don&apos;t lose your agricultural or timber land surplus!
+                Rural properties can have substantial surplus - don{"'"}t lose your agricultural or timber land surplus!
               </p>
               
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mb-8">
@@ -392,12 +392,12 @@ export default function GilchristCountyPage() {
                   <p className="text-red-700 text-sm">{deadlines.foreclosure}</p>
                 </div>
                 <div className="bg-white rounded-lg p-4 border border-red-200">
-                  <h3 className="font-semibold text-red-900 mb-2">Sheriff&apos;s Sales</h3>
+                  <h3 className="font-semibold text-red-900 mb-2">Sheriff{"'"}s Sales</h3>
                   <p className="text-red-700 text-sm">{deadlines.sheriffSale}</p>
                 </div>
               </div>
 
-              <Button size="lg" asChild className="bg-red-600 hover:bg-red-700 text-white">
+              <Button size="lg" variant="cta" asChild className="bg-red-600 hover:bg-red-700">
                 <Link href="/eligibility-checker">
                   Check Your Eligibility Today
                   <ArrowRight className="ml-2 h-4 w-4" />
@@ -415,7 +415,7 @@ export default function GilchristCountyPage() {
                 Gilchrist County Surplus Funds FAQ
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Common questions about surplus fund recovery in Gilchrist County&apos;s rural and agricultural markets.
+                Common questions about surplus fund recovery in Gilchrist County{"'"}s rural and agricultural markets.
               </p>
             </div>
 
@@ -490,21 +490,21 @@ export default function GilchristCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold text-white mb-6">
-                Don&apos;t Let Gilchrist County Keep Your Rural Property Surplus
+                Don{"'"}t Let Gilchrist County Keep Your Rural Property Surplus
               </h2>
               <p className="text-blue-100 mb-8 text-lg">
                 If you lost agricultural, timber, or rural property to tax sale or foreclosure in Gilchrist County, you may be entitled to surplus funds. 
-                Our rural property experts know the county&apos;s procedures and can help you recover what&apos;s rightfully yours.
+                Our rural property experts know the county{"'"}s procedures and can help you recover what{"'"}s rightfully yours.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Free Eligibility Check
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="/contact">
                     Contact Our Experts
                   </Link>

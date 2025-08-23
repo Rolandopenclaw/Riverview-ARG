@@ -278,7 +278,7 @@ export default function ServicesPage() {
                   ))}
                 </div>
 
-                <Button asChild size="lg">
+                <Button asChild size="lg" variant="outline">
                   <Link href="/how-it-works">
                     View Detailed Process
                     <ArrowRight className="ml-2 h-4 w-4" />
@@ -339,13 +339,13 @@ export default function ServicesPage() {
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Free Eligibility Check
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="phone" asChild>
                   <Link href="/contact">
                     Speak with an Expert
                   </Link>

@@ -85,7 +85,7 @@ const jsonLd = {
   "@type": "AboutPage",
   "name": "About Riverview Assets Recovery",
   "description": "Learn about Chris Njonjo and Riverview Assets Recovery's mission to help Florida property owners recover surplus funds",
-  "url": "https://riverviewassetsrecoverygroup.com/about/",
+  "url": "https://florida.riverviewassetsrecoverygroup.com/about/",
   "mainEntity": {
     "@type": "Person",
     "name": "Chris Njonjo",
@@ -293,7 +293,7 @@ export default function AboutPage() {
               </div>
 
               <div className="mt-10">
-                <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+                <Button size="lg" variant="cta" asChild>
                   <Link href="/eligibility-checker">
                     Check Your Eligibility
                     <ArrowRight className="ml-2 h-4 w-4" />

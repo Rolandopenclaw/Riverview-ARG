@@ -93,13 +93,13 @@ export default function TaxDeedSurplusPage() {
               Our free assessment will determine if you&apos;re owed surplus funds from a tax deed sale.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+              <Button size="lg" variant="cta" asChild>
                 <Link href="/eligibility-checker">
                   Free Eligibility Check
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-              <Button size="lg" asChild className="bg-white text-blue-900 hover:bg-gray-100">
+              <Button size="lg" variant="phone" asChild>
                 <Link href="/contact">Contact Our Experts</Link>
               </Button>
             </div>

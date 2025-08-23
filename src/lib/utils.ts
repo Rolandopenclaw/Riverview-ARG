@@ -15,7 +15,7 @@ export function formatPhoneNumber(phoneNumber: string): string {
 }
 
 export function generateCanonicalUrl(path: string): string {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://riverviewassetsrecoverygroup.com"
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://florida.riverviewassetsrecoverygroup.com"
   return `${baseUrl}${path}`
 }
 

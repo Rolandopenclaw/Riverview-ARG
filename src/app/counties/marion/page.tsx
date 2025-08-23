@@ -233,7 +233,7 @@ export default function MarionCountyPage() {
                 Why Marion County Expertise Matters
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Known as the "Horse Capital of the World," Marion County has unique property dynamics and surplus fund opportunities related to equestrian and agricultural properties.
+                Known as the &ldquo;Horse Capital of the World,&rdquo; Marion County has unique property dynamics and surplus fund opportunities related to equestrian and agricultural properties.
               </p>
             </div>
 
@@ -263,7 +263,7 @@ export default function MarionCountyPage() {
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
                       <h4 className="font-semibold text-gray-900">Commercial Properties</h4>
-                      <p className="text-gray-600">Ocala's growing commercial sector also contributes to surplus fund opportunities when properties are sold.</p>
+                      <p className="text-gray-600">Ocala&rsquo;s growing commercial sector also contributes to surplus fund opportunities when properties are sold.</p>
                     </div>
                   </div>
                 </div>

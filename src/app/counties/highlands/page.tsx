@@ -56,11 +56,11 @@ const deadlines = {
 const faqs = [
   {
     question: "How long do I have to claim surplus funds in Highlands County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Highlands County has organized procedures with strict deadline enforcement."
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff{"'"}s sales require immediate action - contact the clerk within 10 days of discovery. Highlands County has organized procedures with strict deadline enforcement."
   },
   {
     question: "Where is the Highlands County Courthouse located?",
-    answer: "The Highlands County Courthouse is located at 590 S Commerce Ave, Sebring, FL 33870. The Clerk's office handles surplus fund claims and can be reached at (863) 402-6565. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    answer: "The Highlands County Courthouse is located at 590 S Commerce Ave, Sebring, FL 33870. The Clerk{"'"}s office handles surplus fund claims and can be reached at (863) 402-6565. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
     question: "What makes Highlands County surplus recovery unique?",
@@ -94,7 +94,7 @@ const processSteps = [
   {
     step: 3,
     title: "Sebring Courthouse Filing",
-    description: "We file your claim with the Highlands County Clerk's office in Sebring and track the processing status through completion."
+    description: "We file your claim with the Highlands County Clerk{"'"}s office in Sebring and track the processing status through completion."
   },
   {
     step: 4,
@@ -316,7 +316,7 @@ export default function HighlandsCountyPage() {
                   <div className="flex items-start">
                     <Phone className="h-5 w-5 text-blue-600 mt-0.5 mr-3 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900">Clerk's Office</h4>
+                      <h4 className="font-semibold text-gray-900">Clerk{"'"}s Office</h4>
                       <p className="text-gray-600">{countyInfo.phone}</p>
                     </div>
                   </div>
@@ -381,7 +381,7 @@ export default function HighlandsCountyPage() {
               </h2>
               <p className="text-lg text-red-800 mb-6">
                 Highlands County surplus fund deadlines are strictly enforced. Missing a deadline means 
-                permanent loss of your money to the county. Don't lose your agricultural surplus!
+                permanent loss of your money to the county. Don{"'"}t lose your agricultural surplus!
               </p>
               
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mb-8">
@@ -394,7 +394,7 @@ export default function HighlandsCountyPage() {
                   <p className="text-red-700 text-sm">{deadlines.foreclosure}</p>
                 </div>
                 <div className="bg-white rounded-lg p-4 border border-red-200">
-                  <h3 className="font-semibold text-red-900 mb-2">Sheriff's Sales</h3>
+                  <h3 className="font-semibold text-red-900 mb-2">Sheriff{"'"}s Sales</h3>
                   <p className="text-red-700 text-sm">{deadlines.sheriffSale}</p>
                 </div>
               </div>
@@ -761,11 +761,11 @@ export default function HighlandsCountyPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold text-white mb-6">
-                Don't Let Highlands County Keep Your Agricultural Surplus
+                Don{"'"}t Let Highlands County Keep Your Agricultural Surplus
               </h2>
               <p className="text-blue-100 mb-8 text-lg">
                 If you lost property to tax sale or foreclosure in Highlands County, you may be entitled to substantial surplus funds. 
-                Our experts know the county's unique procedures and specialize in agricultural and lake property recovery.
+                Our experts know the county{"'"}s unique procedures and specialize in agricultural and lake property recovery.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">

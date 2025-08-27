@@ -302,7 +302,7 @@ export default function FlaglerCountyPage() {
                 Economic Factors & Market Insights
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Understanding Flagler County's rapid growth economy and Palm Coast development market dynamics.
+                Understanding Flagler County{"'"}s rapid growth economy and Palm Coast development market dynamics.
               </p>
             </div>
 
@@ -315,7 +315,7 @@ export default function FlaglerCountyPage() {
                   <div>
                     <h4 className="text-lg font-semibold text-gray-900 mb-2">Palm Coast Master Development</h4>
                     <p className="text-gray-600">
-                      Palm Coast, one of Florida's largest master-planned communities, continues to drive economic growth with over 80,000 residents. 
+                      Palm Coast, one of Florida{"'"}s largest master-planned communities, continues to drive economic growth with over 80,000 residents. 
                       This planned development creates consistent property appreciation and substantial surplus opportunities when properties face tax or foreclosure issues.
                     </p>
                   </div>
@@ -323,7 +323,7 @@ export default function FlaglerCountyPage() {
                   <div>
                     <h4 className="text-lg font-semibold text-gray-900 mb-2">Population Growth & Migration</h4>
                     <p className="text-gray-600">
-                      Flagler County has been among Florida's fastest-growing counties for over a decade, attracting retirees and families seeking affordable coastal living. 
+                      Flagler County has been among Florida{"'"}s fastest-growing counties for over a decade, attracting retirees and families seeking affordable coastal living. 
                       This rapid growth creates housing demand that consistently drives property values upward, enhancing surplus potential.
                     </p>
                   </div>
@@ -332,7 +332,7 @@ export default function FlaglerCountyPage() {
                     <h4 className="text-lg font-semibold text-gray-900 mb-2">Coastal Tourism & Recreation</h4>
                     <p className="text-gray-600">
                       Flagler Beach and the Intracoastal Waterway provide tourism and recreational amenities that support property values. 
-                      The county's pristine beaches and state parks attract visitors and second-home buyers, creating premium property markets.
+                      The county{"'"}s pristine beaches and state parks attract visitors and second-home buyers, creating premium property markets.
                     </p>
                   </div>
                 </div>
@@ -424,7 +424,7 @@ export default function FlaglerCountyPage() {
                   <div className="border-l-4 border-blue-500 pl-4">
                     <h4 className="font-semibold text-gray-900">Palm Coast Development Premium</h4>
                     <p className="text-gray-600">
-                      Properties within Palm Coast's planned community maintain 15-25% premiums over unincorporated areas, 
+                      Properties within Palm Coast{"'"}s planned community maintain 15-25% premiums over unincorporated areas, 
                       with master-planned amenities and HOA maintenance driving consistent appreciation.
                     </p>
                   </div>
@@ -489,7 +489,7 @@ export default function FlaglerCountyPage() {
                 Communities We Serve
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Comprehensive surplus fund recovery services throughout Flagler County's rapidly growing communities.
+                Comprehensive surplus fund recovery services throughout Flagler County{"'"}s rapidly growing communities.
               </p>
             </div>
 

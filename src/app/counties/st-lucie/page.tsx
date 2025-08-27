@@ -111,7 +111,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -119,7 +119,7 @@ const jsonLd = {
         "name": "St. Lucie County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/st-lucie"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/st-lucie"
     },
     {
       "@type": "FAQPage",
@@ -287,6 +287,275 @@ export default function StLucieCountyPage() {
                       </div>
                     </div>
                   ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Economic Factors & Market Insights */}
+        <section className="py-16 sm:py-24 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Economic Factors & Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding St. Lucie County's diverse economy and Treasure Coast growth market dynamics.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Key Economic Drivers
+                </h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Port St. Lucie Growth</h4>
+                    <p className="text-gray-600">
+                      Port St. Lucie has become one of Florida's fastest-growing cities, with a population exceeding 200,000. 
+                      This rapid residential expansion creates substantial housing demand and property appreciation, leading to frequent surplus opportunities from tax deed and foreclosure sales.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Agricultural & Citrus Industry</h4>
+                    <p className="text-gray-600">
+                      St. Lucie County maintains significant agricultural operations, including citrus groves and cattle ranching. 
+                      Agricultural properties often have substantial market values that exceed tax assessments, creating opportunities for surplus recovery when these properties face tax issues.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Tourism & Recreation Economy</h4>
+                    <p className="text-gray-600">
+                      The county's Atlantic coastline and Indian River Lagoon support tourism and recreational boating industries. 
+                      Fort Pierce's historic downtown and marina district attract visitors and property investors, driving coastal property values and surplus potential.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Market Challenges & Opportunities
+                </h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Urban Development Pressures</h4>
+                    <p className="text-gray-600">
+                      Rapid urban development in Port St. Lucie and surrounding areas can create financial stress for long-time property owners 
+                      facing increased property taxes and development assessments. This can lead to tax delinquency with significant surplus recovery potential.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Agricultural Land Transitions</h4>
+                    <p className="text-gray-600">
+                      Converting agricultural land to residential development creates opportunities for substantial surplus recovery. 
+                      Properties transitioning from agricultural use often see dramatic value increases, but owners may struggle with development costs and changing tax classifications.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Coastal Property Investment Cycles</h4>
+                    <p className="text-gray-600">
+                      Fort Pierce and coastal areas experience cyclical real estate investment activity. Market downturns can leave investors 
+                      overleveraged on coastal properties, creating foreclosure situations with substantial surplus amounts due to underlying property values.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Market Statistics & Trends */}
+        <section className="py-16 sm:py-24">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Market Statistics & Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Key market data and trends affecting St. Lucie County surplus fund recovery opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 mb-12">
+              <div className="text-center">
+                <div className="bg-blue-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-blue-600">$265K</div>
+                  <div className="text-sm text-gray-600 mt-1">Median Home Value</div>
+                  <div className="text-xs text-gray-500 mt-1">Growing market</div>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="bg-green-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-green-600">28%</div>
+                  <div className="text-sm text-gray-600 mt-1">Population Growth</div>
+                  <div className="text-xs text-gray-500 mt-1">Past decade</div>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="bg-purple-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-purple-600">$425K</div>
+                  <div className="text-sm text-gray-600 mt-1">Waterfront Average</div>
+                  <div className="text-xs text-gray-500 mt-1">Indian River/Ocean</div>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="bg-orange-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-orange-600">22%</div>
+                  <div className="text-sm text-gray-600 mt-1">Agricultural Land</div>
+                  <div className="text-xs text-gray-500 mt-1">County land use</div>
+                </div>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Property Value Trends
+                </h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-blue-500 pl-4">
+                    <h4 className="font-semibold text-gray-900">Port St. Lucie Development Premium</h4>
+                    <p className="text-gray-600">
+                      New residential developments in Port St. Lucie maintain 10-20% premiums over established areas, 
+                      with master-planned communities and new construction driving consistent appreciation and surplus potential.
+                    </p>
+                  </div>
+                  
+                  <div className="border-l-4 border-green-500 pl-4">
+                    <h4 className="font-semibold text-gray-900">Waterfront Property Values</h4>
+                    <p className="text-gray-600">
+                      Properties on the Indian River Lagoon and Atlantic Ocean command 60-120% premiums over inland properties, 
+                      with Fort Pierce marina areas and oceanfront locations leading market appreciation.
+                    </p>
+                  </div>
+
+                  <div className="border-l-4 border-purple-500 pl-4">
+                    <h4 className="font-semibold text-gray-900">Agricultural Land Development Value</h4>
+                    <p className="text-gray-600">
+                      Agricultural properties zoned for potential residential development often trade at significant premiums 
+                      to agricultural use value, creating substantial surplus opportunities when these properties face tax issues.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Surplus Recovery Potential
+                </h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-blue-900">Growth Area Development Surplus</h4>
+                    <p className="text-blue-800 text-sm">
+                      Port St. Lucie and surrounding growth areas often generate $12K-$75K+ in surplus funds due to rapid development 
+                      and appreciation rates that exceed tax assessment increases, creating gaps beneficial for surplus recovery.
+                    </p>
+                  </div>
+                  
+                  <div className="bg-green-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-green-900">Waterfront Property Surplus</h4>
+                    <p className="text-green-800 text-sm">
+                      Indian River Lagoon and oceanfront properties can generate $20K-$125K+ in surplus due to waterfront premiums 
+                      and strong demand from boaters and coastal lifestyle seekers driving values above tax assessments.
+                    </p>
+                  </div>
+
+                  <div className="bg-purple-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-purple-900">Agricultural Transition Opportunities</h4>
+                    <p className="text-purple-800 text-sm">
+                      Agricultural properties facing development pressure or use transitions can generate substantial surplus amounts 
+                      as market values for development potential often significantly exceed agricultural tax assessments.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Communities We Serve */}
+        <section className="py-16 sm:py-24 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Comprehensive surplus fund recovery services throughout St. Lucie County's diverse urban and rural communities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Port St. Lucie</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Fastest-growing city in Florida with over 200,000 residents, 
+                  master-planned communities, PGA Village golf resort, Tradition town center, and extensive residential developments.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Master-planned communities • Golf resort areas • New developments
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Fort Pierce</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Historic county seat and port city, downtown marina district, 
+                  Sunrise Theatre area, beachfront properties, and established residential neighborhoods.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Historic downtown • Marina district • Beachfront properties
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">St. Lucie West</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Upscale planned community, PGA Village vicinity, 
+                  golf course properties, gated communities, and luxury residential developments.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Planned community • Golf course properties • Gated developments
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Fort Pierce South & Lakewood Park</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Established residential communities, mobile home parks, 
+                  affordable housing areas, Indian River access, and growing neighborhoods.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Established neighborhoods • Affordable housing • River access
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Agricultural Areas</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Citrus groves throughout western county, cattle ranches, 
+                  agricultural operations, rural residential properties, and farmland developments.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Citrus groves • Cattle ranches • Rural properties
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Treasure Coast Communities</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Indian River Lagoon waterfront, coastal access communities, 
+                  Hutchinson Island vicinity, marine industry areas, and recreational properties.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Waterfront communities • Lagoon access • Marine industry
                 </div>
               </div>
             </div>

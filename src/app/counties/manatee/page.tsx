@@ -114,7 +114,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -122,7 +122,7 @@ const jsonLd = {
         "name": "Manatee County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/manatee"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/manatee"
     },
     {
       "@type": "FAQPage",
@@ -405,6 +405,194 @@ export default function ManateeCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Economic Factors & Market Insights */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Manatee County Property Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Gulf Coast development and master-planned community dynamics affecting property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Landmarks & Economic Drivers</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Anna Maria Island & Beaches</h4>
+                    <p className="text-gray-600">Premium Gulf Coast barrier island with luxury beachfront properties, vacation rentals, and resort developments driving high property values and substantial surplus potential.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Lakewood Ranch</h4>
+                    <p className="text-gray-600">Master-planned community consistently ranked among America's best-selling developments, featuring golf courses, shopping, and premium residential properties with significant surplus opportunities.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Bradenton Downtown Riverfront</h4>
+                    <p className="text-gray-600">Revitalized downtown district along the Manatee River with luxury condominiums, commercial developments, and waterfront properties creating diverse surplus recovery opportunities.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">IMG Academy</h4>
+                    <p className="text-gray-600">World-renowned sports training facility attracting international families and supporting residential developments, student housing, and commercial properties throughout the area.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Manatee County must return surplus funds to rightful owners. Gulf Coast luxury markets and master-planned communities create unique surplus opportunities from premium property types.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Bradenton Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat processes surplus claims with specialized procedures for beachfront properties, master-planned community assessments, and luxury coastal developments.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Luxury Property Documentation</h4>
+                    <p className="text-gray-600">Anna Maria Island and Lakewood Ranch properties often require enhanced documentation for homeowner associations, beach access rights, and community development district obligations.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Coastal Development Regulations</h4>
+                    <p className="text-gray-600">Gulf Coast properties may have coastal construction requirements, flood zone considerations, and environmental regulations affecting surplus recovery timing and procedures.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Gulf Coast Development Property Market Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How Gulf Coast luxury markets and Lakewood Ranch master-planning influence property sales and surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">$45K - $125K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Coastal and luxury community properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">7.8M</div>
+                <p className="text-gray-600 font-medium">Annual Visitors</p>
+                <p className="text-sm text-gray-500 mt-2">Anna Maria Island and beaches</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">399K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Growing Gulf Coast community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">1855</div>
+                <p className="text-gray-600 font-medium">County Established</p>
+                <p className="text-sm text-gray-500 mt-2">Historic Gulf Coast region</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Neighborhood-Specific Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Manatee County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each area in Manatee County has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Bradenton & Downtown</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Revitalized downtown riverfront district</li>
+                  <li>• Luxury condominiums and high-rises</li>
+                  <li>• Historic neighborhoods and commercial areas</li>
+                  <li>• Manatee River waterfront properties</li>
+                  <li>• Cultural district and entertainment venues</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Anna Maria Island</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Premium Gulf Coast barrier island</li>
+                  <li>• Luxury beachfront homes and condos</li>
+                  <li>• Vacation rental and resort properties</li>
+                  <li>• Historic island communities</li>
+                  <li>• Beach access and waterfront lifestyle</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Lakewood Ranch</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Master-planned community development</li>
+                  <li>• Golf courses and country club properties</li>
+                  <li>• Premium residential neighborhoods</li>
+                  <li>• Shopping and entertainment districts</li>
+                  <li>• Top-rated schools and amenities</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Palmetto</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic riverfront community</li>
+                  <li>• Established residential neighborhoods</li>
+                  <li>• Manatee River access and marinas</li>
+                  <li>• Mix of historic and newer properties</li>
+                  <li>• Commercial and industrial areas</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Ellenton</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Growing suburban community</li>
+                  <li>• Family-oriented residential developments</li>
+                  <li>• Outlet shopping and commercial areas</li>
+                  <li>• Mix of established and new construction</li>
+                  <li>• Proximity to major transportation routes</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Holmes Beach & Bradenton Beach</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Gulf Coast beachfront communities</li>
+                  <li>• Vacation rental and seasonal properties</li>
+                  <li>• Beach access and waterfront lifestyle</li>
+                  <li>• Historic beach cottage neighborhoods</li>
+                  <li>• Tourism and hospitality properties</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

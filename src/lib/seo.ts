@@ -17,7 +17,7 @@ export function generateSEO({
   noIndex = false,
   canonical
 }: SEOProps): Metadata {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://florida.riverviewassetsrecoverygroup.com"
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://riverviewassetsrecoverygroup.com"
   const fullUrl = `${baseUrl}${path}`
   const canonicalUrl = canonical || fullUrl
 
@@ -60,6 +60,12 @@ export function generateSEO({
           height: 630,
           alt: title,
         },
+        {
+          url: `${baseUrl}/images/favicon.webp`,
+          width: 32,
+          height: 32,
+          alt: "Riverview Assets Recovery Logo",
+        },
       ],
     },
     twitter: {
@@ -77,16 +83,38 @@ export function generateSEO({
 export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "@id": "https://florida.riverviewassetsrecoverygroup.com/#organization",
+  "@id": "https://riverviewassetsrecoverygroup.com/#organization",
   name: "Riverview Assets Recovery",
   description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures.",
-  url: "https://florida.riverviewassetsrecoverygroup.com",
+  url: "https://riverviewassetsrecoverygroup.com",
   telephone: "+1-813-444-4241",
-  email: "contact@florida.riverviewassetsrecoverygroup.com",
+  email: "contact@riverviewassetsrecoverygroup.com",
+  logo: {
+    "@type": "ImageObject",
+    url: "https://riverviewassetsrecoverygroup.com/images/favicon.webp",
+    width: "32",
+    height: "32"
+  },
   address: {
     "@type": "PostalAddress",
+    addressLocality: "Riverview",
     addressRegion: "FL",
-    addressCountry: "US"
+    addressCountry: "US",
+    postalCode: "33578"
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: "27.8663",
+    longitude: "-82.3265"
+  },
+  openingHours: [
+    "Mo-Fr 08:00-18:00"
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+1-813-444-4241",
+    contactType: "customer service",
+    availableLanguage: ["English", "Spanish"]
   },
   areaServed: {
     "@type": "State",

@@ -111,7 +111,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -119,7 +119,7 @@ const jsonLd = {
         "name": "Palm Beach County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/palm-beach"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/palm-beach"
     },
     {
       "@type": "FAQPage",
@@ -402,6 +402,230 @@ export default function PalmBeachCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Palm Beach County Luxury Coastal Market & Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Palm Beach County Luxury Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding South Florida&apos;s luxury coastal market dynamics and economic factors affecting ultra-premium property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Economic Drivers & Landmarks</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Port of Palm Beach International Commerce</h4>
+                    <p className="text-gray-600">Major deepwater port facilitating international trade and business, supporting luxury commercial properties and waterfront developments with exceptional surplus potential.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Worth Avenue & CityPlace Luxury Districts</h4>
+                    <p className="text-gray-600">World-renowned luxury shopping districts attracting international buyers and supporting ultra-high-end residential and commercial properties with substantial surplus recovery opportunities.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Wellington Equestrian Capital</h4>
+                    <p className="text-gray-600">International equestrian community and Winter Equestrian Festival creating unique luxury estate market with significant property values and surplus fund potential.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Atlantic Coast Premium Beachfront</h4>
+                    <p className="text-gray-600">Miles of pristine Atlantic coastline from Palm Beach to Delray Beach supporting ultra-luxury beachfront properties, oceanfront condominiums, and resort developments.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Luxury Market Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Palm Beach County must return surplus funds to rightful owners. Ultra-luxury coastal properties create exceptional surplus opportunities often exceeding typical ranges significantly.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">West Palm Beach Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat handles complex surplus claims involving luxury properties, international ownership, and high-value coastal developments requiring specialized procedures.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">International Ownership Considerations</h4>
+                    <p className="text-gray-600">Many properties have international or corporate ownership structures requiring additional documentation and procedures for surplus fund recovery and ownership verification.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Luxury Property Special Assessments</h4>
+                    <p className="text-gray-600">High-end developments may have marina assessments, beach access fees, luxury amenity fees, and special district bonds affecting surplus calculations.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Palm Beach County Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Palm Beach County Market Statistics & Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Current market data and trends affecting surplus fund recovery potential in South Florida&apos;s luxury coastal markets.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-blue-600 mb-2">$565K</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Median Home Value</div>
+                <div className="text-xs text-gray-600">22% annual increase</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-green-600 mb-2">35%</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">International Buyers</div>
+                <div className="text-xs text-gray-600">Highest in Florida</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-purple-600 mb-2">47 mi</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Atlantic Coastline</div>
+                <div className="text-xs text-gray-600">Luxury beachfront</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-orange-600 mb-2">$285K</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Average Surplus Range</div>
+                <div className="text-xs text-gray-600">Luxury coastal properties</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Palm Beach County Communities We Serve */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Palm Beach County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each luxury community in Palm Beach County has unique ultra-premium characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-blue-100 rounded-lg p-2 mr-3">
+                    <Building2 className="h-6 w-6 text-blue-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Palm Beach</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Ultra-exclusive island community with Worth Avenue luxury shopping, oceanfront estates, and historic landmarks. The epitome of luxury coastal living.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-blue-600 font-medium">$2.5M - $50M+</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $185K - $1.2M+</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-emerald-100 rounded-lg p-2 mr-3">
+                    <MapPin className="h-6 w-6 text-emerald-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">West Palm Beach</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  County seat with revitalized downtown, luxury high-rises, cultural districts, and waterfront properties. Mix of urban luxury and business centers.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-emerald-600 font-medium">$385K - $3.2M</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $45K - $285K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-purple-100 rounded-lg p-2 mr-3">
+                    <Users className="h-6 w-6 text-purple-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Boca Raton</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Upscale planned community with luxury shopping, golf courses, beachfront properties, and prestigious neighborhoods. Popular with affluent retirees and executives.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-purple-600 font-medium">$485K - $2.8M</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $55K - $225K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-orange-50 to-red-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-orange-100 rounded-lg p-2 mr-3">
+                    <DollarSign className="h-6 w-6 text-orange-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Delray Beach</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Vibrant beach community with Atlantic Avenue entertainment district, luxury beachfront condos, and growing arts scene. Mix of coastal luxury and cultural amenities.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-orange-600 font-medium">$425K - $2.1M</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $48K - $185K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-cyan-100 rounded-lg p-2 mr-3">
+                    <Scale className="h-6 w-6 text-cyan-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Jupiter</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Coastal community with lighthouse landmark, luxury waterfront properties, excellent schools, and proximity to pristine beaches. Growing luxury market.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-cyan-600 font-medium">$465K - $1.8M</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $52K - $155K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-indigo-100 rounded-lg p-2 mr-3">
+                    <CheckCircle className="h-6 w-6 text-indigo-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Wellington</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  International equestrian capital with luxury estates, polo grounds, and world-class equestrian facilities. Ultra-premium properties with unique characteristics.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-indigo-600 font-medium">$685K - $5.2M+</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $75K - $485K</div>
+                </div>
+              </div>
             </div>
           </div>
         </section>

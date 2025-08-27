@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://riverviewassetsrecoverygroup.com/sitemap.xml
+
+# Allow all important pages
+Allow: /counties/
+Allow: /services/
+Allow: /about
+Allow: /contact
+Allow: /how-it-works
+Allow: /faq
+Allow: /eligibility-checker
+Allow: /blog
+
+# Legal pages (lower priority but crawlable)
+Allow: /privacy
+Allow: /terms
+
+# Disallow admin or development files
+Disallow: /_next/
+Disallow: /api/
+Disallow: *.json
+Disallow: /src/
+Disallow: /node_modules/
+
+# Crawl delay for being respectful
+Crawl-delay: 1

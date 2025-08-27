@@ -111,7 +111,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -119,7 +119,7 @@ const jsonLd = {
         "name": "Broward County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/broward"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/broward"
     },
     {
       "@type": "FAQPage",
@@ -402,6 +402,194 @@ export default function BrowardCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* South Florida Luxury Market & Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Broward County Luxury Property Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding South Florida{"'"}s luxury real estate market and how coastal location, international investment, and high property values create substantial surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Luxury Areas & Landmarks</h3>
+                <div className="space-y-4">
+                  <div className="bg-purple-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Fort Lauderdale Beach & Las Olas</h4>
+                    <p className="text-gray-600">Oceanfront luxury condos and high-end commercial properties generate some of the highest surplus fund amounts in Florida due to premium coastal values.</p>
+                  </div>
+                  
+                  <div className="bg-purple-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Hollywood Beach & Boardwalk</h4>
+                    <p className="text-gray-600">Beachfront properties and resort developments create significant surplus opportunities from both residential and commercial foreclosures and tax sales.</p>
+                  </div>
+
+                  <div className="bg-purple-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Port Everglades</h4>
+                    <p className="text-gray-600">Major cruise port drives commercial real estate values in surrounding areas, with industrial and hospitality properties offering substantial surplus potential.</p>
+                  </div>
+
+                  <div className="bg-purple-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Coral Springs & Parkland</h4>
+                    <p className="text-gray-600">Affluent inland communities with high-value residential properties create opportunities for significant surplus recoveries from luxury homes and estates.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-purple-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Broward County handles high-volume surplus cases due to extensive luxury real estate and international property ownership requiring specialized procedures.</p>
+                  </div>
+
+                  <div className="border-l-4 border-purple-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Fort Lauderdale Courthouse Procedures</h4>
+                    <p className="text-gray-600">High-volume processing center with specific protocols for luxury properties, international ownership, and complex commercial real estate surplus claims.</p>
+                  </div>
+
+                  <div className="border-l-4 border-purple-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">International Property Documentation</h4>
+                    <p className="text-gray-600">Many properties have international owners requiring additional documentation, translation services, and specialized legal procedures for surplus recovery.</p>
+                  </div>
+
+                  <div className="border-l-4 border-purple-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">High-Value Property Verification</h4>
+                    <p className="text-gray-600">Luxury properties require enhanced identity verification and ownership documentation due to higher surplus amounts and potential fraud concerns.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Broward County Market Statistics */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                South Florida Luxury Market Statistics
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How luxury real estate, international investment, and coastal location drive surplus fund values in Broward County.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-purple-600 mb-2">$35K - $200K+</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Luxury coastal and commercial properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-purple-600 mb-2">1.94M</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Second-largest county in Florida</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-purple-600 mb-2">24 Miles</div>
+                <p className="text-gray-600 font-medium">Atlantic Coastline</p>
+                <p className="text-sm text-gray-500 mt-2">Premium beachfront real estate</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-purple-600 mb-2">$650K</div>
+                <p className="text-gray-600 font-medium">Median Home Value</p>
+                <p className="text-sm text-gray-500 mt-2">High-value property market</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Broward County Communities */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Broward County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each Broward County community offers unique surplus recovery opportunities based on property types and market values.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-purple-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Fort Lauderdale</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Las Olas luxury waterfront condominiums</li>
+                  <li>• Downtown high-rise commercial properties</li>
+                  <li>• Yacht and marina industry real estate</li>
+                  <li>• International business district properties</li>
+                  <li>• Beach and Intracoastal luxury homes</li>
+                </ul>
+              </div>
+
+              <div className="bg-purple-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Hollywood</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Hollywood Beach luxury resort properties</li>
+                  <li>• Boardwalk commercial and hospitality</li>
+                  <li>• High-rise beachfront condominiums</li>
+                  <li>• International investment properties</li>
+                  <li>• Young Circle arts and entertainment district</li>
+                </ul>
+              </div>
+
+              <div className="bg-purple-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Pembroke Pines & Miramar</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Large planned communities and subdivisions</li>
+                  <li>• Single-family luxury home developments</li>
+                  <li>• Corporate headquarters and office parks</li>
+                  <li>• Shopping centers and retail developments</li>
+                  <li>• Family-oriented suburban neighborhoods</li>
+                </ul>
+              </div>
+
+              <div className="bg-purple-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Coral Springs & Parkland</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Affluent master-planned communities</li>
+                  <li>• High-value single-family estates</li>
+                  <li>• Golf course and country club properties</li>
+                  <li>• Top-rated school district areas</li>
+                  <li>• Executive and professional housing markets</li>
+                </ul>
+              </div>
+
+              <div className="bg-purple-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Pompano Beach</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Beachfront high-rise developments</li>
+                  <li>• Isle of Capri waterfront properties</li>
+                  <li>• Commercial fishing and marina properties</li>
+                  <li>• Mixed residential and commercial districts</li>
+                  <li>• Redevelopment areas with growth potential</li>
+                </ul>
+              </div>
+
+              <div className="bg-purple-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Weston & Southwest Broward</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Luxury gated communities and estates</li>
+                  <li>• High-end shopping and lifestyle centers</li>
+                  <li>• Corporate campuses and business parks</li>
+                  <li>• Country clubs and resort-style amenities</li>
+                  <li>• International resident communities</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

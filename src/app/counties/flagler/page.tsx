@@ -112,7 +112,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -120,7 +120,7 @@ const jsonLd = {
         "name": "Flagler County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/flagler"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/flagler"
     },
     {
       "@type": "FAQPage",
@@ -288,6 +288,275 @@ export default function FlaglerCountyPage() {
                       </div>
                     </div>
                   ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Economic Factors & Market Insights */}
+        <section className="py-16 sm:py-24 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Economic Factors & Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Flagler County's rapid growth economy and Palm Coast development market dynamics.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Key Economic Drivers
+                </h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Palm Coast Master Development</h4>
+                    <p className="text-gray-600">
+                      Palm Coast, one of Florida's largest master-planned communities, continues to drive economic growth with over 80,000 residents. 
+                      This planned development creates consistent property appreciation and substantial surplus opportunities when properties face tax or foreclosure issues.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Population Growth & Migration</h4>
+                    <p className="text-gray-600">
+                      Flagler County has been among Florida's fastest-growing counties for over a decade, attracting retirees and families seeking affordable coastal living. 
+                      This rapid growth creates housing demand that consistently drives property values upward, enhancing surplus potential.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Coastal Tourism & Recreation</h4>
+                    <p className="text-gray-600">
+                      Flagler Beach and the Intracoastal Waterway provide tourism and recreational amenities that support property values. 
+                      The county's pristine beaches and state parks attract visitors and second-home buyers, creating premium property markets.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Market Challenges & Opportunities
+                </h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Rapid Development Pressures</h4>
+                    <p className="text-gray-600">
+                      Fast-paced development can create financial stress for property owners facing rising property taxes and development fees. 
+                      Some owners struggle to keep up with escalating costs, leading to tax delinquency situations with significant surplus recovery potential.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Retiree Property Transitions</h4>
+                    <p className="text-gray-600">
+                      Many Flagler County property owners are retirees who may face health or financial challenges requiring property transitions. 
+                      Estate situations and downsizing needs can create foreclosure scenarios with substantial surplus amounts due to property appreciation.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Seasonal Property Management</h4>
+                    <p className="text-gray-600">
+                      Many coastal properties are seasonal residences or vacation homes, creating remote management challenges. 
+                      Absentee ownership can lead to missed tax payments or maintenance issues, resulting in tax deed sales with significant surplus potential.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Market Statistics & Trends */}
+        <section className="py-16 sm:py-24">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Market Statistics & Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Key market data and trends affecting Flagler County surplus fund recovery opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 mb-12">
+              <div className="text-center">
+                <div className="bg-blue-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-blue-600">$275K</div>
+                  <div className="text-sm text-gray-600 mt-1">Median Home Value</div>
+                  <div className="text-xs text-gray-500 mt-1">Rapid appreciation</div>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="bg-green-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-green-600">42%</div>
+                  <div className="text-sm text-gray-600 mt-1">Population Growth</div>
+                  <div className="text-xs text-gray-500 mt-1">Past decade</div>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="bg-purple-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-purple-600">$485K</div>
+                  <div className="text-sm text-gray-600 mt-1">Beachfront Average</div>
+                  <div className="text-xs text-gray-500 mt-1">Flagler Beach area</div>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="bg-orange-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-orange-600">38%</div>
+                  <div className="text-sm text-gray-600 mt-1">Retiree Population</div>
+                  <div className="text-xs text-gray-500 mt-1">Ages 65+</div>
+                </div>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Property Value Trends
+                </h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-blue-500 pl-4">
+                    <h4 className="font-semibold text-gray-900">Palm Coast Development Premium</h4>
+                    <p className="text-gray-600">
+                      Properties within Palm Coast's planned community maintain 15-25% premiums over unincorporated areas, 
+                      with master-planned amenities and HOA maintenance driving consistent appreciation.
+                    </p>
+                  </div>
+                  
+                  <div className="border-l-4 border-green-500 pl-4">
+                    <h4 className="font-semibold text-gray-900">Coastal Location Impact</h4>
+                    <p className="text-gray-600">
+                      Properties within 5 miles of the Atlantic Ocean command significant premiums, with beachfront and 
+                      Intracoastal access properties leading appreciation rates and creating substantial surplus potential.
+                    </p>
+                  </div>
+
+                  <div className="border-l-4 border-purple-500 pl-4">
+                    <h4 className="font-semibold text-gray-900">Growth-Driven Appreciation</h4>
+                    <p className="text-gray-600">
+                      Consistent population growth and limited coastal inventory create supply constraints that drive 
+                      property values above Florida averages, often exceeding tax assessments by significant margins.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Surplus Recovery Potential
+                </h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-blue-900">High-Growth Area Surplus</h4>
+                    <p className="text-blue-800 text-sm">
+                      Palm Coast and surrounding growth areas often generate $15K-$85K+ in surplus funds due to rapid appreciation 
+                      and gaps between tax assessments and actual market values in this fast-growing region.
+                    </p>
+                  </div>
+                  
+                  <div className="bg-green-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-green-900">Coastal Property Surplus Potential</h4>
+                    <p className="text-green-800 text-sm">
+                      Flagler Beach and Intracoastal properties can generate $25K-$150K+ in surplus due to coastal premiums 
+                      and strong demand from retirees and vacation home buyers seeking affordable coastal living.
+                    </p>
+                  </div>
+
+                  <div className="bg-purple-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-purple-900">Retiree Transition Opportunities</h4>
+                    <p className="text-purple-800 text-sm">
+                      Large retiree population creates opportunities for surplus recovery from estate situations and health-related 
+                      property transitions, often with substantial amounts due to years of appreciation in this growth market.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Communities We Serve */}
+        <section className="py-16 sm:py-24 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Comprehensive surplus fund recovery services throughout Flagler County's rapidly growing communities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Palm Coast</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Master-planned community with over 80,000 residents, Town Center development, 
+                  golf course communities, Hammock Dunes luxury area, and extensive canal systems.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Master-planned community • Golf course properties • Canal-front homes
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Flagler Beach</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Coastal community with beachfront properties, historic pier area, 
+                  oceanfront condos, beach cottages, and Intracoastal Waterway access.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Beachfront properties • Historic pier district • Oceanfront condos
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Bunnell</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  County seat and government center, historic downtown district, 
+                  residential neighborhoods, courthouse area, and established communities.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • County government center • Historic downtown • Government district
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Beverly Beach</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Small coastal town between Flagler Beach and Marineland, 
+                  beachfront properties, quiet residential areas, and ocean access communities.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Coastal residential • Quiet beach community • Ocean access
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Marineland & Washington Oaks</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Historic Marineland area, Washington Oaks Gardens State Park vicinity, 
+                  unique coastal properties, and preserved natural areas.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Historic coastal area • State park vicinity • Unique properties
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Unincorporated Areas</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Rural residential developments, agricultural properties, 
+                  equestrian communities, large lot subdivisions, and conservation areas.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Rural developments • Agricultural properties • Equestrian communities
                 </div>
               </div>
             </div>

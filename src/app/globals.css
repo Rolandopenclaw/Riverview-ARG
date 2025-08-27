@@ -40,4 +40,34 @@
   .text-balance {
     text-wrap: balance;
   }
+  
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+}
+
+@layer components {
+  .animate-scroll-banner {
+    animation: scroll-banner 80s linear infinite;
+  }
+  
+  .animate-scroll-banner:hover {
+    animation-play-state: paused;
+  }
+  
+  @keyframes scroll-banner {
+    0% {
+      transform: translateX(100%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .animate-scroll-banner {
+      animation: none;
+      transform: translateX(0);
+    }
+  }
 }

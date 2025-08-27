@@ -111,7 +111,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -119,7 +119,7 @@ const jsonLd = {
         "name": "St. Johns County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/st-johns"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/st-johns"
     },
     {
       "@type": "FAQPage",
@@ -402,6 +402,194 @@ export default function StJohnsCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Economic Factors & Market Insights */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                St. Johns County Property Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding historic tourism and coastal heritage market dynamics affecting property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Landmarks & Economic Drivers</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Historic St. Augustine</h4>
+                    <p className="text-gray-600">America's oldest continuously inhabited city drives massive tourism with historic properties, bed-and-breakfasts, and commercial developments supporting significant surplus recovery opportunities.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Ponte Vedra Beach</h4>
+                    <p className="text-gray-600">Luxury coastal community with premium beachfront properties, golf resorts, and high-end residential developments creating substantial property values and surplus potential.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Flagler College & Tourism Industry</h4>
+                    <p className="text-gray-600">Higher education institution and year-round tourism economy supporting diverse property markets from student housing to hospitality investments throughout the county.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">World Golf Hall of Fame</h4>
+                    <p className="text-gray-600">Premier golf destination attracting affluent retirees and seasonal residents, supporting luxury residential developments and golf community properties with premium values.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">St. Johns County must return surplus funds to rightful owners. Historic tourism and coastal luxury markets create unique surplus opportunities from premium property types.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">St. Augustine Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat processes surplus claims with specialized procedures for historic properties, tourist accommodations, and luxury coastal developments requiring preservation considerations.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Historic Property Documentation</h4>
+                    <p className="text-gray-600">St. Augustine historic district properties may require enhanced documentation for preservation restrictions, historic tax credits, and tourism business licensing affecting surplus recovery.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Coastal Tourism Considerations</h4>
+                    <p className="text-gray-600">Many properties serve as tourist accommodations or seasonal residences, requiring specialized attention to short-term rental regulations and tourism tax obligations.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Historic Tourism Property Market Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How St. Augustine historic tourism and Ponte Vedra luxury markets influence property sales and surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">$35K - $95K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Historic and coastal luxury properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">7.2M</div>
+                <p className="text-gray-600 font-medium">Annual Visitors</p>
+                <p className="text-sm text-gray-500 mt-2">St. Augustine historic tourism</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">273K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Growing heritage community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">1821</div>
+                <p className="text-gray-600 font-medium">County Established</p>
+                <p className="text-sm text-gray-500 mt-2">Historic coastal region</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Neighborhood-Specific Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                St. Johns County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each area in St. Johns County has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">St. Augustine Historic District</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• America's oldest continuously inhabited city</li>
+                  <li>• Historic properties and preservation requirements</li>
+                  <li>• Tourist accommodations and bed-and-breakfasts</li>
+                  <li>• Commercial tourism and restaurant properties</li>
+                  <li>• Historic homes with premium values</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Ponte Vedra Beach</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Luxury coastal community with premium beaches</li>
+                  <li>• High-end beachfront and golf properties</li>
+                  <li>• Resort developments and country clubs</li>
+                  <li>• Affluent residential neighborhoods</li>
+                  <li>• World-class golf and recreational amenities</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">St. Augustine Beach</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Coastal residential and vacation properties</li>
+                  <li>• Beach access and oceanfront lifestyle</li>
+                  <li>• Mix of condos and single-family homes</li>
+                  <li>• Tourist accommodations and rentals</li>
+                  <li>• Growing beachfront development</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">World Golf Village</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Premier golf destination community</li>
+                  <li>• World Golf Hall of Fame district</li>
+                  <li>• Golf course and country club properties</li>
+                  <li>• Luxury residential developments</li>
+                  <li>• Resort and hospitality properties</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Hastings</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Rural agricultural community</li>
+                  <li>• Farm properties and rural residential</li>
+                  <li>• Historic potato farming region</li>
+                  <li>• Mix of agricultural and residential uses</li>
+                  <li>• Growing suburban development</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Fruit Cove & Julington Creek</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Upscale suburban residential communities</li>
+                  <li>• Family-oriented neighborhoods and schools</li>
+                  <li>• Golf course and waterfront properties</li>
+                  <li>• Newer residential developments</li>
+                  <li>• Proximity to Jacksonville metro</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

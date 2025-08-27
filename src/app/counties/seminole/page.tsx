@@ -114,7 +114,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -122,7 +122,7 @@ const jsonLd = {
         "name": "Seminole County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/seminole"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/seminole"
     },
     {
       "@type": "FAQPage",
@@ -405,6 +405,230 @@ export default function SeminoleCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Seminole County Orlando Suburban & Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Seminole County Orlando Suburbs Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Central Florida&apos;s premier Orlando suburban market dynamics and economic factors affecting family community property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Economic Drivers & Infrastructure</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Orlando Sanford International Airport</h4>
+                    <p className="text-gray-600">Major international gateway and Allegiant Air hub driving tourism and residential development, supporting airport area properties and logistics developments with significant surplus potential.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">I-4 & Central Florida Research Park</h4>
+                    <p className="text-gray-600">Technology corridor connecting Tampa and Orlando with major corporate campuses and research facilities, creating high-tech employment and premium residential property markets.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">SunRail Commuter System</h4>
+                    <p className="text-gray-600">Central Florida&apos;s commuter rail system connecting Sanford to Orlando creates transit-oriented development opportunities and supports suburban family community growth.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Lake Mary & Heathrow Corporate Centers</h4>
+                    <p className="text-gray-600">Major corporate headquarters and business parks including AAA National headquarters create high-income employment supporting luxury residential developments and commercial properties.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Suburban Growth Market Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Seminole County must return surplus funds to rightful owners. Orlando suburban growth creates diverse surplus opportunities from family homes to corporate developments.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Sanford Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat handles surplus claims with procedures adapted for suburban developments, master-planned communities, and mixed-use projects throughout the Orlando metro area.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Planned Community Requirements</h4>
+                    <p className="text-gray-600">Many properties are in master-planned communities with homeowner associations, community development districts, and special assessments affecting surplus fund calculations.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Orlando Metro Commuter Property</h4>
+                    <p className="text-gray-600">Properties serving Orlando metro commuters may have special considerations for investment properties, corporate housing, and mixed-use developments affecting surplus recovery.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Seminole County Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Seminole County Market Statistics & Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Current market data and trends affecting surplus fund recovery potential in Orlando&apos;s premier northern suburban markets.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-blue-600 mb-2">$385K</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Median Home Value</div>
+                <div className="text-xs text-gray-600">16% annual increase</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-green-600 mb-2">85K+</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Household Income</div>
+                <div className="text-xs text-gray-600">Above FL average</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-purple-600 mb-2">A+</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">School Districts</div>
+                <div className="text-xs text-gray-600">Top-rated schools</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-orange-600 mb-2">$95K</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Average Surplus Range</div>
+                <div className="text-xs text-gray-600">Suburban growth market</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Seminole County Communities We Serve */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Seminole County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each Orlando suburban community in Seminole County has unique family-oriented and professional characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-blue-100 rounded-lg p-2 mr-3">
+                    <Building2 className="h-6 w-6 text-blue-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Sanford</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  County seat with historic downtown, international airport, and SunRail station. Mix of historic homes, new developments, and commercial properties.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-blue-600 font-medium">$245K - $485K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $25K - $65K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-emerald-100 rounded-lg p-2 mr-3">
+                    <MapPin className="h-6 w-6 text-emerald-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Lake Mary</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Upscale master-planned community with corporate headquarters, excellent schools, and luxury family neighborhoods. Popular with executives and professionals.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-emerald-600 font-medium">$425K - $875K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $45K - $115K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-purple-100 rounded-lg p-2 mr-3">
+                    <Users className="h-6 w-6 text-purple-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Altamonte Springs</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Urban suburban city with mixed-use developments, shopping centers, and diverse residential neighborhoods. Growing arts and entertainment district.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-purple-600 font-medium">$285K - $565K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $28K - $75K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-orange-50 to-red-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-orange-100 rounded-lg p-2 mr-3">
+                    <DollarSign className="h-6 w-6 text-orange-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Winter Springs</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Family-oriented community with excellent schools, established neighborhoods, and proximity to natural areas. Popular with families and young professionals.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-orange-600 font-medium">$325K - $625K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $32K - $85K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-cyan-100 rounded-lg p-2 mr-3">
+                    <Scale className="h-6 w-6 text-cyan-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Oviedo</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Growing suburban community with master-planned developments, excellent schools, and family amenities. Mix of established and newer neighborhoods.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-cyan-600 font-medium">$365K - $685K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $38K - $95K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-indigo-100 rounded-lg p-2 mr-3">
+                    <CheckCircle className="h-6 w-6 text-indigo-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Casselberry</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Established community with lakes, parks, and diverse housing options. Mix of single-family homes, townhomes, and condominiums with easy Orlando access.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-indigo-600 font-medium">$255K - $465K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $25K - $62K</div>
+                </div>
+              </div>
             </div>
           </div>
         </section>

@@ -124,29 +124,67 @@ const commonScenarios = [
   }
 ]
 
+const faqs = [
+  {
+    question: "How much does surplus recovery service cost?",
+    answer: "We work on a contingency basis with no upfront fees. You only pay when we successfully recover your surplus funds. Our fee is deducted from the recovered amount."
+  },
+  {
+    question: "How long does the surplus recovery process take?",
+    answer: "The complete recovery process typically takes 60-90 days from start to finish, including eligibility check, research, claim preparation, filing, and fund disbursement."
+  },
+  {
+    question: "What types of properties are eligible for surplus recovery?",
+    answer: "All property types are eligible including residential homes, commercial properties, vacant land, and investment properties that were sold at tax deed or foreclosure sales."
+  },
+  {
+    question: "Do I need to live in Florida to claim surplus funds?",
+    answer: "No, your current location doesn't matter. Property ownership at the time of sale determines eligibility, not where you currently live."
+  },
+  {
+    question: "What if I don't have the original property documents?",
+    answer: "We handle all document research and can obtain necessary paperwork from county records. You don't need to have the original documents to start the recovery process."
+  }
+]
+
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Surplus Recovery Services",
-  "description": "Professional surplus funds recovery services for all Florida property types including residential, commercial, and vacant land",
-  "provider": {
-    "@type": "Organization",
-    "name": "Riverview Assets Recovery"
-  },
-  "areaServed": {
-    "@type": "State", 
-    "name": "Florida"
-  },
-  "serviceOutput": "Recovery of surplus funds from property sales",
-  "offers": {
-    "@type": "Offer",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "priceCurrency": "USD",
-      "price": "0",
-      "description": "No upfront fees - contingency based pricing"
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Surplus Recovery Services",
+      "description": "Professional surplus funds recovery services for all Florida property types including residential, commercial, and vacant land",
+      "provider": {
+        "@type": "Organization",
+        "name": "Riverview Assets Recovery"
+      },
+      "areaServed": {
+        "@type": "State", 
+        "name": "Florida"
+      },
+      "serviceOutput": "Recovery of surplus funds from property sales",
+      "offers": {
+        "@type": "Offer",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "USD",
+          "price": "0",
+          "description": "No upfront fees - contingency based pricing"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": faqs.map(faq => ({
+        "@type": "Question",
+        "name": faq.question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": faq.answer
+        }
+      }))
     }
-  }
+  ]
 }
 
 export default function SurplusRecoveryPage() {
@@ -356,6 +394,50 @@ export default function SurplusRecoveryPage() {
                       <span className="text-gray-600">{criterion}</span>
                     </div>
                   ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ Section */}
+        <section className="py-16 sm:py-24 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Frequently Asked Questions
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Common questions about our surplus recovery services and process.
+              </p>
+            </div>
+
+            <div className="mx-auto max-w-4xl">
+              <div className="space-y-8">
+                {faqs.map((faq, index) => (
+                  <div key={index} className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
+                    <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                      {faq.question}
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed">
+                      {faq.answer}
+                    </p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-12 text-center">
+                <p className="text-gray-600 mb-6">Have more questions about surplus recovery?</p>
+                <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                  <Button asChild variant="outline">
+                    <Link href="/faq">View Complete FAQ</Link>
+                  </Button>
+                  <Button asChild variant="phone">
+                    <Link href="tel:+1-813-444-4241">
+                      <Phone className="mr-2 h-4 w-4" />
+                      Speak with Expert
+                    </Link>
+                  </Button>
                 </div>
               </div>
             </div>

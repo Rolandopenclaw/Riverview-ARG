@@ -114,7 +114,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -122,7 +122,7 @@ const jsonLd = {
         "name": "Osceola County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/osceola"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/osceola"
     },
     {
       "@type": "FAQPage",
@@ -400,6 +400,194 @@ export default function OsceolaCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Economic Factors & Market Insights */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Osceola County Property Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Disney World adjacent market and tourism hub dynamics affecting property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Landmarks & Economic Drivers</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Walt Disney World Resort Proximity</h4>
+                    <p className="text-gray-600">Adjacent to the world's most visited theme park complex, driving massive tourism demand for vacation rentals, hospitality properties, and investment properties with substantial surplus potential.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Kissimmee Tourism Corridor</h4>
+                    <p className="text-gray-600">Major tourist gateway with hotels, vacation rentals, themed attractions, and dining establishments supporting diverse commercial and residential property markets throughout the region.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Celebration Master-Planned Community</h4>
+                    <p className="text-gray-600">Disney-designed town with premium residential properties, commercial districts, and unique community amenities creating high-value properties with significant surplus recovery opportunities.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Tourism Industry Employment Hub</h4>
+                    <p className="text-gray-600">Central Florida's tourism employment center supporting workforce housing, service industry properties, and residential developments serving Disney and Universal Studios workers.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Osceola County must return surplus funds to rightful owners. Disney area tourism markets create unique surplus opportunities from vacation rentals and investment properties.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Kissimmee Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat processes surplus claims with specialized procedures for vacation rental properties, tourism accommodations, and Disney-area investment properties requiring tourism licensing.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Vacation Rental Property Documentation</h4>
+                    <p className="text-gray-600">Disney-area vacation rentals and tourism properties may require enhanced documentation for short-term rental permits, tourism taxes, and hospitality licensing affecting surplus recovery.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Tourism Investment Considerations</h4>
+                    <p className="text-gray-600">Many properties serve as vacation rentals or tourist accommodations, requiring specialized attention to occupancy regulations, tourism development requirements, and seasonal market factors.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Disney Area Tourism Property Market Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How Disney World proximity and Kissimmee tourism hub dynamics influence property sales and surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">$40K - $95K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Disney area and vacation rental properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">75M+</div>
+                <p className="text-gray-600 font-medium">Annual Disney Visitors</p>
+                <p className="text-sm text-gray-500 mt-2">Driving vacation rental demand</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">388K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Growing tourism community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">1887</div>
+                <p className="text-gray-600 font-medium">County Established</p>
+                <p className="text-sm text-gray-500 mt-2">Historic Central Florida region</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Neighborhood-Specific Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Osceola County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each area in Osceola County has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Kissimmee & Disney Area</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Prime Disney World adjacent location</li>
+                  <li>• High-density vacation rental properties</li>
+                  <li>• Tourist accommodation and hotel districts</li>
+                  <li>• Theme park employee housing areas</li>
+                  <li>• Investment property and tourism development</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Celebration</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Disney-designed master-planned community</li>
+                  <li>• Premium residential properties and amenities</li>
+                  <li>• Unique architectural and community standards</li>
+                  <li>• High-value homes and commercial districts</li>
+                  <li>• Resort-style community amenities</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">St. Cloud</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic railroad community</li>
+                  <li>• Mix of residential and commercial properties</li>
+                  <li>• Growing suburban development</li>
+                  <li>• Tourism support services and workforce housing</li>
+                  <li>• Proximity to Disney and nature areas</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Poinciana</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Large planned community development</li>
+                  <li>• Affordable housing and family neighborhoods</li>
+                  <li>• Mix of residential and commercial areas</li>
+                  <li>• Growing suburban community</li>
+                  <li>• Diverse housing options and price points</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Four Corners & ChampionsGate</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Upscale golf and resort communities</li>
+                  <li>• Luxury residential developments</li>
+                  <li>• Golf course and country club properties</li>
+                  <li>• Resort-style amenities and services</li>
+                  <li>• High-end vacation and permanent residences</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">West Side Communities</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Rural and agricultural properties</li>
+                  <li>• Ranch and farm communities</li>
+                  <li>• Mix of residential and agricultural uses</li>
+                  <li>• Growing suburban expansion areas</li>
+                  <li>• Diverse property types and values</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

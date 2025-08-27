@@ -112,7 +112,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -120,7 +120,7 @@ const jsonLd = {
         "name": "Gilchrist County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/gilchrist"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/gilchrist"
     },
     {
       "@type": "FAQPage",

@@ -55,28 +55,28 @@ const deadlines = {
 
 const faqs = [
   {
-    question: "How long do I have to claim surplus funds in Sarasota County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Sarasota County has organized procedures with strict deadline enforcement."
+    question: "How long do I have to claim surplus funds in Monroe County?",
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Monroe County has organized procedures with strict deadline enforcement for Florida Keys properties."
   },
   {
-    question: "Where is the Sarasota County Courthouse located?",
-    answer: "The Sarasota County Courthouse is located at 2000 Main St, Sarasota, FL 34237. The Clerk's office handles surplus fund claims and can be reached at (941) 861-7400. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    question: "Where is the Monroe County Courthouse located?",
+    answer: "The Monroe County Courthouse is located at 500 Whitehead St, Key West, FL 33040. The Clerk's office handles surplus fund claims and can be reached at (305) 292-3550. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
-    question: "What makes Sarasota County surplus recovery unique?",
-    answer: "Sarasota County is known for luxury coastal properties, cultural attractions, and high-end real estate markets. The county has significant seasonal property ownership and luxury developments that often generate substantial surplus funds due to premium property values."
+    question: "What makes Monroe County surplus recovery unique?",
+    answer: "Monroe County is Florida's only tropical island county, known for luxury Keys waterfront properties, international vacation rentals, and premium resort developments. The unique island location creates exceptional property values that often generate substantial surplus funds."
   },
   {
-    question: "How much are surplus funds typically worth in Sarasota County?",
-    answer: "Sarasota County typically has higher surplus amounts due to luxury property values. Coastal properties, especially on Siesta Key and Longboat Key, can generate substantial surplus funds, often ranging from thousands to hundreds of thousands of dollars for high-value properties."
+    question: "How much are surplus funds typically worth in Monroe County?",
+    answer: "Monroe County typically has the highest surplus amounts in Florida due to exclusive Keys property values. Waterfront properties in Key West, Key Largo, and Islamorada can generate substantial surplus funds, often ranging from thousands to hundreds of thousands of dollars for premium oceanfront properties."
   },
   {
-    question: "Can I claim surplus funds if I live outside Sarasota County?",
-    answer: "Yes, you can claim surplus funds regardless of where you currently live. Many Sarasota County property owners are seasonal residents, retirees, or investors from other states. We assist clients nationwide in recovering their Sarasota County surplus funds."
+    question: "Can I claim surplus funds if I live outside Monroe County?",
+    answer: "Yes, you can claim surplus funds regardless of where you currently live. Many Monroe County property owners are vacation homeowners, seasonal residents, or international investors. We assist clients nationwide and internationally in recovering their Florida Keys surplus funds."
   },
   {
-    question: "What about surplus from luxury beachfront properties in Sarasota County?",
-    answer: "Luxury beachfront properties on Siesta Key, Longboat Key, and other coastal areas often have very high market values. When these properties are sold at tax deed sales or foreclosure, they frequently generate substantial surplus amounts due to the premium coastal real estate market."
+    question: "What about surplus from luxury waterfront properties in Monroe County?",
+    answer: "Luxury waterfront properties throughout the Florida Keys often have exceptional market values due to the tropical location and limited island inventory. When these properties are sold at tax deed sales or foreclosure, they frequently generate some of the highest surplus amounts in Florida due to the premium Keys real estate market."
   }
 ]
 
@@ -84,7 +84,7 @@ const processSteps = [
   {
     step: 1,
     title: "Property Research",
-    description: "We search Sarasota County records to identify surplus funds tied to your former property, including luxury coastal and seasonal properties."
+    description: "We search Monroe County records to identify surplus funds tied to your former property, including luxury Keys waterfront and vacation properties."
   },
   {
     step: 2,
@@ -109,20 +109,20 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Service",
-      "name": "Surplus Funds Recovery in Sarasota County, FL",
-      "description": "Professional surplus funds recovery services for Sarasota County, Florida including tax deed surplus and foreclosure surplus recovery for luxury coastal and seasonal properties.",
+      "name": "Surplus Funds Recovery in Monroe County, FL",
+      "description": "Professional surplus funds recovery services for Monroe County, Florida including tax deed surplus and foreclosure surplus recovery for luxury Florida Keys waterfront and vacation properties.",
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
         "@type": "Place",
-        "name": "Sarasota County, Florida"
+        "name": "Monroe County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/sarasota"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/monroe"
     },
     {
       "@type": "FAQPage",
@@ -228,7 +228,7 @@ export default function MonroeCountyPage() {
           </div>
         </section>
 
-        {/* Sarasota County Specifics */}
+        {/* Monroe County Specifics */}
         <section className="py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
@@ -249,24 +249,24 @@ export default function MonroeCountyPage() {
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Premium Beach Properties</h4>
-                      <p className="text-gray-600">Siesta Key, Longboat Key, and coastal properties often generate substantial surplus due to luxury beachfront values.</p>
+                      <h4 className="font-semibold text-gray-900">Exclusive Keys Waterfront</h4>
+                      <p className="text-gray-600">Key West, Key Largo, and Islamorada waterfront properties often generate substantial surplus due to exclusive tropical island values and limited inventory.</p>
                     </div>
                   </div>
                   
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Seasonal Residences</h4>
-                      <p className="text-gray-600">High concentration of seasonal and vacation properties creates unique surplus recovery opportunities for out-of-state owners.</p>
+                      <h4 className="font-semibold text-gray-900">Vacation & Resort Properties</h4>
+                      <p className="text-gray-600">High concentration of vacation rentals and resort properties creates unique surplus recovery opportunities for out-of-state and international owners.</p>
                     </div>
                   </div>
 
                   <div className="flex">
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
-                      <h4 className="font-semibold text-gray-900">Cultural District Properties</h4>
-                      <p className="text-gray-600">Downtown Sarasota{"'"}s cultural and arts district properties often have significant surplus amounts when sold.</p>
+                      <h4 className="font-semibold text-gray-900">Historic Key West Properties</h4>
+                      <p className="text-gray-600">Historic Old Town Key West properties often have significant surplus amounts due to their unique character, tourist appeal, and premium downtown location.</p>
                     </div>
                   </div>
                 </div>
@@ -296,6 +296,130 @@ export default function MonroeCountyPage() {
           </div>
         </section>
 
+
+        {/* Monroe County Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Florida Keys Property Market Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How Monroe County{"'"}s unique tropical island location influences property sales and surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">$100K - $500K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Luxury Keys waterfront and resort properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">67%</div>
+                <p className="text-gray-600 font-medium">Vacation Homes</p>
+                <p className="text-sm text-gray-500 mt-2">Highest vacation home percentage in Florida</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">73K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Unique tropical island community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">1823</div>
+                <p className="text-gray-600 font-medium">County Established</p>
+                <p className="text-sm text-gray-500 mt-2">Historic Keys island community</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Neighborhood-Specific Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Monroe County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each island community in Monroe County has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Key West</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic Old Town premium properties</li>
+                  <li>• Duval Street commercial district</li>
+                  <li>• Mallory Square tourist area</li>
+                  <li>• Truman Annex luxury condos</li>
+                  <li>• Sunset Key exclusive residences</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Key Largo</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Ocean Reef Club luxury community</li>
+                  <li>• Plantation Key developments</li>
+                  <li>• Canal-front estate homes</li>
+                  <li>• Key Largo Hammocks</li>
+                  <li>• Dive resort and marina properties</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Islamorada</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Upper and Lower Matecumbe Keys</li>
+                  <li>• Luxury resort properties</li>
+                  <li>• Sportfishing lodge communities</li>
+                  <li>• Cheeca Lodge vicinity estates</li>
+                  <li>• Premium bayside developments</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Marathon</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Sombrero Beach luxury area</li>
+                  <li>• Key Colony Beach community</li>
+                  <li>• Hawk{"'"}s Cay Resort vicinity</li>
+                  <li>• Boot Key Harbor marina district</li>
+                  <li>• Duck Key exclusive developments</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Big Pine Key & Lower Keys</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Big Pine Key residential communities</li>
+                  <li>• Bahia Honda State Park vicinity</li>
+                  <li>• Summerland Key developments</li>
+                  <li>• Cudjoe Key waterfront properties</li>
+                  <li>• Sugarloaf Key island homes</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Tavernier & Upper Keys</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Tavernier residential areas</li>
+                  <li>• Plantation Key communities</li>
+                  <li>• Windley Key properties</li>
+                  <li>• Upper Keys gateway location</li>
+                  <li>• Exclusive waterfront developments</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
         {/* Critical Deadlines Warning */}
         <section className="py-16 bg-red-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -308,9 +432,24 @@ export default function MonroeCountyPage() {
               </h2>
               <p className="text-lg text-red-800 mb-6">
                 Monroe County surplus fund deadlines are strictly enforced. Missing a deadline means 
-                permanent loss of your money to the county. Don{"'"}t lose your Florida Keys waterfront surplus!
+                permanent loss of your money to the county.
               </p>
               
+              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mb-8">
+                <div className="bg-white rounded-lg p-4 border border-red-200">
+                  <h3 className="font-semibold text-red-900 mb-2">Tax Deed Sales</h3>
+                  <p className="text-red-700 text-sm">{deadlines.taxDeed}</p>
+                </div>
+                <div className="bg-white rounded-lg p-4 border border-red-200">
+                  <h3 className="font-semibold text-red-900 mb-2">Foreclosure Sales</h3>
+                  <p className="text-red-700 text-sm">{deadlines.foreclosure}</p>
+                </div>
+                <div className="bg-white rounded-lg p-4 border border-red-200">
+                  <h3 className="font-semibold text-red-900 mb-2">Sheriff{"'"}s Sales</h3>
+                  <p className="text-red-700 text-sm">{deadlines.sheriffSale}</p>
+                </div>
+              </div>
+
               <Button size="lg" variant="cta" asChild className="bg-red-600 hover:bg-red-700">
                 <Link href="/eligibility-checker">
                   Check Your Eligibility Today
@@ -540,8 +679,8 @@ export default function MonroeCountyPage() {
 
               <div className="mt-8 text-sm text-blue-200 space-y-2">
                 <p>✓ No upfront fees - we only get paid when you do</p>
-                <p>✓ Sarasota County procedure experts</p>
-                <p>✓ Luxury property and seasonal residence specialists</p>
+                <p>✓ Monroe County procedure experts</p>
+                <p>✓ Florida Keys waterfront and vacation property specialists</p>
               </div>
             </div>
           </div>

@@ -348,6 +348,194 @@ export default function LakeCountyPage() {
           </div>
         </section>
 
+        {/* Lake County Chain of Lakes & Retirement Market Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Lake County Chain of Lakes Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Central Florida&apos;s lakes region and retirement community dynamics affecting waterfront property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Economic Drivers & Natural Assets</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Harris Chain of Lakes Recreation</h4>
+                    <p className="text-gray-600">Florida&apos;s premier bass fishing destination with interconnected lakes creating extensive waterfront property markets, lakefront communities, and substantial surplus potential from recreational properties.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Mount Dora Historic Tourism</h4>
+                    <p className="text-gray-600">Charming antique capital with festivals, arts events, and historic downtown attracting visitors and supporting unique commercial properties and bed-and-breakfast developments.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Villages of Lake-Sumter Master Community</h4>
+                    <p className="text-gray-600">America&apos;s premier active adult community spanning into Lake County, creating massive retirement property markets and golf course developments with significant property values.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Leesburg Regional Medical & Healthcare Hub</h4>
+                    <p className="text-gray-600">Major healthcare employer and regional medical center supporting healthcare-related employment and residential developments throughout the lakes region.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Lakes & Retirement Market Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Lake County must return surplus funds to rightful owners. Chain of lakes properties and retirement communities create diverse surplus opportunities from waterfront and recreational properties.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Tavares Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat handles surplus claims with procedures adapted for lakefront properties, retirement communities, and recreational developments throughout the chain of lakes region.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Waterfront Property Rights</h4>
+                    <p className="text-gray-600">Lakefront properties may have riparian rights, dock permits, boat access agreements, and lake usage rights that must be considered in surplus fund calculations and recovery procedures.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Retirement Community Assessments</h4>
+                    <p className="text-gray-600">Active adult and retirement communities often have special assessments, amenity fees, and community development district bonds affecting surplus fund recovery timing and calculations.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Chain of Lakes Property Market Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How Central Florida's chain of lakes and retirement communities influence property sales and surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">$25K - $85K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Lakefront and retirement properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">1,000+</div>
+                <p className="text-gray-600 font-medium">Named Lakes</p>
+                <p className="text-sm text-gray-500 mt-2">Chain of lakes system</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">367K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Growing retirement community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">1887</div>
+                <p className="text-gray-600 font-medium">County Established</p>
+                <p className="text-sm text-gray-500 mt-2">Historic lakes region</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Neighborhood-Specific Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Lake County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each area in Lake County has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Clermont</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Rolling hills and chain of lakes views</li>
+                  <li>• Proximity to Disney World and theme parks</li>
+                  <li>• Growing residential and vacation rentals</li>
+                  <li>• Historic downtown and lakefront properties</li>
+                  <li>• Popular with tourists and new residents</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Leesburg</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• County's largest city on Harris Chain of Lakes</li>
+                  <li>• Historic downtown and waterfront district</li>
+                  <li>• Proximity to The Villages retirement community</li>
+                  <li>• Mix of established and new lakefront developments</li>
+                  <li>• Commercial and retail centers</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Mount Dora</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Charming antique capital with arts scene</li>
+                  <li>• Historic downtown and lakefront on Lake Dora</li>
+                  <li>• Bed-and-breakfast and boutique hotels</li>
+                  <li>• Popular tourist destination year-round</li>
+                  <li>• Unique historic properties and developments</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Eustis</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic lakefront city on Lake Eustis</li>
+                  <li>• Antique district and state parks access</li>
+                  <li>• Mix of historic homes and modern developments</li>
+                  <li>• Waterfront properties with lake access</li>
+                  <li>• Established residential neighborhoods</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Tavares</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• County seat - "America's Seaplane City"</li>
+                  <li>• Historic downtown and seaplane base</li>
+                  <li>• Government offices and civic properties</li>
+                  <li>• Lakefront properties and recreational access</li>
+                  <li>• Mix of residential and commercial developments</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Groveland</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Small lakefront community with natural beauty</li>
+                  <li>• Lake access and waterfront properties</li>
+                  <li>• Proximity to The Villages retirement area</li>
+                  <li>• Established neighborhoods and lake homes</li>
+                  <li>• Rural character with modern amenities</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* FAQ Section */}
         <section className="py-16 sm:py-24 bg-gray-50">
           <div className="mx-auto max-w-4xl px-6 lg:px-8">

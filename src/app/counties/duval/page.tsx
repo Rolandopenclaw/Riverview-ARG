@@ -111,7 +111,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -119,7 +119,7 @@ const jsonLd = {
         "name": "Duval County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/duval"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/duval"
     },
     {
       "@type": "FAQPage",
@@ -402,6 +402,194 @@ export default function DuvalCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Jacksonville Metropolitan & Port Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Jacksonville Metropolitan Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Northeast Florida{"'"}s largest city and how port operations, military presence, and diverse economy create substantial surplus fund opportunities across Duval County.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Jacksonville Area Landmarks</h3>
+                <div className="space-y-4">
+                  <div className="bg-teal-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Port of Jacksonville (JAXPORT)</h4>
+                    <p className="text-gray-600">Major deepwater port drives industrial and commercial real estate values, with warehouse, logistics, and maritime properties offering significant surplus potential.</p>
+                  </div>
+                  
+                  <div className="bg-teal-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Naval Station Mayport & NAS Jacksonville</h4>
+                    <p className="text-gray-600">Major military installations support local economy and create stable demand for residential and commercial properties with surplus opportunities.</p>
+                  </div>
+
+                  <div className="bg-teal-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Downtown Jacksonville & Southbank</h4>
+                    <p className="text-gray-600">Urban core with high-rise residential, commercial office buildings, and mixed-use developments generating substantial surplus funds when sold.</p>
+                  </div>
+
+                  <div className="bg-teal-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Jacksonville Beaches</h4>
+                    <p className="text-gray-600">Atlantic Beach, Neptune Beach, and Jacksonville Beach offer coastal properties with premium values and higher surplus fund potential.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-teal-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Duval County processes high-volume surplus cases due to Jacksonville{"'"}s size and diverse property types, requiring efficient procedures for timely processing.</p>
+                  </div>
+
+                  <div className="border-l-4 border-teal-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Jacksonville Consolidated Government</h4>
+                    <p className="text-gray-600">Unique consolidated city-county government structure affects property records and surplus fund procedures, requiring specialized knowledge.</p>
+                  </div>
+
+                  <div className="border-l-4 border-teal-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Military Property Documentation</h4>
+                    <p className="text-gray-600">Properties owned by military personnel may require additional documentation and communication procedures due to deployments and relocations.</p>
+                  </div>
+
+                  <div className="border-l-4 border-teal-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Commercial Port Area Properties</h4>
+                    <p className="text-gray-600">Industrial and maritime properties near JAXPORT require specialized documentation and environmental considerations for surplus claims.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Duval County Market Statistics */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Jacksonville Metro Market Statistics
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How port operations, military presence, and metropolitan size drive surplus fund values in Duval County.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-teal-600 mb-2">$18K - $95K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Metro and coastal properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-teal-600 mb-2">995K</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Largest city in Florida</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-teal-600 mb-2">918</div>
+                <p className="text-gray-600 font-medium">Square Miles</p>
+                <p className="text-sm text-gray-500 mt-2">Largest city by area in US</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-teal-600 mb-2">22 Miles</div>
+                <p className="text-gray-600 font-medium">Atlantic Coastline</p>
+                <p className="text-sm text-gray-500 mt-2">Beach communities</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Jacksonville Area Communities */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Jacksonville Area Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each area of Jacksonville and Duval County offers unique surplus recovery opportunities based on property types and market dynamics.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-teal-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Downtown Jacksonville</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• High-rise residential condominiums</li>
+                  <li>• Commercial office buildings and towers</li>
+                  <li>• Mixed-use urban developments</li>
+                  <li>• Historic district properties</li>
+                  <li>• Southbank luxury waterfront condos</li>
+                </ul>
+              </div>
+
+              <div className="bg-teal-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Jacksonville Beaches</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Atlantic Beach luxury beachfront homes</li>
+                  <li>• Neptune Beach coastal condominiums</li>
+                  <li>• Jacksonville Beach resort properties</li>
+                  <li>• Ponte Vedra Beach luxury developments</li>
+                  <li>• Vacation rental investment properties</li>
+                </ul>
+              </div>
+
+              <div className="bg-teal-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Riverside & Avondale</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic residential neighborhoods</li>
+                  <li>• Luxury riverfront properties</li>
+                  <li>• Boutique commercial districts</li>
+                  <li>• Restored historic homes and estates</li>
+                  <li>• Mixed-use urban village developments</li>
+                </ul>
+              </div>
+
+              <div className="bg-teal-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Mandarin & Julington Creek</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Upscale suburban communities</li>
+                  <li>• Golf course and country club properties</li>
+                  <li>• Waterfront and riverfront homes</li>
+                  <li>• Executive housing developments</li>
+                  <li>• Family-oriented master-planned communities</li>
+                </ul>
+              </div>
+
+              <div className="bg-teal-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Mayport & Naval Station Area</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Military family housing developments</li>
+                  <li>• Waterfront fishing village properties</li>
+                  <li>• Commercial fishing and maritime industry</li>
+                  <li>• Historic Mayport village properties</li>
+                  <li>• Naval housing and investment properties</li>
+                </ul>
+              </div>
+
+              <div className="bg-teal-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Westside & Airport Area</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Industrial and warehouse properties</li>
+                  <li>• Airport-adjacent commercial developments</li>
+                  <li>• Mixed residential and commercial areas</li>
+                  <li>• Transportation and logistics properties</li>
+                  <li>• Emerging development and redevelopment zones</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

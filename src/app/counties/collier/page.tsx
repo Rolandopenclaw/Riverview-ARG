@@ -111,7 +111,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -119,7 +119,7 @@ const jsonLd = {
         "name": "Collier County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/collier"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/collier"
     },
     {
       "@type": "FAQPage",
@@ -402,6 +402,194 @@ export default function CollierCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
                 </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Naples Luxury Resort & Paradise Coast Market */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Paradise Coast Luxury Property Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Southwest Florida{"'"}s paradise coast luxury market and how resort destinations, seasonal residents, and ultra-high property values create exceptional surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Paradise Coast Destinations</h3>
+                <div className="space-y-4">
+                  <div className="bg-emerald-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Naples Downtown & Fifth Avenue</h4>
+                    <p className="text-gray-600">Ultra-luxury downtown condos and high-end retail properties generate some of the highest surplus fund amounts in Southwest Florida.</p>
+                  </div>
+                  
+                  <div className="bg-emerald-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Marco Island</h4>
+                    <p className="text-gray-600">Exclusive island resort community with luxury beachfront condominiums and vacation rental properties offering substantial surplus potential.</p>
+                  </div>
+
+                  <div className="bg-emerald-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Bonita Springs</h4>
+                    <p className="text-gray-600">Golf course communities and luxury developments create opportunities for significant surplus recoveries from high-value residential properties.</p>
+                  </div>
+
+                  <div className="bg-emerald-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Everglades & Immokalee</h4>
+                    <p className="text-gray-600">Agricultural and undeveloped land with development potential, plus eco-tourism properties near Everglades National Park.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-emerald-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Collier County processes high-value surplus claims with enhanced procedures for luxury properties and seasonal resident ownership verification.</p>
+                  </div>
+
+                  <div className="border-l-4 border-emerald-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Naples Government Complex Procedures</h4>
+                    <p className="text-gray-600">Specialized processing for resort properties, vacation homes, and luxury developments with complex ownership structures and seasonal occupancy.</p>
+                  </div>
+
+                  <div className="border-l-4 border-emerald-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Seasonal Resident Documentation</h4>
+                    <p className="text-gray-600">Many properties owned by seasonal residents require additional address verification and communication procedures for surplus fund claims.</p>
+                  </div>
+
+                  <div className="border-l-4 border-emerald-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Resort Property Considerations</h4>
+                    <p className="text-gray-600">Vacation rental and resort properties may have rental management companies involved, requiring specialized documentation and notification procedures.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Collier County Paradise Coast Statistics */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Paradise Coast Luxury Market Statistics
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How resort destination status, seasonal residents, and luxury real estate drive surplus fund values in Collier County.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-emerald-600 mb-2">$45K - $300K+</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Luxury resort and beachfront properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-emerald-600 mb-2">384K</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Paradise Coast community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-emerald-600 mb-2">$1.2M</div>
+                <p className="text-gray-600 font-medium">Median Home Value</p>
+                <p className="text-sm text-gray-500 mt-2">Ultra-luxury property market</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-emerald-600 mb-2">2,025</div>
+                <p className="text-gray-600 font-medium">Square Miles</p>
+                <p className="text-sm text-gray-500 mt-2">Including Everglades region</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Paradise Coast Communities */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Paradise Coast Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each Collier County community offers distinct luxury market characteristics and surplus recovery opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-emerald-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Naples Beach & Downtown</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Ultra-luxury beachfront condominiums</li>
+                  <li>• Fifth Avenue upscale shopping and dining</li>
+                  <li>• Historic downtown luxury developments</li>
+                  <li>• World-class resort and spa properties</li>
+                  <li>• Exclusive waterfront estates and mansions</li>
+                </ul>
+              </div>
+
+              <div className="bg-emerald-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Marco Island</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Exclusive island resort community</li>
+                  <li>• Luxury beachfront high-rise condos</li>
+                  <li>• Vacation rental investment properties</li>
+                  <li>• Marina and yacht club developments</li>
+                  <li>• Seasonal resident luxury homes</li>
+                </ul>
+              </div>
+
+              <div className="bg-emerald-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Bonita Springs</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Championship golf course communities</li>
+                  <li>• Luxury master-planned developments</li>
+                  <li>• Resort-style amenity communities</li>
+                  <li>• High-end shopping and lifestyle centers</li>
+                  <li>• Executive and retirement communities</li>
+                </ul>
+              </div>
+
+              <div className="bg-emerald-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Immokalee</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Agricultural and farming operations</li>
+                  <li>• Rural residential and mobile home parks</li>
+                  <li>• Undeveloped land with growth potential</li>
+                  <li>• Commercial and industrial properties</li>
+                  <li>• Mixed-use development opportunities</li>
+                </ul>
+              </div>
+
+              <div className="bg-emerald-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Everglades City & Chokoloskee</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic waterfront fishing village</li>
+                  <li>• Eco-tourism and recreational properties</li>
+                  <li>• Unique environmental and zoning considerations</li>
+                  <li>• National Park adjacent properties</li>
+                  <li>• Specialized fishing and boating industry</li>
+                </ul>
+              </div>
+
+              <div className="bg-emerald-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">North Naples & Pelican Bay</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Ultra-exclusive gated communities</li>
+                  <li>• Luxury beachfront and bay-front estates</li>
+                  <li>• Private club and resort developments</li>
+                  <li>• High-rise luxury condominiums</li>
+                  <li>• International seasonal resident properties</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

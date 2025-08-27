@@ -114,7 +114,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -122,7 +122,7 @@ const jsonLd = {
         "name": "Santa Rosa County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/santa-rosa"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/santa-rosa"
     },
     {
       "@type": "FAQPage",
@@ -290,6 +290,275 @@ export default function SantaRosaCountyPage() {
                       </div>
                     </div>
                   ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Economic Factors & Market Insights */}
+        <section className="py-16 sm:py-24 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Economic Factors & Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Santa Rosa County's military-influenced economy and emerging Gulf Coast development dynamics.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Key Economic Drivers
+                </h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Military Base Proximity</h4>
+                    <p className="text-gray-600">
+                      Located adjacent to Naval Air Station Pensacola and within commuting distance of Eglin AFB, Santa Rosa County 
+                      attracts significant military housing demand. Military families frequently purchase homes then face unexpected relocations, creating surplus opportunities.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Gulf Coast Tourism Growth</h4>
+                    <p className="text-gray-600">
+                      Gulf Breeze and Navarre Beach areas have experienced rapid tourism growth, attracting vacation rental investors 
+                      and second-home buyers. This creates a secondary market prone to tax issues when investors face financial challenges.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Pensacola Metro Spillover</h4>
+                    <p className="text-gray-600">
+                      As Pensacola metro area expands, Santa Rosa County benefits from residential and commercial spillover development. 
+                      This growth creates new construction and investment opportunities, along with potential surplus situations from overextended developers.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Market Challenges & Opportunities
+                </h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Military Housing Transitions</h4>
+                    <p className="text-gray-600">
+                      Military families often struggle with property management after PCS moves, particularly with rental properties 
+                      or homes they intended to sell. Remote ownership challenges can lead to tax delinquency and foreclosure situations with surplus potential.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Coastal Development Pressures</h4>
+                    <p className="text-gray-600">
+                      Rapid coastal development in Gulf Breeze and Navarre creates investment opportunities but also financial stress 
+                      for overleveraged developers and investors. Market corrections can lead to foreclosures with significant surplus amounts.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Hurricane Risk Considerations</h4>
+                    <p className="text-gray-600">
+                      Gulf Coast exposure creates insurance challenges and potential property abandonment after storms. 
+                      Some owners, particularly out-of-state investors, may abandon hurricane-damaged properties, creating tax deed opportunities.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Market Statistics & Trends */}
+        <section className="py-16 sm:py-24">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Market Statistics & Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Key market data and trends affecting Santa Rosa County surplus fund recovery opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 mb-12">
+              <div className="text-center">
+                <div className="bg-blue-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-blue-600">$235K</div>
+                  <div className="text-sm text-gray-600 mt-1">Median Home Value</div>
+                  <div className="text-xs text-gray-500 mt-1">Growing market</div>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="bg-green-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-green-600">18%</div>
+                  <div className="text-sm text-gray-600 mt-1">Military Families</div>
+                  <div className="text-xs text-gray-500 mt-1">Of total households</div>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="bg-purple-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-purple-600">$385K</div>
+                  <div className="text-sm text-gray-600 mt-1">Gulf Front Average</div>
+                  <div className="text-xs text-gray-500 mt-1">Navarre/Gulf Breeze</div>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="bg-orange-50 rounded-lg p-6">
+                  <div className="text-3xl font-bold text-orange-600">25%</div>
+                  <div className="text-sm text-gray-600 mt-1">Population Growth</div>
+                  <div className="text-xs text-gray-500 mt-1">Past decade</div>
+                </div>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Property Value Trends
+                </h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-blue-500 pl-4">
+                    <h4 className="font-semibold text-gray-900">Military Base Proximity Premium</h4>
+                    <p className="text-gray-600">
+                      Properties within 10 miles of major military installations maintain 15-25% premiums due to consistent 
+                      military housing demand, though PCS moves create regular market turnover.
+                    </p>
+                  </div>
+                  
+                  <div className="border-l-4 border-green-500 pl-4">
+                    <h4 className="font-semibold text-gray-900">Gulf Coast Development Impact</h4>
+                    <p className="text-gray-600">
+                      Rapid development along the Gulf Coast has driven property values up 35-50% in Gulf Breeze and Navarre 
+                      over the past five years, creating substantial surplus potential in foreclosure situations.
+                    </p>
+                  </div>
+
+                  <div className="border-l-4 border-purple-500 pl-4">
+                    <h4 className="font-semibold text-gray-900">Pensacola Metro Spillover</h4>
+                    <p className="text-gray-600">
+                      As Pensacola metro area housing becomes more expensive, Santa Rosa County benefits from spillover demand, 
+                      driving consistent appreciation and maintaining strong surplus recovery potential.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Surplus Recovery Potential
+                </h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-blue-900">Military Family Relocations</h4>
+                    <p className="text-blue-800 text-sm">
+                      PCS moves and deployment cycles create opportunities for surplus recovery from $10K-$50K+ 
+                      as military families sometimes abandon properties due to relocation challenges and remote management difficulties.
+                    </p>
+                  </div>
+                  
+                  <div className="bg-green-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-green-900">Gulf Coast Property Surplus</h4>
+                    <p className="text-green-800 text-sm">
+                      Gulf Breeze and Navarre Beach properties often generate $20K-$100K+ in surplus funds due to rapid 
+                      appreciation and the gap between tax assessments and actual market values in the growing coastal market.
+                    </p>
+                  </div>
+
+                  <div className="bg-purple-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-purple-900">Development Investment Opportunities</h4>
+                    <p className="text-purple-800 text-sm">
+                      Growing development activity creates opportunities for surplus recovery from overleveraged investors 
+                      and contractors who face financial difficulties in the rapidly changing market conditions.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Communities We Serve */}
+        <section className="py-16 sm:py-24 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Comprehensive surplus fund recovery services throughout Santa Rosa County's diverse military and coastal communities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Milton</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  County seat and government center, historic downtown district, 
+                  Blackwater River access, residential neighborhoods, and growing commercial areas.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • County government center • Historic downtown • Blackwater River access
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Gulf Breeze</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Affluent coastal community, Gulf Breeze Zoo area, 
+                  waterfront properties, upscale neighborhoods, and short bridge access to Pensacola Beach.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Waterfront communities • Upscale neighborhoods • Tourism amenities
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Navarre</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Rapidly growing beach community, Navarre Beach access, 
+                  military family housing, new developments, and vacation rental properties.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Beach community • Military housing • Vacation rentals
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Pace</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Suburban community near Pensacola, residential developments, 
+                  family neighborhoods, convenient base access, and growing retail areas.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Suburban developments • Family communities • Base proximity
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Jay & Harold</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Rural communities in northern Santa Rosa County, 
+                  agricultural areas, rural residential properties, and traditional small-town character.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Rural communities • Agricultural areas • Traditional neighborhoods
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Bagdad & Berrydale</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Historic mill communities, Blackwater River access, 
+                  established residential areas, rural properties, and outdoor recreation access.
+                </p>
+                <div className="text-xs text-gray-500">
+                  • Historic communities • River access • Rural properties
                 </div>
               </div>
             </div>

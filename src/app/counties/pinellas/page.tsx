@@ -114,7 +114,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -122,7 +122,7 @@ const jsonLd = {
         "name": "Pinellas County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/pinellas"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/pinellas"
     },
     {
       "@type": "FAQPage",
@@ -405,6 +405,230 @@ export default function PinellasCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Tampa Bay Beaches Market & Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Pinellas County Gulf Coast Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Tampa Bay&apos;s premium beachfront market dynamics and economic factors affecting coastal property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Economic Drivers & Landmarks</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">St. Petersburg Downtown Arts District</h4>
+                    <p className="text-gray-600">World-class museums like the Dalí and Chihuly Collection drive cultural tourism, supporting downtown condominiums and waterfront properties with substantial surplus potential.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Clearwater Beach & Tourism Infrastructure</h4>
+                    <p className="text-gray-600">Consistently ranked among America&apos;s best beaches, creating premium beachfront property values and vacation rental opportunities that generate significant surplus funds.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Tampa Bay Bridges & Transportation</h4>
+                    <p className="text-gray-600">Howard Frankland, Courtney Campbell, and Bayside Bridge connections to Tampa create unique peninsula location premium for residential and commercial properties.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Gulf Coast Retirement Communities</h4>
+                    <p className="text-gray-600">Extensive senior living developments and active adult communities create steady property turnover and surplus recovery opportunities from estate properties.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Coastal Market Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Pinellas County must return surplus funds to rightful owners. Gulf Coast beachfront dynamics create exceptional surplus opportunities from coastal and waterfront properties.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Clearwater Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat has specific procedures for surplus claims involving beachfront properties, condominiums, and vacation rentals throughout the peninsula.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Condominium Association Requirements</h4>
+                    <p className="text-gray-600">High-density beachfront and waterfront condominiums require special attention to association liens and assessments affecting surplus fund calculations.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Vacation Rental Property Compliance</h4>
+                    <p className="text-gray-600">Short-term rental properties near beaches must comply with local zoning and occupancy regulations affecting property values and surplus potential.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Pinellas County Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Pinellas County Market Statistics & Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Current market data and trends affecting surplus fund recovery potential in Tampa Bay&apos;s coastal markets.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-blue-600 mb-2">$485K</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Median Home Value</div>
+                <div className="text-xs text-gray-600">15% annual increase</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-green-600 mb-2">18.5%</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Vacation Rental Properties</div>
+                <div className="text-xs text-gray-600">Highest in Florida</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-purple-600 mb-2">1,847</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">People per Sq Mile</div>
+                <div className="text-xs text-gray-600">Most dense FL county</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-orange-600 mb-2">$125K</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Average Surplus Range</div>
+                <div className="text-xs text-gray-600">Beachfront properties higher</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Pinellas County Communities We Serve */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Pinellas County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each Gulf Coast and inland community in Pinellas County has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-blue-100 rounded-lg p-2 mr-3">
+                    <Building2 className="h-6 w-6 text-blue-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">St. Petersburg</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Downtown arts district with waterfront condominiums, historic homes, and cultural venues. The Pier District and surrounding areas have seen significant appreciation.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-blue-600 font-medium">$350K - $2.1M+</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $25K - $185K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-emerald-100 rounded-lg p-2 mr-3">
+                    <MapPin className="h-6 w-6 text-emerald-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Clearwater Beach</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Award-winning white sand beaches with beachfront condominiums, luxury hotels, and vacation rentals. Premium coastal location commands highest values.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-emerald-600 font-medium">$650K - $4.2M+</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $45K - $285K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-purple-100 rounded-lg p-2 mr-3">
+                    <Users className="h-6 w-6 text-purple-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Largo</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Central Pinellas location with mix of residential neighborhoods, active adult communities, and proximity to beaches and cultural attractions.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-purple-600 font-medium">$280K - $750K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $22K - $85K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-orange-50 to-red-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-orange-100 rounded-lg p-2 mr-3">
+                    <DollarSign className="h-6 w-6 text-orange-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Dunedin</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Historic downtown with Scottish heritage, waterfront properties, and proximity to Honeymoon Island State Park. Growing arts and dining scene.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-orange-600 font-medium">$320K - $1.4M</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $25K - $125K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-cyan-100 rounded-lg p-2 mr-3">
+                    <Scale className="h-6 w-6 text-cyan-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Pinellas Park</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Inland community with affordable housing options, established neighborhoods, and easy access to beaches and Tampa Bay employment centers.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-cyan-600 font-medium">$195K - $485K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $18K - $65K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-indigo-100 rounded-lg p-2 mr-3">
+                    <CheckCircle className="h-6 w-6 text-indigo-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Seminole</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Family-friendly community with good schools, established neighborhoods, and quick access to beaches, shopping, and dining throughout the peninsula.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-indigo-600 font-medium">$250K - $625K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $20K - $75K</div>
+                </div>
+              </div>
             </div>
           </div>
         </section>

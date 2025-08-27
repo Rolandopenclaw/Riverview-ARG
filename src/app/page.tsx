@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { 
   Phone, 
   DollarSign, 
@@ -99,6 +100,9 @@ const faqs = [
 export default function Home() {
   return (
     <div className="min-h-screen">
+      {/* Announcement Banner */}
+      <AnnouncementBanner />
+      
       {/* Hero Section */}
       <section className="relative bg-gradient-to-r from-blue-900 to-blue-700 py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">

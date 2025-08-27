@@ -114,7 +114,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -122,7 +122,7 @@ const jsonLd = {
         "name": "Okaloosa County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/okaloosa"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/okaloosa"
     },
     {
       "@type": "FAQPage",
@@ -296,6 +296,207 @@ export default function OkaloosaCountyPage() {
           </div>
         </section>
 
+        {/* Economic Factors & Market Insights */}
+        <section className="py-16 sm:py-24 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Economic Factors & Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Okaloosa County's military-driven economy and premier Emerald Coast tourism market dynamics.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Key Economic Drivers
+                </h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Eglin Air Force Base Impact</h4>
+                    <p className="text-gray-600">
+                      As the largest Air Force base in the western world, Eglin AFB employs over 13,000 military and civilian personnel, 
+                      creating substantial housing demand and economic stability. Military families often relocate unexpectedly, creating surplus opportunities from abandoned properties.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Tourism & Beach Economy</h4>
+                    <p className="text-gray-600">
+                      The Emerald Coast beaches attract over 4 million annual visitors, generating $2.2 billion in tourism revenue. 
+                      This creates strong vacation rental markets in Destin and Fort Walton Beach, driving property values and surplus potential.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Defense Contracting Industry</h4>
+                    <p className="text-gray-600">
+                      Hundreds of defense contractors support Eglin AFB operations, creating a stable professional workforce. 
+                      Contract changes and relocations can lead to property abandonment and subsequent tax issues with surplus recovery potential.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  Market Challenges & Opportunities
+                </h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Military Relocations</h4>
+                    <p className="text-gray-600">
+                      Frequent military Permanent Change of Station (PCS) moves create unique challenges for property ownership. 
+                      Some military families struggle to manage properties remotely, leading to tax delinquency and foreclosure situations with significant surplus potential.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Beach Property Investment Cycles</h4>
+                    <p className="text-gray-600">
+                      Vacation rental properties in Destin and Fort Walton Beach experience cyclical ownership changes as investors 
+                      enter and exit the market. Market downturns can lead to overleveraged properties facing foreclosure with substantial surplus amounts.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Hurricane Risk Management</h4>
+                    <p className="text-gray-600">
+                      Coastal properties face hurricane risks that can strain owner finances through insurance costs and damage recovery. 
+                      Some owners abandon hurricane-damaged properties, creating tax deed sale opportunities with significant surplus potential.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Okaloosa County Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Emerald Coast Property Market Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How Okaloosa County{"'"}s military presence and Emerald Coast beaches influence property sales and surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">$25K - $150K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Military and Emerald Coast beach properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">23%</div>
+                <p className="text-gray-600 font-medium">Military Personnel</p>
+                <p className="text-sm text-gray-500 mt-2">Drives stable housing demand</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">222K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Growing military and tourism community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">1915</div>
+                <p className="text-gray-600 font-medium">County Established</p>
+                <p className="text-sm text-gray-500 mt-2">Historic Emerald Coast community</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Neighborhood-Specific Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Okaloosa County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each area in Okaloosa County has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Destin</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• World-famous fishing village turned resort</li>
+                  <li>• Luxury beachfront condominiums</li>
+                  <li>• HarborWalk Village development</li>
+                  <li>• Premium vacation rental properties</li>
+                  <li>• Gulf front luxury developments</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Fort Walton Beach</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Military community hub near Eglin AFB</li>
+                  <li>• The Boardwalk entertainment district</li>
+                  <li>• Beachfront residential properties</li>
+                  <li>• Military family housing areas</li>
+                  <li>• Established residential neighborhoods</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Crestview</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• County seat and government center</li>
+                  <li>• Blackwater River access properties</li>
+                  <li>• New residential developments</li>
+                  <li>• Military contractor housing</li>
+                  <li>• Historic downtown commercial area</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Niceville</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Affluent community near Eglin AFB</li>
+                  <li>• Twin Cities area with Valparaiso</li>
+                  <li>• Rocky Bayou waterfront access</li>
+                  <li>• Upscale military housing</li>
+                  <li>• Military officer neighborhoods</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Mary Esther & Shalimar</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Military communities adjacent to base</li>
+                  <li>• Established military family housing</li>
+                  <li>• Convenient Eglin AFB access</li>
+                  <li>• Base housing and off-base rentals</li>
+                  <li>• Military support service areas</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Baker & Laurel Hill</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Rural communities north of Crestview</li>
+                  <li>• Agricultural and rural properties</li>
+                  <li>• Traditional small-town character</li>
+                  <li>• Affordable rural residential</li>
+                  <li>• Expanding growth corridor areas</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
         {/* Courthouse & Contact Information */}
         <section className="py-16 bg-gray-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -306,56 +507,61 @@ export default function OkaloosaCountyPage() {
                 </h3>
                 <div className="bg-white rounded-lg p-6 shadow-sm space-y-4">
                   <div className="flex items-start">
-                    <MapPin className="h-5 w-5 text-blue-600 flex-shrink-0 mt-0.5" />
-                    <div className="ml-3">
-                      <p className="font-semibold text-gray-900">Address</p>
+                    <Building2 className="h-5 w-5 text-blue-600 mt-0.5 mr-3 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Address</h4>
                       <p className="text-gray-600">{countyInfo.courthouse}</p>
                     </div>
                   </div>
-                  
+
                   <div className="flex items-start">
-                    <Phone className="h-5 w-5 text-blue-600 flex-shrink-0 mt-0.5" />
-                    <div className="ml-3">
-                      <p className="font-semibold text-gray-900">Phone</p>
+                    <Phone className="h-5 w-5 text-blue-600 mt-0.5 mr-3 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Clerk{"'"}s Office</h4>
                       <p className="text-gray-600">{countyInfo.phone}</p>
                     </div>
                   </div>
-                  
+
                   <div className="flex items-start">
-                    <Users className="h-5 w-5 text-blue-600 flex-shrink-0 mt-0.5" />
-                    <div className="ml-3">
-                      <p className="font-semibold text-gray-900">County Clerk</p>
+                    <Users className="h-5 w-5 text-blue-600 mt-0.5 mr-3 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">County Clerk</h4>
                       <p className="text-gray-600">{countyInfo.clerk}</p>
                     </div>
                   </div>
-                  
+
                   <div className="flex items-start">
-                    <Clock className="h-5 w-5 text-blue-600 flex-shrink-0 mt-0.5" />
-                    <div className="ml-3">
-                      <p className="font-semibold text-gray-900">Office Hours</p>
+                    <Clock className="h-5 w-5 text-blue-600 mt-0.5 mr-3 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Office Hours</h4>
                       <p className="text-gray-600">Monday - Friday: 8:00 AM - 5:00 PM</p>
                     </div>
                   </div>
                 </div>
               </div>
-              
+
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
                   Major Cities in Okaloosa County
                 </h3>
                 <div className="bg-white rounded-lg p-6 shadow-sm">
-                  <div className="grid grid-cols-2 gap-3 mb-6">
-                    {countyInfo.majorCities.map((city, index) => (
-                      <div key={index} className="text-gray-700">
-                        • {city}
+                  <div className="grid grid-cols-2 gap-4">
+                    {countyInfo.majorCities.map((city) => (
+                      <div key={city} className="flex items-center">
+                        <MapPin className="h-4 w-4 text-blue-600 mr-2" />
+                        <span className="text-gray-700">{city}</span>
                       </div>
                     ))}
                   </div>
                   
-                  <div className="border-t pt-4">
-                    <h4 className="font-semibold text-gray-900 mb-2">Neighboring Counties</h4>
-                    <div className="text-gray-600 text-sm">
-                      {countyInfo.neighboringCounties.join(", ")}
+                  <div className="mt-6 pt-6 border-t border-gray-200">
+                    <h4 className="font-semibold text-gray-900 mb-3">Neighboring Counties</h4>
+                    <div className="flex flex-wrap gap-2">
+                      {countyInfo.neighboringCounties.map((county) => (
+                        <span key={county} className="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-sm font-medium text-blue-800">
+                          {county}
+                        </span>
+                      ))}
                     </div>
                   </div>
                 </div>

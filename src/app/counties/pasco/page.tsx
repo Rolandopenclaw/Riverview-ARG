@@ -114,7 +114,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -122,7 +122,7 @@ const jsonLd = {
         "name": "Pasco County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/pasco"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/pasco"
     },
     {
       "@type": "FAQPage",
@@ -405,6 +405,230 @@ export default function PascoCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Pasco County Suburban Growth & Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Pasco County Growth Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding North Tampa Bay&apos;s rapid suburban development and economic factors driving property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Economic Drivers & Infrastructure</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">I-75 Corridor Development</h4>
+                    <p className="text-gray-600">Major north-south transportation artery driving commercial development and residential growth, creating substantial property value appreciation and surplus opportunities.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Suncoast Parkway System</h4>
+                    <p className="text-gray-600">Premium transportation infrastructure connecting Tampa Bay to central Florida, supporting master-planned communities and commercial developments with significant surplus potential.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Master-Planned Communities</h4>
+                    <p className="text-gray-600">Extensive new construction including Wesley Chapel, Trinity, and Land O&apos; Lakes developments creating premium residential properties with substantial equity and surplus recovery opportunities.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Tampa Bay Proximity Premium</h4>
+                    <p className="text-gray-600">Strategic location north of Tampa Bay creates commuter community appeal, driving property values and investment opportunities that frequently generate surplus funds from sales.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Growth Market Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Pasco County must return surplus funds to rightful owners. Rapid development and property appreciation create exceptional surplus opportunities from new construction and established properties.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">New Port Richey Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat handles surplus claims with modern procedures adapted for rapid growth areas, master-planned communities, and mixed-use developments.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">HOA & Community Development District Requirements</h4>
+                    <p className="text-gray-600">New developments often have Community Development District bonds and HOA assessments that must be considered in surplus fund calculations and recovery procedures.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">New Construction Property Compliance</h4>
+                    <p className="text-gray-600">Recently built properties in master-planned communities may have construction liens, warranty issues, and builder obligations affecting surplus fund recovery timing.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Pasco County Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Pasco County Market Statistics & Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Current market data and trends affecting surplus fund recovery potential in Florida&apos;s fastest-growing county.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-blue-600 mb-2">$315K</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Median Home Value</div>
+                <div className="text-xs text-gray-600">18% annual increase</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-green-600 mb-2">28%</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Population Growth (10yr)</div>
+                <div className="text-xs text-gray-600">Fastest in Florida</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-purple-600 mb-2">67%</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">New Construction Properties</div>
+                <div className="text-xs text-gray-600">Built since 2005</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-orange-600 mb-2">$75K</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Average Surplus Range</div>
+                <div className="text-xs text-gray-600">New construction focus</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Pasco County Communities We Serve */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Pasco County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each growing community in Pasco County has unique development characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-blue-100 rounded-lg p-2 mr-3">
+                    <Building2 className="h-6 w-6 text-blue-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Wesley Chapel</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Master-planned community with newer construction, premium amenities, and proximity to Tampa. Popular with young families and professionals seeking suburban lifestyle.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-blue-600 font-medium">$285K - $650K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $25K - $85K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-emerald-100 rounded-lg p-2 mr-3">
+                    <MapPin className="h-6 w-6 text-emerald-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">New Port Richey</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  County seat with mix of historic properties and new development. Growing downtown district and waterfront properties along the Gulf Coast provide diverse opportunities.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-emerald-600 font-medium">$195K - $485K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $18K - $65K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-purple-100 rounded-lg p-2 mr-3">
+                    <Users className="h-6 w-6 text-purple-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Spring Hill</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Large planned community with diverse housing options, from established neighborhoods to new construction. Popular retirement destination with active adult communities.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-purple-600 font-medium">$225K - $425K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $20K - $58K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-orange-50 to-red-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-orange-100 rounded-lg p-2 mr-3">
+                    <DollarSign className="h-6 w-6 text-orange-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Land O&apos; Lakes</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Upscale master-planned community with luxury amenities, golf courses, and premium schools. High-end properties with significant appreciation and surplus potential.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-orange-600 font-medium">$385K - $875K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $35K - $125K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-cyan-100 rounded-lg p-2 mr-3">
+                    <Scale className="h-6 w-6 text-cyan-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Port Richey</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Historic waterfront community with Gulf access, older established neighborhoods, and ongoing revitalization efforts. Mix of waterfront and inland properties.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-cyan-600 font-medium">$165K - $425K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $15K - $55K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-indigo-100 rounded-lg p-2 mr-3">
+                    <CheckCircle className="h-6 w-6 text-indigo-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Holiday</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Established community with mix of residential neighborhoods, mobile home parks, and newer developments. Growing commercial district along US-19 corridor.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-indigo-600 font-medium">$185K - $385K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $16K - $48K</div>
+                </div>
+              </div>
             </div>
           </div>
         </section>

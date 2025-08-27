@@ -114,7 +114,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -122,7 +122,7 @@ const jsonLd = {
         "name": "Miami-Dade County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/miami-dade"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/miami-dade"
     },
     {
       "@type": "FAQPage",
@@ -405,6 +405,194 @@ export default function MiamiDadeCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Miami International & Luxury Market */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Miami-Dade International Luxury Market Insights  
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding South Florida{"'"}s international gateway and how global investment, luxury real estate, and diverse economy create exceptional surplus fund opportunities in Miami-Dade County.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major International Landmarks</h3>
+                <div className="space-y-4">
+                  <div className="bg-pink-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">South Beach & Art Deco District</h4>
+                    <p className="text-gray-600">World-famous luxury hotels, condos, and commercial properties generate the highest surplus fund amounts in Florida due to international investment and premium values.</p>
+                  </div>
+                  
+                  <div className="bg-pink-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Brickell Financial District</h4>
+                    <p className="text-gray-600">International banking and high-rise luxury condominiums create substantial surplus opportunities from both residential and commercial foreclosures.</p>
+                  </div>
+
+                  <div className="bg-pink-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Port of Miami</h4>
+                    <p className="text-gray-600">Major cruise and cargo port drives commercial real estate values, with hospitality, logistics, and maritime properties offering significant surplus potential.</p>
+                  </div>
+
+                  <div className="bg-pink-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Miami International Airport</h4>
+                    <p className="text-gray-600">Gateway to Latin America supports commercial developments, hotels, and international business properties with substantial surplus recovery potential.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">International Legal Considerations</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-pink-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Miami-Dade handles the highest-value surplus cases in Florida, requiring specialized procedures for international owners and luxury properties.</p>
+                  </div>
+
+                  <div className="border-l-4 border-pink-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">International Property Ownership</h4>
+                    <p className="text-gray-600">Extensive international ownership requires translation services, consulate coordination, and specialized legal procedures for surplus recovery.</p>
+                  </div>
+
+                  <div className="border-l-4 border-pink-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Ultra-High Value Verification</h4>
+                    <p className="text-gray-600">Luxury properties worth millions require enhanced identity verification and anti-fraud measures due to extremely high surplus amounts.</p>
+                  </div>
+
+                  <div className="border-l-4 border-pink-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Multi-Language Documentation</h4>
+                    <p className="text-gray-600">Surplus claims often require Spanish translation and may involve Portuguese, French, or other languages for international property owners.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Miami-Dade Market Statistics */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Miami International Market Statistics
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How international investment, luxury real estate, and global business drive the highest surplus fund values in Florida.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-pink-600 mb-2">$50K - $500K+</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Highest values in Florida</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-pink-600 mb-2">2.7M</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Most populous in Florida</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-pink-600 mb-2">$890K</div>
+                <p className="text-gray-600 font-medium">Median Home Value</p>
+                <p className="text-sm text-gray-500 mt-2">International luxury market</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-pink-600 mb-2">40%</div>
+                <p className="text-gray-600 font-medium">International Buyers</p>
+                <p className="text-sm text-gray-500 mt-2">Global investment hub</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Miami-Dade Communities */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Miami-Dade Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each Miami-Dade community offers distinct international market characteristics and exceptional surplus recovery opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-pink-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Miami Beach & South Beach</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Ultra-luxury oceanfront condominiums</li>
+                  <li>• Art Deco historic luxury hotels</li>
+                  <li>• International investment properties</li>
+                  <li>• Luxury retail and entertainment venues</li>
+                  <li>• Celebrity and high-net-worth residences</li>
+                </ul>
+              </div>
+
+              <div className="bg-pink-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Brickell & Downtown Miami</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• International banking district towers</li>
+                  <li>• Ultra-high-rise luxury condominiums</li>
+                  <li>• Corporate headquarters properties</li>
+                  <li>• Mixed-use luxury developments</li>
+                  <li>• International business centers</li>
+                </ul>
+              </div>
+
+              <div className="bg-pink-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Coral Gables</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Mediterranean revival luxury estates</li>
+                  <li>• Historic luxury residential districts</li>
+                  <li>• Upscale commercial and office properties</li>
+                  <li>• International corporate campuses</li>
+                  <li>• Luxury shopping and dining districts</li>
+                </ul>
+              </div>
+
+              <div className="bg-pink-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Key Biscayne</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Exclusive island luxury developments</li>
+                  <li>• Waterfront estates and mansions</li>
+                  <li>• Resort and spa luxury properties</li>
+                  <li>• International family compounds</li>
+                  <li>• Premium vacation rental investments</li>
+                </ul>
+              </div>
+
+              <div className="bg-pink-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Aventura & North Miami</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• International luxury shopping centers</li>
+                  <li>• High-rise luxury condominiums</li>
+                  <li>• Resort-style master communities</li>
+                  <li>• International business parks</li>
+                  <li>• Luxury hospitality properties</li>
+                </ul>
+              </div>
+
+              <div className="bg-pink-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Kendall & Southwest Miami-Dade</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Large planned luxury communities</li>
+                  <li>• International family neighborhoods</li>
+                  <li>• Golf course and country club developments</li>
+                  <li>• Shopping and lifestyle centers</li>
+                  <li>• Mixed residential and commercial growth areas</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

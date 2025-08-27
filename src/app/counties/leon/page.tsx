@@ -114,7 +114,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -122,7 +122,7 @@ const jsonLd = {
         "name": "Leon County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/leon"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/leon"
     },
     {
       "@type": "FAQPage",
@@ -405,6 +405,194 @@ export default function LeonCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Economic Factors & Market Insights */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Leon County Property Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding state government and college town dynamics affecting property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Landmarks & Economic Drivers</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida State Capitol</h4>
+                    <p className="text-gray-600">State government seat driving stable employment and supporting commercial properties, government housing, and professional service developments throughout Tallahassee.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida State University</h4>
+                    <p className="text-gray-600">Major research university with over 40,000 students creating substantial demand for student housing, rental properties, and commercial developments with significant surplus potential.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida A&M University</h4>
+                    <p className="text-gray-600">Historically black public university adding to the academic employment base and student housing market, supporting diverse residential and commercial property investments.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Canopy Roads & Historic Districts</h4>
+                    <p className="text-gray-600">Unique tree-canopied roads and historic neighborhoods create premium residential areas with distinctive properties often generating substantial surplus amounts due to location premiums.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Leon County must return surplus funds to rightful owners. Government and college town markets create unique surplus opportunities from diverse property types.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Tallahassee Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat and state capital handles surplus claims with procedures adapted for government employment housing, student properties, and historic district considerations.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Academic Property Documentation</h4>
+                    <p className="text-gray-600">Student housing and university-area properties may require enhanced documentation for rental licensing, occupancy restrictions, and proximity to campus considerations.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Historic District Regulations</h4>
+                    <p className="text-gray-600">Canopy roads and historic neighborhoods may have preservation requirements, tree protection ordinances, and architectural review procedures affecting surplus recovery timing.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Government & College Town Property Market Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How state government and FSU/FAMU college dynamics influence property sales and surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">$25K - $75K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Government and college area properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">80,000+</div>
+                <p className="text-gray-600 font-medium">College Students</p>
+                <p className="text-sm text-gray-500 mt-2">FSU, FAMU, and TCC combined</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">293K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Growing government community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">1824</div>
+                <p className="text-gray-600 font-medium">County Established</p>
+                <p className="text-sm text-gray-500 mt-2">Historic capital region</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Neighborhood-Specific Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Leon County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each area in Leon County has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Tallahassee Downtown & Capitol</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• State government and capitol district</li>
+                  <li>• Commercial high-rises and office buildings</li>
+                  <li>• Government employee housing areas</li>
+                  <li>• Historic downtown and cultural districts</li>
+                  <li>• Legal and professional service properties</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">FSU Campus Area</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• High-density student housing and apartments</li>
+                  <li>• Fraternity and sorority housing districts</li>
+                  <li>• Student-oriented commercial properties</li>
+                  <li>• Academic and research facilities area</li>
+                  <li>• Stadium and sports venue districts</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">FAMU Campus & Frenchtown</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic African American university district</li>
+                  <li>• Student housing and academic properties</li>
+                  <li>• Historic Frenchtown cultural area</li>
+                  <li>• Mixed residential and commercial development</li>
+                  <li>• Community revitalization areas</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Canopy Roads Historic Districts</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Premium tree-canopied residential areas</li>
+                  <li>• Historic homes and estate properties</li>
+                  <li>• Preservation district requirements</li>
+                  <li>• Unique Tallahassee character neighborhoods</li>
+                  <li>• High-value historic properties</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Killearn & Northeast Tallahassee</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Upscale suburban developments</li>
+                  <li>• Golf course and country club communities</li>
+                  <li>• Professional and executive housing</li>
+                  <li>• Top-rated school district areas</li>
+                  <li>• Modern residential neighborhoods</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Southwood & Southeast Areas</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Master-planned community development</li>
+                  <li>• Mixed-use commercial and residential</li>
+                  <li>• Growing suburban family areas</li>
+                  <li>• New construction and developments</li>
+                  <li>• Shopping and entertainment districts</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

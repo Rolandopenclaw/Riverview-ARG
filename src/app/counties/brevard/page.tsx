@@ -112,7 +112,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -120,7 +120,7 @@ const jsonLd = {
         "name": "Brevard County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/brevard"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/brevard"
     },
     {
       "@type": "FAQPage",
@@ -403,6 +403,194 @@ export default function BrevardCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Space Coast & Aerospace Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Space Coast Property Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding how NASA, aerospace industry, and coastal location affect property values and surplus fund opportunities in Brevard County.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Space Coast Landmarks</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Kennedy Space Center</h4>
+                    <p className="text-gray-600">Properties near KSC benefit from aerospace industry employment and tourism, creating premium values and surplus opportunities when sold.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Cape Canaveral & Cocoa Beach</h4>
+                    <p className="text-gray-600">Beachfront and near-beach properties often generate substantial surplus funds due to high coastal real estate values and tourism demand.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Patrick Space Force Base</h4>
+                    <p className="text-gray-600">Military presence supports local economy and property values, with nearby residential and commercial properties offering surplus potential.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Melbourne Technology Corridor</h4>
+                    <p className="text-gray-600">High-tech industry hub with defense contractors drives commercial real estate values, creating opportunities for significant surplus recoveries.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-cyan-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Brevard County must return surplus funds to rightful owners. Space Coast properties often have complex ownership due to aerospace industry relocations.</p>
+                  </div>
+
+                  <div className="border-l-4 border-cyan-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Viera Government Center Procedures</h4>
+                    <p className="text-gray-600">Centralized county operations in Viera require specific filing procedures that differ from traditional courthouse-based systems.</p>
+                  </div>
+
+                  <div className="border-l-4 border-cyan-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Coastal Property Documentation</h4>
+                    <p className="text-gray-600">Beachfront and waterfront properties require additional environmental and zoning documentation for surplus fund claims.</p>
+                  </div>
+
+                  <div className="border-l-4 border-cyan-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Aerospace Industry Considerations</h4>
+                    <p className="text-gray-600">Properties with aerospace industry connections may require specialized documentation and federal contracting compliance verification.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Brevard County Statistics & Market Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Space Coast Property Market Statistics
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How aerospace industry, tourism, and coastal location influence surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-cyan-600 mb-2">$25K - $125K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Coastal and aerospace industry properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-cyan-600 mb-2">606K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Growing Space Coast community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-cyan-600 mb-2">72 Miles</div>
+                <p className="text-gray-600 font-medium">Atlantic Coastline</p>
+                <p className="text-sm text-gray-500 mt-2">Extensive beachfront properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-cyan-600 mb-2">1844</div>
+                <p className="text-gray-600 font-medium">County Established</p>
+                <p className="text-sm text-gray-500 mt-2">Historic coastal community</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Space Coast Communities Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Space Coast Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each Brevard County community has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-cyan-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Melbourne & Palm Bay</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Largest cities with diverse property types</li>
+                  <li>• Technology corridor with high-value commercial</li>
+                  <li>• Established residential neighborhoods</li>
+                  <li>• Defense contractor and aerospace employment</li>
+                  <li>• Growing retail and service sectors</li>
+                </ul>
+              </div>
+
+              <div className="bg-cyan-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Cocoa Beach & Cape Canaveral</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Premium beachfront and oceanfront properties</li>
+                  <li>• Tourism and hospitality investments</li>
+                  <li>• Condominiums and vacation rentals</li>
+                  <li>• Port Canaveral cruise industry properties</li>
+                  <li>• High-value coastal real estate market</li>
+                </ul>
+              </div>
+
+              <div className="bg-cyan-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Titusville</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic downtown with revitalization</li>
+                  <li>• Proximity to Kennedy Space Center</li>
+                  <li>• Indian River waterfront properties</li>
+                  <li>• Mix of residential and commercial development</li>
+                  <li>• Space industry worker housing market</li>
+                </ul>
+              </div>
+
+              <div className="bg-cyan-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Rockledge & Satellite Beach</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Established suburban communities</li>
+                  <li>• Higher-end residential neighborhoods</li>
+                  <li>• Proximity to beaches and space center</li>
+                  <li>• Professional and executive housing</li>
+                  <li>• Stable property values with growth potential</li>
+                </ul>
+              </div>
+
+              <div className="bg-cyan-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Merritt Island</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Unique island location with water access</li>
+                  <li>• Kennedy Space Center workforce housing</li>
+                  <li>• Wildlife refuge adjacent properties</li>
+                  <li>• Waterfront and canal-front homes</li>
+                  <li>• Mixed residential and agricultural areas</li>
+                </ul>
+              </div>
+
+              <div className="bg-cyan-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Indialantic & Indian Harbour Beach</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Exclusive beachfront communities</li>
+                  <li>• High-value oceanfront condominiums</li>
+                  <li>• Upscale residential developments</li>
+                  <li>• Premium coastal real estate market</li>
+                  <li>• Retirement and second home properties</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

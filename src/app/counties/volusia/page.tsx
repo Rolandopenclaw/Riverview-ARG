@@ -111,7 +111,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -119,7 +119,7 @@ const jsonLd = {
         "name": "Volusia County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/volusia"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/volusia"
     },
     {
       "@type": "FAQPage",
@@ -402,6 +402,194 @@ export default function VolusiaCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Economic Factors & Market Insights */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Volusia County Property Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding the motorsports capital and beachfront tourism market dynamics affecting property values and surplus fund opportunities in East Central Florida.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Landmarks & Economic Drivers</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Daytona International Speedway</h4>
+                    <p className="text-gray-600">World-famous "World Center of Racing" hosting Daytona 500, Rolex 24, and major NASCAR events, driving massive tourism and supporting hospitality properties with substantial surplus potential.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Daytona Beach & Atlantic Coast Tourism</h4>
+                    <p className="text-gray-600">World's Most Famous Beach with 23 miles of hard-packed sand beaches, supporting oceanfront hotels, condominiums, and vacation rental properties with significant surplus recovery opportunities.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Embry-Riddle Aeronautical University</h4>
+                    <p className="text-gray-600">Premier aviation and aerospace university creating academic employment, student housing markets, and research-related commercial developments throughout the Daytona Beach area.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Daytona Beach International Airport</h4>
+                    <p className="text-gray-600">Regional aviation hub supporting motorsports tourism, seasonal residents, and business travel, creating demand for airport-area commercial and hospitality properties.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Volusia County must return surplus funds to rightful owners. Motorsports tourism and beachfront markets create unique surplus opportunities from diverse property types.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">DeLand Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat handles surplus claims with procedures adapted for tourism properties, seasonal rentals, and motorsports-related commercial developments throughout the region.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Tourism Property Documentation</h4>
+                    <p className="text-gray-600">Many properties serve seasonal tourists and motorsports visitors, requiring specialized attention to short-term rental regulations, tourist tax obligations, and seasonal occupancy patterns.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Beachfront Property Regulations</h4>
+                    <p className="text-gray-600">Atlantic oceanfront properties may have coastal construction restrictions, beach access rights, and environmental regulations affecting property values and surplus recovery timing.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Motorsports & Tourism Property Market Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How the Daytona motorsports capital and beachfront tourism influence property sales and surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">$35K - $115K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Beachfront and motorsports properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">6.2M</div>
+                <p className="text-gray-600 font-medium">Annual Visitors</p>
+                <p className="text-sm text-gray-500 mt-2">Motorsports events and beach tourism</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">553K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Growing motorsports community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">1854</div>
+                <p className="text-gray-600 font-medium">County Established</p>
+                <p className="text-sm text-gray-500 mt-2">Historic coastal community</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Neighborhood-Specific Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Volusia County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each area in Volusia County has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Daytona Beach Motorsports Area</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• World's Most Famous Beach with drive-on access</li>
+                  <li>• Daytona International Speedway district</li>
+                  <li>• Oceanfront hotels and condominiums</li>
+                  <li>• Motorsports tourism and event properties</li>
+                  <li>• Embry-Riddle University student housing</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">DeLand</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic county seat and downtown district</li>
+                  <li>• Stetson University campus area</li>
+                  <li>• Antique district and cultural properties</li>
+                  <li>• Mix of historic homes and student housing</li>
+                  <li>• Established residential neighborhoods</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">New Smyrna Beach</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Quaint beachside arts and culture district</li>
+                  <li>• Historic downtown and waterfront area</li>
+                  <li>• Premier surfing destination beaches</li>
+                  <li>• Beachfront condominiums and vacation rentals</li>
+                  <li>• Established coastal neighborhoods</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Ormond Beach</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• The Birthplace of Speed historic area</li>
+                  <li>• Luxury beachfront and golf communities</li>
+                  <li>• Proximity to Daytona motorsports events</li>
+                  <li>• Upscale residential developments</li>
+                  <li>• Historic beachside properties</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Port Orange</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Growing family-oriented community</li>
+                  <li>• Newer suburban residential developments</li>
+                  <li>• Proximity to beaches and racing venues</li>
+                  <li>• Mix of established and new construction</li>
+                  <li>• Commercial and retail districts</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Deltona</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Large master-planned community</li>
+                  <li>• Diverse housing options and price ranges</li>
+                  <li>• Family amenities and recreational facilities</li>
+                  <li>• Established suburban neighborhoods</li>
+                  <li>• Growing commercial and service areas</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

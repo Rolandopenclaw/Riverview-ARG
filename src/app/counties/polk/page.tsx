@@ -114,7 +114,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -122,7 +122,7 @@ const jsonLd = {
         "name": "Polk County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/polk"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/polk"
     },
     {
       "@type": "FAQPage",
@@ -405,6 +405,230 @@ export default function PolkCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Polk County Agriculture & Lakeland Hub Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Polk County Central Florida Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding Central Florida&apos;s agriculture hub and logistics center economic factors affecting property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Economic Drivers & Infrastructure</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">I-4 Logistics & Distribution Hub</h4>
+                    <p className="text-gray-600">Major east-west interstate corridor making Polk County a premier logistics center, supporting industrial properties and commercial developments with significant surplus potential.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Citrus Industry Center</h4>
+                    <p className="text-gray-600">Heart of Florida&apos;s citrus industry with extensive agricultural operations, processing facilities, and agribusiness properties creating unique surplus recovery opportunities.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Chain of Lakes Tourism</h4>
+                    <p className="text-gray-600">Over 550 named lakes create recreational and residential waterfront property markets, including Winter Haven&apos;s chain of lakes and LEGOLAND Florida tourism impact.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Southern College & Education</h4>
+                    <p className="text-gray-600">Private college in Lakeland and surrounding educational institutions drive rental property markets and residential developments with steady surplus fund opportunities.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Agricultural & Lakes Market Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Polk County must return surplus funds to rightful owners. Agricultural properties and lakefront developments create diverse surplus opportunities from various property types.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Bartow Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat handles surplus claims with procedures adapted for agricultural properties, lakefront homes, and commercial developments throughout the region.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Agricultural Property Considerations</h4>
+                    <p className="text-gray-600">Citrus groves and agricultural lands may have special assessments, irrigation rights, and agricultural exemptions affecting surplus fund calculations and recovery timing.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Waterfront Property Regulations</h4>
+                    <p className="text-gray-600">Lakefront properties throughout the chain of lakes system may have riparian rights, dock permits, and environmental restrictions affecting values and surplus potential.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Polk County Market Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Polk County Market Statistics & Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Current market data and trends affecting surplus fund recovery potential in Central Florida&apos;s agricultural and logistics hub.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-blue-600 mb-2">$245K</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Median Home Value</div>
+                <div className="text-xs text-gray-600">12% annual increase</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-green-600 mb-2">550+</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Named Lakes</div>
+                <div className="text-xs text-gray-600">Waterfront opportunities</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-purple-600 mb-2">45%</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">FL Citrus Production</div>
+                <div className="text-xs text-gray-600">Agricultural center</div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
+                <div className="text-3xl font-bold text-orange-600 mb-2">$85K</div>
+                <div className="text-sm font-medium text-gray-900 mb-1">Average Surplus Range</div>
+                <div className="text-xs text-gray-600">Agricultural & residential mix</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Polk County Communities We Serve */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Polk County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each community in Polk County has unique agricultural, lakefront, or urban characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-blue-100 rounded-lg p-2 mr-3">
+                    <Building2 className="h-6 w-6 text-blue-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Lakeland</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  County&apos;s largest city with diverse downtown, Florida Southern College, and major logistics hub. Mix of historic homes, new developments, and commercial properties.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-blue-600 font-medium">$175K - $485K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $18K - $75K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-emerald-100 rounded-lg p-2 mr-3">
+                    <MapPin className="h-6 w-6 text-emerald-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Winter Haven</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Chain of Lakes city with waterfront properties, LEGOLAND Florida, and citrus industry heritage. Popular for lakefront homes and vacation properties.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-emerald-600 font-medium">$185K - $425K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $20K - $65K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-purple-100 rounded-lg p-2 mr-3">
+                    <Users className="h-6 w-6 text-purple-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Bartow</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  County seat with historic downtown, government offices, and established residential neighborhoods. Mix of historic homes and newer subdivisions.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-purple-600 font-medium">$155K - $325K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $15K - $48K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-orange-50 to-red-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-orange-100 rounded-lg p-2 mr-3">
+                    <DollarSign className="h-6 w-6 text-orange-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Auburndale</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Growing city with lake access, established neighborhoods, and proximity to major transportation corridors. Mix of waterfront and inland properties.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-orange-600 font-medium">$165K - $385K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $16K - $58K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-cyan-100 rounded-lg p-2 mr-3">
+                    <Scale className="h-6 w-6 text-cyan-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Haines City</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Strategic location near Disney World and major theme parks, with growing residential developments and commercial properties serving tourism industry.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-cyan-600 font-medium">$185K - $425K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $19K - $65K</div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-lg p-6 shadow-sm">
+                <div className="flex items-center mb-4">
+                  <div className="bg-indigo-100 rounded-lg p-2 mr-3">
+                    <CheckCircle className="h-6 w-6 text-indigo-600" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-gray-900">Lake Wales</h3>
+                </div>
+                <p className="text-gray-600 mb-4">
+                  Historic town with Bok Tower Gardens, citrus heritage, and established residential areas. Mix of older homes and new developments in scenic setting.
+                </p>
+                <div className="bg-white rounded p-3 text-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Property Value Range</div>
+                  <div className="text-indigo-600 font-medium">$145K - $295K</div>
+                  <div className="text-gray-600 mt-1">Surplus Potential: $14K - $42K</div>
+                </div>
+              </div>
             </div>
           </div>
         </section>

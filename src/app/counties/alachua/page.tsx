@@ -111,7 +111,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -119,7 +119,7 @@ const jsonLd = {
         "name": "Alachua County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/alachua"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/alachua"
     },
     {
       "@type": "FAQPage",
@@ -402,6 +402,194 @@ export default function AlachuaCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* University of Florida & Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Alachua County Property Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding the University of Florida{"'"}s impact and local factors affecting property values and surplus fund opportunities.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Landmarks & University Areas</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">University of Florida Campus</h4>
+                    <p className="text-gray-600">One of the largest universities in the US drives the local rental market and creates numerous investment property opportunities with surplus potential.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Ben Hill Griffin Stadium</h4>
+                    <p className="text-gray-600">The Swamp attracts visitors year-round, supporting nearby commercial properties and hospitality investments that may generate surplus funds.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Shands Hospital & Medical District</h4>
+                    <p className="text-gray-600">Major medical center creates stable employment and drives property values in surrounding neighborhoods, leading to larger surplus amounts.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Innovation Square</h4>
+                    <p className="text-gray-600">Research and technology hub attracts high-income professionals, supporting property values and commercial real estate investments.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Alachua County must return surplus funds to rightful owners. University town dynamics create unique surplus opportunities from student housing properties.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Gainesville Filing Procedures</h4>
+                    <p className="text-gray-600">The county seat has specific procedures for surplus claims involving university-area properties and student housing investments.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Investment Property Documentation</h4>
+                    <p className="text-gray-600">Alachua County requires enhanced documentation for properties with rental history or student housing designations.</p>
+                  </div>
+
+                  <div className="border-l-4 border-orange-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Academic Calendar Considerations</h4>
+                    <p className="text-gray-600">Property sales and surplus processing may be affected by UF academic schedules and student population cycles.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Alachua County Statistics & Trends */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                University Town Property Market Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                How the University of Florida influences property sales and surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">$20K - $85K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Student housing and commercial properties near UF campus</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">52,000</div>
+                <p className="text-gray-600 font-medium">UF Student Population</p>
+                <p className="text-sm text-gray-500 mt-2">Drives demand for rental properties</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">279K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Growing university community</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-orange-600 mb-2">1824</div>
+                <p className="text-gray-600 font-medium">County Established</p>
+                <p className="text-sm text-gray-500 mt-2">Historic community with diverse properties</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Neighborhood-Specific Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Alachua County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each area in Alachua County has unique characteristics affecting surplus fund recovery potential.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Gainesville University Area</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• High-density student housing properties</li>
+                  <li>• Active rental and investment market</li>
+                  <li>• Properties near UF campus premium values</li>
+                  <li>• Midtown and downtown commercial districts</li>
+                  <li>• Hospital and medical district properties</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">High Springs</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic downtown charm attracts tourists</li>
+                  <li>• Natural springs and outdoor recreation</li>
+                  <li>• Mix of residential and commercial properties</li>
+                  <li>• Growing arts and cultural district</li>
+                  <li>• Railroad heritage and antique districts</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Newberry</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Small town with growing residential areas</li>
+                  <li>• Rural properties with development potential</li>
+                  <li>• Family-oriented suburban neighborhoods</li>
+                  <li>• Agricultural and equestrian properties</li>
+                  <li>• Expanding commercial along main corridors</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Archer</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Rural community with historic character</li>
+                  <li>• Agricultural and farm properties</li>
+                  <li>• Growing residential developments</li>
+                  <li>• Proximity to both Gainesville and Ocala</li>
+                  <li>• Mixed rural and suburban property types</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Hawthorne</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Small rural community atmosphere</li>
+                  <li>• Lake properties with recreational potential</li>
+                  <li>• Mobile home and manufactured housing</li>
+                  <li>• Agricultural and undeveloped land</li>
+                  <li>• Growing retirement community presence</li>
+                </ul>
+              </div>
+
+              <div className="bg-orange-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Micanopy</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic district with preserved architecture</li>
+                  <li>• Antique shops and tourism properties</li>
+                  <li>• Rural residential and farm properties</li>
+                  <li>• Paynes Prairie State Park proximity</li>
+                  <li>• Unique historic property considerations</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

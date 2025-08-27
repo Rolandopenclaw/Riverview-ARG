@@ -4,6 +4,7 @@ import "./globals.css";
 import { organizationSchema } from "@/lib/seo";
 import { Header } from "@/components/sections/header";
 import { Footer } from "@/components/sections/footer";
+import Script from "next/script";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
   },
   description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures across all 67 counties.",
   keywords: ["surplus funds recovery", "florida surplus funds", "tax deed surplus", "foreclosure surplus", "overage funds", "excess proceeds"],
-  authors: [{ name: "Chris Njonjo", url: "https://florida.riverviewassetsrecoverygroup.com" }],
+  authors: [{ name: "Chris Njonjo", url: "https://riverviewassetsrecoverygroup.com" }],
   creator: "Riverview Assets Recovery",
   publisher: "Riverview Assets Recovery",
   robots: {
@@ -36,12 +37,12 @@ export const metadata: Metadata = {
     google: process.env.GOOGLE_SITE_VERIFICATION,
   },
   alternates: {
-    canonical: "https://florida.riverviewassetsrecoverygroup.com",
+    canonical: "https://riverviewassetsrecoverygroup.com",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://florida.riverviewassetsrecoverygroup.com",
+    url: "https://riverviewassetsrecoverygroup.com",
     siteName: "Riverview Assets Recovery",
     title: "Recover Your Surplus Funds After Tax Auction or Foreclosure",
     description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures.",
@@ -51,6 +52,12 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         alt: "Riverview Assets Recovery - Surplus Funds Recovery Services",
+      },
+      {
+        url: "/images/favicon.webp",
+        width: 32,
+        height: 32,
+        alt: "Riverview Assets Recovery Logo",
       },
     ],
   },
@@ -81,6 +88,12 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
+        <Script
+          src="https://widgets.leadconnectorhq.com/loader.js"
+          data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+          data-widget-id="688574ad81758b58ae3c0922"
+          strategy="lazyOnload"
+        />
       </body>
     </html>
   );

@@ -111,7 +111,7 @@ const jsonLd = {
       "provider": {
         "@type": "Organization",
         "name": "Riverview Assets Recovery",
-        "url": "https://florida.riverviewassetsrecoverygroup.com",
+        "url": "https://riverviewassetsrecoverygroup.com",
         "telephone": "+1-813-444-4241"
       },
       "areaServed": {
@@ -119,7 +119,7 @@ const jsonLd = {
         "name": "Clay County, Florida"
       },
       "serviceType": "Surplus Funds Recovery",
-      "url": "https://florida.riverviewassetsrecoverygroup.com/counties/clay"
+      "url": "https://riverviewassetsrecoverygroup.com/counties/clay"
     },
     {
       "@type": "FAQPage",
@@ -402,6 +402,194 @@ export default function ClayCountyPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Local Landmarks & Economic Factors */}
+        <section className="py-16 sm:py-24 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Clay County Property Market Insights
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Understanding the local factors that affect property values and surplus fund opportunities in Clay County.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Major Landmarks & Areas</h3>
+                <div className="space-y-4">
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Black Creek Trail</h4>
+                    <p className="text-gray-600">Properties near this recreational trail system often see increased values, leading to potential surplus fund opportunities.</p>
+                  </div>
+                  
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Camp Blanding</h4>
+                    <p className="text-gray-600">The National Guard base influences local housing demand and can affect property investment patterns in the area.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">St. Johns River</h4>
+                    <p className="text-gray-600">Waterfront properties along the river often have higher values, creating larger surplus fund amounts when sold.</p>
+                  </div>
+
+                  <div className="bg-blue-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Fleming Island</h4>
+                    <p className="text-gray-600">This upscale area with golf courses and country clubs generates some of the county{"'"}s highest surplus fund recoveries.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">County-Specific Legal Requirements</h3>
+                <div className="space-y-4">
+                  <div className="border-l-4 border-blue-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Florida Statute 197.582</h4>
+                    <p className="text-gray-600">Clay County must return surplus funds to rightful owners. Under this statute, former property owners have the right to claim excess proceeds from tax deed sales.</p>
+                  </div>
+
+                  <div className="border-l-4 border-blue-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Green Cove Springs Procedures</h4>
+                    <p className="text-gray-600">The county seat maintains specific filing procedures that differ from other Florida counties. Our expertise ensures proper submission.</p>
+                  </div>
+
+                  <div className="border-l-4 border-blue-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Notarization Requirements</h4>
+                    <p className="text-gray-600">Clay County requires specific notarization procedures for surplus fund claims that must be followed exactly to avoid delays or rejection.</p>
+                  </div>
+
+                  <div className="border-l-4 border-blue-500 pl-4">
+                    <h4 className="font-semibold text-gray-900 mb-2">Documentary Evidence Standards</h4>
+                    <p className="text-gray-600">The county clerk{"'"}s office maintains strict standards for acceptable documentation proving ownership and interest in properties.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Clay County Tax Deed & Foreclosure Statistics */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Clay County Property Sale Trends
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Recent trends in tax deed sales and foreclosures affecting surplus fund availability.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-blue-600 mb-2">$15K - $75K</div>
+                <p className="text-gray-600 font-medium">Typical Surplus Range</p>
+                <p className="text-sm text-gray-500 mt-2">Based on property values in Orange Park and Middleburg areas</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-blue-600 mb-2">60-90 Days</div>
+                <p className="text-gray-600 font-medium">Average Processing Time</p>
+                <p className="text-sm text-gray-500 mt-2">From claim filing to fund disbursement</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-blue-600 mb-2">3 Years</div>
+                <p className="text-gray-600 font-medium">Tax Deed Deadline</p>
+                <p className="text-sm text-gray-500 mt-2">Strictly enforced by Clay County Clerk</p>
+              </div>
+
+              <div className="bg-white rounded-lg p-6 shadow-sm text-center">
+                <div className="text-2xl font-bold text-blue-600 mb-2">219K+</div>
+                <p className="text-gray-600 font-medium">County Population</p>
+                <p className="text-sm text-gray-500 mt-2">Growing suburban market</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Neighborhood-Specific Information */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-16">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Clay County Communities We Serve
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Each area in Clay County has unique property characteristics that affect surplus fund recovery.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-blue-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Orange Park Area</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Established suburban neighborhoods</li>
+                  <li>• Strong school districts drive property values</li>
+                  <li>• Military families create rental opportunities</li>
+                  <li>• Proximity to Jacksonville increases demand</li>
+                  <li>• Commercial corridors along US-17</li>
+                </ul>
+              </div>
+
+              <div className="bg-blue-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Fleming Island</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Upscale golf course communities</li>
+                  <li>• Higher-end properties with larger surplus potential</li>
+                  <li>• Country club and waterfront homes</li>
+                  <li>• Established luxury neighborhoods</li>
+                  <li>• Resort-style amenities increase values</li>
+                </ul>
+              </div>
+
+              <div className="bg-blue-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Green Cove Springs</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic downtown area</li>
+                  <li>• County seat with government services</li>
+                  <li>• Mix of historic and new developments</li>
+                  <li>• Spring-fed swimming areas attract visitors</li>
+                  <li>• Courthouse proximity for legal matters</li>
+                </ul>
+              </div>
+
+              <div className="bg-blue-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Middleburg</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Growing suburban community</li>
+                  <li>• New construction and developments</li>
+                  <li>• Family-oriented neighborhoods</li>
+                  <li>• Easy access to Jacksonville metro</li>
+                  <li>• Mixed residential and rural properties</li>
+                </ul>
+              </div>
+
+              <div className="bg-blue-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Keystone Heights</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Lake community with recreational properties</li>
+                  <li>• Seasonal and year-round residents</li>
+                  <li>• Investment property opportunities</li>
+                  <li>• Rural feel with city conveniences</li>
+                  <li>• Lake access increases property values</li>
+                </ul>
+              </div>
+
+              <div className="bg-blue-50 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Penney Farms</h3>
+                <ul className="space-y-2 text-gray-600 text-sm">
+                  <li>• Historic retirement community</li>
+                  <li>• Unique property ownership structures</li>
+                  <li>• Specialized surplus fund considerations</li>
+                  <li>• Established community with mature trees</li>
+                  <li>• Historic district regulations</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

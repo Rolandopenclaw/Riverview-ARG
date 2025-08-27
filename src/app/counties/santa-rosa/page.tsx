@@ -56,11 +56,11 @@ const deadlines = {
 const faqs = [
   {
     question: "How long do I have to claim surplus funds in Santa Rosa County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff{"'"}s sales require immediate action - contact the clerk within 10 days of discovery. Santa Rosa County has organized procedures with strict deadline enforcement."
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Santa Rosa County has organized procedures with strict deadline enforcement."
   },
   {
     question: "Where is the Santa Rosa County Courthouse located?",
-    answer: "The Santa Rosa County Courthouse is located at 6495 Caroline St SE, Milton, FL 32570. The Clerk{"'"}s office handles surplus fund claims and can be reached at (850) 981-5000. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    answer: "The Santa Rosa County Courthouse is located at 6495 Caroline St SE, Milton, FL 32570. The Clerk's office handles surplus fund claims and can be reached at (850) 981-5000. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
     question: "What makes Santa Rosa County surplus recovery unique?",

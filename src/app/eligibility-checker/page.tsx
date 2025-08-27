@@ -44,7 +44,7 @@ const jsonLd = {
   "@type": "WebPage",
   "name": "Surplus Funds Eligibility Checker",
   "description": "Free eligibility assessment for surplus funds recovery from tax deed sales and foreclosures in Florida",
-  "url": "https://florida.riverviewassetsrecoverygroup.com/eligibility-checker/",
+  "url": "https://riverviewassetsrecoverygroup.com/eligibility-checker/",
   "mainEntity": {
     "@type": "Service",
     "name": "Surplus Funds Eligibility Assessment",

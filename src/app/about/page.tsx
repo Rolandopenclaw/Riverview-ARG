@@ -85,7 +85,7 @@ const jsonLd = {
   "@type": "AboutPage",
   "name": "About Riverview Assets Recovery",
   "description": "Learn about Chris Njonjo and Riverview Assets Recovery's mission to help Florida property owners recover surplus funds",
-  "url": "https://florida.riverviewassetsrecoverygroup.com/about/",
+  "url": "https://riverviewassetsrecoverygroup.com/about/",
   "mainEntity": {
     "@type": "Person",
     "name": "Chris Njonjo",

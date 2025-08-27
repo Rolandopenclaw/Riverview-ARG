@@ -104,7 +104,7 @@ This project is configured for Netlify deployment:
 ## 🔧 Environment Variables
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://florida.riverviewassetsrecoverygroup.com
+NEXT_PUBLIC_SITE_URL=https://riverviewassetsrecoverygroup.com
 NEXT_PUBLIC_GHL_WEBHOOK_URL=your-ghl-webhook-url
 GOOGLE_SITE_VERIFICATION=your-google-verification-code
 ```

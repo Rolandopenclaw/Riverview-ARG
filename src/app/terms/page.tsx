@@ -30,7 +30,7 @@ export default function TermsPage() {
                 <li><strong>&quot;Company,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;</strong> refers to Riverview Assets Recovery</li>
                 <li><strong>&quot;You&quot; or &quot;Client&quot;</strong> refers to the individual or entity using our services</li>
                 <li><strong>&quot;Services&quot;</strong> refers to surplus funds recovery services provided by our company</li>
-                <li><strong>&quot;Website&quot;</strong> refers to florida.riverviewassetsrecoverygroup.com</li>
+                <li><strong>&quot;Website&quot;</strong> refers to riverviewassetsrecoverygroup.com</li>
                 <li><strong>&quot;Surplus Funds&quot;</strong> refers to excess proceeds from property sales at tax deed sales or foreclosure auctions</li>
               </ul>
             </section>
@@ -187,7 +187,7 @@ export default function TermsPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="text-gray-800 font-semibold mb-2">Riverview Assets Recovery</p>
                 <p className="text-gray-700">Phone: <a href="tel:+1-813-444-4241" className="text-blue-600 hover:underline">(813) 444-4241</a></p>
-                <p className="text-gray-700">Email: <a href="mailto:contact@florida.riverviewassetsrecoverygroup.com" className="text-blue-600 hover:underline">contact@florida.riverviewassetsrecoverygroup.com</a></p>
+                <p className="text-gray-700">Email: <a href="mailto:contact@riverviewassetsrecoverygroup.com" className="text-blue-600 hover:underline">contact@riverviewassetsrecoverygroup.com</a></p>
                 <p className="text-gray-700 mt-2">
                   <Link href="/contact" className="text-blue-600 hover:underline">Contact Form</Link>
                 </p>

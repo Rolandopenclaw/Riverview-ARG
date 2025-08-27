@@ -54,8 +54,8 @@ export function Footer() {
             <div className="flex space-x-6">
               <div className="flex items-center text-gray-300">
                 <Mail className="h-5 w-5 mr-2" />
-                <a href="mailto:contact@florida.riverviewassetsrecoverygroup.com" className="hover:text-white">
-                  contact@florida.riverviewassetsrecoverygroup.com
+                <a href="mailto:contact@riverviewassetsrecoverygroup.com" className="hover:text-white">
+                  contact@riverviewassetsrecoverygroup.com
                 </a>
               </div>
             </div>

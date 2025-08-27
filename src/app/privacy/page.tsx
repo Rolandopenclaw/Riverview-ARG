@@ -86,7 +86,7 @@ export default function PrivacyPage() {
               </p>
               <ul className="list-disc pl-6 text-gray-700 space-y-2 mb-6">
                 <li>Calling us at <a href="tel:+1-813-444-4241" className="text-blue-600 hover:underline">(813) 444-4241</a></li>
-                <li>Emailing us at <a href="mailto:contact@florida.riverviewassetsrecoverygroup.com" className="text-blue-600 hover:underline">contact@florida.riverviewassetsrecoverygroup.com</a></li>
+                <li>Emailing us at <a href="mailto:contact@riverviewassetsrecoverygroup.com" className="text-blue-600 hover:underline">contact@riverviewassetsrecoverygroup.com</a></li>
                 <li>Replying &quot;STOP&quot; to any text message</li>
               </ul>
             </section>
@@ -163,7 +163,7 @@ export default function PrivacyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="text-gray-800 font-semibold mb-2">Riverview Assets Recovery</p>
                 <p className="text-gray-700">Phone: <a href="tel:+1-813-444-4241" className="text-blue-600 hover:underline">(813) 444-4241</a></p>
-                <p className="text-gray-700">Email: <a href="mailto:contact@florida.riverviewassetsrecoverygroup.com" className="text-blue-600 hover:underline">contact@florida.riverviewassetsrecoverygroup.com</a></p>
+                <p className="text-gray-700">Email: <a href="mailto:contact@riverviewassetsrecoverygroup.com" className="text-blue-600 hover:underline">contact@riverviewassetsrecoverygroup.com</a></p>
                 <p className="text-gray-700 mt-2">
                   <Link href="/contact" className="text-blue-600 hover:underline">Contact Form</Link>
                 </p>

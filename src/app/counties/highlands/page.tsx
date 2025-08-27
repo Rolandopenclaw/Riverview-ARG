@@ -56,11 +56,11 @@ const deadlines = {
 const faqs = [
   {
     question: "How long do I have to claim surplus funds in Highlands County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff{"'"}s sales require immediate action - contact the clerk within 10 days of discovery. Highlands County has organized procedures with strict deadline enforcement."
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Highlands County has organized procedures with strict deadline enforcement."
   },
   {
     question: "Where is the Highlands County Courthouse located?",
-    answer: "The Highlands County Courthouse is located at 590 S Commerce Ave, Sebring, FL 33870. The Clerk{"'"}s office handles surplus fund claims and can be reached at (863) 402-6565. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    answer: "The Highlands County Courthouse is located at 590 S Commerce Ave, Sebring, FL 33870. The Clerk's office handles surplus fund claims and can be reached at (863) 402-6565. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
     question: "What makes Highlands County surplus recovery unique?",

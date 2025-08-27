@@ -53,11 +53,11 @@ const deadlines = {
 const faqs = [
   {
     question: "How long do I have to claim surplus funds in Orange County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff{"'"}s sales require immediate action - contact the clerk within 10 days of discovery. Time limits are strictly enforced, so don{"'"}t delay."
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Time limits are strictly enforced, so don't delay."
   },
   {
     question: "Where is the Orange County Courthouse located?",
-    answer: "The Orange County Courthouse is located at 425 N Orange Ave, Orlando, FL 32801. The Clerk{"'"}s office handles surplus fund claims and can be reached at (407) 836-2065. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    answer: "The Orange County Courthouse is located at 425 N Orange Ave, Orlando, FL 32801. The Clerk's office handles surplus fund claims and can be reached at (407) 836-2065. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
     question: "What documents do I need to claim surplus funds in Orange County?",

@@ -25,7 +25,7 @@ const contactInfo = [
   {
     icon: Mail,
     title: "Email",
-    details: "contact@florida.riverviewassetsrecoverygroup.com",
+    details: "contact@riverviewassetsrecoverygroup.com",
     description: "Send us your questions anytime"
   },
   {
@@ -47,12 +47,12 @@ const jsonLd = {
   "@type": "ContactPage",
   "name": "Contact Riverview Assets Recovery",
   "description": "Contact information for surplus funds recovery services in Florida",
-  "url": "https://florida.riverviewassetsrecoverygroup.com/contact/",
+  "url": "https://riverviewassetsrecoverygroup.com/contact/",
   "mainEntity": {
     "@type": "Organization",
     "name": "Riverview Assets Recovery",
     "telephone": "+1-813-444-4241",
-    "email": "contact@florida.riverviewassetsrecoverygroup.com",
+    "email": "contact@riverviewassetsrecoverygroup.com",
     "address": {
       "@type": "PostalAddress",
       "addressRegion": "FL",

@@ -56,11 +56,11 @@ const deadlines = {
 const faqs = [
   {
     question: "How long do I have to claim surplus funds in Osceola County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff{"'"}s sales require immediate action - contact the clerk within 10 days of discovery. Osceola County has streamlined procedures with strict deadline enforcement."
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Osceola County has streamlined procedures with strict deadline enforcement."
   },
   {
     question: "Where is the Osceola County Courthouse located?",
-    answer: "The Osceola County Courthouse is located at 2 Courthouse Square, Kissimmee, FL 34741. The Clerk{"'"}s office handles surplus fund claims and can be reached at (407) 742-2000. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    answer: "The Osceola County Courthouse is located at 2 Courthouse Square, Kissimmee, FL 34741. The Clerk's office handles surplus fund claims and can be reached at (407) 742-2000. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
     question: "What makes Osceola County surplus recovery unique?",

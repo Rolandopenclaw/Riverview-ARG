@@ -156,7 +156,7 @@ const jsonLd = {
     "position": index + 1,
     "name": step.title,
     "text": step.description,
-    "url": `https://florida.riverviewassetsrecoverygroup.com/how-it-works/#step-${step.step}`
+    "url": `https://riverviewassetsrecoverygroup.com/how-it-works/#step-${step.step}`
   }))
 }
 

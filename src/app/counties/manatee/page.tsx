@@ -56,11 +56,11 @@ const deadlines = {
 const faqs = [
   {
     question: "How long do I have to claim surplus funds in Manatee County?",
-    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff{"'"}s sales require immediate action - contact the clerk within 10 days of discovery. Manatee County has efficient procedures with strict deadline enforcement."
+    answer: "For tax deed sales, you have 3 years from the date of the tax deed sale. For foreclosure surplus, deadlines vary but are typically between 120 days to 2 years. Sheriff's sales require immediate action - contact the clerk within 10 days of discovery. Manatee County has efficient procedures with strict deadline enforcement."
   },
   {
     question: "Where is the Manatee County Courthouse located?",
-    answer: "The Manatee County Courthouse is located at 1115 Manatee Ave W, Bradenton, FL 34205. The Clerk{"'"}s office handles surplus fund claims and can be reached at (941) 741-4041. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
+    answer: "The Manatee County Courthouse is located at 1115 Manatee Ave W, Bradenton, FL 34205. The Clerk's office handles surplus fund claims and can be reached at (941) 741-4041. Office hours are typically Monday-Friday, 8:00 AM to 5:00 PM."
   },
   {
     question: "What makes Manatee County surplus recovery unique?",

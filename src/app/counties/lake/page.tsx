@@ -58,10 +58,10 @@ const jsonLd = {
       },
       {
         "@type": "Question", 
-        "name": "Where is the Lake County Clerk's Office located?",
+        "name": "Where is the Lake County Clerk{\"'\"} Office located?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The Lake County Clerk's Office is located at 315 W Main St, Tavares, FL 32778. They handle surplus funds from tax deed sales in Lake County."
+          "text": "The Lake County Clerk{\"'\"}s Office is located at 315 W Main St, Tavares, FL 32778. They handle surplus funds from tax deed sales in Lake County."
         }
       },
       {
@@ -249,7 +249,7 @@ export default function LakeCountyPage() {
                 {
                   step: "3",
                   title: "Claim Filing",
-                  description: "Professional filing with the Lake County Clerk's Office, ensuring all deadlines are met and procedures followed correctly."
+                  description: "Professional filing with the Lake County Clerk{\"'\"}s Office, ensuring all deadlines are met and procedures followed correctly."
                 },
                 {
                   step: "4",
@@ -555,12 +555,12 @@ export default function LakeCountyPage() {
                   answer: "In Lake County, you typically have 3 years from the date of the tax deed sale to claim surplus funds. For foreclosure surplus, the deadline is usually 60 days from the sale date. These deadlines are strictly enforced, so immediate action is essential."
                 },
                 {
-                  question: "Where is the Lake County Clerk's Office located?",
-                  answer: "The Lake County Clerk's Office is located at 315 W Main St, Tavares, FL 32778. They handle surplus funds from tax deed sales in Lake County. Their phone number is (352) 742-4100, and they're open Monday through Friday, 8:00 AM to 5:00 PM."
+                  question: "Where is the Lake County Clerk{\"'\"}s Office located?",
+                  answer: "The Lake County Clerk{\"'\"}s Office is located at 315 W Main St, Tavares, FL 32778. They handle surplus funds from tax deed sales in Lake County. Their phone number is (352) 742-4100, and they{\"'\"}re open Monday through Friday, 8:00 AM to 5:00 PM."
                 },
                 {
                   question: "What types of properties generate surplus funds in Lake County?",
-                  answer: "In Lake County, surplus funds commonly come from residential properties in Clermont, Leesburg, Mount Dora, and Eustis, lakefront properties on the county's numerous lakes, vacation homes, commercial properties, and condominiums. Lakefront and vacation properties often generate higher surplus amounts."
+                  answer: "In Lake County, surplus funds commonly come from residential properties in Clermont, Leesburg, Mount Dora, and Eustis, lakefront properties on the county{\"'\"}s numerous lakes, vacation homes, commercial properties, and condominiums. Lakefront and vacation properties often generate higher surplus amounts."
                 },
                 {
                   question: "How much are typical surplus amounts in Lake County?", 

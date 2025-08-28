@@ -422,7 +422,7 @@ export default function LakeCountyPage() {
                 Chain of Lakes Property Market Trends
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                How Central Florida's chain of lakes and retirement communities influence property sales and surplus fund availability.
+                How Central Florida&apos;s chain of lakes and retirement communities influence property sales and surplus fund availability.
               </p>
             </div>
 
@@ -481,7 +481,7 @@ export default function LakeCountyPage() {
               <div className="bg-orange-50 rounded-lg p-6">
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Leesburg</h3>
                 <ul className="space-y-2 text-gray-600 text-sm">
-                  <li>• County's largest city on Harris Chain of Lakes</li>
+                  <li>• County&apos;s largest city on Harris Chain of Lakes</li>
                   <li>• Historic downtown and waterfront district</li>
                   <li>• Proximity to The Villages retirement community</li>
                   <li>• Mix of established and new lakefront developments</li>
@@ -514,7 +514,7 @@ export default function LakeCountyPage() {
               <div className="bg-orange-50 rounded-lg p-6">
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">Tavares</h3>
                 <ul className="space-y-2 text-gray-600 text-sm">
-                  <li>• County seat - "America's Seaplane City"</li>
+                  <li>• County seat - &quot;America&apos;s Seaplane City&quot;</li>
                   <li>• Historic downtown and seaplane base</li>
                   <li>• Government offices and civic properties</li>
                   <li>• Lakefront properties and recreational access</li>

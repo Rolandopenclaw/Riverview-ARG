@@ -304,7 +304,7 @@ export default function OkaloosaCountyPage() {
                 Economic Factors & Market Insights
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Understanding Okaloosa County's military-driven economy and premier Emerald Coast tourism market dynamics.
+                Understanding Okaloosa County&apos;s military-driven economy and premier Emerald Coast tourism market dynamics.
               </p>
             </div>
 

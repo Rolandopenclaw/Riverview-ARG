@@ -94,7 +94,7 @@ const processSteps = [
   {
     step: 3,
     title: "Bradenton Courthouse Filing",
-    description: "We file your claim with the Manatee County Clerk{"'"}s office in Bradenton and track the processing status through completion."
+    description: "We file your claim with the Manatee County Clerk's office in Bradenton and track the processing status through completion."
   },
   {
     step: 4,
@@ -432,7 +432,7 @@ export default function ManateeCountyPage() {
                   
                   <div className="bg-blue-50 rounded-lg p-4">
                     <h4 className="font-semibold text-gray-900 mb-2">Lakewood Ranch</h4>
-                    <p className="text-gray-600">Master-planned community consistently ranked among America's best-selling developments, featuring golf courses, shopping, and premium residential properties with significant surplus opportunities.</p>
+                    <p className="text-gray-600">Master-planned community consistently ranked among America&apos;s best-selling developments, featuring golf courses, shopping, and premium residential properties with significant surplus opportunities.</p>
                   </div>
 
                   <div className="bg-blue-50 rounded-lg p-4">

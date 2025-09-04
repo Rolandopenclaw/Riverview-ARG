@@ -20,13 +20,14 @@ export const metadata: Metadata = generateSEO({
 // Featured blog posts - will be dynamic when CMS is added
 const featuredPosts = [
   {
-    title: "What Are Surplus Funds and How Do I Claim Them in Florida?",
-    excerpt: "A comprehensive guide to understanding surplus funds from tax deed sales and foreclosure auctions, including step-by-step instructions for Florida property owners.",
-    slug: "what-are-surplus-funds-florida-guide",
+    title: "What Are Surplus Funds in Florida? Complete Guide for Property Owners (2025)",
+    excerpt: "Learn what surplus funds are in Florida, how they're created, and how property owners can recover thousands of dollars from tax deed sales and foreclosure auctions.",
+    slug: "what-are-surplus-funds-florida",
     category: "Education",
-    readTime: "8 min read",
-    publishDate: "Coming Soon",
-    featured: true
+    readTime: "12 min read",
+    publishDate: "January 18, 2025",
+    featured: true,
+    published: true
   },
   {
     title: "5 Common Mistakes That Cost Property Owners Thousands in Surplus Recovery",
@@ -136,36 +137,44 @@ export default function BlogPage() {
           </div>
 
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-            {featuredPosts.map((post) => (
-              <article key={post.slug} className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex items-center gap-2 text-sm text-blue-600 mb-3">
-                  <span className="bg-blue-100 px-2 py-1 rounded-full">{post.category}</span>
-                  <span className="text-gray-500">•</span>
-                  <span className="flex items-center">
-                    <Clock className="h-4 w-4 mr-1" />
-                    {post.readTime}
-                  </span>
-                </div>
-                
-                <h3 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
-                  {post.title}
-                </h3>
-                
-                <p className="text-gray-600 mb-4 line-clamp-3">
-                  {post.excerpt}
-                </p>
-                
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center text-sm text-gray-500">
-                    <Calendar className="h-4 w-4 mr-1" />
-                    {post.publishDate}
+            {featuredPosts.map((post) => {
+              const isPublished = post.published
+              const ArticleWrapper = isPublished ? Link : 'article'
+              const wrapperProps = isPublished 
+                ? { href: `/blog/${post.slug}`, className: "block bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow" }
+                : { className: "bg-white border border-gray-200 rounded-lg p-6 shadow-sm" }
+              
+              return (
+                <ArticleWrapper key={post.slug} {...wrapperProps}>
+                  <div className="flex items-center gap-2 text-sm text-blue-600 mb-3">
+                    <span className="bg-blue-100 px-2 py-1 rounded-full">{post.category}</span>
+                    <span className="text-gray-500">•</span>
+                    <span className="flex items-center">
+                      <Clock className="h-4 w-4 mr-1" />
+                      {post.readTime}
+                    </span>
                   </div>
-                  <span className="text-sm text-blue-600 font-medium">
-                    Coming Soon
-                  </span>
-                </div>
-              </article>
-            ))}
+                  
+                  <h3 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
+                    {post.title}
+                  </h3>
+                  
+                  <p className="text-gray-600 mb-4 line-clamp-3">
+                    {post.excerpt}
+                  </p>
+                  
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center text-sm text-gray-500">
+                      <Calendar className="h-4 w-4 mr-1" />
+                      {post.publishDate}
+                    </div>
+                    <span className={`text-sm font-medium ${isPublished ? 'text-green-600' : 'text-blue-600'}`}>
+                      {isPublished ? 'Read Article' : 'Coming Soon'}
+                    </span>
+                  </div>
+                </ArticleWrapper>
+              )
+            })}
           </div>
         </div>
       </section>

@@ -360,11 +360,7 @@ export async function generateMetadata({
     title: post.title,
     description: post.description,
     path: `/blog/${params.slug}`,
-    keywords: post.keywords,
-    type: "article",
-    publishedTime: post.publishDate,
-    modifiedTime: post.publishDate,
-    authors: [post.author]
+    keywords: post.keywords
   })
 }
 

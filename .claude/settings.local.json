@@ -8,7 +8,11 @@
       "Bash(find:*)",
       "Bash(git log:*)",
       "Bash(npm run build:*)",
-      "Bash(cd:*)"
+      "Bash(cd:*)",
+      "Read(/home/chris/Desktop/missing counties/**)",
+      "Read(/home/chris/Desktop/missing counties/highlands/**)",
+      "Bash(npm run lint)",
+      "Bash(npm run lint:*)"
     ],
     "deny": [],
     "ask": []

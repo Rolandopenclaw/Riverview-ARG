@@ -139,13 +139,8 @@ export default function BlogPage() {
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
             {featuredPosts.map((post) => {
               const isPublished = post.published
-              const ArticleWrapper = isPublished ? Link : 'article'
-              const wrapperProps = isPublished 
-                ? { href: `/blog/${post.slug}`, className: "block bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow" }
-                : { className: "bg-white border border-gray-200 rounded-lg p-6 shadow-sm" }
-              
-              return (
-                <ArticleWrapper key={post.slug} {...wrapperProps}>
+              const cardContent = (
+                <>
                   <div className="flex items-center gap-2 text-sm text-blue-600 mb-3">
                     <span className="bg-blue-100 px-2 py-1 rounded-full">{post.category}</span>
                     <span className="text-gray-500">•</span>
@@ -172,7 +167,28 @@ export default function BlogPage() {
                       {isPublished ? 'Read Article' : 'Coming Soon'}
                     </span>
                   </div>
-                </ArticleWrapper>
+                </>
+              )
+              
+              if (isPublished) {
+                return (
+                  <Link 
+                    key={post.slug}
+                    href={`/blog/${post.slug}`}
+                    className="block bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow"
+                  >
+                    {cardContent}
+                  </Link>
+                )
+              }
+              
+              return (
+                <article 
+                  key={post.slug}
+                  className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm"
+                >
+                  {cardContent}
+                </article>
               )
             })}
           </div>

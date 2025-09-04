@@ -11,7 +11,6 @@ const navigation = [
   { name: "Counties", href: "/counties" },
   { name: "FAQ", href: "/faq" },
   { name: "Blog", href: "/blog" },
-  { name: "Contact", href: "/contact" },
 ]
 
 export function Header() {

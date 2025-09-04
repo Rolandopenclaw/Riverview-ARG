@@ -381,37 +381,43 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
   // Convert markdown-style content to JSX (simplified version)
   const formatContent = (content: string) => {
     return content.split('\n\n').map((paragraph, index) => {
+      // Trim whitespace for reliable matching
+      const trimmedParagraph = paragraph.trim()
+      
+      // Skip empty paragraphs
+      if (!trimmedParagraph) return null
+      
       // Handle headers
-      if (paragraph.startsWith('### ')) {
+      if (trimmedParagraph.startsWith('### ')) {
         return (
           <h3 key={index} className="text-xl font-bold text-gray-900 mt-8 mb-4">
-            {paragraph.replace('### ', '')}
+            {trimmedParagraph.replace('### ', '')}
           </h3>
         )
       }
-      if (paragraph.startsWith('## ')) {
+      if (trimmedParagraph.startsWith('## ')) {
         return (
           <h2 key={index} className="text-2xl font-bold text-gray-900 mt-10 mb-6">
-            {paragraph.replace('## ', '')}
+            {trimmedParagraph.replace('## ', '')}
           </h2>
         )
       }
-      if (paragraph.startsWith('# ')) {
+      if (trimmedParagraph.startsWith('# ')) {
         return null // Skip main title as it's handled separately
       }
       
-      // Handle bold text
-      if (paragraph.startsWith('**') && paragraph.endsWith('**')) {
+      // Handle bold text paragraphs (paragraphs that are entirely bold)
+      if (trimmedParagraph.startsWith('**') && trimmedParagraph.endsWith('**')) {
         return (
           <p key={index} className="text-lg font-semibold text-gray-900 mb-4">
-            {paragraph.replace(/\*\*(.*?)\*\*/g, '$1')}
+            {trimmedParagraph.replace(/\*\*(.*?)\*\*/g, '$1')}
           </p>
         )
       }
       
       // Handle lists
-      if (paragraph.includes('\n- ') || paragraph.includes('\n1. ')) {
-        const items = paragraph.split('\n').filter(line => line.trim())
+      if (trimmedParagraph.includes('\n- ') || trimmedParagraph.includes('\n1. ')) {
+        const items = trimmedParagraph.split('\n').filter(line => line.trim())
         const isOrdered = items[0].match(/^\d+\./)
         const ListTag = isOrdered ? 'ol' : 'ul'
         
@@ -427,24 +433,20 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
       }
       
       // Regular paragraphs
-      if (paragraph.trim()) {
-        return (
-          <p key={index} className="text-gray-700 leading-relaxed mb-6">
-            {paragraph.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').split('<strong>').map((part, partIndex) => {
-              if (partIndex === 0) return part
-              const [boldText, normalText] = part.split('</strong>')
-              return (
-                <span key={partIndex}>
-                  <strong>{boldText}</strong>
-                  {normalText}
-                </span>
-              )
-            })}
-          </p>
-        )
-      }
-      
-      return null
+      return (
+        <p key={index} className="text-gray-700 leading-relaxed mb-6">
+          {trimmedParagraph.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').split('<strong>').map((part, partIndex) => {
+            if (partIndex === 0) return part
+            const [boldText, normalText] = part.split('</strong>')
+            return (
+              <span key={partIndex}>
+                <strong>{boldText}</strong>
+                {normalText}
+              </span>
+            )
+          })}
+        </p>
+      )
     }).filter(Boolean)
   }
 

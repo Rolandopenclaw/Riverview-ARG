@@ -378,73 +378,180 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
     notFound()
   }
 
-  // Convert markdown-style content to JSX (simplified version)
-  const formatContent = (content: string) => {
-    return content.split('\n\n').map((paragraph, index) => {
-      // Trim whitespace for reliable matching
-      const trimmedParagraph = paragraph.trim()
-      
-      // Skip empty paragraphs
-      if (!trimmedParagraph) return null
-      
-      // Handle headers
-      if (trimmedParagraph.startsWith('### ')) {
-        return (
-          <h3 key={index} className="text-xl font-bold text-gray-900 mt-8 mb-4">
-            {trimmedParagraph.replace('### ', '')}
-          </h3>
-        )
+  // Helper function to format bold text in JSX
+  const formatBoldText = (text: string) => {
+    const parts = text.split(/(\*\*.*?\*\*)/g)
+    return parts.map((part, index) => {
+      if (part.startsWith('**') && part.endsWith('**')) {
+        return <strong key={index}>{part.slice(2, -2)}</strong>
       }
-      if (trimmedParagraph.startsWith('## ')) {
+      return part
+    })
+  }
+
+  // Convert markdown-style content to JSX (improved version)
+  const formatContent = (content: string) => {
+    const sections = content.split('\n\n')
+    
+    return sections.map((section, index) => {
+      const trimmedSection = section.trim()
+      
+      // Skip empty sections
+      if (!trimmedSection) return null
+      
+      // Handle main title (skip it - rendered separately)
+      if (trimmedSection.startsWith('# ')) {
+        return null
+      }
+      
+      // Handle headers (h2)
+      if (trimmedSection.startsWith('## ')) {
         return (
           <h2 key={index} className="text-2xl font-bold text-gray-900 mt-10 mb-6">
-            {trimmedParagraph.replace('## ', '')}
+            {formatBoldText(trimmedSection.replace('## ', ''))}
           </h2>
         )
       }
-      if (trimmedParagraph.startsWith('# ')) {
-        return null // Skip main title as it's handled separately
-      }
       
-      // Handle bold text paragraphs (paragraphs that are entirely bold)
-      if (trimmedParagraph.startsWith('**') && trimmedParagraph.endsWith('**')) {
+      // Handle headers (h3)
+      if (trimmedSection.startsWith('### ')) {
         return (
-          <p key={index} className="text-lg font-semibold text-gray-900 mb-4">
-            {trimmedParagraph.replace(/\*\*(.*?)\*\*/g, '$1')}
-          </p>
+          <h3 key={index} className="text-xl font-bold text-gray-900 mt-8 mb-4">
+            {formatBoldText(trimmedSection.replace('### ', ''))}
+          </h3>
         )
       }
       
-      // Handle lists
-      if (trimmedParagraph.includes('\n- ') || trimmedParagraph.includes('\n1. ')) {
-        const items = trimmedParagraph.split('\n').filter(line => line.trim())
-        const isOrdered = items[0].match(/^\d+\./)
-        const ListTag = isOrdered ? 'ol' : 'ul'
+      // Handle horizontal rules
+      if (trimmedSection === '---') {
+        return (
+          <hr key={index} className="my-8 border-gray-200" />
+        )
+      }
+      
+      // Handle unordered lists (must start with --)
+      if (trimmedSection.startsWith('- ') || /\n- /.test(trimmedSection)) {
+        const lines = trimmedSection.split('\n').filter(line => line.trim())
+        const listItems = lines.filter(line => line.trim().startsWith('- '))
+        
+        if (listItems.length > 0) {
+          return (
+            <ul key={index} className="mb-6 pl-6 list-disc space-y-2">
+              {listItems.map((item, itemIndex) => (
+                <li key={itemIndex} className="text-gray-700">
+                  {formatBoldText(item.replace(/^-\s*/, ''))}
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      }
+      
+      // Handle ordered lists (must start with number)
+      if (/^\d+\.\s/.test(trimmedSection) || /\n\d+\.\s/.test(trimmedSection)) {
+        const lines = trimmedSection.split('\n').filter(line => line.trim())
+        const listItems = lines.filter(line => /^\d+\.\s/.test(line.trim()))
+        
+        if (listItems.length > 0) {
+          return (
+            <ol key={index} className="mb-6 pl-6 list-decimal space-y-2">
+              {listItems.map((item, itemIndex) => (
+                <li key={itemIndex} className="text-gray-700">
+                  {formatBoldText(item.replace(/^\d+\.\s*/, ''))}
+                </li>
+              ))}
+            </ol>
+          )
+        }
+      }
+      
+      // Handle myth/reality pattern (special case for complex headers)
+      if (trimmedSection.includes('**Reality**:') || trimmedSection.includes('**Created when**:') || 
+          trimmedSection.includes('**Governed by**:') || trimmedSection.includes('**Key characteristics**:')) {
+        
+        const lines = trimmedSection.split('\n').filter(line => line.trim())
         
         return (
-          <ListTag key={index} className={`mb-6 pl-6 ${isOrdered ? 'list-decimal' : 'list-disc'} space-y-2`}>
-            {items.map((item, itemIndex) => (
-              <li key={itemIndex} className="text-gray-700">
-                {item.replace(/^[-\d+\.]\s*/, '').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')}
-              </li>
+          <div key={index} className="mb-6">
+            {lines.map((line, lineIndex) => {
+              const trimmedLine = line.trim()
+              
+              if (trimmedLine.startsWith('**') && trimmedLine.includes(':**')) {
+                // This is a definition term (like **Reality**: or **Created when**:)
+                const [term, ...descParts] = trimmedLine.split(': ')
+                const description = descParts.join(': ')
+                return (
+                  <p key={lineIndex} className="text-gray-700 leading-relaxed mb-3">
+                    <strong>{term.replace(/\*\*/g, '')}:</strong> {formatBoldText(description)}
+                  </p>
+                )
+              } else if (trimmedLine.startsWith('- ')) {
+                // Handle sub-bullets within myth/reality sections
+                return (
+                  <p key={lineIndex} className="text-gray-700 leading-relaxed mb-2 ml-4">
+                    • {formatBoldText(trimmedLine.replace(/^-\s*/, ''))}
+                  </p>
+                )
+              } else if (trimmedLine) {
+                // Regular text within the section
+                return (
+                  <p key={lineIndex} className="text-gray-700 leading-relaxed mb-3">
+                    {formatBoldText(trimmedLine)}
+                  </p>
+                )
+              }
+              return null
+            })}
+          </div>
+        )
+      }
+      
+      // Handle real example pattern (special case for property details)
+      if (trimmedSection.startsWith('### Real Example')) {
+        const lines = trimmedSection.split('\n').filter(line => line.trim())
+        const descriptionLine = lines.find(line => line.includes('Consider this actual case'))
+        const detailLines = lines.filter(line => line.startsWith('- Property sold at') || line.startsWith('- Taxes owed') || line.startsWith('- Fees and costs') || line.startsWith('- **Surplus funds'))
+        
+        return (
+          <div key={index} className="mb-8">
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">
+              Real Example
+            </h3>
+            {descriptionLine && (
+              <p className="text-gray-700 mb-4">{descriptionLine}</p>
+            )}
+            {detailLines.length > 0 && (
+              <div className="p-4 bg-blue-50 border-l-4 border-blue-400 rounded">
+                {detailLines.map((line, lineIndex) => (
+                  <p key={lineIndex} className="text-gray-800 mb-1 font-medium">
+                    {formatBoldText(line.replace(/^-\s*/, '• '))}
+                  </p>
+                ))}
+              </div>
+            )}
+          </div>
+        )
+      }
+      
+      // Handle special formatting patterns (like other property details)
+      if (trimmedSection.includes('- Property sold at') || trimmedSection.includes('- Taxes owed:')) {
+        const lines = trimmedSection.split('\n').filter(line => line.trim())
+        
+        return (
+          <div key={index} className="mb-6 p-4 bg-blue-50 border-l-4 border-blue-400 rounded">
+            {lines.map((line, lineIndex) => (
+              <p key={lineIndex} className="text-gray-800 mb-1 font-medium">
+                {formatBoldText(line.trim())}
+              </p>
             ))}
-          </ListTag>
+          </div>
         )
       }
       
       // Regular paragraphs
       return (
         <p key={index} className="text-gray-700 leading-relaxed mb-6">
-          {trimmedParagraph.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').split('<strong>').map((part, partIndex) => {
-            if (partIndex === 0) return part
-            const [boldText, normalText] = part.split('</strong>')
-            return (
-              <span key={partIndex}>
-                <strong>{boldText}</strong>
-                {normalText}
-              </span>
-            )
-          })}
+          {formatBoldText(trimmedSection)}
         </p>
       )
     }).filter(Boolean)

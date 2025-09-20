@@ -1,5 +1,6 @@
 import { Metadata } from "next"
 import { generateSEO } from "@/lib/seo"
+import { getFeaturedPosts } from "@/lib/blog"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Calendar, Clock } from "lucide-react"
@@ -17,37 +18,6 @@ export const metadata: Metadata = generateSEO({
   ]
 })
 
-// Featured blog posts - will be dynamic when CMS is added
-const featuredPosts = [
-  {
-    title: "What Are Surplus Funds in Florida? Complete Guide for Property Owners (2025)",
-    excerpt: "Learn what surplus funds are in Florida, how they're created, and how property owners can recover thousands of dollars from tax deed sales and foreclosure auctions.",
-    slug: "what-are-surplus-funds-florida",
-    category: "Education",
-    readTime: "12 min read",
-    publishDate: "January 18, 2025",
-    featured: true,
-    published: true
-  },
-  {
-    title: "5 Common Mistakes That Cost Property Owners Thousands in Surplus Recovery",
-    excerpt: "Learn the critical errors that prevent successful surplus fund recovery and how to avoid them when filing your claim in Florida.",
-    slug: "5-surplus-recovery-mistakes-florida",
-    category: "Tips & Strategies", 
-    readTime: "6 min read",
-    publishDate: "Coming Soon",
-    featured: true
-  },
-  {
-    title: "Florida County Spotlight: Miami-Dade Surplus Recovery Process",
-    excerpt: "An in-depth look at surplus fund recovery procedures in Miami-Dade County, including specific requirements, timelines, and local contacts.",
-    slug: "miami-dade-surplus-recovery-process",
-    category: "County Guides",
-    readTime: "10 min read", 
-    publishDate: "Coming Soon",
-    featured: true
-  }
-]
 
 const upcomingPosts = [
   {
@@ -86,7 +56,9 @@ const categories = [
   { name: "Industry News", count: 3, description: "Latest trends and developments" }
 ]
 
-export default function BlogPage() {
+export default async function BlogPage() {
+  // Get dynamic blog posts from content files
+  const featuredPosts = getFeaturedPosts()
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
@@ -104,22 +76,27 @@ export default function BlogPage() {
         </div>
       </section>
 
-      {/* Coming Soon Notice */}
+      {/* Blog Stats */}
       <section className="py-12 bg-blue-50">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-2xl font-bold text-blue-900 mb-4">Blog Content Coming Soon!</h2>
-            <p className="text-blue-800 mb-6">
-              We&apos;re developing comprehensive content to help Florida property owners understand and navigate 
-              the surplus funds recovery process. Our blog will feature expert insights, county-specific guides, 
-              and real success stories.
-            </p>
-            <Button asChild variant="cta">
-              <Link href="/eligibility-checker">
-                Check Your Eligibility Now
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
+          <div className="mx-auto max-w-4xl">
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-3">
+              <div className="text-center">
+                <div className="text-3xl font-bold text-blue-900">{featuredPosts.length}</div>
+                <div className="text-sm font-medium text-blue-700">Published Articles</div>
+                <div className="text-xs text-blue-600 mt-1">Expert-written guides</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-blue-900">67</div>
+                <div className="text-sm font-medium text-blue-700">Florida Counties</div>
+                <div className="text-xs text-blue-600 mt-1">Complete coverage</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-blue-900">24/7</div>
+                <div className="text-sm font-medium text-blue-700">Free Resources</div>
+                <div className="text-xs text-blue-600 mt-1">Always available</div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -136,35 +113,60 @@ export default function BlogPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-            {featuredPosts.map((post) => {
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 xl:grid-cols-3">
+            {featuredPosts.map((post, index) => {
               const isPublished = post.published
+              const isFirstPost = index === 0
+              const cardClasses = isFirstPost 
+                ? "lg:col-span-2 xl:col-span-1" 
+                : ""
+              
               const cardContent = (
                 <>
-                  <div className="flex items-center gap-2 text-sm text-blue-600 mb-3">
-                    <span className="bg-blue-100 px-2 py-1 rounded-full">{post.category}</span>
-                    <span className="text-gray-500">•</span>
-                    <span className="flex items-center">
+                  <div className="flex items-center gap-3 text-sm mb-4">
+                    <span className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-3 py-1 rounded-full font-medium">
+                      {post.category}
+                    </span>
+                    <span className="flex items-center text-gray-500">
                       <Clock className="h-4 w-4 mr-1" />
                       {post.readTime}
                     </span>
                   </div>
                   
-                  <h3 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
+                  <h3 className={`font-bold text-gray-900 mb-4 leading-tight ${
+                    isFirstPost ? 'text-2xl lg:text-3xl' : 'text-xl'
+                  }`}>
                     {post.title}
                   </h3>
                   
-                  <p className="text-gray-600 mb-4 line-clamp-3">
+                  <p className={`text-gray-600 mb-6 leading-relaxed ${
+                    isFirstPost ? 'text-lg line-clamp-4' : 'line-clamp-3'
+                  }`}>
                     {post.excerpt}
                   </p>
                   
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between mt-auto">
                     <div className="flex items-center text-sm text-gray-500">
                       <Calendar className="h-4 w-4 mr-1" />
-                      {post.publishDate}
+                      {new Date(post.publishDate).toLocaleDateString('en-US', { 
+                        month: 'short', 
+                        day: 'numeric', 
+                        year: 'numeric' 
+                      })}
                     </div>
-                    <span className={`text-sm font-medium ${isPublished ? 'text-green-600' : 'text-blue-600'}`}>
-                      {isPublished ? 'Read Article' : 'Coming Soon'}
+                    <span className={`inline-flex items-center text-sm font-semibold ${
+                      isPublished 
+                        ? 'text-blue-600 hover:text-blue-800' 
+                        : 'text-gray-500'
+                    }`}>
+                      {isPublished ? (
+                        <>
+                          Read Article 
+                          <ArrowRight className="ml-1 h-4 w-4" />
+                        </>
+                      ) : (
+                        'Coming Soon'
+                      )}
                     </span>
                   </div>
                 </>
@@ -175,7 +177,7 @@ export default function BlogPage() {
                   <Link 
                     key={post.slug}
                     href={`/blog/${post.slug}`}
-                    className="block bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow"
+                    className={`group block bg-white border border-gray-200 rounded-xl p-8 shadow-sm hover:shadow-lg hover:border-blue-200 transition-all duration-200 flex flex-col ${cardClasses}`}
                   >
                     {cardContent}
                   </Link>
@@ -185,7 +187,7 @@ export default function BlogPage() {
               return (
                 <article 
                   key={post.slug}
-                  className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm"
+                  className={`bg-white border border-gray-200 rounded-xl p-8 shadow-sm flex flex-col ${cardClasses}`}
                 >
                   {cardContent}
                 </article>
@@ -208,16 +210,35 @@ export default function BlogPage() {
           </div>
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {categories.map((category) => (
-              <div key={category.name} className="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
-                <h3 className="text-lg font-semibold text-gray-900 mb-2">{category.name}</h3>
-                <p className="text-gray-600 mb-3">{category.description}</p>
-                <div className="flex items-center justify-between">
-                  <span className="text-sm text-gray-500">{category.count} articles planned</span>
-                  <span className="text-sm text-blue-600">Coming Soon</span>
+            {categories.map((category) => {
+              // Count actual published posts in each category
+              const publishedInCategory = featuredPosts.filter(post => post.category === category.name && post.published).length
+              
+              return (
+                <div key={category.name} className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 hover:shadow-md transition-shadow">
+                  <div className="flex items-start justify-between mb-3">
+                    <h3 className="text-xl font-bold text-gray-900">{category.name}</h3>
+                    <span className="bg-blue-100 text-blue-700 text-xs font-semibold px-2 py-1 rounded-full">
+                      {publishedInCategory > 0 ? publishedInCategory : category.count}
+                    </span>
+                  </div>
+                  <p className="text-gray-600 mb-4 leading-relaxed">{category.description}</p>
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm text-gray-500">
+                      {publishedInCategory > 0 
+                        ? `${publishedInCategory} published` 
+                        : `${category.count} planned`
+                      }
+                    </span>
+                    <span className={`text-sm font-medium ${
+                      publishedInCategory > 0 ? 'text-green-600' : 'text-blue-600'
+                    }`}>
+                      {publishedInCategory > 0 ? 'Available Now' : 'Coming Soon'}
+                    </span>
+                  </div>
                 </div>
-              </div>
-            ))}
+              )
+            })}
           </div>
         </div>
       </section>
@@ -250,30 +271,35 @@ export default function BlogPage() {
         </div>
       </section>
 
-      {/* Newsletter Signup */}
-      <section className="py-16 bg-blue-900">
+      {/* Call to Action */}
+      <section className="py-20 bg-gradient-to-r from-blue-900 via-blue-800 to-blue-900">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold text-white mb-6">
-              Stay Updated on Surplus Recovery News
+          <div className="mx-auto max-w-3xl text-center">
+            <h2 className="text-4xl font-bold text-white mb-6 leading-tight">
+              Ready to Recover Your Surplus Funds?
             </h2>
-            <p className="text-blue-100 mb-8">
-              Be the first to know when we publish new articles, guides, and updates about surplus funds recovery in Florida.
+            <p className="text-xl text-blue-100 mb-10 leading-relaxed">
+              Don&apos;t let strict deadlines cost you thousands. Our expert team has recovered millions 
+              for Florida property owners. Get your free eligibility check today.
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" variant="cta" asChild>
-                <Link href="/contact">
-                  Get Notified When We Launch
-                  <ArrowRight className="ml-2 h-4 w-4" />
+            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+              <Button size="lg" variant="cta" asChild className="w-full sm:w-auto">
+                <Link href="/eligibility-checker">
+                  Check Your Eligibility Free
+                  <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
-              <Button size="lg" variant="phone" asChild>
-                <Link href="/eligibility-checker">
-                  Check Eligibility Now
+              <Button size="lg" variant="phone" asChild className="w-full sm:w-auto">
+                <Link href="tel:+1-813-444-4241">
+                  Call (813) 444-4241
                 </Link>
               </Button>
             </div>
+            
+            <p className="text-sm text-blue-200 mt-6">
+              Free consultation • No upfront fees • 91% success rate
+            </p>
           </div>
         </div>
       </section>

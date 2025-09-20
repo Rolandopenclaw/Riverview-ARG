@@ -12,7 +12,16 @@
       "Read(/home/chris/Desktop/missing counties/**)",
       "Read(/home/chris/Desktop/missing counties/highlands/**)",
       "Bash(npm run lint)",
-      "Bash(npm run lint:*)"
+      "Bash(npm run lint:*)",
+      "mcp__serena__list_dir",
+      "mcp__serena__activate_project",
+      "mcp__serena__get_symbols_overview",
+      "mcp__serena__find_file",
+      "mcp__playwright__browser_navigate",
+      "mcp__serena__find_symbol",
+      "mcp__serena__replace_symbol_body",
+      "mcp__playwright__browser_evaluate",
+      "mcp__playwright__browser_click"
     ],
     "deny": [],
     "ask": []

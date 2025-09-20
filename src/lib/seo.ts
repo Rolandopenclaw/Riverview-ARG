@@ -7,6 +7,12 @@ interface SEOProps {
   keywords?: string[]
   noIndex?: boolean
   canonical?: string
+  type?: "website" | "article"
+  publishDate?: string
+  modifiedDate?: string
+  author?: string
+  category?: string
+  readTime?: string
 }
 
 export function generateSEO({
@@ -15,7 +21,13 @@ export function generateSEO({
   path,
   keywords = [],
   noIndex = false,
-  canonical
+  canonical,
+  type = "website",
+  publishDate,
+  modifiedDate,
+  author,
+  category,
+  readTime // eslint-disable-line @typescript-eslint/no-unused-vars
 }: SEOProps): Metadata {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://riverviewassetsrecoverygroup.com"
   const fullUrl = `${baseUrl}${path}`
@@ -47,7 +59,7 @@ export function generateSEO({
       canonical: canonicalUrl,
     },
     openGraph: {
-      type: "website",
+      type: type === "article" ? "article" : "website",
       locale: "en_US",
       url: fullUrl,
       title,
@@ -55,7 +67,9 @@ export function generateSEO({
       siteName: "Riverview Assets Recovery",
       images: [
         {
-          url: `${baseUrl}/images/og-image.jpg`,
+          url: type === "article" 
+            ? `${baseUrl}/images/blog-og-image.jpg`
+            : `${baseUrl}/images/og-image.jpg`,
           width: 1200,
           height: 630,
           alt: title,
@@ -67,6 +81,13 @@ export function generateSEO({
           alt: "Riverview Assets Recovery Logo",
         },
       ],
+      ...(type === "article" && {
+        publishedTime: publishDate,
+        modifiedTime: modifiedDate || publishDate,
+        authors: [author || "Riverview Assets Recovery"],
+        section: category,
+        tags: keywords,
+      }),
     },
     twitter: {
       card: "summary_large_image",
@@ -77,6 +98,80 @@ export function generateSEO({
     verification: {
       google: process.env.GOOGLE_SITE_VERIFICATION,
     },
+  }
+}
+
+export function generateArticleSchema({
+  headline,
+  description,
+  author,
+  publishDate,
+  modifiedDate,
+  url,
+  category,
+  keywords,
+  readTime
+}: {
+  headline: string
+  description: string
+  author: string
+  publishDate: string
+  modifiedDate?: string
+  url: string
+  category: string
+  keywords: string[]
+  readTime: string
+}) {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://riverviewassetsrecoverygroup.com"
+  
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${url}#article`,
+    headline,
+    description,
+    author: {
+      "@type": "Organization",
+      name: author,
+      url: baseUrl
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "Riverview Assets Recovery",
+      url: baseUrl,
+      logo: {
+        "@type": "ImageObject",
+        url: `${baseUrl}/images/favicon.webp`,
+        width: 32,
+        height: 32
+      }
+    },
+    datePublished: publishDate,
+    dateModified: modifiedDate || publishDate,
+    url,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": url
+    },
+    image: {
+      "@type": "ImageObject",
+      url: `${baseUrl}/images/blog-og-image.jpg`,
+      width: 1200,
+      height: 630
+    },
+    articleSection: category,
+    keywords: keywords.join(", "),
+    timeRequired: readTime,
+    about: {
+      "@type": "Thing",
+      name: "Surplus Funds Recovery",
+      description: "Information about surplus funds recovery in Florida"
+    },
+    isPartOf: {
+      "@type": "Blog",
+      name: "Surplus Funds Recovery Blog",
+      url: `${baseUrl}/blog`
+    }
   }
 }
 

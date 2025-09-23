@@ -4,7 +4,7 @@ import "./globals.css";
 import { organizationSchema } from "@/lib/seo";
 import { Header } from "@/components/sections/header";
 import { Footer } from "@/components/sections/footer";
-import Script from "next/script";
+import RiverviewChatWidget from "@/components/chat/RiverviewChatWidget";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -88,12 +88,9 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
-        <Script
-          src="https://widgets.leadconnectorhq.com/loader.js"
-          data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
-          data-widget-id="688574ad81758b58ae3c0922"
-          strategy="lazyOnload"
-        />
+
+        {/* N8N Chat Widget - Custom Riverview Styled */}
+        <RiverviewChatWidget />
       </body>
     </html>
   );

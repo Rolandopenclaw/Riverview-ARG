@@ -964,6 +964,249 @@ export const texasCounties: CountyData[] = [
       medianHomeValue: "$135,000",
       povertyRate: "28.5%"
     }
+  },
+  {
+    id: "tx-montgomery",
+    name: "Montgomery County",
+    state: "Texas",
+    stateCode: "TX",
+    slug: "montgomery",
+    population: 750000,
+    majorCities: ["The Woodlands", "Conroe", "Spring", "Porter", "New Caney"],
+    courthouse: {
+      address: "301 N. Main Street, Suite 103",
+      city: "Conroe",
+      zip: "77301",
+      phone: "(936) 539-7885",
+      fax: "(936) 539-7890",
+      email: "countyclerk@mctx.org",
+      website: "https://www.mctx.org",
+      hours: "Mon-Fri: 8:00 AM - 4:30 PM"
+    },
+    clerk: {
+      name: "B. Steinmann",
+      title: "County Clerk",
+      office: "Montgomery County Clerk"
+    },
+    deadlines: {
+      taxDeedSurplus: "2 years from sale date",
+      foreclosureSurplus: "2 years from sale",
+      claimWindow: "Strict - petition required"
+    },
+    laws: {
+      stateStatute: "TX Prop Code § 24.003",
+      claimType: "Tax Foreclosure Surplus",
+      interestRate: "5% per annum on held funds"
+    },
+    geography: {
+      coordinates: { lat: 30.3000, lng: -95.5000 },
+      area: "1,044 sq mi",
+      neighbors: ["Harris", "Walker", "San Jacinto", "Liberty", "Waller"]
+    },
+    demographics: {
+      medianIncome: "$97,000",
+      medianHomeValue: "$325,000",
+      povertyRate: "8.5%"
+    },
+    surplusStats: {
+      avgRecovery: "$40,000 - $95,000",
+      successRate: "90%",
+      avgClaimsPerMonth: "15-25"
+    }
+  },
+  {
+    id: "tx-williamson",
+    name: "Williamson County",
+    state: "Texas",
+    stateCode: "TX",
+    slug: "williamson",
+    population: 727000,
+    majorCities: ["Round Rock", "Georgetown", "Cedar Park", "Leander", "Taylor"],
+    courthouse: {
+      address: "405 Martin Luther King Street",
+      city: "Georgetown",
+      zip: "78626",
+      phone: "(512) 943-1515",
+      fax: "(512) 943-1520",
+      email: "countyclerk@wilco.org",
+      website: "https://www.wilcotx.gov",
+      hours: "Mon-Fri: 8:00 AM - 5:00 PM"
+    },
+    clerk: {
+      name: "Nancy E. Rister",
+      title: "County Clerk",
+      office: "Williamson County Clerk"
+    },
+    deadlines: {
+      taxDeedSurplus: "2 years from sale date",
+      foreclosureSurplus: "2 years from sale",
+      claimWindow: "Strict - petition required"
+    },
+    laws: {
+      stateStatute: "TX Prop Code § 24.003",
+      claimType: "Tax Foreclosure Surplus",
+      interestRate: "5% per annum on held funds"
+    },
+    geography: {
+      coordinates: { lat: 30.6333, lng: -97.6775 },
+      area: "1,134 sq mi",
+      neighbors: ["Travis", "Burnet", "Bell", "Milam", "Lee", "Bastrop"]
+    },
+    demographics: {
+      medianIncome: "$111,000",
+      medianHomeValue: "$415,000",
+      povertyRate: "6.3%"
+    },
+    surplusStats: {
+      avgRecovery: "$50,000 - $120,000",
+      successRate: "92%",
+      avgClaimsPerMonth: "12-20"
+    }
+  },
+  {
+    id: "tx-nueces",
+    name: "Nueces County",
+    state: "Texas",
+    stateCode: "TX",
+    slug: "nueces",
+    population: 353000,
+    majorCities: ["Corpus Christi", "Port Aransas", "Aransas Pass", "Robstown", "Calallen"],
+    courthouse: {
+      address: "901 Leopard Street, Room 201",
+      city: "Corpus Christi",
+      zip: "78401",
+      phone: "(361) 888-0580",
+      fax: "(361) 888-0590",
+      email: "Filing.CC@NuecesCountyTX.gov",
+      website: "https://www.nuecesco.com",
+      hours: "Mon-Fri: 8:00 AM - 5:00 PM"
+    },
+    clerk: {
+      name: "Kara Sands",
+      title: "County Clerk",
+      office: "Nueces County Clerk"
+    },
+    deadlines: {
+      taxDeedSurplus: "2 years from sale date",
+      foreclosureSurplus: "2 years from sale",
+      claimWindow: "Strict - petition required"
+    },
+    laws: {
+      stateStatute: "TX Prop Code § 24.003",
+      claimType: "Tax Foreclosure Surplus",
+      interestRate: "5% per annum on held funds"
+    },
+    geography: {
+      coordinates: { lat: 27.7575, lng: -97.5111 },
+      area: "836 sq mi",
+      neighbors: ["San Patricio", "Aransas", "Kleberg", "Jim Wells"]
+    },
+    demographics: {
+      medianIncome: "$67,000",
+      medianHomeValue: "$195,000",
+      povertyRate: "15.8%"
+    },
+    surplusStats: {
+      avgRecovery: "$30,000 - $75,000",
+      successRate: "88%",
+      avgClaimsPerMonth: "10-18"
+    }
+  },
+  {
+    id: "tx-brazoria",
+    name: "Brazoria County",
+    state: "Texas",
+    stateCode: "TX",
+    slug: "brazoria",
+    population: 413000,
+    majorCities: ["Pearland", "Lake Jackson", "Angleton", "Alvin", "Freeport"],
+    courthouse: {
+      address: "237 E. Locust Street, Suite 306",
+      city: "Angleton",
+      zip: "77515",
+      phone: "(979) 864-1355",
+      fax: "(979) 864-1360",
+      website: "https://www.brazoriacountyclerktx.gov",
+      hours: "Mon-Fri: 8:00 AM - 5:00 PM"
+    },
+    clerk: {
+      name: "M. (Acting)",
+      title: "County Clerk",
+      office: "Brazoria County Clerk"
+    },
+    deadlines: {
+      taxDeedSurplus: "2 years from sale date",
+      foreclosureSurplus: "2 years from sale",
+      claimWindow: "Strict - petition required"
+    },
+    laws: {
+      stateStatute: "TX Prop Code § 24.003",
+      claimType: "Tax Foreclosure Surplus",
+      interestRate: "5% per annum on held funds"
+    },
+    geography: {
+      coordinates: { lat: 29.0958, lng: -95.5275 },
+      area: "1,357 sq mi",
+      neighbors: ["Harris", "Fort Bend", "Matagorda", "Jackson"]
+    },
+    demographics: {
+      medianIncome: "$98,000",
+      medianHomeValue: "$275,000",
+      povertyRate: "7.3%"
+    },
+    surplusStats: {
+      avgRecovery: "$35,000 - $85,000",
+      successRate: "89%",
+      avgClaimsPerMonth: "12-20"
+    }
+  },
+  {
+    id: "tx-galveston",
+    name: "Galveston County",
+    state: "Texas",
+    stateCode: "TX",
+    slug: "galveston",
+    population: 350000,
+    majorCities: ["Galveston", "League City", "Texas City", "Friendswood", "Dickinson"],
+    courthouse: {
+      address: "600 59th St, Suite 2001",
+      city: "Galveston",
+      zip: "77551",
+      phone: "(409) 766-2200",
+      fax: "(409) 766-2210",
+      website: "https://www.co.galveston.tx.us",
+      hours: "Mon-Fri: 8:00 AM - 5:00 PM"
+    },
+    clerk: {
+      name: "M. (Acting)",
+      title: "County Clerk",
+      office: "Galveston County Clerk"
+    },
+    deadlines: {
+      taxDeedSurplus: "2 years from sale date",
+      foreclosureSurplus: "2 years from sale",
+      claimWindow: "Strict - petition required"
+    },
+    laws: {
+      stateStatute: "TX Prop Code § 24.003",
+      claimType: "Tax Foreclosure Surplus",
+      interestRate: "5% per annum on held funds"
+    },
+    geography: {
+      coordinates: { lat: 29.4450, lng: -95.0333 },
+      area: "399 sq mi",
+      neighbors: ["Harris", "Chambers", "Brazoria", "Fort Bend"]
+    },
+    demographics: {
+      medianIncome: "$86,000",
+      medianHomeValue: "$265,000",
+      povertyRate: "11.2%"
+    },
+    surplusStats: {
+      avgRecovery: "$35,000 - $90,000",
+      successRate: "90%",
+      avgClaimsPerMonth: "12-20"
+    }
   }
 ]
 

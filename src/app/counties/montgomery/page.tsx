@@ -4,11 +4,11 @@ import { getAllCounties } from "@/lib/counties-data"
 
 // Get county data
 const allCounties = getAllCounties()
-const county = allCounties.find(c => c.id === "ca-los-angeles")!
+const county = allCounties.find(c => c.id === "tx-montgomery")!
 
 export const metadata: Metadata = generateCountyMetadata(county, "https://riverviewassetsrecoverygroup.com")
 
-export default function LosAngelesCountyPage() {
+export default function MontgomeryCountyPage() {
   return (
     <CountyPageTemplate
       county={county}

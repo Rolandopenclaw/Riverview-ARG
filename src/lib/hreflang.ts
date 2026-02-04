@@ -18,12 +18,12 @@ export interface HreflangTag {
  * Generate hreflang tags for a specific page across all domains
  *
  * @param currentPath - The current page path (e.g., '/counties/miami-dade')
- * @param currentStateCode - Optional state code if on a state subdomain
  * @returns Array of hreflang tags
  */
 export function generateHreflangTags(
   currentPath: string,
-  _currentStateCode?: string
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  currentStateCode?: string
 ): HreflangTag[] {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
   const cleanPath = currentPath.startsWith('/') ? currentPath : `/${currentPath}`

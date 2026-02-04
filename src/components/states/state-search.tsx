@@ -31,7 +31,7 @@ export function StateSearch({ onSearch, resultCount, totalCount }: StateSearchPr
       </div>
       {query && (
         <p className="mt-3 text-center text-gray-600">
-          Found {resultCount} {resultCount === 1 ? "state" : "states"} matching "{query}"
+          Found {resultCount} {resultCount === 1 ? "state" : "states"} matching &quot;{query}&quot;
         </p>
       )}
       {!query && (

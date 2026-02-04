@@ -52,7 +52,7 @@ export default function StatePage({ params }: StatePageProps) {
             </h1>
             <p className="mt-6 text-lg leading-8 text-white/90">
               Professional surplus funds recovery services across all {state.countiesCount} {state.name} counties.
-              We help property owners recover what's rightfully theirs.
+              We help property owners recover what&apos;s rightfully theirs.
             </p>
             <div className="mt-8 flex items-center justify-center gap-x-4 flex-wrap">
               <Button size="lg" variant="cta" asChild>
@@ -203,8 +203,8 @@ export default function StatePage({ params }: StatePageProps) {
               Ready to Recover Your {state.name} Surplus Funds?
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-blue-100">
-              Don't let your money sit unclaimed. Our free eligibility check takes just 2 minutes
-              and could reveal thousands of dollars you're owed in {state.name}.
+              Don&apos;t let your money sit unclaimed. Our free eligibility check takes just 2 minutes
+              and could reveal thousands of dollars you&apos;re owed in {state.name}.
             </p>
             <div className="mt-10 flex items-center justify-center gap-x-6">
               <Button size="lg" variant="cta" asChild>

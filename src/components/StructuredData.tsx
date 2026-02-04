@@ -6,12 +6,25 @@
  */
 
 import React from 'react'
+import {
+  generateMultiLocationOrganizationSchema,
+  generateServiceSchema,
+  generateFAQSchema,
+  generateHowToSchema,
+  generateCountyLocalBusinessSchema,
+  generateStateLocalBusinessSchema,
+  DEFAULT_FAQS,
+  DEFAULT_HOWTO_STEPS,
+} from '@/lib/schema'
+import { STATE_METADATA } from '@/lib/subdomain'
 
 interface StructuredDataProps {
-  data: Record<string, unknown> | Record<string, unknown>[]
+  data: Record<string, unknown> | Record<string, unknown>[] | null
 }
 
 export default function StructuredData({ data }: StructuredDataProps) {
+  if (!data) return null
+
   // Handle single schema object or array of schemas
   const schemas = Array.isArray(data) ? data : [data]
 
@@ -34,16 +47,6 @@ export default function StructuredData({ data }: StructuredDataProps) {
  * Helper to generate schema for the main domain homepage
  */
 export function MainDomainStructuredData() {
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
-  const {
-    generateMultiLocationOrganizationSchema,
-    generateServiceSchema,
-    generateFAQSchema,
-    generateHowToSchema,
-    DEFAULT_FAQS,
-    DEFAULT_HOWTO_STEPS,
-  } = require('@/lib/schema')
-
   const schemas = [
     generateMultiLocationOrganizationSchema(),
     generateServiceSchema(
@@ -69,23 +72,11 @@ export function MainDomainStructuredData() {
  * Helper to generate schema for state subdomain homepages
  */
 export function StateSubdomainStructuredData(stateCode: string) {
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
-  const {
-    generateStateLocalBusinessSchema,
-    generateServiceSchema,
-    generateFAQSchema,
-    generateHowToSchema,
-    DEFAULT_FAQS,
-    DEFAULT_HOWTO_STEPS,
-  } = require('@/lib/schema')
-
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
-  const { STATE_METADATA } = require('@/lib/subdomain')
   const stateMetadata = STATE_METADATA[stateCode]
 
   if (!stateMetadata) return null
 
-  const schemas = [
+  const schemas: Record<string, unknown>[] = [
     generateStateLocalBusinessSchema(stateCode),
     generateServiceSchema(
       `${stateMetadata.name} Tax Deed Surplus Recovery`,
@@ -97,7 +88,7 @@ export function StateSubdomainStructuredData(stateCode: string) {
       `Step-by-step guide to claiming surplus funds in ${stateMetadata.name}`,
       DEFAULT_HOWTO_STEPS
     ),
-  ].filter(Boolean)
+  ].filter((schema): schema is Record<string, unknown> => schema !== null)
 
   return <StructuredData data={schemas} />
 }
@@ -106,11 +97,6 @@ export function StateSubdomainStructuredData(stateCode: string) {
  * Helper to generate schema for county pages
  */
 export function CountyPageStructuredData(stateCode: string, countyName: string) {
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
-  const {
-    generateCountyLocalBusinessSchema,
-  } = require('@/lib/schema')
-
   const schema = generateCountyLocalBusinessSchema(stateCode, countyName)
 
   return schema ? <StructuredData data={schema} /> : null

@@ -110,7 +110,7 @@ export function generateStateSubdomainSitemap(stateCode: string): MetadataRoute.
     sitemapEntries.push({
       url: `${subdomainUrl}${route.path}`,
       lastModified,
-      changeFrequency: 'monthly' as any,
+      changeFrequency: 'monthly',
       priority: route.priority,
     })
   }

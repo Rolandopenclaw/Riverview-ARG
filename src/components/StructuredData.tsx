@@ -8,7 +8,7 @@
 import React from 'react'
 
 interface StructuredDataProps {
-  data: Record<string, any> | Record<string, any>[]
+  data: Record<string, unknown> | Record<string, unknown>[]
 }
 
 export default function StructuredData({ data }: StructuredDataProps) {
@@ -34,6 +34,7 @@ export default function StructuredData({ data }: StructuredDataProps) {
  * Helper to generate schema for the main domain homepage
  */
 export function MainDomainStructuredData() {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
   const {
     generateMultiLocationOrganizationSchema,
     generateServiceSchema,
@@ -68,6 +69,7 @@ export function MainDomainStructuredData() {
  * Helper to generate schema for state subdomain homepages
  */
 export function StateSubdomainStructuredData(stateCode: string) {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
   const {
     generateStateLocalBusinessSchema,
     generateServiceSchema,
@@ -77,6 +79,7 @@ export function StateSubdomainStructuredData(stateCode: string) {
     DEFAULT_HOWTO_STEPS,
   } = require('@/lib/schema')
 
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
   const { STATE_METADATA } = require('@/lib/subdomain')
   const stateMetadata = STATE_METADATA[stateCode]
 
@@ -103,6 +106,7 @@ export function StateSubdomainStructuredData(stateCode: string) {
  * Helper to generate schema for county pages
  */
 export function CountyPageStructuredData(stateCode: string, countyName: string) {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
   const {
     generateCountyLocalBusinessSchema,
   } = require('@/lib/schema')

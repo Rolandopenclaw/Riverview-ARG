@@ -23,7 +23,7 @@ export interface HreflangTag {
  */
 export function generateHreflangTags(
   currentPath: string,
-  currentStateCode?: string
+  _currentStateCode?: string
 ): HreflangTag[] {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
   const cleanPath = currentPath.startsWith('/') ? currentPath : `/${currentPath}`

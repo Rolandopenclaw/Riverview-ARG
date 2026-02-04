@@ -371,3 +371,9 @@ FEATURE STATISTICS:
 
 ================================================================================
 
+[Testing] Feature #2 regression FOUND and FIXED at Wed Feb  4 15:05:54 CST 2026
+[Testing] - Fixed TypeScript error: StateSubdomain type not defined
+[Testing] - Fixed config error: Removed output:export to enable middleware
+[Testing] - Verified middleware loads without errors
+[Testing] - Verified site loads correctly with zero console errors
+[Testing] Feature #2 marked as PASSING after regression fix

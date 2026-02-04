@@ -1,0 +1,115 @@
+/**
+ * Breadcrumbs Component for SEO and Navigation
+ *
+ * Provides structured navigation hierarchy for:
+ * - Better user experience and navigation
+ * - SEO benefits through clear site structure
+ * - LLM and search engine understanding of page hierarchy
+ * - Schema.org BreadcrumbList markup
+ */
+
+import Link from "next/link"
+import { ChevronRight } from "lucide-react"
+
+export interface BreadcrumbItem {
+  name: string
+  href: string
+  current?: boolean
+}
+
+interface BreadcrumbsProps {
+  items: BreadcrumbItem[]
+  className?: string
+}
+
+/**
+ * Generate Schema.org BreadcrumbList markup
+ */
+function generateBreadcrumbSchema(items: BreadcrumbItem[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      item: item.href,
+    })),
+  }
+}
+
+export function Breadcrumbs({ items, className = "" }: BreadcrumbsProps) {
+  const breadcrumbSchema = generateBreadcrumbSchema(items)
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+
+      <nav aria-label="Breadcrumb" className={`py-4 ${className}`}>
+        <ol className="flex items-center space-x-2 text-sm">
+          {items.map((item, index) => (
+            <li key={index} className="flex items-center">
+              {index > 0 && (
+                <ChevronRight className="h-4 w-4 text-gray-400 mx-2" />
+              )}
+
+              {item.current ? (
+                <span className="text-gray-700 font-medium" aria-current="page">
+                  {item.name}
+                </span>
+              ) : (
+                <Link
+                  href={item.href}
+                  className="text-blue-600 hover:text-blue-700 font-medium transition-colors"
+                >
+                  {item.name}
+                </Link>
+              )}
+            </li>
+          ))}
+        </ol>
+      </nav>
+    </>
+  )
+}
+
+/**
+ * Helper to generate breadcrumbs for county pages
+ * Note: stateName parameter kept for future use with multi-state support
+ */
+export function generateCountyBreadcrumbs(
+  countyName: string,
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  stateName?: string
+): BreadcrumbItem[] {
+  return [
+    { name: "Home", href: "/" },
+    { name: "Counties", href: "/counties" },
+    { name: `${countyName} County`, href: `/counties/${countyName.toLowerCase().replace(/\s+/g, "-")}`, current: true },
+  ]
+}
+
+/**
+ * Helper to generate breadcrumbs for state pages
+ */
+export function generateStateBreadcrumbs(stateName: string): BreadcrumbItem[] {
+  return [
+    { name: "Home", href: "/" },
+    { name: "States", href: "/states" },
+    { name: stateName, href: `/states/${stateName.toLowerCase()}`, current: true },
+  ]
+}
+
+/**
+ * Helper to generate breadcrumbs for service pages
+ */
+export function generateServiceBreadcrumbs(serviceName: string): BreadcrumbItem[] {
+  return [
+    { name: "Home", href: "/" },
+    { name: "Services", href: "/services" },
+    { name: serviceName, href: `/services/${serviceName.toLowerCase().replace(/\s+/g, "-")}`, current: true },
+  ]
+}

@@ -1,0 +1,267 @@
+/**
+ * Related Counties Linking Component
+ *
+ * Provides internal linking between related counties for:
+ * - Better navigation and user experience
+ * - SEO benefits through internal linking structure
+ * - LLM understanding of geographic relationships
+ * - Reduced bounce rate through relevant content suggestions
+ */
+
+import Link from "next/link"
+import { MapPin, ArrowRight } from "lucide-react"
+
+export interface CountyLink {
+  name: string
+  slug: string
+  description?: string
+  state?: string
+}
+
+interface RelatedCountiesProps {
+  title?: string
+  counties: CountyLink[]
+  variant?: "grid" | "list"
+  className?: string
+}
+
+/**
+ * Generate schema.org SiteNavigationElement markup for county links
+ */
+function generateNavigationSchema(counties: CountyLink[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'SiteNavigationElement',
+    name: 'Related Counties',
+    url: '/counties',
+    itemListElement: counties.map((county) => ({
+      '@type': 'ListItem',
+      position: counties.indexOf(county) + 1,
+      name: county.name,
+      url: `https://riverviewassetsrecoverygroup.com/counties/${county.slug}`,
+    })),
+  }
+}
+
+export function RelatedCounties({
+  title = "Related Counties",
+  counties,
+  variant = "grid",
+  className = ""
+}: RelatedCountiesProps) {
+  const navSchema = generateNavigationSchema(counties)
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(navSchema) }}
+      />
+
+      <div className={`bg-gray-50 rounded-lg p-6 ${className}`}>
+        <h2 className="text-2xl font-bold text-gray-900 mb-6">{title}</h2>
+
+        {variant === "grid" ? (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {counties.map((county) => (
+              <Link
+                key={county.slug}
+                href={`/counties/${county.slug}`}
+                className="group bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-all border border-gray-200 hover:border-blue-300"
+              >
+                <div className="flex items-start gap-3">
+                  <MapPin className="h-5 w-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                  <div className="flex-1">
+                    <h3 className="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">
+                      {county.name}
+                    </h3>
+                    {county.description && (
+                      <p className="text-sm text-gray-600 mt-1 line-clamp-2">
+                        {county.description}
+                      </p>
+                    )}
+                    {county.state && (
+                      <p className="text-xs text-gray-500 mt-2">{county.state}</p>
+                    )}
+                  </div>
+                  <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-blue-600 transition-colors flex-shrink-0" />
+                </div>
+              </Link>
+            ))}
+          </div>
+        ) : (
+          <div className="space-y-3">
+            {counties.map((county) => (
+              <Link
+                key={county.slug}
+                href={`/counties/${county.slug}`}
+                className="group block bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-all border border-gray-200 hover:border-blue-300"
+              >
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-3">
+                    <MapPin className="h-5 w-5 text-blue-600" />
+                    <div>
+                      <h3 className="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">
+                        {county.name}
+                      </h3>
+                      {county.description && (
+                        <p className="text-sm text-gray-600">{county.description}</p>
+                      )}
+                    </div>
+                  </div>
+                  <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-blue-600 transition-colors" />
+                </div>
+              </Link>
+            ))}
+          </div>
+        )}
+      </div>
+    </>
+  )
+}
+
+/**
+ * Neighboring Counties Component
+ * Shows counties that border the current county
+ */
+interface NeighboringCountiesProps {
+  currentCounty: string
+  neighboringCounties: string[]
+  className?: string
+}
+
+export function NeighboringCounties({
+  currentCounty,
+  neighboringCounties,
+  className = ""
+}: NeighboringCountiesProps) {
+  const countyLinks: CountyLink[] = neighboringCounties.map((name) => ({
+    name,
+    slug: name.toLowerCase().replace(/\s+/g, "-"),
+    description: `Surplus funds recovery in ${name} County`,
+    state: "Florida",
+  }))
+
+  return (
+    <RelatedCounties
+      title={`Counties Bordering ${currentCounty} County`}
+      counties={countyLinks}
+      variant="grid"
+      className={className}
+    />
+  )
+}
+
+/**
+ * Popular Counties Component
+ * Shows the most commonly searched county pages
+ */
+interface PopularCountiesProps {
+  className?: string
+  limit?: number
+}
+
+export function PopularCounties({ className = "", limit = 6 }: PopularCountiesProps) {
+  // Most populous Florida counties (highest search volume)
+  const popularCounties: CountyLink[] = [
+    {
+      name: "Miami-Dade County",
+      slug: "miami-dade",
+      description: "Florida's largest county with luxury property surplus",
+    },
+    {
+      name: "Broward County",
+      slug: "broward",
+      description: "High-value surplus recovery in Fort Lauderdale area",
+    },
+    {
+      name: "Palm Beach County",
+      slug: "palm-beach",
+      description: "Luxury coastal property surplus recovery",
+    },
+    {
+      name: "Hillsborough County",
+      slug: "hillsborough",
+      description: "Tampa area surplus fund recovery services",
+    },
+    {
+      name: "Orange County",
+      slug: "orange",
+      description: "Orlando and Central Florida surplus recovery",
+    },
+    {
+      name: "Duval County",
+      slug: "duval",
+      description: "Jacksonville area surplus fund recovery",
+    },
+    {
+      name: "Pinellas County",
+      slug: "pinellas",
+      description: "St. Petersburg area surplus recovery",
+    },
+    {
+      name: "Lee County",
+      slug: "lee",
+      description: "Fort Myers and Southwest Florida surplus",
+    },
+    {
+      name: "Polk County",
+      slug: "polk",
+      description: "Central Florida surplus fund recovery",
+    },
+    {
+      name: "Pasco County",
+      slug: "pasco",
+      description: "Tampa Bay area surplus recovery services",
+    },
+  ].slice(0, limit)
+
+  return (
+    <RelatedCounties
+      title="Most Searched Florida Counties"
+      counties={popularCounties}
+      variant="grid"
+      className={className}
+    />
+  )
+}
+
+/**
+ * Regional Counties Component
+ * Groups counties by region for better navigation
+ */
+export interface RegionData {
+  regionName: string
+  counties: CountyLink[]
+}
+
+interface RegionalCountiesProps {
+  regions: RegionData[]
+  className?: string
+}
+
+export function RegionalCounties({ regions, className = "" }: RegionalCountiesProps) {
+  return (
+    <div className={`space-y-8 ${className}`}>
+      {regions.map((region) => (
+        <div key={region.regionName} className="bg-gray-50 rounded-lg p-6">
+          <h2 className="text-xl font-bold text-gray-900 mb-4">{region.regionName}</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {region.counties.map((county) => (
+              <Link
+                key={county.slug}
+                href={`/counties/${county.slug}`}
+                className="flex items-center gap-2 bg-white p-3 rounded border border-gray-200 hover:border-blue-300 hover:shadow-sm transition-all"
+              >
+                <MapPin className="h-4 w-4 text-blue-600 flex-shrink-0" />
+                <span className="text-sm font-medium text-gray-900 hover:text-blue-600">
+                  {county.name}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}

@@ -134,6 +134,66 @@ export const statesData: StateData[] = [
     topCounties: ["Denver", "El Paso", "Arapahoe", "Jefferson", "Douglas"],
     deadline: "Varies by county",
     color: "from-cyan-600 to-cyan-800"
+  },
+  {
+    id: "louisiana",
+    name: "Louisiana",
+    abbreviation: "LA",
+    slug: "louisiana",
+    subdomain: "louisiana",
+    population: "4.6M",
+    countiesCount: 64,
+    description: "Louisiana surplus recovery specialists. We understand the unique parish system and Civil Code procedures to help you recover excess funds.",
+    image: "/images/states/louisiana.jpg",
+    capital: "Baton Rouge",
+    topCounties: ["East Baton Rouge", "Jefferson", "Orleans", "St. Tammany", "Lafayette"],
+    deadline: "Varies by parish (up to 7 years)",
+    color: "from-blue-700 to-purple-700"
+  },
+  {
+    id: "virginia",
+    name: "Virginia",
+    abbreviation: "VA",
+    slug: "virginia",
+    subdomain: "virginia",
+    population: "8.6M",
+    countiesCount: 133,
+    description: "Virginia surplus fund recovery experts. We navigate the county-specific procedures to help you recover what's rightfully yours.",
+    image: "/images/states/virginia.jpg",
+    capital: "Richmond",
+    topCounties: ["Fairfax", "Virginia Beach", "Prince William", "Loudoun", "Chesterfield"],
+    deadline: "Varies by county (1-2 years)",
+    color: "from-red-700 to-red-900"
+  },
+  {
+    id: "south-carolina",
+    name: "South Carolina",
+    abbreviation: "SC",
+    slug: "south-carolina",
+    subdomain: "southcarolina",
+    population: "5.2M",
+    countiesCount: 46,
+    description: "South Carolina surplus recovery professionals. We understand local procedures including Master in Equity courts.",
+    image: "/images/states/south-carolina.jpg",
+    capital: "Columbia",
+    topCounties: ["Greenville", "Richland", "Charleston", "Spartanburg", "Lexington"],
+    deadline: "45 days from sale",
+    color: "from-blue-800 to-blue-900"
+  },
+  {
+    id: "ohio",
+    name: "Ohio",
+    abbreviation: "OH",
+    slug: "ohio",
+    subdomain: "ohio",
+    population: "11.8M",
+    countiesCount: 88,
+    description: "Ohio surplus fund recovery specialists. We help property owners recover funds from tax foreclosures and sheriff sales.",
+    image: "/images/states/ohio.jpg",
+    capital: "Columbus",
+    topCounties: ["Franklin", "Cuyahoga", "Hamilton", "Summit", "Montgomery"],
+    deadline: "Act immediately upon discovery",
+    color: "from-red-600 to-slate-700"
   }
 ]
 

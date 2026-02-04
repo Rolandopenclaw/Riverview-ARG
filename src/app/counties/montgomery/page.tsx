@@ -4,7 +4,7 @@ import { getAllCounties } from "@/lib/counties-data"
 
 // Get county data
 const allCounties = getAllCounties()
-const county = allCounties.find(c => c.id === "tx-montgomery")!
+const county = allCounties.find(c => c.id === "oh-montgomery")!
 
 export const metadata: Metadata = generateCountyMetadata(county, "https://riverviewassetsrecoverygroup.com")
 

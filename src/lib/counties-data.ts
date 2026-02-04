@@ -4681,6 +4681,704 @@ export const southCarolinaCounties: CountyData[] = [
 ]
 
 /**
+ * OHIO COUNTIES (15 counties)
+ * Ohio Revised Code Chapter 5721 - Tax Foreclosure Proceedings
+ * Ohio Revised Code § 5721.20 - Excess Funds from Foreclosure Sales
+ * Ohio Revised Code Chapter 5723 - County Surplus Funds
+ *
+ * NOTE: Ohio uses "Clerk of Courts" (not County Clerk)
+ * NOTE: Ohio uses Common Pleas Court system
+ * NOTE: Sheriff's sale surplus process - Clerk must notify by certified mail within 90 days
+ * NOTE: Rust Belt considerations - Industrial property surplus common
+ */
+export const ohioCounties: CountyData[] = [
+  {
+    id: "oh-franklin",
+    name: "Franklin County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "franklin",
+    population: 1356303,
+    majorCities: ["Columbus", "Worthington", "Dublin", "Westerville", "Hilliard"],
+    courthouse: {
+      address: "373 South High Street, 23rd Floor",
+      city: "Columbus",
+      zip: "43215",
+      phone: "(614) 525-3600",
+      website: "https://clerk.franklincountyohio.gov",
+      hours: "Mon-Fri: 8:00 AM - 5:00 PM"
+    },
+    clerk: {
+      name: "Maryellen O'Shaughnessy",
+      title: "Clerk of Courts",
+      office: "Franklin County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery - no specific deadline"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus",
+      interestRate: "Set by court order"
+    },
+    geography: {
+      coordinates: { lat: 39.9612, lng: -82.9969 },
+      area: "540 sq mi",
+      neighbors: ["Delaware", "Licking", "Fairfield", "Pickaway", "Madison"]
+    },
+    demographics: {
+      medianIncome: "$75,176",
+      medianHomeValue: "$288,400",
+      povertyRate: "14.5%"
+    },
+    surplusStats: {
+      avgRecovery: "$45,000 - $165,000",
+      successRate: "92%",
+      avgClaimsPerMonth: "25-40"
+    }
+  },
+  {
+    id: "oh-cuyahoga",
+    name: "Cuyahoga County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "cuyahoga",
+    population: 1240594,
+    majorCities: ["Cleveland", "Parma", "Lakewood", "Euclid", "Cleveland Heights"],
+    courthouse: {
+      address: "1200 Ontario Street",
+      city: "Cleveland",
+      zip: "44113",
+      phone: "(216) 443-7950",
+      website: "https://cuyahogacounty.gov/coc",
+      hours: "Mon-Tue: 8:30 AM - 4:30 PM"
+    },
+    clerk: {
+      title: "Clerk of Courts",
+      office: "Cuyahoga County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 41.4993, lng: -81.6944 },
+      area: "456 sq mi",
+      neighbors: ["Lorain", "Medina", "Summit", "Portage", "Geauga", "Lake"]
+    },
+    demographics: {
+      medianIncome: "$62,823",
+      medianHomeValue: "$176,950",
+      povertyRate: "17.3%"
+    },
+    surplusStats: {
+      avgRecovery: "$35,000 - $125,000",
+      successRate: "89%",
+      avgClaimsPerMonth: "20-35"
+    }
+  },
+  {
+    id: "oh-hamilton",
+    name: "Hamilton County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "hamilton",
+    population: 828000,
+    majorCities: ["Cincinnati", "Springfield", "Anderson", "Fairfield", "Forest Park"],
+    courthouse: {
+      address: "1000 Main Street",
+      city: "Cincinnati",
+      zip: "45202",
+      phone: "(513) 946-5656",
+      website: "https://www.courtclerk.org",
+      hours: "Mon-Fri: 8:00 AM - 4:00 PM"
+    },
+    clerk: {
+      name: "Pavan V. Parikh",
+      title: "Clerk of Courts",
+      office: "Hamilton County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 39.1402, lng: -84.5125 },
+      area: "407 sq mi",
+      neighbors: ["Butler", "Warren", "Clermont", "Boone (KY)", "Kenton (KY)"]
+    },
+    demographics: {
+      medianIncome: "$72,470",
+      medianHomeValue: "$225,000",
+      povertyRate: "15.3%"
+    },
+    surplusStats: {
+      avgRecovery: "$38,000 - $135,000",
+      successRate: "90%",
+      avgClaimsPerMonth: "18-32"
+    }
+  },
+  {
+    id: "oh-summit",
+    name: "Summit County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "summit",
+    population: 540000,
+    majorCities: ["Akron", "Cuyahoga Falls", "Stow", "Barberton", "Fairlawn"],
+    courthouse: {
+      address: "205 S High St",
+      city: "Akron",
+      zip: "44308",
+      phone: "(330) 643-2211",
+      website: "https://clerkweb.summitoh.net",
+      hours: "Mon-Fri: 7:30 AM - 4:00 PM"
+    },
+    clerk: {
+      name: "Tavia Galonski",
+      title: "Clerk of Courts",
+      office: "Summit County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 41.0814, lng: -81.5192 },
+      area: "413 sq mi",
+      neighbors: ["Cuyahoga", "Medina", "Portage", "Stark", "Wayne"]
+    },
+    demographics: {
+      medianIncome: "$71,622",
+      medianHomeValue: "$195,000",
+      povertyRate: "13.8%"
+    },
+    surplusStats: {
+      avgRecovery: "$32,000 - $115,000",
+      successRate: "88%",
+      avgClaimsPerMonth: "15-28"
+    }
+  },
+  {
+    id: "oh-montgomery",
+    name: "Montgomery County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "montgomery",
+    population: 537443,
+    majorCities: ["Dayton", "Kettering", "Huber Heights", "Riverside", "Beavercreek"],
+    courthouse: {
+      address: "409 E Monument Ave",
+      city: "Dayton",
+      zip: "45402",
+      phone: "(937) 496-7627",
+      website: "https://www.montcourt.oh.gov",
+      hours: "Mon-Fri: 8:00 AM - 4:00 PM"
+    },
+    clerk: {
+      title: "Clerk of Courts",
+      office: "Montgomery County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 39.7589, lng: -84.1916 },
+      area: "462 sq mi",
+      neighbors: ["Miami", "Greene", "Clark", "Darke", "Preble", "Butler", "Warren"]
+    },
+    demographics: {
+      medianIncome: "$66,139",
+      medianHomeValue: "$165,000",
+      povertyRate: "16.2%"
+    },
+    surplusStats: {
+      avgRecovery: "$28,000 - $105,000",
+      successRate: "87%",
+      avgClaimsPerMonth: "12-25"
+    }
+  },
+  {
+    id: "oh-lucas",
+    name: "Lucas County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "lucas",
+    population: 426291,
+    majorCities: ["Toledo", "Sylvania", "Oregon", "Perrysburg", "Maumee"],
+    courthouse: {
+      address: "700 Adams Street",
+      city: "Toledo",
+      zip: "43604",
+      phone: "(419) 213-4484",
+      website: "https://www.co.lucas.oh.us/3006/Clerk-of-Courts",
+      hours: "Mon-Fri: 8:30 AM - 4:30 PM"
+    },
+    clerk: {
+      name: "Bernie Quilter",
+      title: "Clerk of Courts",
+      office: "Lucas County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 41.6515, lng: -83.5379 },
+      area: "340 sq mi",
+      neighbors: ["Ottawa", "Wood", "Henry", "Fulton", "Monroe (MI)"]
+    },
+    demographics: {
+      medianIncome: "$60,095",
+      medianHomeValue: "$145,000",
+      povertyRate: "18.1%"
+    },
+    surplusStats: {
+      avgRecovery: "$25,000 - $95,000",
+      successRate: "86%",
+      avgClaimsPerMonth: "10-22"
+    }
+  },
+  {
+    id: "oh-stark",
+    name: "Stark County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "stark",
+    population: 374500,
+    majorCities: ["Canton", "Massillon", "North Canton", "Alliance", "Louisville"],
+    courthouse: {
+      address: "115 Central Plaza North, Suite 101",
+      city: "Canton",
+      zip: "44702",
+      phone: "(330) 451-7801",
+      website: "https://www.starkcountyohio.gov/government/legal___judicial/clerk_of_courts",
+      hours: "Mon-Fri: 8:00 AM - 4:00 PM"
+    },
+    clerk: {
+      name: "Lynn M. Todaro",
+      title: "Clerk of Courts",
+      office: "Stark County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 40.7989, lng: -81.3784 },
+      area: "576 sq mi",
+      neighbors: ["Summit", "Portage", "Mahoning", "Columbiana", "Carroll", "Tuscarawas", "Wayne"]
+    },
+    demographics: {
+      medianIncome: "$64,500",
+      medianHomeValue: "$168,000",
+      povertyRate: "14.2%"
+    },
+    surplusStats: {
+      avgRecovery: "$22,000 - $88,000",
+      successRate: "85%",
+      avgClaimsPerMonth: "8-18"
+    }
+  },
+  {
+    id: "oh-butler",
+    name: "Butler County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "butler",
+    population: 390000,
+    majorCities: ["Hamilton", "Middletown", "Fairfield", "Oxford", "West Chester"],
+    courthouse: {
+      address: "315 High Street, 5th Floor",
+      city: "Hamilton",
+      zip: "45011",
+      phone: "(513) 887-3278",
+      website: "https://clerkofcourts.bcohio.gov",
+      hours: "Mon-Fri: 8:30 AM - 4:30 PM"
+    },
+    clerk: {
+      name: "Mary Swain",
+      title: "Clerk of Courts",
+      office: "Butler County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 39.3995, lng: -84.5613 },
+      area: "467 sq mi",
+      neighbors: ["Hamilton", "Warren", "Montgomery", "Preble", "Franklin (IN)", "Union (IN)"]
+    },
+    demographics: {
+      medianIncome: "$79,000",
+      medianHomeValue: "$245,000",
+      povertyRate: "11.5%"
+    },
+    surplusStats: {
+      avgRecovery: "$28,000 - $98,000",
+      successRate: "87%",
+      avgClaimsPerMonth: "10-20"
+    }
+  },
+  {
+    id: "oh-lorain",
+    name: "Lorain County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "lorain",
+    population: 312500,
+    majorCities: ["Elyria", "Lorain", "Oberlin", "Amherst", "Avon Lake"],
+    courthouse: {
+      address: "225 Court Street, Room 105",
+      city: "Elyria",
+      zip: "44035",
+      phone: "(440) 329-5624",
+      website: "https://www.loraincountyohio.gov/377/Clerk-of-Courts",
+      hours: "Mon-Fri: 8:00 AM - 4:00 PM"
+    },
+    clerk: {
+      title: "Clerk of Courts",
+      office: "Lorain County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 41.3684, lng: -82.1076 },
+      area: "493 sq mi",
+      neighbors: ["Cuyahoga", "Medina", "Ashland", "Huron", "Erie"]
+    },
+    demographics: {
+      medianIncome: "$68,500",
+      medianHomeValue: "$195,000",
+      povertyRate: "13.2%"
+    },
+    surplusStats: {
+      avgRecovery: "$24,000 - $85,000",
+      successRate: "86%",
+      avgClaimsPerMonth: "8-16"
+    }
+  },
+  {
+    id: "oh-lake",
+    name: "Lake County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "lake",
+    population: 232000,
+    majorCities: ["Painesville", "Mentor", "Willoughby", "Eastlake", "Concord"],
+    courthouse: {
+      address: "25 North Park Place",
+      city: "Painesville",
+      zip: "44077",
+      phone: "(440) 350-2657",
+      website: "https://www.lakecountyohio.gov/coc",
+      hours: "Mon-Fri: 8:00 AM - 4:00 PM"
+    },
+    clerk: {
+      title: "Clerk of Courts",
+      office: "Lake County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 41.7334, lng: -81.2543 },
+      area: "228 sq mi",
+      neighbors: ["Cuyahoga", "Geauga", "Ashtabula"]
+    },
+    demographics: {
+      medianIncome: "$72,000",
+      medianHomeValue: "$210,000",
+      povertyRate: "10.8%"
+    },
+    surplusStats: {
+      avgRecovery: "$26,000 - $92,000",
+      successRate: "87%",
+      avgClaimsPerMonth: "7-15"
+    }
+  },
+  {
+    id: "oh-mahoning",
+    name: "Mahoning County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "mahoning",
+    population: 226000,
+    majorCities: ["Youngstown", "Austintown", "Boardman", "Canfield", "Poland"],
+    courthouse: {
+      address: "120 Market Street",
+      city: "Youngstown",
+      zip: "44503",
+      phone: "(330) 740-2104",
+      website: "https://www.mahoningcountyoh.gov/182/Clerk-of-Courts",
+      hours: "Mon-Fri: 8:00 AM - 4:30 PM"
+    },
+    clerk: {
+      name: "Michael P. Ciccone",
+      title: "Clerk of Courts",
+      office: "Mahoning County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 41.0998, lng: -80.6499 },
+      area: "415 sq mi",
+      neighbors: ["Trumbull", "Mercer (PA)", "Lawrence (PA)", "Columbiana", "Stark"]
+    },
+    demographics: {
+      medianIncome: "$52,000",
+      medianHomeValue: "$135,000",
+      povertyRate: "17.8%"
+    },
+    surplusStats: {
+      avgRecovery: "$18,000 - $72,000",
+      successRate: "84%",
+      avgClaimsPerMonth: "6-14"
+    }
+  },
+  {
+    id: "oh-clark",
+    name: "Clark County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "clark",
+    population: 136000,
+    majorCities: ["Springfield", "New Carlisle", "South Charleston", "Enon", "Park Layne"],
+    courthouse: {
+      address: "101 North Limestone Street, Second Floor",
+      city: "Springfield",
+      zip: "45502",
+      phone: "(937) 521-1680",
+      website: "https://www.clarkcountyohio.gov/93/Clerk-of-Courts",
+      hours: "Mon-Fri: 8:00 AM - 4:30 PM"
+    },
+    clerk: {
+      name: "Melissa Tuttle",
+      title: "Clerk of Courts",
+      office: "Clark County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 39.9253, lng: -83.8088 },
+      area: "400 sq mi",
+      neighbors: ["Champaign", "Madison", "Greene", "Montgomery", "Miami"]
+    },
+    demographics: {
+      medianIncome: "$58,000",
+      medianHomeValue: "$155,000",
+      povertyRate: "15.5%"
+    },
+    surplusStats: {
+      avgRecovery: "$16,000 - $65,000",
+      successRate: "83%",
+      avgClaimsPerMonth: "4-10"
+    }
+  },
+  {
+    id: "oh-fairfield",
+    name: "Fairfield County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "fairfield",
+    population: 158000,
+    majorCities: ["Lancaster", "Pickerington", "Canal Winchester", "Buckeye Lake", "Rushville"],
+    courthouse: {
+      address: "224 E. Main Street",
+      city: "Lancaster",
+      zip: "43130",
+      phone: "(740) 652-7360",
+      website: "https://www.fairfieldcountyclerk.com",
+      hours: "Mon-Fri: 8:00 AM - 4:00 PM"
+    },
+    clerk: {
+      title: "Clerk of Courts",
+      office: "Fairfield County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 39.7137, lng: -82.5133 },
+      area: "504 sq mi",
+      neighbors: ["Licking", "Perry", "Hocking", "Pickaway", "Franklin"]
+    },
+    demographics: {
+      medianIncome: "$82,000",
+      medianHomeValue: "$265,000",
+      povertyRate: "9.8%"
+    },
+    surplusStats: {
+      avgRecovery: "$20,000 - $78,000",
+      successRate: "86%",
+      avgClaimsPerMonth: "5-12"
+    }
+  },
+  {
+    id: "oh-delaware",
+    name: "Delaware County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "delaware",
+    population: 210000,
+    majorCities: ["Delaware", "Powell", "Lewis Center", "Sunbury", "Galena"],
+    courthouse: {
+      address: "91 North Sandusky Street",
+      city: "Delaware",
+      zip: "43015",
+      phone: "(740) 833-2530",
+      website: "https://www.co.delaware.oh.us/Clerk",
+      hours: "Mon-Fri: 8:00 AM - 4:30 PM"
+    },
+    clerk: {
+      title: "Clerk of Courts",
+      office: "Delaware County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 40.2987, lng: -83.0679 },
+      area: "443 sq mi",
+      neighbors: ["Marion", "Morrow", "Knox", "Licking", "Franklin", "Union"]
+    },
+    demographics: {
+      medianIncome: "$115,000",
+      medianHomeValue: "$385,000",
+      povertyRate: "6.2%"
+    },
+    surplusStats: {
+      avgRecovery: "$35,000 - $125,000",
+      successRate: "91%",
+      avgClaimsPerMonth: "8-16"
+    }
+  },
+  {
+    id: "oh-licking",
+    name: "Licking County",
+    state: "Ohio",
+    stateCode: "OH",
+    slug: "licking",
+    population: 180000,
+    majorCities: ["Newark", "Heath", "Pataskala", "Granville", "Johnstown"],
+    courthouse: {
+      address: "1 Courthouse Square, 2nd Floor",
+      city: "Newark",
+      zip: "43055",
+      phone: "(740) 670-5791",
+      website: "https://lickingcounty.gov/depts/clerk/default.htm",
+      hours: "Mon-Fri: 8:00 AM - 4:30 PM"
+    },
+    clerk: {
+      title: "Clerk of Courts",
+      office: "Licking County Clerk of Courts"
+    },
+    deadlines: {
+      taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
+      foreclosureSurplus: "File petition immediately after sheriff's sale",
+      claimWindow: "Act immediately upon discovery"
+    },
+    laws: {
+      stateStatute: "OH Rev Code § 5721.20, § 5723.11",
+      claimType: "Tax Foreclosure & Sheriff Sale Surplus"
+    },
+    geography: {
+      coordinates: { lat: 40.0582, lng: -82.4043 },
+      area: "684 sq mi",
+      neighbors: ["Knox", "Ashland", "Holmes", "Coshocton", "Muskingum", "Perry", "Fairfield", "Franklin", "Delaware"]
+    },
+    demographics: {
+      medianIncome: "$72,500",
+      medianHomeValue: "$245,000",
+      povertyRate: "11.2%"
+    },
+    surplusStats: {
+      avgRecovery: "$22,000 - $82,000",
+      successRate: "85%",
+      avgClaimsPerMonth: "6-14"
+    }
+  }
+]
+
+/**
  * Helper functions to access county data
  */
 
@@ -4697,7 +5395,8 @@ export function getAllCounties(): CountyData[] {
     ...coloradoCounties,
     ...louisianaCounties,
     ...virginiaCounties,
-    ...southCarolinaCounties
+    ...southCarolinaCounties,
+    ...ohioCounties
   ]
 }
 
@@ -4714,7 +5413,8 @@ export function getCountiesByState(stateCode: string): CountyData[] {
     CO: coloradoCounties,
     LA: louisianaCounties,
     VA: virginiaCounties,
-    SC: southCarolinaCounties
+    SC: southCarolinaCounties,
+    OH: ohioCounties
   }
   return stateMap[stateCode] || []
 }

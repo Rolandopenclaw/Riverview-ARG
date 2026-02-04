@@ -77,8 +77,8 @@ function main() {
   const allCounties = getAllCounties()
   console.log(`📊 Found ${allCounties.length} counties in database\n`)
 
-  // Group by state
-  const states = ['FL', 'TX', 'GA', 'AL', 'NC', 'TN', 'CA', 'CO']
+  // Group by state - all 12 states
+  const states = ['FL', 'TX', 'GA', 'AL', 'NC', 'TN', 'CA', 'CO', 'LA', 'VA', 'SC', 'OH']
 
   for (const stateCode of states) {
     const stateCounties = getCountiesByState(stateCode)

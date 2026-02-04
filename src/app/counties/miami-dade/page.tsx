@@ -1,36 +1,48 @@
 import { Metadata } from "next"
 import { generateSEO } from "@/lib/seo"
+import { generateCountyLocalBusinessSchema } from "@/lib/schema"
+import { generateHreflangTags, hreflangToMetadata } from "@/lib/hreflang"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { 
-  ArrowRight, 
-  MapPin, 
-  Phone, 
-  Clock, 
-  Building2, 
-  Scale, 
+import {
+  ArrowRight,
+  MapPin,
+  Phone,
+  Clock,
+  Building2,
+  Scale,
   CheckCircle,
   Users,
   DollarSign,
   Calendar
 } from "lucide-react"
 
-export const metadata: Metadata = generateSEO({
-  title: "Recover Surplus Funds in Miami-Dade County, FL - Expert Recovery Services",
-  description: "Professional surplus funds recovery in Miami-Dade County, Florida. Expert assistance with tax deed sales, foreclosure surplus, and county-specific procedures. Free consultation available.",
-  path: "/counties/miami-dade",
-  keywords: [
-    "Miami-Dade County surplus funds",
-    "Miami surplus recovery",
-    "Miami-Dade County tax deed surplus",
-    "foreclosure surplus Miami-Dade",
-    "surplus funds recovery Miami FL",
-    "Miami-Dade County courthouse surplus",
-    "Doral surplus funds",
-    "Hialeah surplus recovery",
-    "Homestead surplus funds"
-  ]
-})
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://riverviewassetsrecoverygroup.com"
+const currentPath = "/counties/miami-dade"
+
+export const metadata: Metadata = {
+  ...generateSEO({
+    title: "Recover Surplus Funds in Miami-Dade County, FL - Expert Recovery Services",
+    description: "Professional surplus funds recovery in Miami-Dade County, Florida. Expert assistance with tax deed sales, foreclosure surplus, and county-specific procedures. Free consultation available.",
+    path: currentPath,
+    keywords: [
+      "Miami-Dade County surplus funds",
+      "Miami surplus recovery",
+      "Miami-Dade County tax deed surplus",
+      "foreclosure surplus Miami-Dade",
+      "surplus funds recovery Miami FL",
+      "Miami-Dade County courthouse surplus",
+      "Doral surplus funds",
+      "Hialeah surplus recovery",
+      "Homestead surplus funds"
+    ]
+  }),
+  // Add hreflang tags for regional content
+  alternates: {
+    canonical: `${baseUrl}${currentPath}`,
+    ...hreflangToMetadata(generateHreflangTags(currentPath, 'fl')).languages,
+  },
+}
 
 const countyInfo = {
   name: "Miami-Dade County",
@@ -103,39 +115,19 @@ const processSteps = [
   }
 ]
 
-// Schema markup for local SEO and FAQ
-const jsonLd = {
+// Schema markup for local SEO and FAQ - using new schema library
+const countySchema = generateCountyLocalBusinessSchema('fl', 'Miami-Dade')
+const faqSchema = {
   "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "Surplus Funds Recovery in Miami-Dade County, FL",
-      "description": "Professional surplus funds recovery services for Miami-Dade County, Florida including tax deed surplus and foreclosure surplus recovery for luxury and commercial properties.",
-      "provider": {
-        "@type": "Organization",
-        "name": "Riverview Assets Recovery",
-        "url": "https://riverviewassetsrecoverygroup.com",
-        "telephone": "+1-813-444-4241"
-      },
-      "areaServed": {
-        "@type": "Place",
-        "name": "Miami-Dade County, Florida"
-      },
-      "serviceType": "Surplus Funds Recovery",
-      "url": "https://riverviewassetsrecoverygroup.com/counties/miami-dade"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": faqs.map(faq => ({
-        "@type": "Question",
-        "name": faq.question,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": faq.answer
-        }
-      }))
+  "@type": "FAQPage",
+  "mainEntity": faqs.map(faq => ({
+    "@type": "Question",
+    "name": faq.question,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": faq.answer
     }
-  ]
+  }))
 }
 
 export default function MiamiDadeCountyPage() {
@@ -143,7 +135,11 @@ export default function MiamiDadeCountyPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(countySchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       
       <div className="min-h-screen bg-white">

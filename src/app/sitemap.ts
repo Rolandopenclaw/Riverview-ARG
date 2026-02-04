@@ -1,0 +1,138 @@
+/**
+ * Dynamic Sitemap Generation for Multi-Domain Setup
+ *
+ * This file generates sitemaps for:
+ * 1. Main domain (riverviewassetsrecoverygroup.com)
+ * 2. State subdomains (florida.*, texas.*, etc.)
+ *
+ * Next.js 14 automatically looks for this file at the app root level
+ */
+
+import { MetadataRoute } from 'next'
+import { getSupportedStateCodes, STATE_METADATA } from '@/lib/subdomain'
+
+// Define all site paths
+const MAIN_DOMAIN_PATHS = [
+  { path: '', priority: 1.0, changeFreq: 'weekly' },
+  { path: '/about', priority: 0.8, changeFreq: 'monthly' },
+  { path: '/contact', priority: 0.8, changeFreq: 'monthly' },
+  { path: '/how-it-works', priority: 0.8, changeFreq: 'monthly' },
+  { path: '/faq', priority: 0.8, changeFreq: 'monthly' },
+  { path: '/eligibility-checker', priority: 0.8, changeFreq: 'monthly' },
+  { path: '/services', priority: 0.9, changeFreq: 'monthly' },
+  { path: '/services/surplus-recovery', priority: 0.9, changeFreq: 'monthly' },
+  { path: '/services/tax-deed-surplus', priority: 0.9, changeFreq: 'monthly' },
+  { path: '/services/foreclosure-surplus', priority: 0.9, changeFreq: 'monthly' },
+  { path: '/counties', priority: 0.9, changeFreq: 'monthly' },
+  { path: '/blog', priority: 0.7, changeFreq: 'weekly' },
+  { path: '/privacy', priority: 0.3, changeFreq: 'yearly' },
+  { path: '/terms', priority: 0.3, changeFreq: 'yearly' },
+]
+
+// Florida counties (main domain)
+const FLORIDA_COUNTIES = [
+  'alachua', 'brevard', 'broward', 'clay', 'collier', 'duval', 'escambia',
+  'flagler', 'gilchrist', 'hendry', 'highlands', 'hillsborough', 'jackson',
+  'lake', 'lee', 'leon', 'manatee', 'marion', 'miami-dade', 'monroe',
+  'okaloosa', 'orange', 'osceola', 'palm-beach', 'pasco', 'pinellas',
+  'polk', 'santa-rosa', 'sarasota', 'seminole', 'st-johns', 'st-lucie',
+  'volusia', 'washington'
+]
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
+  const lastModified = new Date()
+  const sitemapEntries: MetadataRoute.Sitemap = []
+
+  // 1. Main domain URLs
+  for (const route of MAIN_DOMAIN_PATHS) {
+    sitemapEntries.push({
+      url: `${baseUrl}${route.path}`,
+      lastModified,
+      changeFrequency: route.changeFreq as 'daily' | 'weekly' | 'monthly' | 'yearly' | 'always' | 'never',
+      priority: route.priority,
+    })
+  }
+
+  // 2. Florida county pages (main domain)
+  for (const county of FLORIDA_COUNTIES) {
+    sitemapEntries.push({
+      url: `${baseUrl}/counties/${county}`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    })
+  }
+
+  // 3. Blog posts (main domain) - TODO: Add dynamic blog post fetching
+  // For now, we'll add the main blog page only
+
+  return sitemapEntries
+}
+
+/**
+ * Generate sitemap for a specific state subdomain
+ *
+ * This function is called by state-specific sitemap.ts files
+ * located in each state's app directory (e.g., app/tx/sitemap.ts)
+ */
+export function generateStateSubdomainSitemap(stateCode: string): MetadataRoute.Sitemap {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
+  const stateMetadata = STATE_METADATA[stateCode]
+
+  if (!stateMetadata) {
+    return []
+  }
+
+  const subdomainUrl = `https://${stateMetadata.slug}.${baseUrl.replace('https://', '')}`
+  const lastModified = new Date()
+  const sitemapEntries: MetadataRoute.Sitemap = []
+
+  // State homepage
+  sitemapEntries.push({
+    url: subdomainUrl,
+    lastModified,
+    changeFrequency: 'weekly',
+    priority: 1.0,
+  })
+
+  // State-specific pages
+  const statePaths = [
+    { path: '/about', priority: 0.8 },
+    { path: '/contact', priority: 0.8 },
+    { path: '/how-it-works', priority: 0.8 },
+    { path: '/faq', priority: 0.8 },
+    { path: '/services', priority: 0.9 },
+    { path: '/counties', priority: 0.9 },
+  ]
+
+  for (const route of statePaths) {
+    sitemapEntries.push({
+      url: `${subdomainUrl}${route.path}`,
+      lastModified,
+      changeFrequency: 'monthly' as any,
+      priority: route.priority,
+    })
+  }
+
+  return sitemapEntries
+}
+
+/**
+ * Get all state subdomain sitemap URLs for the sitemap index
+ */
+export function getStateSubdomainSitemapUrls(): string[] {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
+  const stateCodes = getSupportedStateCodes()
+  const sitemapUrls: string[] = []
+
+  for (const stateCode of stateCodes) {
+    const stateMetadata = STATE_METADATA[stateCode]
+    if (stateMetadata) {
+      const sitemapUrl = `https://${stateMetadata.slug}.${baseUrl.replace('https://', '')}/sitemap.xml`
+      sitemapUrls.push(sitemapUrl)
+    }
+  }
+
+  return sitemapUrls
+}

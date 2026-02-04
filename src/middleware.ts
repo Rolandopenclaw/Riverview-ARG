@@ -109,7 +109,7 @@ export function middleware(request: NextRequest) {
 
   // Handle state subdomain routing
   if (subdomain && subdomain in STATE_SUBDOMAINS) {
-    const stateCode = STATE_SUBDOMAINS[subdomain as StateSubdomain]
+    const stateCode = STATE_SUBDOMAINS[subdomain]
 
     // Rewrite to state-specific pages
     // For example: texas.riverviewassetsrecoverygroup.com/counties/harris

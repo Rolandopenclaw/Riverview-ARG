@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import { organizationSchema } from "@/lib/seo";
+import { generateMultiLocationOrganizationSchema } from "@/lib/schema";
 import { Header } from "@/components/sections/header";
 import { Footer } from "@/components/sections/footer";
 import RiverviewChatWidget from "@/components/chat/RiverviewChatWidget";
@@ -80,7 +80,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationSchema),
+            __html: JSON.stringify(generateMultiLocationOrganizationSchema()),
           }}
         />
       </head>

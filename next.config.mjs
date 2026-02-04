@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Enable static export for Netlify
-  output: 'export',
+  // Disable static export to enable middleware (required for subdomain routing)
+  // output: 'export', // REMOVED: Middleware cannot work with static export
   trailingSlash: true,
   
   // Disable image optimization for static export

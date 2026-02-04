@@ -1,0 +1,289 @@
+{
+  "templateVersion": "1.0",
+  "lastUpdated": "2026-02-04",
+  "project": "Riverview Assets Recovery Multi-State Expansion",
+  "instructions": {
+    "usage": "Copy this template for each county research. Replace all placeholder values with actual research data.",
+    "requiredFields": "All fields are required for complete county page generation.",
+    "fieldTypes": {
+      "string": "Plain text value",
+      "array": "List of values in square brackets",
+      "number": "Numeric value",
+      "object": "Nested data structure"
+    }
+  },
+  "countyData": {
+    "countyInfo": {
+      "name": "County Name",
+      "state": "State Abbreviation (e.g., FL, TX, GA)",
+      "seat": "County Seat City Name",
+      "population": "Formatted population (e.g., '2.7M', '725,000', '1,471,968')",
+      "clerk": "Full Name of County Clerk",
+      "courthouse": "Full Street Address, City, State ZIP",
+      "phone": "(XXX) XXX-XXXX",
+      "website": "clerk.website.com (without https://)",
+      "establishedYear": "YYYY",
+      "area": "X,XXX sq miles",
+      "majorCities": [
+        "City 1",
+        "City 2",
+        "City 3",
+        "City 4",
+        "City 5",
+        "City 6 (optional)",
+        "City 7 (optional)",
+        "City 8 (optional)"
+      ],
+      "neighboringCounties": [
+        "County 1",
+        "County 2",
+        "County 3",
+        "County 4",
+        "County 5 (optional)"
+      ]
+    },
+    "deadlines": {
+      "taxDeed": "Specific deadline from state statute (e.g., '3 years from date of tax deed sale')",
+      "foreclosure": "Specific deadline (e.g., 'Varies - typically 120 days to 2 years')",
+      "sheriffSale": "Specific deadline (e.g., 'Contact clerk within 10 days of discovery')",
+      "generalRule": "General guidance (e.g., 'Act immediately upon discovery')"
+    },
+    "faqs": [
+      {
+        "question": "How long do I have to claim surplus funds in [County Name]?",
+        "answer": "Detailed, county-specific answer including all deadlines, references to state statutes, and any county-specific procedures or enforcement patterns."
+      },
+      {
+        "question": "Where is the [County Name] Courthouse located?",
+        "answer": "Full address, phone number, office hours, parking information, and any specific instructions for visiting the clerk's office."
+      },
+      {
+        "question": "What makes [County Name] surplus recovery unique?",
+        "answer": "Description of county's unique characteristics: market dynamics, economic drivers, property types, demographic trends, and any special procedural considerations."
+      },
+      {
+        "question": "How much are surplus funds typically worth in [County Name]?",
+        "answer": "Typical surplus ranges with context: property types that generate higher amounts, market conditions that affect values, and examples of different scenarios."
+      },
+      {
+        "question": "Can I claim surplus funds if I live outside [County Name] or outside the state?",
+        "answer": "Information about out-of-state claims, international claim procedures, required documentation for remote claimants, and any special considerations."
+      },
+      {
+        "question": "What types of properties generate surplus in [County Name]?",
+        "answer": "Description of property types common in the county: residential, commercial, agricultural, industrial, waterfront, luxury, etc., with examples."
+      }
+    ],
+    "processSteps": [
+      {
+        "step": 1,
+        "title": "Property Research",
+        "description": "County-specific description of how properties are researched, including any unique record systems, online databases, or special considerations."
+      },
+      {
+        "step": 2,
+        "title": "Documentation Preparation",
+        "description": "County-specific documentation requirements, any special forms needed, identification requirements, and unique preparation considerations."
+      },
+      {
+        "step": 3,
+        "title": "[County Seat] Filing",
+        "description": "Specific filing location in the county seat, office details, filing methods (in-person, mail, electronic), and processing information."
+      },
+      {
+        "step": 4,
+        "title": "Fund Recovery",
+        "description": "How funds are disbursed, timing expectations, payment methods, and any county-specific procedures for fund distribution."
+      }
+    ],
+    "marketInsights": {
+      "marketType": "Choose one: coastal/luxury, metropolitan, agricultural, industrial, growth-corridor, college-town, military, mixed-economy",
+      "majorEconomicDrivers": [
+        {
+          "name": "Economic Driver or Landmark Name",
+          "type": "Choose one: port, airport, university, military-base, employer, industry, tourism, infrastructure",
+          "description": "Detailed description of this driver's impact on property values and surplus fund opportunities. Include specific statistics if available (jobs, economic impact, etc.)."
+        },
+        {
+          "name": "Second Economic Driver",
+          "type": "Choose one: port, airport, university, military-base, employer, industry, tourism, infrastructure",
+          "description": "Detailed description including economic impact and connection to property values."
+        },
+        {
+          "name": "Third Economic Driver",
+          "type": "Choose one: port, airport, university, military-base, employer, industry, tourism, infrastructure",
+          "description": "Detailed description including economic impact and connection to property values."
+        },
+        {
+          "name": "Fourth Economic Driver (optional)",
+          "type": "Choose one: port, airport, university, military-base, employer, industry, tourism, infrastructure",
+          "description": "Detailed description including economic impact and connection to property values."
+        }
+      ],
+      "legalRequirements": [
+        {
+          "name": "State Statute Citation (e.g., Florida Statute 197.582)",
+          "description": "How this statute applies to this county, any county-specific interpretations or procedures, and practical implications for claimants."
+        },
+        {
+          "name": "County-Specific Legal Requirement",
+          "description": "Any unique county procedures, local court rules, or special requirements specific to this county's surplus fund process."
+        },
+        {
+          "name": "Special Property Type Considerations",
+          "description": "Special procedures for high-value properties, commercial properties, agricultural properties, or other unique property types common in this county."
+        },
+        {
+          "name": "Ownership Structure Considerations (optional)",
+          "description": "Procedures for complex ownership structures: corporate, LLC, international, trusts, estates, or other special situations."
+        }
+      ]
+    },
+    "marketStatistics": [
+      {
+        "value": "$XXX,XXX",
+        "label": "Median Home Value",
+        "context": "Additional context: annual change, comparison to state/national average, or trend information"
+      },
+      {
+        "value": "X.XM or XXX,XXX",
+        "label": "County Population",
+        "context": "Ranking within state, growth rate, or demographic information"
+      },
+      {
+        "value": "$XXK - $XXXK",
+        "label": "Typical Surplus Range",
+        "context": "Factors affecting this range: property types, locations, market conditions"
+      },
+      {
+        "value": "XX%",
+        "label": "Market-Specific Statistic",
+        "context": "Relevance to surplus recovery: international buyers, appreciation rate, etc."
+      }
+    ],
+    "communities": [
+      {
+        "name": "City/Community Name",
+        "description": "2-3 sentence description of the community including location, character, and key features.",
+        "propertyValueRange": "$XXXK - $XXXK",
+        "surplusPotential": "$XXK - $XXXK",
+        "characteristics": [
+          "Specific characteristic 1 (e.g., waterfront, historic, master-planned)",
+          "Specific characteristic 2 (e.g., golf course, downtown, suburban)",
+          "Specific characteristic 3 (e.g., luxury, family-oriented, commercial hub)",
+          "Specific characteristic 4 (optional)",
+          "Specific characteristic 5 (optional)"
+        ]
+      },
+      {
+        "name": "Second Community Name",
+        "description": "2-3 sentence description.",
+        "propertyValueRange": "$XXXK - $XXXK",
+        "surplusPotential": "$XXK - $XXXK",
+        "characteristics": [
+          "Characteristic 1",
+          "Characteristic 2",
+          "Characteristic 3",
+          "Characteristic 4 (optional)",
+          "Characteristic 5 (optional)"
+        ]
+      },
+      {
+        "name": "Third Community Name",
+        "description": "2-3 sentence description.",
+        "propertyValueRange": "$XXXK - $XXXK",
+        "surplusPotential": "$XXK - $XXXK",
+        "characteristics": [
+          "Characteristic 1",
+          "Characteristic 2",
+          "Characteristic 3",
+          "Characteristic 4 (optional)",
+          "Characteristic 5 (optional)"
+        ]
+      },
+      {
+        "name": "Fourth Community Name",
+        "description": "2-3 sentence description.",
+        "propertyValueRange": "$XXXK - $XXXK",
+        "surplusPotential": "$XXK - $XXXK",
+        "characteristics": [
+          "Characteristic 1",
+          "Characteristic 2",
+          "Characteristic 3",
+          "Characteristic 4 (optional)",
+          "Characteristic 5 (optional)"
+        ]
+      },
+      {
+        "name": "Fifth Community Name",
+        "description": "2-3 sentence description.",
+        "propertyValueRange": "$XXXK - $XXXK",
+        "surplusPotential": "$XXK - $XXXK",
+        "characteristics": [
+          "Characteristic 1",
+          "Characteristic 2",
+          "Characteristic 3",
+          "Characteristic 4 (optional)",
+          "Characteristic 5 (optional)"
+        ]
+      },
+      {
+        "name": "Sixth Community Name",
+        "description": "2-3 sentence description.",
+        "propertyValueRange": "$XXXK - $XXXK",
+        "surplusPotential": "$XXK - $XXXK",
+        "characteristics": [
+          "Characteristic 1",
+          "Characteristic 2",
+          "Characteristic 3",
+          "Characteristic 4 (optional)",
+          "Characteristic 5 (optional)"
+        ]
+      }
+    ],
+    "seoMetadata": {
+      "title": "Recover Surplus Funds in [County Name], [State] - Expert Recovery Services",
+      "description": "Professional surplus funds recovery in [County Name], [State]. Expert assistance with tax deed sales, foreclosure surplus, and county-specific procedures. Free consultation available.",
+      "path": "/counties/[county-slug]",
+      "keywords": [
+        "[County Name] surplus funds",
+        "[County Seat] surplus recovery",
+        "[County Name] tax deed surplus",
+        "foreclosure surplus [County Name]",
+        "surplus funds recovery [County Seat] [State]",
+        "[County Name] courthouse surplus",
+        "[Major City 1] surplus funds",
+        "[Major City 2] surplus recovery",
+        "[Major City 3] surplus funds"
+      ]
+    }
+  },
+  "researchMetadata": {
+    "researcherName": "Your Name",
+    "researchDate": "YYYY-MM-DD",
+    "sources": [
+      "Source 1 (e.g., County Clerk Official Website: URL)",
+      "Source 2 (e.g., State Statute: Citation)",
+      "Source 3 (e.g., U.S. Census Bureau)",
+      "Source 4 (e.g., County Economic Development Council)",
+      "Source 5 (e.g., Chamber of Commerce)"
+    ],
+    "verificationStatus": {
+      "clerkInfoVerified": true,
+      "deadlinesVerified": true,
+      "courthouseAddressVerified": true,
+      "phoneNumberVerified": true,
+      "marketDataCurrent": true,
+      "legalInfoReviewed": true
+    },
+    "notes": "Any additional notes about the research process, challenges encountered, or information that couldn't be verified."
+  },
+  "usageNotes": {
+    "copying": "Copy this entire template for each county. Replace all placeholder text with actual research data.",
+    "formatting": "Maintain JSON structure. Use double quotes for strings. No trailing commas.",
+    "arrays": "Include 5-8 major cities, 3-4 economic drivers, 6 communities minimum.",
+    "customization": "Adapt the 'marketType' and community descriptions to match county characteristics.",
+    "verification": "Always verify deadlines and procedures with official county sources.",
+    "consistency": "Use consistent formatting across counties in the same state."
+  }
+}

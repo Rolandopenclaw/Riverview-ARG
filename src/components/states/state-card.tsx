@@ -1,0 +1,67 @@
+import Link from "next/link"
+import { StateData } from "@/lib/states-data"
+import { ArrowRight, Users, MapPin } from "lucide-react"
+
+interface StateCardProps {
+  state: StateData
+}
+
+export function StateCard({ state }: StateCardProps) {
+  return (
+    <Link
+      href={`/states/${state.slug}`}
+      className="group relative bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200 hover:border-blue-500"
+    >
+      {/* Gradient Background Header */}
+      <div className={`h-32 bg-gradient-to-br ${state.color} relative overflow-hidden`}>
+        <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors" />
+        <div className="absolute bottom-4 left-4 right-4">
+          <h3 className="text-2xl font-bold text-white">{state.name}</h3>
+          <p className="text-white/90 text-sm">{state.abbreviation}</p>
+        </div>
+      </div>
+
+      {/* Content */}
+      <div className="p-5">
+        <p className="text-gray-600 text-sm line-clamp-2 mb-4 min-h-[40px]">
+          {state.description}
+        </p>
+
+        {/* Stats */}
+        <div className="grid grid-cols-2 gap-3 mb-4">
+          <div className="flex items-center gap-2 text-sm">
+            <Users className="h-4 w-4 text-blue-600" />
+            <div>
+              <p className="font-semibold text-gray-900">{state.population}</p>
+              <p className="text-gray-500 text-xs">Population</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-2 text-sm">
+            <MapPin className="h-4 w-4 text-blue-600" />
+            <div>
+              <p className="font-semibold text-gray-900">{state.countiesCount}</p>
+              <p className="text-gray-500 text-xs">Counties</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Top Counties Preview */}
+        <div className="mb-4">
+          <p className="text-xs font-semibold text-gray-700 mb-1">Top Counties:</p>
+          <p className="text-xs text-gray-600">
+            {state.topCounties.slice(0, 3).join(", ")}
+            {state.topCounties.length > 3 && "..."}
+          </p>
+        </div>
+
+        {/* CTA */}
+        <div className="flex items-center justify-between">
+          <span className="text-sm font-medium text-blue-600 group-hover:text-blue-700">
+            Explore {state.name}
+          </span>
+          <ArrowRight className="h-4 w-4 text-blue-600 group-hover:translate-x-1 transition-transform" />
+        </div>
+      </div>
+    </Link>
+  )
+}

@@ -1,0 +1,155 @@
+export interface StateData {
+  id: string
+  name: string
+  abbreviation: string
+  slug: string
+  subdomain: string
+  population: string
+  countiesCount: number
+  description: string
+  image: string
+  capital: string
+  topCounties: string[]
+  deadline: string
+  color: string
+}
+
+export const statesData: StateData[] = [
+  {
+    id: "florida",
+    name: "Florida",
+    abbreviation: "FL",
+    slug: "florida",
+    subdomain: "florida",
+    population: "23.3M",
+    countiesCount: 67,
+    description: "Comprehensive surplus funds recovery across all 67 Florida counties. From Miami to Pensacola, we help property owners recover tax deed and foreclosure surplus funds.",
+    image: "/images/states/florida.jpg",
+    capital: "Tallahassee",
+    topCounties: ["Miami-Dade", "Broward", "Palm Beach", "Hillsborough", "Orange"],
+    deadline: "Varies by county (1-4 years)",
+    color: "from-blue-600 to-blue-800"
+  },
+  {
+    id: "texas",
+    name: "Texas",
+    abbreviation: "TX",
+    slug: "texas",
+    subdomain: "texas",
+    population: "30.5M",
+    countiesCount: 254,
+    description: "Expert surplus recovery services across Texas. We navigate the unique county-specific procedures to help you recover your excess funds.",
+    image: "/images/states/texas.jpg",
+    capital: "Austin",
+    topCounties: ["Harris", "Dallas", "Tarrant", "Bexar", "Travis"],
+    deadline: "Varies by county (1-2 years)",
+    color: "from-red-600 to-red-800"
+  },
+  {
+    id: "georgia",
+    name: "Georgia",
+    abbreviation: "GA",
+    slug: "georgia",
+    subdomain: "georgia",
+    population: "11.0M",
+    countiesCount: 159,
+    description: "Helping Georgia property owners recover surplus funds from tax sales and foreclosures across all 159 counties.",
+    image: "/images/states/georgia.jpg",
+    capital: "Atlanta",
+    topCounties: ["Fulton", "Gwinnett", "Cobb", "DeKalb", "Chatham"],
+    deadline: "Varies by county",
+    color: "from-green-600 to-green-800"
+  },
+  {
+    id: "alabama",
+    name: "Alabama",
+    abbreviation: "AL",
+    slug: "alabama",
+    subdomain: "alabama",
+    population: "5.1M",
+    countiesCount: 67,
+    description: "Professional surplus recovery services throughout Alabama. We understand local procedures and help maximize your recovery.",
+    image: "/images/states/alabama.jpg",
+    capital: "Montgomery",
+    topCounties: ["Jefferson", "Mobile", "Madison", "Baldwin", "Shelby"],
+    deadline: "Varies by county (6-12 months)",
+    color: "from-yellow-600 to-yellow-800"
+  },
+  {
+    id: "north-carolina",
+    name: "North Carolina",
+    abbreviation: "NC",
+    slug: "north-carolina",
+    subdomain: "northcarolina",
+    population: "10.7M",
+    countiesCount: 100,
+    description: "North Carolina surplus fund recovery experts. We handle the complex procedures to help you recover what's rightfully yours.",
+    image: "/images/states/north-carolina.jpg",
+    capital: "Raleigh",
+    topCounties: ["Wake", "Mecklenburg", "Guilford", "Forsyth", "Durham"],
+    deadline: "Varies by county",
+    color: "from-blue-500 to-blue-700"
+  },
+  {
+    id: "tennessee",
+    name: "Tennessee",
+    abbreviation: "TN",
+    slug: "tennessee",
+    subdomain: "tennessee",
+    population: "7.1M",
+    countiesCount: 95,
+    description: "Expert surplus recovery across Tennessee. From Nashville to Memphis, we help property owners navigate the recovery process.",
+    image: "/images/states/tennessee.jpg",
+    capital: "Nashville",
+    topCounties: ["Shelby", "Davidson", "Knox", "Hamilton", "Sumner"],
+    deadline: "Varies by county",
+    color: "from-indigo-600 to-indigo-800"
+  },
+  {
+    id: "california",
+    name: "California",
+    abbreviation: "CA",
+    slug: "california",
+    subdomain: "california",
+    population: "39.0M",
+    countiesCount: 58,
+    description: "California surplus fund recovery specialists. We navigate the complex county procedures to help you recover excess funds.",
+    image: "/images/states/california.jpg",
+    capital: "Sacramento",
+    topCounties: ["Los Angeles", "San Diego", "Orange", "Riverside", "San Bernardino"],
+    deadline: "Varies by county (1-3 years)",
+    color: "from-yellow-500 to-orange-600"
+  },
+  {
+    id: "colorado",
+    name: "Colorado",
+    abbreviation: "CO",
+    slug: "colorado",
+    subdomain: "colorado",
+    population: "5.9M",
+    countiesCount: 64,
+    description: "Professional surplus recovery services across Colorado. We help property owners recover funds from tax sales and foreclosures.",
+    image: "/images/states/colorado.jpg",
+    capital: "Denver",
+    topCounties: ["Denver", "El Paso", "Arapahoe", "Jefferson", "Douglas"],
+    deadline: "Varies by county",
+    color: "from-cyan-600 to-cyan-800"
+  }
+]
+
+export function getStateById(id: string): StateData | undefined {
+  return statesData.find(state => state.id === id)
+}
+
+export function getStateBySlug(slug: string): StateData | undefined {
+  return statesData.find(state => state.slug === slug)
+}
+
+export function getStatesBySearch(query: string): StateData[] {
+  const lowerQuery = query.toLowerCase()
+  return statesData.filter(state =>
+    state.name.toLowerCase().includes(lowerQuery) ||
+    state.abbreviation.toLowerCase().includes(lowerQuery) ||
+    state.topCounties.some(county => county.toLowerCase().includes(lowerQuery))
+  )
+}

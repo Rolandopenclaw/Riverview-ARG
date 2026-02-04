@@ -4,6 +4,7 @@ import { generateCountyLocalBusinessSchema } from "@/lib/schema"
 import { generateHreflangTags, hreflangToMetadata } from "@/lib/hreflang"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { CourthouseImage, GoogleMapsEmbed } from "@/components/county"
 import {
   ArrowRight,
   MapPin,
@@ -219,6 +220,48 @@ export default function MiamiDadeCountyPage() {
                   <p className="text-gray-600">{countyInfo.establishedYear}</p>
                   <p className="text-sm text-gray-500">{countyInfo.area}</p>
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Courthouse Visuals - Image & Map */}
+        <section className="py-16 bg-white">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Visit the Miami-Dade County Courthouse
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                View the courthouse and get interactive directions to the Miami-Dade County Clerk&apos;s office.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+              {/* Courthouse Image */}
+              <div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Miami-Dade County Courthouse</h3>
+                <CourthouseImage
+                  src="/images/courthouses/miami-dade-county-courthouse.jpg"
+                  alt="Miami-Dade County Courthouse building located at 73 W Flagler St, Miami, FL"
+                  countyName="Miami-Dade"
+                  className="w-full h-80"
+                  priority={true}
+                />
+                <p className="mt-4 text-sm text-gray-600">
+                  The historic Miami-Dade County Courthouse in downtown Miami handles all surplus fund claims and county court proceedings.
+                </p>
+              </div>
+
+              {/* Interactive Map */}
+              <div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Interactive Location Map</h3>
+                <GoogleMapsEmbed
+                  countyName="Miami-Dade"
+                  courthouseAddress="73 W Flagler St, Miami, FL 33130"
+                  coordinates={{ lat: 25.7617, lng: -80.1918 }}
+                  className="h-80"
+                />
               </div>
             </div>
           </div>

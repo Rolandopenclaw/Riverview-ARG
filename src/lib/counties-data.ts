@@ -29,6 +29,7 @@ export interface CountyData {
     email?: string
     website?: string
     hours?: string
+    imageUrl?: string // Optional courthouse image URL
   }
   clerk: {
     name?: string
@@ -88,7 +89,8 @@ export const floridaCounties: CountyData[] = [
       fax: "(305) 275-1120",
       email: "clerk@jud11.flcourts.org",
       website: "https://www.miami-dadeclerk.com",
-      hours: "Mon-Fri: 9:00 AM - 4:30 PM"
+      hours: "Mon-Fri: 9:00 AM - 4:30 PM",
+      imageUrl: "/images/courthouses/miami-dade-county-courthouse.jpg"
     },
     clerk: {
       name: "Harvey Ruvin",
@@ -137,7 +139,8 @@ export const floridaCounties: CountyData[] = [
       fax: "(954) 831-4015",
       email: "courts@browardclerk.org",
       website: "https://www.browardclerk.org",
-      hours: "Mon-Fri: 9:00 AM - 5:00 PM"
+      hours: "Mon-Fri: 9:00 AM - 5:00 PM",
+      imageUrl: "/images/courthouses/broward-county-courthouse.jpg"
     },
     clerk: {
       name: "Brenda D. Forman",
@@ -179,7 +182,8 @@ export const floridaCounties: CountyData[] = [
       phone: "(561) 355-2996",
       fax: "(561) 355-2981",
       website: "https://www.mypalmbeachclerk.com",
-      hours: "Mon-Fri: 8:30 AM - 5:00 PM"
+      hours: "Mon-Fri: 8:30 AM - 5:00 PM",
+      imageUrl: "/images/courthouses/palm-beach-county-courthouse.jpg"
     },
     clerk: {
       name: "Joseph Abruzzo",
@@ -1537,7 +1541,7 @@ export const northCarolinaCounties: CountyData[] = [
       website: "https://www.guilfordcountync.gov",
       hours: "Mon-Fri: 8:30 AM - 5:00 PM"
     },
-    clerk: "",
+    clerk: { title: "", office: "" },
     deadlines: {
       taxDeedSurplus: "Varies by case",
       foreclosureSurplus: "Varies by case",
@@ -1575,7 +1579,7 @@ export const northCarolinaCounties: CountyData[] = [
       website: "https://www.forsyth.cc",
       hours: "Mon-Fri: 8:30 AM - 5:00 PM"
     },
-    clerk: "",
+    clerk: { title: "", office: "" },
     deadlines: {
       taxDeedSurplus: "Varies by case",
       foreclosureSurplus: "Varies by case",
@@ -1613,7 +1617,7 @@ export const northCarolinaCounties: CountyData[] = [
       website: "https://www.dconc.gov",
       hours: "Mon-Fri: 8:30 AM - 5:00 PM"
     },
-    clerk: "",
+    clerk: { title: "", office: "" },
     deadlines: {
       taxDeedSurplus: "Varies by case",
       foreclosureSurplus: "Varies by case",
@@ -1950,8 +1954,7 @@ export const californiaCounties: CountyData[] = [
     geography: {
       coordinates: { lat: 32.7157, lng: -117.1611 },
       area: "4,206 sq mi",
-      neighbors: ["Orange", "Riverside", "Imperial"],
-      neighborsAlt: ["Baja California (MX)"]
+      neighbors: ["Orange", "Riverside", "Imperial", "Baja California (MX)"]
     },
     demographics: {
       medianIncome: "$79,000",

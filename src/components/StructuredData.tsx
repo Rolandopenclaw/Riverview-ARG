@@ -76,7 +76,7 @@ export function StateSubdomainStructuredData(stateCode: string) {
 
   if (!stateMetadata) return null
 
-  const schemas: Record<string, unknown>[] = [
+  const schemas = [
     generateStateLocalBusinessSchema(stateCode),
     generateServiceSchema(
       `${stateMetadata.name} Tax Deed Surplus Recovery`,
@@ -88,7 +88,7 @@ export function StateSubdomainStructuredData(stateCode: string) {
       `Step-by-step guide to claiming surplus funds in ${stateMetadata.name}`,
       DEFAULT_HOWTO_STEPS
     ),
-  ].filter((schema): schema is Record<string, unknown> => schema !== null)
+  ].filter((schema): schema is NonNullable<typeof schema> => schema !== null)
 
   return <StructuredData data={schemas} />
 }

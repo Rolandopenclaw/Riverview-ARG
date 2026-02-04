@@ -190,7 +190,8 @@ export function validateHreflangTags(tags: HreflangTag[]): {
   const langCodes = tags.map(tag => tag.lang)
   const duplicates = langCodes.filter((item, index) => langCodes.indexOf(item) !== index)
   if (duplicates.length > 0) {
-    errors.push(`Duplicate hreflang codes: ${[...new Set(duplicates)].join(', ')}`)
+    const uniqueDuplicates = Array.from(new Set(duplicates))
+    errors.push(`Duplicate hreflang codes: ${uniqueDuplicates.join(', ')}`)
   }
 
   return {

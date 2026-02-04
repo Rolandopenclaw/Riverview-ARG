@@ -2,6 +2,7 @@ import { Metadata } from "next"
 import { generateSEO } from "@/lib/seo"
 import { generateCountyLocalBusinessSchema } from "@/lib/schema"
 import { generateHreflangTags, hreflangToMetadata } from "@/lib/hreflang"
+import { Breadcrumbs, NeighboringCounties, PopularCounties } from "@/components/seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { CourthouseImage, GoogleMapsEmbed } from "@/components/county"
@@ -173,6 +174,17 @@ export function CountyPageTemplate({ county, statePath }: CountyPageTemplateProp
       />
 
       <div className="min-h-screen bg-white">
+        {/* Breadcrumbs Navigation */}
+        <div className="bg-white border-b border-gray-200">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <Breadcrumbs items={[
+              { name: "Home", href: "/" },
+              { name: "Counties", href: "/counties" },
+              { name: `${county.name} County`, href: `/counties/${county.slug}`, current: true }
+            ]} />
+          </div>
+        </div>
+
         {/* Hero Section */}
         <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -662,6 +674,25 @@ export function CountyPageTemplate({ county, statePath }: CountyPageTemplateProp
                 </Button>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* Related Counties - Neighboring Counties */}
+        {county.geography.neighbors.length > 0 && (
+          <section className="py-16 bg-white">
+            <div className="mx-auto max-w-7xl px-6 lg:px-8">
+              <NeighboringCounties
+                currentCounty={county.name}
+                neighboringCounties={county.geography.neighbors}
+              />
+            </div>
+          </section>
+        )}
+
+        {/* Related Counties - Popular Counties */}
+        <section className="py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <PopularCounties limit={6} />
           </div>
         </section>
 

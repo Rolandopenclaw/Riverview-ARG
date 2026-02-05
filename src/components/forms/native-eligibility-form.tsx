@@ -223,6 +223,8 @@ export function NativeEligibilityForm() {
               className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all"
               placeholder="8134444241"
               aria-describedby="phone-hint"
+              {/* Feature #88: Mask phone number in heat map recordings for privacy */}
+              data-clarity-mask="true"
             />
             <p id="phone-hint" className="mt-1 text-sm text-gray-500">
               10-digit phone number for contact
@@ -246,6 +248,8 @@ export function NativeEligibilityForm() {
               className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all"
               placeholder="john@example.com"
               aria-describedby="email-hint"
+              {/* Feature #88: Mask email in heat map recordings for privacy */}
+              data-clarity-mask="true"
             />
             <p id="email-hint" className="mt-1 text-sm text-gray-500">
               For eligibility results and follow-up

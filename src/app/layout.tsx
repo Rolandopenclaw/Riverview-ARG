@@ -12,6 +12,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { GA_MEASUREMENT_ID } from "@/lib/ga4";
 import Script from "next/script";
 import { GA4Tracker } from "@/components/analytics/GA4Tracker";
+import { ClarityTracker } from "@/components/analytics/ClarityTracker";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -162,6 +163,9 @@ export default function RootLayout({
 
         {/* Feature #85: GA4 Route Change Tracking */}
         <GA4Tracker />
+
+        {/* Feature #88: Microsoft Clarity Heat Mapping & Analytics */}
+        <ClarityTracker />
       </body>
     </html>
   );

@@ -15,7 +15,7 @@
  * - Performance budget monitoring
  */
 
-import { onCLS, onFID, onLCP, onFCP, onTTFB } from 'web-vitals';
+import { onCLS, onINP, onLCP, onFCP, onTTFB } from 'web-vitals';
 
 /**
  * Performance metric interface
@@ -35,7 +35,7 @@ export interface PerformanceMetric {
 export const PERFORMANCE_BUDGETS = {
   // Core Web Vitals
   LCP: { good: 2500, poor: 4000 }, // Largest Contentful Paint
-  FID: { good: 100, poor: 300 }, // First Input Delay (ms)
+  INP: { good: 200, poor: 500 }, // Interaction to Next Paint (ms) - replaces FID
   CLS: { good: 0.1, poor: 0.25 }, // Cumulative Layout Shift (score)
   FCP: { good: 1800, poor: 3000 }, // First Contentful Paint
   TTFB: { good: 800, poor: 1800 }, // Time to First Byte
@@ -214,9 +214,9 @@ export function initPerformanceTracking() {
     processMetric('LCP', metric.value);
   });
 
-  // Track First Input Delay (FID)
-  onFID((metric) => {
-    processMetric('FID', metric.value);
+  // Track Interaction to Next Paint (INP) - replaces FID
+  onINP((metric) => {
+    processMetric('INP', metric.value);
   });
 
   // Track Cumulative Layout Shift (CLS)

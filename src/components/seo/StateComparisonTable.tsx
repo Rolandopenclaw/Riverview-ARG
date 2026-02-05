@@ -31,31 +31,31 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
             <th className="px-6 py-4 text-left font-semibold">State</th>
             <th className="px-6 py-4 text-left font-semibold">
               <div className="flex items-center gap-2">
-                <Clock className="h-4 w-4" />
+                <Clock className="h-4 w-4" aria-hidden="true" />
                 Tax Deed Deadline
               </div>
             </th>
             <th className="px-6 py-4 text-left font-semibold">
               <div className="flex items-center gap-2">
-                <Clock className="h-4 w-4" />
+                <Clock className="h-4 w-4" aria-hidden="true" />
                 Foreclosure Deadline
               </div>
             </th>
             <th className="px-6 py-4 text-left font-semibold">
               <div className="flex items-center gap-2">
-                <FileText className="h-4 w-4" />
+                <FileText className="h-4 w-4" aria-hidden="true" />
                 Claim Form
               </div>
             </th>
             <th className="px-6 py-4 text-left font-semibold">
               <div className="flex items-center gap-2">
-                <Scale className="h-4 w-4" />
+                <Scale className="h-4 w-4" aria-hidden="true" />
                 Court Approval
               </div>
             </th>
             <th className="px-6 py-4 text-left font-semibold">
               <div className="flex items-center gap-2">
-                <Clock className="h-4 w-4" />
+                <Clock className="h-4 w-4" aria-hidden="true" />
                 Processing Time
               </div>
             </th>
@@ -80,7 +80,7 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
                     state.taxDeedDeadline.includes("1") ? "text-red-500" :
                     state.taxDeedDeadline.includes("2") ? "text-yellow-500" :
                     "text-green-500"
-                  }`} />
+                  }`} aria-hidden="true" />
                   <span className="text-gray-700">{state.taxDeedDeadline}</span>
                 </div>
               </td>

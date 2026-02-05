@@ -53,7 +53,7 @@ export function Breadcrumbs({ items, className = "" }: BreadcrumbsProps) {
           {items.map((item, index) => (
             <li key={index} className="flex items-center">
               {index > 0 && (
-                <ChevronRight className="h-4 w-4 text-gray-400 mx-2" />
+                <ChevronRight className="h-4 w-4 text-gray-400 mx-2" aria-hidden="true" />
               )}
 
               {item.current ? (

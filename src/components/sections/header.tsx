@@ -132,7 +132,7 @@ export function Header() {
             </Button>
             <Button variant="outline" asChild>
               <Link href="tel:+1-813-444-4241" className="flex items-center">
-                <Phone className="h-4 w-4 mr-2" />
+                <Phone className="h-4 w-4 mr-2" aria-hidden="true" />
                 Call Now
               </Link>
             </Button>
@@ -149,9 +149,9 @@ export function Header() {
               aria-label={mobileMenuOpen ? "Close mobile menu" : "Open mobile menu"}
             >
               {mobileMenuOpen ? (
-                <X className="h-6 w-6" />
+                <X className="h-6 w-6" aria-hidden="true" />
               ) : (
-                <Menu className="h-6 w-6" />
+                <Menu className="h-6 w-6" aria-hidden="true" />
               )}
             </Button>
           </div>
@@ -193,7 +193,7 @@ export function Header() {
                     onClick={closeMobileMenu}
                     role="menuitem"
                   >
-                    <Phone className="h-4 w-4 mr-2" />
+                    <Phone className="h-4 w-4 mr-2" aria-hidden="true" />
                     Call Now
                   </Link>
                 </Button>

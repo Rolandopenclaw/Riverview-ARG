@@ -20,7 +20,7 @@ export function StateSearch({ onSearch, resultCount, totalCount }: StateSearchPr
   return (
     <div className="max-w-2xl mx-auto">
       <div className="relative">
-        <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" />
+        <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" aria-hidden="true" />
         <input
           type="text"
           value={query}

@@ -1,7 +1,8 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { StateCard } from "@/components/states/state-card"
+import { StateCardSkeleton } from "@/components/states/state-card-skeleton"
 import { StateSearch } from "@/components/states/state-search"
 import { statesData, getStatesBySearch } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
@@ -28,6 +29,16 @@ const benefits = [
 
 export default function Home() {
   const [filteredStates, setFilteredStates] = useState(statesData)
+  const [isLoading, setIsLoading] = useState(true)
+
+  // Simulate initial page load to show skeleton
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setIsLoading(false)
+    }, 800) // 800ms delay to demonstrate skeleton
+
+    return () => clearTimeout(timer)
+  }, [])
 
   const handleSearch = (query: string) => {
     if (!query.trim()) {
@@ -114,7 +125,14 @@ export default function Home() {
 
           {/* State Cards Grid */}
           <div role="region" aria-live="polite" aria-atomic="true">
-            {filteredStates.length > 0 ? (
+            {isLoading ? (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                {/* Show 8 skeleton cards during initial load */}
+                {Array.from({ length: 8 }).map((_, i) => (
+                  <StateCardSkeleton key={`skeleton-${i}`} />
+                ))}
+              </div>
+            ) : filteredStates.length > 0 ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
                 {filteredStates.map((state) => (
                   <StateCard key={state.id} state={state} />

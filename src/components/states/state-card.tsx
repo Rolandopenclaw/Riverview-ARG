@@ -30,14 +30,14 @@ export function StateCard({ state }: StateCardProps) {
         {/* Stats */}
         <div className="grid grid-cols-2 gap-3 mb-4">
           <div className="flex items-center gap-2 text-sm">
-            <Users className="h-4 w-4 text-blue-600" />
+            <Users className="h-4 w-4 text-blue-600" aria-hidden="true" />
             <div>
               <p className="font-semibold text-gray-900">{state.population}</p>
               <p className="text-gray-500 text-xs">Population</p>
             </div>
           </div>
           <div className="flex items-center gap-2 text-sm">
-            <MapPin className="h-4 w-4 text-blue-600" />
+            <MapPin className="h-4 w-4 text-blue-600" aria-hidden="true" />
             <div>
               <p className="font-semibold text-gray-900">{state.countiesCount}</p>
               <p className="text-gray-500 text-xs">Counties</p>
@@ -59,7 +59,7 @@ export function StateCard({ state }: StateCardProps) {
           <span className="text-sm font-medium text-blue-600 group-hover:text-blue-700">
             Explore {state.name}
           </span>
-          <ArrowRight className="h-4 w-4 text-blue-600 group-hover:translate-x-1 transition-transform" />
+          <ArrowRight className="h-4 w-4 text-blue-600 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
         </div>
       </div>
     </Link>

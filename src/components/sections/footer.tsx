@@ -45,7 +45,7 @@ export function Footer() {
             </div>
             <div className="flex space-x-6">
               <div className="flex items-center text-gray-300">
-                <Phone className="h-5 w-5 mr-2" />
+                <Phone className="h-5 w-5 mr-2" aria-hidden="true" />
                 <a href="tel:+1-813-444-4241" className="hover:text-white">
                   (813) 444-4241
                 </a>
@@ -53,7 +53,7 @@ export function Footer() {
             </div>
             <div className="flex space-x-6">
               <div className="flex items-center text-gray-300">
-                <Mail className="h-5 w-5 mr-2" />
+                <Mail className="h-5 w-5 mr-2" aria-hidden="true" />
                 <a href="mailto:contact@riverviewassetsrecoverygroup.com" className="hover:text-white">
                   contact@riverviewassetsrecoverygroup.com
                 </a>
@@ -61,7 +61,7 @@ export function Footer() {
             </div>
             <div className="flex space-x-6">
               <div className="flex items-center text-gray-300">
-                <MapPin className="h-5 w-5 mr-2" />
+                <MapPin className="h-5 w-5 mr-2" aria-hidden="true" />
                 <span>Florida, United States</span>
               </div>
             </div>

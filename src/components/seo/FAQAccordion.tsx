@@ -94,9 +94,9 @@ export function FAQAccordion({ categories, className = "" }: FAQAccordionProps) 
                         {faq.question}
                       </h3>
                       {isOpen ? (
-                        <ChevronUp className="h-5 w-5 text-blue-600 flex-shrink-0" />
+                        <ChevronUp className="h-5 w-5 text-blue-600 flex-shrink-0" aria-hidden="true" />
                       ) : (
-                        <ChevronDown className="h-5 w-5 text-blue-600 flex-shrink-0" />
+                        <ChevronDown className="h-5 w-5 text-blue-600 flex-shrink-0" aria-hidden="true" />
                       )}
                     </button>
 

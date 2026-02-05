@@ -90,9 +90,9 @@ export function StickyTableOfContents({ items, className = "" }: StickyTableOfCo
           onClick={() => setIsOpen(!isOpen)}
           className="flex items-center gap-2 bg-white border border-gray-200 rounded-lg px-4 py-2 shadow-sm text-sm font-medium text-gray-700 hover:bg-gray-50"
         >
-          <List className="h-4 w-4" />
+          <List className="h-4 w-4" aria-hidden="true" />
           Table of Contents
-          <ChevronRight className={`h-4 w-4 transition-transform ${isOpen ? 'rotate-90' : ''}`} />
+          <ChevronRight className={`h-4 w-4 transition-transform ${isOpen ? 'rotate-90' : ''}`} aria-hidden="true" />
         </button>
 
         {/* Mobile Dropdown */}

@@ -5,6 +5,7 @@ import { generateHreflangTags, hreflangToMetadata } from "@/lib/hreflang"
 import { Breadcrumbs, NeighboringCounties, PopularCounties } from "@/components/seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { Callout } from "@/components/ui/callout"
 import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, CountyPageWithSidebar } from "@/components/county"
 import {
   ArrowRight,
@@ -684,6 +685,24 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                   </Link>
                 </Button>
               </div>
+            </div>
+
+            {/* Callout Examples - Feature #52 */}
+            <div className="mt-12 space-y-6">
+              <Callout variant="info" title="Important Information">
+                We specialize in {county.name} surplus fund recovery with deep knowledge of local procedures and deadlines.
+                Our team has successfully recovered funds for hundreds of former property owners throughout {county.state}.
+              </Callout>
+
+              <Callout variant="success" title="No Upfront Fees">
+                We work on a contingency basis - you only pay if we successfully recover your surplus funds.
+                This means zero financial risk to you when you work with our experienced team.
+              </Callout>
+
+              <Callout variant="warning" title="Act Quickly">
+                {county.name} has strict deadlines for surplus fund claims. Waiting too long could mean permanent loss
+                of your entitled funds. Contact us today for a free eligibility check before time runs out.
+              </Callout>
             </div>
           </div>
         </section>

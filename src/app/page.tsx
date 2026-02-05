@@ -30,6 +30,7 @@ const benefits = [
 export default function Home() {
   const [filteredStates, setFilteredStates] = useState(statesData)
   const [isLoading, setIsLoading] = useState(true)
+  const [isFiltering, setIsFiltering] = useState(false)
 
   // Simulate initial page load to show skeleton
   useEffect(() => {
@@ -41,11 +42,18 @@ export default function Home() {
   }, [])
 
   const handleSearch = (query: string) => {
-    if (!query.trim()) {
-      setFilteredStates(statesData)
-    } else {
-      setFilteredStates(getStatesBySearch(query))
-    }
+    // Show shimmer during filtering
+    setIsFiltering(true)
+
+    // Small delay to demonstrate the shimmer effect (simulating filter operation)
+    setTimeout(() => {
+      if (!query.trim()) {
+        setFilteredStates(statesData)
+      } else {
+        setFilteredStates(getStatesBySearch(query))
+      }
+      setIsFiltering(false)
+    }, 300) // 300ms shimmer during filtering
   }
 
   return (
@@ -125,21 +133,21 @@ export default function Home() {
 
           {/* State Cards Grid */}
           <div role="region" aria-live="polite" aria-atomic="true">
-            {isLoading ? (
+            {isLoading || isFiltering ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                {/* Show 8 skeleton cards during initial load */}
-                {Array.from({ length: 8 }).map((_, i) => (
+                {/* Show skeleton cards during initial load or filtering */}
+                {Array.from({ length: isLoading ? 8 : filteredStates.length || 4 }).map((_, i) => (
                   <StateCardSkeleton key={`skeleton-${i}`} />
                 ))}
               </div>
             ) : filteredStates.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 fade-in">
                 {filteredStates.map((state) => (
                   <StateCard key={state.id} state={state} />
                 ))}
               </div>
             ) : (
-              <div className="text-center py-12">
+              <div className="text-center py-12 fade-in">
                 <MapPin className="h-16 w-16 text-gray-300 mx-auto mb-4" />
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">No states found</h3>
                 <p className="text-gray-600">Try adjusting your search terms</p>

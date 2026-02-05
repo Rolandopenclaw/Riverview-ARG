@@ -6,7 +6,9 @@ import { StateCardSkeleton } from "@/components/states/state-card-skeleton"
 import { StateSearch } from "@/components/states/state-search"
 import { StickyMobileSearch } from "@/components/states/sticky-mobile-search"
 import { GeoDetectionPrompt } from "@/components/states/geo-detection-prompt"
-import { statesData, getStatesBySearch, getStateById } from "@/lib/states-data"
+import { RegionFilter } from "@/components/states/region-filter"
+import { RegionSection } from "@/components/states/region-section"
+import { statesData, getStatesBySearch, getStateById, getStatesByRegion, getStatesByRegionFiltered, Region } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { TrustBar } from "@/components/sections/trust-bar"
 import { Button } from "@/components/ui/button"
@@ -37,6 +39,8 @@ export default function Home() {
   const isFilteringRef = useRef(false) // Use ref for immediate access
   const filterTimeoutRef = useRef<NodeJS.Timeout | null>(null)
   const [highlightedStateId, setHighlightedStateId] = useState<string | null>(null)
+  const [selectedRegion, setSelectedRegion] = useState<Region | 'All'>('All')
+  const [collapsedRegions, setCollapsedRegions] = useState<Set<Region>>(new Set())
 
   // Simulate initial page load to show skeleton
   useEffect(() => {
@@ -62,21 +66,50 @@ export default function Home() {
       clearTimeout(filterTimeoutRef.current)
     }
 
-    // Show shimmer during filtering - use a nested timeout to force React to render
-    setTimeout(() => {
-      setIsFiltering(true)
+    // Show shimmer during filtering
+    setIsFiltering(true)
 
-      // Small delay to demonstrate the shimmer effect (simulating filter operation)
-      filterTimeoutRef.current = setTimeout(() => {
-        if (!query.trim()) {
-          setFilteredStates(statesData)
-        } else {
-          setFilteredStates(getStatesBySearch(query))
-        }
-        setIsFiltering(false)
-        setHighlightedStateId(null) // Clear highlight when searching
-      }, 300) // 300ms shimmer during filtering
-    }, 0)
+    // Small delay to demonstrate the shimmer effect (simulating filter operation)
+    filterTimeoutRef.current = setTimeout(() => {
+      let results: typeof statesData
+      if (!query.trim()) {
+        results = statesData
+      } else {
+        results = getStatesBySearch(query)
+      }
+
+      // Apply region filter if one is selected
+      if (selectedRegion !== 'All') {
+        results = results.filter(state => state.region === selectedRegion)
+      }
+
+      setFilteredStates(results)
+      setIsFiltering(false)
+      setHighlightedStateId(null) // Clear highlight when searching
+    }, 300) // 300ms shimmer during filtering
+  }
+
+  const handleRegionChange = (region: Region | 'All') => {
+    setSelectedRegion(region)
+
+    if (region === 'All') {
+      setFilteredStates(statesData)
+    } else {
+      setFilteredStates(statesData.filter(state => state.region === region))
+    }
+    setHighlightedStateId(null)
+  }
+
+  const toggleRegionCollapse = (region: Region) => {
+    setCollapsedRegions(prev => {
+      const newSet = new Set(prev)
+      if (newSet.has(region)) {
+        newSet.delete(region)
+      } else {
+        newSet.add(region)
+      }
+      return newSet
+    })
   }
 
   const handleStateSelect = (stateId: string) => {
@@ -157,7 +190,7 @@ export default function Home() {
           </div>
 
           {/* Desktop Search - Only visible on desktop */}
-          <div className="mb-12 hidden sm:block">
+          <div className="mb-8 hidden sm:block">
             <StateSearch
               onSearch={handleSearch}
               resultCount={filteredStates.length}
@@ -165,7 +198,13 @@ export default function Home() {
             />
           </div>
 
-          {/* State Cards Grid - Horizontal scroll on mobile, grid on desktop */}
+          {/* Region Filter - Always visible */}
+          <RegionFilter
+            selectedRegion={selectedRegion}
+            onRegionChange={handleRegionChange}
+          />
+
+          {/* State Cards by Region - Grouped layout */}
           <div role="region" aria-live="polite" aria-atomic="true">
             {isLoading || isFiltering ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
@@ -175,59 +214,68 @@ export default function Home() {
                 ))}
               </div>
             ) : filteredStates.length > 0 ? (
-              <div className="relative">
-                {/* Mobile: Horizontal scroll container with scroll snap */}
-                <div className="sm:hidden -mx-6 px-6">
-                  <div className="flex overflow-x-auto gap-4 pb-4 snap-x snap-mandatory scrollbar-hide">
-                    {filteredStates.map((state, index) => (
-                      <div
-                        key={state.id}
-                        className="flex-none w-[85vw] max-w-[340px] snap-center"
-                      >
-                        <StateCard
-                          state={state}
-                          index={index}
-                          isHighlighted={highlightedStateId === state.id}
-                        />
-                      </div>
-                    ))}
-                  </div>
-                  {/* Scroll hint indicator */}
-                  {filteredStates.length > 1 && (
-                    <div className="flex justify-center mt-2">
-                      <div className="flex gap-1.5">
-                        {filteredStates.map((_, i) => (
-                          <div
-                            key={i}
-                            className="h-1.5 rounded-full bg-blue-200"
-                            style={{
-                              width: i === 0 ? '24px' : '8px',
-                              backgroundColor: i === 0 ? '#3b82f6' : '#bfdbfe'
-                            }}
-                          />
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                </div>
+              <div className="fade-in">
+                {(() => {
+                  const groupedStates = getStatesByRegionFiltered(filteredStates)
 
-                {/* Desktop: Grid layout */}
-                <div className="hidden sm:grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 fade-in">
-                  {filteredStates.map((state, index) => (
-                    <StateCard
-                      key={state.id}
-                      state={state}
-                      index={index}
-                      isHighlighted={highlightedStateId === state.id}
-                    />
-                  ))}
-                </div>
+                  return groupedStates.map((regionGroup) => {
+                    const isCollapsed = collapsedRegions.has(regionGroup.region)
+
+                    return (
+                      <div key={regionGroup.region} className="mb-6">
+                        <RegionSection
+                          region={regionGroup.region}
+                          stateCount={regionGroup.states.length}
+                          isCollapsed={isCollapsed}
+                          onToggle={() => toggleRegionCollapse(regionGroup.region)}
+                        />
+
+                        {!isCollapsed && (
+                          <div
+                            id={`region-${regionGroup.region.toLowerCase()}-content`}
+                            className="mt-4"
+                          >
+                            {/* Mobile: Horizontal scroll container */}
+                            <div className="sm:hidden -mx-6 px-6">
+                              <div className="flex overflow-x-auto gap-4 pb-4 snap-x snap-mandatory scrollbar-hide">
+                                {regionGroup.states.map((state, index) => (
+                                  <div
+                                    key={state.id}
+                                    className="flex-none w-[85vw] max-w-[340px] snap-center"
+                                  >
+                                    <StateCard
+                                      state={state}
+                                      index={index}
+                                      isHighlighted={highlightedStateId === state.id}
+                                    />
+                                  </div>
+                                ))}
+                              </div>
+                            </div>
+
+                            {/* Desktop: Grid layout */}
+                            <div className="hidden sm:grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                              {regionGroup.states.map((state, index) => (
+                                <StateCard
+                                  key={state.id}
+                                  state={state}
+                                  index={index}
+                                  isHighlighted={highlightedStateId === state.id}
+                                />
+                              ))}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    )
+                  })
+                })()}
               </div>
             ) : (
               <div className="text-center py-12 fade-in">
                 <MapPin className="h-16 w-16 text-gray-300 mx-auto mb-4" />
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">No states found</h3>
-                <p className="text-gray-600">Try adjusting your search terms</p>
+                <p className="text-gray-600">Try adjusting your search terms or region filter</p>
               </div>
             )}
           </div>

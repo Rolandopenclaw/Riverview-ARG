@@ -1,3 +1,5 @@
+export type Region = 'South' | 'Midwest' | 'Northeast' | 'West'
+
 export interface StateData {
   id: string
   name: string
@@ -12,6 +14,7 @@ export interface StateData {
   topCounties: string[]
   deadline: string
   color: string
+  region: Region
 }
 
 export const statesData: StateData[] = [
@@ -28,7 +31,8 @@ export const statesData: StateData[] = [
     capital: "Tallahassee",
     topCounties: ["Miami-Dade", "Broward", "Palm Beach", "Hillsborough", "Orange"],
     deadline: "Varies by county (1-4 years)",
-    color: "from-blue-600 to-blue-800"
+    color: "from-blue-600 to-blue-800",
+    region: "South"
   },
   {
     id: "texas",
@@ -43,7 +47,8 @@ export const statesData: StateData[] = [
     capital: "Austin",
     topCounties: ["Harris", "Dallas", "Tarrant", "Bexar", "Travis"],
     deadline: "Varies by county (1-2 years)",
-    color: "from-red-600 to-red-800"
+    color: "from-red-600 to-red-800",
+    region: "South"
   },
   {
     id: "georgia",
@@ -58,7 +63,8 @@ export const statesData: StateData[] = [
     capital: "Atlanta",
     topCounties: ["Fulton", "Gwinnett", "Cobb", "DeKalb", "Chatham"],
     deadline: "Varies by county",
-    color: "from-green-600 to-green-800"
+    color: "from-green-600 to-green-800",
+    region: "South"
   },
   {
     id: "alabama",
@@ -73,7 +79,8 @@ export const statesData: StateData[] = [
     capital: "Montgomery",
     topCounties: ["Jefferson", "Mobile", "Madison", "Baldwin", "Shelby"],
     deadline: "Varies by county (6-12 months)",
-    color: "from-yellow-600 to-yellow-800"
+    color: "from-yellow-600 to-yellow-800",
+    region: "South"
   },
   {
     id: "north-carolina",
@@ -88,7 +95,8 @@ export const statesData: StateData[] = [
     capital: "Raleigh",
     topCounties: ["Wake", "Mecklenburg", "Guilford", "Forsyth", "Durham"],
     deadline: "Varies by county",
-    color: "from-blue-500 to-blue-700"
+    color: "from-blue-500 to-blue-700",
+    region: "South"
   },
   {
     id: "tennessee",
@@ -103,7 +111,8 @@ export const statesData: StateData[] = [
     capital: "Nashville",
     topCounties: ["Shelby", "Davidson", "Knox", "Hamilton", "Sumner"],
     deadline: "Varies by county",
-    color: "from-indigo-600 to-indigo-800"
+    color: "from-indigo-600 to-indigo-800",
+    region: "South"
   },
   {
     id: "california",
@@ -118,7 +127,8 @@ export const statesData: StateData[] = [
     capital: "Sacramento",
     topCounties: ["Los Angeles", "San Diego", "Orange", "Riverside", "San Bernardino"],
     deadline: "Varies by county (1-3 years)",
-    color: "from-yellow-500 to-orange-600"
+    color: "from-yellow-500 to-orange-600",
+    region: "West"
   },
   {
     id: "colorado",
@@ -133,7 +143,8 @@ export const statesData: StateData[] = [
     capital: "Denver",
     topCounties: ["Denver", "El Paso", "Arapahoe", "Jefferson", "Douglas"],
     deadline: "Varies by county",
-    color: "from-cyan-600 to-cyan-800"
+    color: "from-cyan-600 to-cyan-800",
+    region: "West"
   },
   {
     id: "louisiana",
@@ -148,7 +159,8 @@ export const statesData: StateData[] = [
     capital: "Baton Rouge",
     topCounties: ["East Baton Rouge", "Jefferson", "Orleans", "St. Tammany", "Lafayette"],
     deadline: "Varies by parish (up to 7 years)",
-    color: "from-blue-700 to-purple-700"
+    color: "from-blue-700 to-purple-700",
+    region: "South"
   },
   {
     id: "virginia",
@@ -163,7 +175,8 @@ export const statesData: StateData[] = [
     capital: "Richmond",
     topCounties: ["Fairfax", "Virginia Beach", "Prince William", "Loudoun", "Chesterfield"],
     deadline: "Varies by county (1-2 years)",
-    color: "from-red-700 to-red-900"
+    color: "from-red-700 to-red-900",
+    region: "South"
   },
   {
     id: "south-carolina",
@@ -178,7 +191,8 @@ export const statesData: StateData[] = [
     capital: "Columbia",
     topCounties: ["Greenville", "Richland", "Charleston", "Spartanburg", "Lexington"],
     deadline: "45 days from sale",
-    color: "from-blue-800 to-blue-900"
+    color: "from-blue-800 to-blue-900",
+    region: "South"
   },
   {
     id: "ohio",
@@ -193,7 +207,8 @@ export const statesData: StateData[] = [
     capital: "Columbus",
     topCounties: ["Franklin", "Cuyahoga", "Hamilton", "Summit", "Montgomery"],
     deadline: "Act immediately upon discovery",
-    color: "from-red-600 to-slate-700"
+    color: "from-red-600 to-slate-700",
+    region: "Midwest"
   }
 ]
 
@@ -212,4 +227,41 @@ export function getStatesBySearch(query: string): StateData[] {
     state.abbreviation.toLowerCase().includes(lowerQuery) ||
     state.topCounties.some(county => county.toLowerCase().includes(lowerQuery))
   )
+}
+
+export const REGIONS: Region[] = ['South', 'Midwest', 'Northeast', 'West']
+
+export interface RegionGroup {
+  region: Region
+  states: StateData[]
+}
+
+export function getStatesByRegion(): RegionGroup[] {
+  const grouped = statesData.reduce((acc, state) => {
+    if (!acc[state.region]) {
+      acc[state.region] = []
+    }
+    acc[state.region].push(state)
+    return acc
+  }, {} as Record<Region, StateData[]>)
+
+  return REGIONS.map(region => ({
+    region,
+    states: grouped[region] || []
+  })).filter(group => group.states.length > 0)
+}
+
+export function getStatesByRegionFiltered(filteredStates: StateData[]): RegionGroup[] {
+  const grouped = filteredStates.reduce((acc, state) => {
+    if (!acc[state.region]) {
+      acc[state.region] = []
+    }
+    acc[state.region].push(state)
+    return acc
+  }, {} as Record<Region, StateData[]>)
+
+  return REGIONS.map(region => ({
+    region,
+    states: grouped[region] || []
+  })).filter(group => group.states.length > 0)
 }

@@ -80,22 +80,18 @@ function findNearestState(lat: number, lon: number): string | null {
   return minDistance < 200 ? nearestState : null
 }
 
-// IP geolocation API response types
+// IP geolocation API response types (ipapi.co format)
 interface IPGeolocationResponse {
-  status: string
-  country?: string
-  countryCode?: string
-  region?: string
-  regionName?: string
-  city?: string
-  zip?: string
-  lat: number
-  lon: number
-  timezone?: string
-  isp?: string
-  org?: string
-  as?: string
-  query?: string
+  ip: string
+  city: string
+  region: string
+  region_code: string
+  country: string
+  country_name: string
+  postal: string
+  latitude: number
+  longitude: number
+  timezone: string
 }
 
 interface IPGeolocationError {
@@ -199,8 +195,8 @@ export function useGeoDetection(options: UseGeoDetectionOptions = {}): GeoDetect
     }, 10000) // 10 second timeout
 
     try {
-      // Try ip-api.com first (free, no key required, rate limited)
-      const response = await fetch("http://ip-api.com/json/?fields=status,message,countryCode,region,lat,lon", {
+      // Call our server-side API route (no CORS issues)
+      const response = await fetch("/api/geolocation", {
         signal: abortControllerRef.current.signal,
         method: "GET",
       })
@@ -211,10 +207,15 @@ export function useGeoDetection(options: UseGeoDetectionOptions = {}): GeoDetect
         throw new Error(`HTTP error! status: ${response.status}`)
       }
 
-      const data: IPGeolocationResponse = await response.json()
+      const data = await response.json()
 
-      if (data.status === "success" && data.lat && data.lon) {
-        const nearestStateId = findNearestState(data.lat, data.lon)
+      // Check if we got valid coordinates
+      if (data.error) {
+        throw new Error(data.error)
+      }
+
+      if (data.latitude && data.longitude) {
+        const nearestStateId = findNearestState(data.latitude, data.longitude)
 
         if (nearestStateId) {
           const detectedState = getStateById(nearestStateId)

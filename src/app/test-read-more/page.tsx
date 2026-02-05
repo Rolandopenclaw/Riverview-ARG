@@ -1,5 +1,4 @@
 import { ReadMore } from "@/components/ui/read-more"
-import { Callout } from "@/components/ui/callout"
 
 export default function TestReadMorePage() {
   return (
@@ -96,27 +95,25 @@ export default function TestReadMorePage() {
               </ReadMore>
             </section>
 
-            {/* Test 5: Integration with Callout */}
+            {/* Test 5: Legal Disclaimer (Long Content) */}
             <section className="border border-gray-200 rounded-lg p-6">
               <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                Test 5: Integration with Callout Component
+                Test 5: Legal Disclaimer (Long Content)
               </h2>
-              <Callout variant="warning" title="Important Legal Notice">
-                <ReadMore
-                  summary="We are not a law firm and do not provide legal advice."
-                  collapsedHeight={80}
-                >
-                  Riverview Assets Recovery is NOT a law firm and does not provide legal
-                  advice. We are a professional service company that assists with surplus
-                  funds recovery procedures. The information provided on this website is
-                  for general informational purposes only and does not constitute legal
-                  advice. You should not rely on this information as a substitute for
-                  professional legal advice. If you need legal advice, please consult with
-                  a qualified attorney licensed in your jurisdiction. We strongly recommend
-                  that you seek independent legal counsel before making any decisions based
-                  on the information provided on this website.
-                </ReadMore>
-              </Callout>
+              <ReadMore
+                summary="We are not a law firm and do not provide legal advice."
+                collapsedHeight={80}
+              >
+                Riverview Assets Recovery is NOT a law firm and does not provide legal
+                advice. We are a professional service company that assists with surplus
+                funds recovery procedures. The information provided on this website is
+                for general informational purposes only and does not constitute legal
+                advice. You should not rely on this information as a substitute for
+                professional legal advice. If you need legal advice, please consult with
+                a qualified attorney licensed in your jurisdiction. We strongly recommend
+                that you seek independent legal counsel before making any decisions based
+                on the information provided on this website.
+              </ReadMore>
             </section>
 
             {/* Test 6: Multiple ReadMore Components */}

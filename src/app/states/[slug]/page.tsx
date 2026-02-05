@@ -40,6 +40,12 @@ export default function StatePage({ params }: StatePageProps) {
     notFound()
   }
 
+  // Louisiana uses "parishes" instead of "counties"
+  const isLouisiana = state.name === 'Louisiana'
+  const countyTerm = isLouisiana ? 'Parish' : 'County'
+  const countiesTerm = isLouisiana ? 'Parishes' : 'Counties'
+  const countiesTermLower = isLouisiana ? 'parishes' : 'counties'
+
   return (
     <div className="min-h-screen">
       {/* Breadcrumbs Navigation */}
@@ -60,7 +66,7 @@ export default function StatePage({ params }: StatePageProps) {
               {state.name} Surplus Funds Recovery
             </h1>
             <p className="mt-6 text-lg leading-8 text-white/90">
-              Professional surplus funds recovery services across all {state.countiesCount} {state.name} counties.
+              Professional surplus funds recovery services across all {state.countiesCount} {state.name} {countiesTermLower}.
               We help property owners recover what&apos;s rightfully theirs.
             </p>
             <div className="mt-8 flex items-center justify-center gap-x-4 flex-wrap">
@@ -96,7 +102,7 @@ export default function StatePage({ params }: StatePageProps) {
               <MapPin className="h-6 w-6 text-blue-600" />
               <div>
                 <p className="text-2xl font-bold text-gray-900">{state.countiesCount}</p>
-                <p className="text-sm text-gray-600">Counties Served</p>
+                <p className="text-sm text-gray-600">{countiesTerm} Served</p>
               </div>
             </div>
             <div className="flex items-center justify-center gap-3">
@@ -138,7 +144,7 @@ export default function StatePage({ params }: StatePageProps) {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mb-8">
-              Top {state.name} Counties We Serve
+              Top {state.name} {countiesTerm} We Serve
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {state.topCounties.map((county) => (
@@ -148,7 +154,7 @@ export default function StatePage({ params }: StatePageProps) {
                 >
                   <div className="flex items-center gap-2">
                     <MapPin className="h-5 w-5 text-blue-600 flex-shrink-0" />
-                    <span className="font-semibold text-gray-900">{county} County</span>
+                    <span className="font-semibold text-gray-900">{county} {countyTerm}</span>
                   </div>
                 </div>
               ))}

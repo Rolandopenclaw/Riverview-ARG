@@ -2,7 +2,8 @@ import { Metadata } from "next"
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { ArrowLeft, Phone, Calendar, Clock } from "lucide-react"
+import { ReadingTime } from "@/components/ui/reading-time"
+import { ArrowLeft, Phone, Calendar } from "lucide-react"
 import { generateSEO, generateArticleSchema } from "@/lib/seo"
 import { getBlogPostBySlug, getAllBlogPosts } from "@/lib/blog"
 import { formatMarkdownContent, generateTableOfContents } from "@/lib/markdown"
@@ -116,10 +117,7 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
                 day: 'numeric'
               })}
             </div>
-            <div className="flex items-center">
-              <Clock className="h-4 w-4 mr-2" />
-              {post.readTime}
-            </div>
+            <ReadingTime readingTime={post.readTime} />
             <div>
               By {post.author}
             </div>

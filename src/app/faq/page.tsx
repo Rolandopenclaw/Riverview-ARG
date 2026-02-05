@@ -1,7 +1,9 @@
 import { Metadata } from "next"
 import { generateSEO } from "@/lib/seo"
+import { calculateReadingTime } from "@/lib/reading-time"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { ReadingTime } from "@/components/ui/reading-time"
 import { ArrowRight, Phone } from "lucide-react"
 import {
   Accordion,
@@ -168,13 +170,19 @@ const jsonLd = {
 }
 
 export default function FAQPage() {
+  // Calculate reading time for all FAQ content
+  const allFAQContent = faqCategories.flatMap(category =>
+    category.faqs.map(faq => `${faq.question} ${faq.answer}`).join(' ')
+  ).join(' ')
+  const readingTime = calculateReadingTime(allFAQContent)
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      
+
       <div className="min-h-screen bg-white">
         {/* Hero Section */}
         <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
@@ -183,8 +191,11 @@ export default function FAQPage() {
               <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
                 Frequently Asked Questions
               </h1>
+              <div className="mt-4 flex items-center justify-center gap-4 text-blue-100">
+                <ReadingTime readingTime={readingTime} className="text-sm" />
+              </div>
               <p className="mt-6 text-lg leading-8 text-blue-100">
-                Get answers to common questions about surplus funds recovery in Florida. 
+                Get answers to common questions about surplus funds recovery in Florida.
                 Can&apos;t find what you&apos;re looking for? Contact us for personalized help.
               </p>
             </div>

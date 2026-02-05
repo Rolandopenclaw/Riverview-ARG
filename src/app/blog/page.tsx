@@ -3,7 +3,8 @@ import { generateSEO } from "@/lib/seo"
 import { getFeaturedPosts } from "@/lib/blog"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Calendar, Clock } from "lucide-react"
+import { ReadingTime } from "@/components/ui/reading-time"
+import { ArrowRight, Calendar } from "lucide-react"
 
 export const metadata: Metadata = generateSEO({
   title: "Surplus Funds Recovery Blog - Expert Insights & Florida Property News",
@@ -127,10 +128,7 @@ export default async function BlogPage() {
                     <span className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-3 py-1 rounded-full font-medium">
                       {post.category}
                     </span>
-                    <span className="flex items-center text-gray-500">
-                      <Clock className="h-4 w-4 mr-1" />
-                      {post.readTime}
-                    </span>
+                    <ReadingTime readingTime={post.readTime} className="text-gray-500" />
                   </div>
                   
                   <h3 className={`font-bold text-gray-900 mb-4 leading-tight ${

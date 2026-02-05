@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
+import { calculateReadingTime } from './reading-time'
 
 export interface BlogPost {
   slug: string
@@ -181,9 +182,8 @@ function extractMetadata(content: string, frontMatter: FrontMatter): BlogMetadat
     category = 'County Guides'
   }
   
-  // Determine read time based on content length
-  const wordCount = content.split(/\s+/).length
-  const readTime = Math.ceil(wordCount / 200) + ' min read'
+  // Determine read time based on content length (using 225 wpm standard)
+  const readTime = calculateReadingTime(content)
 
   // Handle featured images - default to a generic surplus funds image
   let featuredImage = (typeof frontMatter.featuredImage === 'string') ? frontMatter.featuredImage : `/blog/surplus-funds-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.jpg`

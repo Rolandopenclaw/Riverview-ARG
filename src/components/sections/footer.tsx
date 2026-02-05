@@ -28,7 +28,14 @@ const legal = [
 
 export function Footer() {
   return (
-    <footer role="contentinfo" className="bg-gray-900" aria-labelledby="footer-heading">
+    <footer
+      role="contentinfo"
+      className="bg-gray-900"
+      aria-labelledby="footer-heading"
+      style={{
+        paddingBottom: 'env(safe-area-inset-bottom, 0px)',
+      }}
+    >
       <h2 id="footer-heading" className="sr-only">
         Footer
       </h2>

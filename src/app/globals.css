@@ -36,17 +36,47 @@
   }
 
   /*
-   * Feature #26: Smooth scroll behavior for anchor links
+   * Feature #33: Safe Area Inset Support for Notched Devices
    *
-   * Smooth scrolling improves user experience when navigating to anchor links
-   * by animating the scroll position instead of jumping instantly. This provides
-   * better visual continuity and helps users maintain context.
+   * Safe area insets provide automatic padding for devices with:
+   * - Notches (iPhone X and newer)
+   * - Rounded corners (modern Android devices)
+   * - Home indicators (iOS gesture bar)
    *
-   * Configuration:
-   * - scroll-behavior: smooth - Animates scrolling for anchor links and navigation
-   * - scroll-padding-top: 100px - Offsets for sticky header to prevent overlap
+   * The CSS env() variables provide platform-specific inset values:
+   * - safe-area-inset-top: Extra padding at top (notch)
+   * - safe-area-inset-right: Extra padding on right (rounded corner)
+   * - safe-area-inset-bottom: Extra padding at bottom (home indicator)
+   * - safe-area-inset-left: Extra padding on left (rounded corner)
+   *
+   * Implementation:
+   * - Header: padding-top uses safe-area-inset-top
+   * - Footer: padding-bottom uses safe-area-inset-bottom
+   * - Main content: padding-left/right use safe-area-inset-left/right
+   * - Mobile menu: top and bottom safe areas
+   *
+   * Fallback values (0px) ensure compatibility with unsupported browsers
+   *
+   * Viewport configuration:
+   * - viewport-fit=cover in meta tag enables safe-area-inset support
+   *
+   * Browser support:
+   * - iOS Safari 11+ (full support)
+   * - Chrome for Android (partial support)
+   * - Firefox Android (no support - fallback used)
    */
   html {
+    /*
+     * Feature #26: Smooth scroll behavior for anchor links
+     *
+     * Smooth scrolling improves user experience when navigating to anchor links
+     * by animating the scroll position instead of jumping instantly. This provides
+     * better visual continuity and helps users maintain context.
+     *
+     * Configuration:
+     * - scroll-behavior: smooth - Animates scrolling for anchor links and navigation
+     * - scroll-padding-top: 100px - Offsets for sticky header to prevent overlap
+     */
     scroll-behavior: smooth;
     scroll-padding-top: 100px;
   }

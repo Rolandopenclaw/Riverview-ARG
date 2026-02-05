@@ -111,7 +111,13 @@ export function Header() {
       >
         Skip to main content
       </a>
-      <header role="banner" className="bg-white shadow-sm">
+      <header
+        role="banner"
+        className="bg-white shadow-sm"
+        style={{
+          paddingTop: 'env(safe-area-inset-top, 0px)',
+        }}
+      >
       <nav role="navigation" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
         <div className="flex w-full items-center justify-between border-b border-blue-500 py-6 lg:border-none">
           <div className="flex items-center">
@@ -180,6 +186,10 @@ export function Header() {
           }`}
           role="menu"
           aria-label="Mobile navigation"
+          style={{
+            paddingTop: 'env(safe-area-inset-top, 0px)',
+            paddingBottom: 'env(safe-area-inset-bottom, 0px)',
+          }}
         >
           <div className="flex flex-col h-full">
             <div className="flex items-center justify-between px-4 py-6 border-b border-gray-200">

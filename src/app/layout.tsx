@@ -22,6 +22,13 @@ export const metadata: Metadata = {
   authors: [{ name: "Chris Njonjo", url: "https://riverviewassetsrecoverygroup.com" }],
   creator: "Riverview Assets Recovery",
   publisher: "Riverview Assets Recovery",
+  viewport: {
+    width: "device-width",
+    initialScale: 1,
+    maximumScale: 5,
+    userScalable: true,
+    viewportFit: "cover",
+  },
   robots: {
     index: true,
     follow: true,
@@ -92,7 +99,15 @@ export default function RootLayout({
           Skip to main content
         </a>
         <Header />
-        <main id="main-content" role="main" tabIndex={-1}>
+        <main
+          id="main-content"
+          role="main"
+          tabIndex={-1}
+          style={{
+            paddingLeft: 'env(safe-area-inset-left, 0px)',
+            paddingRight: 'env(safe-area-inset-right, 0px)',
+          }}
+        >
           {children}
         </main>
         <Footer />

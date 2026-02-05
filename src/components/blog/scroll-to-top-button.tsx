@@ -66,7 +66,7 @@ export function ScrollToTopButton() {
       aria-label="Scroll to top of page"
       title="Scroll to top"
     >
-      <ChevronUp className="h-5 w-5" />
+      <ChevronUp className="h-5 w-5" aria-hidden="true" />
     </button>
   )
 }

@@ -70,7 +70,7 @@ export function RelatedCounties({
                 className="group bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-all border border-gray-200 hover:border-blue-300"
               >
                 <div className="flex items-start gap-3">
-                  <MapPin className="h-5 w-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                  <MapPin className="h-5 w-5 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                   <div className="flex-1">
                     <h3 className="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">
                       {county.name}
@@ -84,7 +84,7 @@ export function RelatedCounties({
                       <p className="text-xs text-gray-500 mt-2">{county.state}</p>
                     )}
                   </div>
-                  <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-blue-600 transition-colors flex-shrink-0" />
+                  <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-blue-600 transition-colors flex-shrink-0" aria-hidden="true" />
                 </div>
               </Link>
             ))}
@@ -99,7 +99,7 @@ export function RelatedCounties({
               >
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <MapPin className="h-5 w-5 text-blue-600" />
+                    <MapPin className="h-5 w-5 text-blue-600" aria-hidden="true" />
                     <div>
                       <h3 className="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">
                         {county.name}
@@ -109,7 +109,7 @@ export function RelatedCounties({
                       )}
                     </div>
                   </div>
-                  <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-blue-600 transition-colors" />
+                  <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-blue-600 transition-colors" aria-hidden="true" />
                 </div>
               </Link>
             ))}

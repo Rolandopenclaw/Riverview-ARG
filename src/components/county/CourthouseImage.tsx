@@ -46,7 +46,7 @@ export function CourthouseImage({
         aria-label={`${alt} - Image not available`}
       >
         <div className="text-center p-8" role="alert" aria-live="assertive" aria-atomic="true">
-          <Building2 className="h-16 w-16 text-blue-400 mx-auto mb-4" />
+          <Building2 className="h-16 w-16 text-blue-400 mx-auto mb-4" aria-hidden="true" />
           <p className="text-blue-600 font-medium">{countyName}</p>
           <p className="text-blue-500 text-sm mt-2">Courthouse</p>
         </div>
@@ -59,7 +59,7 @@ export function CourthouseImage({
       {/* Loading skeleton */}
       {isLoading && (
         <div className="absolute inset-0 bg-gray-200 animate-pulse flex items-center justify-center">
-          <Building2 className="h-12 w-12 text-gray-400" />
+          <Building2 className="h-12 w-12 text-gray-400" aria-hidden="true" />
         </div>
       )}
 

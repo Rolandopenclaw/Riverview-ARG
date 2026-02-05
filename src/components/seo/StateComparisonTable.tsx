@@ -92,12 +92,12 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
               <td className="px-6 py-4">
                 {state.claimFormRequired ? (
                   <div className="flex items-center gap-2 text-green-600">
-                    <CheckCircle className="h-5 w-5" />
+                    <CheckCircle className="h-5 w-5" aria-hidden="true" />
                     <span>Required</span>
                   </div>
                 ) : (
                   <div className="flex items-center gap-2 text-gray-400">
-                    <XCircle className="h-5 w-5" />
+                    <XCircle className="h-5 w-5" aria-hidden="true" />
                     <span>Not Required</span>
                   </div>
                 )}
@@ -106,12 +106,12 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
               <td className="px-6 py-4">
                 {state.courtApprovalRequired ? (
                   <div className="flex items-center gap-2 text-green-600">
-                    <CheckCircle className="h-5 w-5" />
+                    <CheckCircle className="h-5 w-5" aria-hidden="true" />
                     <span>Required</span>
                   </div>
                 ) : (
                   <div className="flex items-center gap-2 text-gray-400">
-                    <XCircle className="h-5 w-5" />
+                    <XCircle className="h-5 w-5" aria-hidden="true" />
                     <span>Not Required</span>
                   </div>
                 )}
@@ -130,15 +130,15 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
         <h3 className="font-semibold text-gray-900 mb-2">Understanding the Table</h3>
         <ul className="space-y-2 text-sm text-gray-700">
           <li className="flex items-center gap-2">
-            <AlertTriangle className="h-4 w-4 text-red-500" />
+            <AlertTriangle className="h-4 w-4 text-red-500" aria-hidden="true" />
             <span><strong>Red icon:</strong> Shorter deadline (1 year) - urgent action required</span>
           </li>
           <li className="flex items-center gap-2">
-            <AlertTriangle className="h-4 w-4 text-yellow-500" />
+            <AlertTriangle className="h-4 w-4 text-yellow-500" aria-hidden="true" />
             <span><strong>Yellow icon:</strong> Medium deadline (2 years) - act soon</span>
           </li>
           <li className="flex items-center gap-2">
-            <AlertTriangle className="h-4 w-4 text-green-500" />
+            <AlertTriangle className="h-4 w-4 text-green-500" aria-hidden="true" />
             <span><strong>Green icon:</strong> Longer deadline (3+ years) - more time available</span>
           </li>
         </ul>

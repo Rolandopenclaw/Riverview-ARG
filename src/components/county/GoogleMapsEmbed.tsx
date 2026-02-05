@@ -56,7 +56,7 @@ export function GoogleMapsEmbed({
         {/* Header */}
         <div className="bg-blue-600 text-white px-4 py-3 flex items-center justify-between">
           <div className="flex items-center">
-            <MapPin className="h-5 w-5 mr-2" />
+            <MapPin className="h-5 w-5 mr-2" aria-hidden="true" />
             <h3 className="font-semibold">Courthouse Location</h3>
           </div>
           <a
@@ -66,7 +66,7 @@ export function GoogleMapsEmbed({
             className="text-sm hover:text-blue-200 transition-colors flex items-center"
             aria-label={`Open ${countyName} courthouse location in Google Maps`}
           >
-            <ExternalLink className="h-4 w-4" />
+            <ExternalLink className="h-4 w-4" aria-hidden="true" />
           </a>
         </div>
 
@@ -86,7 +86,7 @@ export function GoogleMapsEmbed({
                 rel="noopener noreferrer"
                 className="text-center group"
               >
-                <MapPin className="h-16 w-16 text-blue-400 mx-auto mb-4 group-hover:text-blue-600 transition-colors" />
+                <MapPin className="h-16 w-16 text-blue-400 mx-auto mb-4 group-hover:text-blue-600 transition-colors" aria-hidden="true" />
                 <p className="text-blue-600 font-medium">View on Google Maps</p>
                 <p className="text-blue-500 text-sm mt-2">{courthouseAddress}</p>
               </a>
@@ -114,7 +114,7 @@ export function GoogleMapsEmbed({
             rel="noopener noreferrer"
             className="text-sm text-blue-600 hover:text-blue-700 mt-2 inline-flex items-center"
           >
-            Get Directions <ExternalLink className="h-3 w-3 ml-1" />
+            Get Directions <ExternalLink className="h-3 w-3 ml-1" aria-hidden="true" />
           </a>
         </div>
       </div>

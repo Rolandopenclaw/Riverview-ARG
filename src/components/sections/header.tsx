@@ -106,7 +106,7 @@ export function Header() {
         Skip to main content
       </a>
       <header role="banner" className="bg-white shadow-sm">
-      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <nav role="navigation" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
         <div className="flex w-full items-center justify-between border-b border-blue-500 py-6 lg:border-none">
           <div className="flex items-center">
             <Link href="/">
@@ -120,7 +120,7 @@ export function Header() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="text-base font-medium text-gray-700 hover:text-blue-900"
+                className="text-base font-medium text-gray-900 hover:text-blue-900 transition-colors"
               >
                 {link.name}
               </Link>
@@ -169,7 +169,7 @@ export function Header() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-blue-900"
+                  className="block rounded-md px-3 py-2 text-base font-medium text-gray-900 hover:bg-gray-50 hover:text-blue-900"
                   onClick={closeMobileMenu}
                   role="menuitem"
                 >

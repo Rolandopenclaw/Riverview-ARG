@@ -94,6 +94,12 @@ export function Header() {
   // Handle menu toggle
   const toggleMobileMenu = () => {
     setMobileMenuOpen(!mobileMenuOpen)
+    // Focus first menu item when menu opens
+    if (!mobileMenuOpen) {
+      setTimeout(() => {
+        firstFocusableRef.current?.focus()
+      }, 100)
+    }
   }
 
   return (
@@ -156,27 +162,54 @@ export function Header() {
             </Button>
           </div>
         </div>
+        {/* Backdrop with fade-in animation */}
         {mobileMenuOpen && (
           <div
-            ref={menuContainerRef}
-            id="mobile-menu"
-            className="lg:hidden"
-            role="menu"
-            aria-label="Mobile navigation"
-          >
-            <div className="space-y-1 px-2 pb-3 pt-2">
+            className="fixed inset-0 bg-black/50 z-40 lg:hidden fade-in-backdrop"
+            onClick={closeMobileMenu}
+            aria-hidden="true"
+          />
+        )}
+
+        {/* Mobile menu with slide-in animation */}
+        <div
+          ref={menuContainerRef}
+          id="mobile-menu"
+          className={`fixed inset-y-0 right-0 w-full max-w-sm bg-white shadow-xl z-50 lg:hidden transform transition-transform duration-300 ease-out ${
+            mobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
+          }`}
+          role="menu"
+          aria-label="Mobile navigation"
+        >
+          <div className="flex flex-col h-full">
+            <div className="flex items-center justify-between px-4 py-6 border-b border-gray-200">
+              <Link href="/" onClick={closeMobileMenu}>
+                <span className="text-xl font-bold text-blue-900">
+                  Riverview Assets Recovery
+                </span>
+              </Link>
+              <Button
+                variant="ghost"
+                size="icon"
+                onClick={closeMobileMenu}
+                aria-label="Close mobile menu"
+              >
+                <X className="h-6 w-6" aria-hidden="true" />
+              </Button>
+            </div>
+            <div className="flex-1 overflow-y-auto px-2 py-6 space-y-1">
               {navigation.map((link) => (
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="block rounded-md px-3 py-2 text-base font-medium text-blue-900 hover:bg-gray-50 hover:text-blue-700"
+                  className="block rounded-md px-3 py-3 text-base font-medium text-blue-900 hover:bg-gray-50 hover:text-blue-700 transition-colors duration-150"
                   onClick={closeMobileMenu}
                   role="menuitem"
                 >
                   {link.name}
                 </Link>
               ))}
-              <div className="mt-4 space-y-2">
+              <div className="mt-6 space-y-3 pt-6 border-t border-gray-200">
                 <Button asChild className="w-full">
                   <Link
                     href="/eligibility-checker"
@@ -200,7 +233,7 @@ export function Header() {
               </div>
             </div>
           </div>
-        )}
+        </div>
       </nav>
     </header>
     </>

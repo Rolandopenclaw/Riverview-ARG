@@ -1,9 +1,10 @@
 "use client"
 
-import { useState, useEffect } from "react"
+import { useState, useEffect, useRef } from "react"
 import { StateCard } from "@/components/states/state-card"
 import { StateCardSkeleton } from "@/components/states/state-card-skeleton"
 import { StateSearch } from "@/components/states/state-search"
+import { StickyMobileSearch } from "@/components/states/sticky-mobile-search"
 import { statesData, getStatesBySearch } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { Button } from "@/components/ui/button"
@@ -31,6 +32,7 @@ export default function Home() {
   const [filteredStates, setFilteredStates] = useState(statesData)
   const [isLoading, setIsLoading] = useState(true)
   const [isFiltering, setIsFiltering] = useState(false)
+  const filterTimeoutRef = useRef<NodeJS.Timeout | null>(null)
 
   // Simulate initial page load to show skeleton
   useEffect(() => {
@@ -41,12 +43,26 @@ export default function Home() {
     return () => clearTimeout(timer)
   }, [])
 
+  // Cleanup filter timeout on unmount
+  useEffect(() => {
+    return () => {
+      if (filterTimeoutRef.current) {
+        clearTimeout(filterTimeoutRef.current)
+      }
+    }
+  }, [])
+
   const handleSearch = (query: string) => {
+    // Clear any existing timeout to prevent stacking
+    if (filterTimeoutRef.current) {
+      clearTimeout(filterTimeoutRef.current)
+    }
+
     // Show shimmer during filtering
     setIsFiltering(true)
 
     // Small delay to demonstrate the shimmer effect (simulating filter operation)
-    setTimeout(() => {
+    filterTimeoutRef.current = setTimeout(() => {
       if (!query.trim()) {
         setFilteredStates(statesData)
       } else {
@@ -112,6 +128,13 @@ export default function Home() {
 
       {/* State Selection Section */}
       <section id="select-state" aria-labelledby="state-selection-heading" className="py-16 sm:py-24 bg-white">
+        {/* Sticky Mobile Search - Only visible on mobile */}
+        <StickyMobileSearch
+          onSearch={handleSearch}
+          resultCount={filteredStates.length}
+          totalCount={statesData.length}
+        />
+
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-12">
             <h2 id="state-selection-heading" className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -122,8 +145,8 @@ export default function Home() {
             </p>
           </div>
 
-          {/* Search */}
-          <div className="mb-12">
+          {/* Desktop Search - Only visible on desktop */}
+          <div className="mb-12 hidden sm:block">
             <StateSearch
               onSearch={handleSearch}
               resultCount={filteredStates.length}

@@ -224,6 +224,35 @@
       transition: none;
     }
   }
+
+  /*
+   * Feature #28: Smooth mobile menu slide-in animation
+   *
+   * Mobile menu animations with 300ms ease-out timing:
+   * - Backdrop fade-in with keyframe animation
+   * - Smooth slide-in from right transform (applied inline)
+   * - Respects prefers-reduced-motion for accessibility
+   */
+  .fade-in-backdrop {
+    animation: fadeIn 300ms ease-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  /* Respect reduced motion preference - disable animations */
+  @media (prefers-reduced-motion: reduce) {
+    .fade-in-backdrop {
+      animation: none;
+      opacity: 1;
+    }
+  }
 }
 
 /*

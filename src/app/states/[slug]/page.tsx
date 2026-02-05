@@ -3,6 +3,7 @@ import { notFound } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, MapPin, Users, Clock, FileText, CheckCircle2 } from "lucide-react"
 import Link from "next/link"
+import { Breadcrumbs, generateStateBreadcrumbs } from "@/components/seo"
 
 interface StatePageProps {
   params: {
@@ -40,6 +41,13 @@ export default function StatePage({ params }: StatePageProps) {
 
   return (
     <div className="min-h-screen">
+      {/* Breadcrumbs Navigation */}
+      <div className="bg-white border-b border-gray-200">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <Breadcrumbs items={generateStateBreadcrumbs(state.name, state.slug)} />
+        </div>
+      </div>
+
       {/* Hero Section */}
       <section className={`relative bg-gradient-to-br ${state.color} py-16 sm:py-24`}>
         <div className="mx-auto max-w-7xl px-6 lg:px-8">

@@ -27,7 +27,7 @@
   border: none !important;
   border-radius: var(--riverview-radius) !important;
   box-shadow: var(--riverview-shadow-lg) !important;
-  transition: all 0.3s ease !important;
+  transition: all var(--duration-base) var(--ease-out) !important; /* Feature #50: migrated from 0.3s */
   width: 60px !important;
   height: 60px !important;
   position: fixed !important;
@@ -103,7 +103,7 @@
   color: white !important;
   width: 32px !important;
   height: 32px !important;
-  transition: all 0.2s ease !important;
+  transition: all var(--duration-fast) var(--ease-out) !important; /* Feature #50: migrated from 0.2s */
 }
 
 .n8n-chat-close:hover {
@@ -177,7 +177,7 @@
   padding: 12px 50px 12px 16px !important;
   width: 100% !important;
   outline: none !important;
-  transition: all 0.2s ease !important;
+  transition: all var(--duration-fast) var(--ease-out) !important; /* Feature #50: migrated from 0.2s */
 }
 
 .n8n-chat-input:focus {
@@ -202,7 +202,7 @@
   right: 22px !important;
   top: 50% !important;
   transform: translateY(-50%) !important;
-  transition: all 0.2s ease !important;
+  transition: all var(--duration-fast) var(--ease-out) !important; /* Feature #50: migrated from 0.2s */
   cursor: pointer !important;
 }
 
@@ -249,7 +249,7 @@
   font-size: 14px !important;
   font-weight: 500 !important;
   padding: 12px 24px !important;
-  transition: all 0.3s ease !important;
+  transition: all var(--duration-base) var(--ease-out) !important; /* Feature #50: migrated from 0.3s */
   cursor: pointer !important;
 }
 
@@ -312,7 +312,7 @@
 .n8n-chat-window {
   opacity: 0 !important;
   transform: translateY(20px) scale(0.95) !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition: all var(--duration-base) var(--ease-in-out) !important; /* Feature #50: migrated from 0.3s cubic-bezier(0.4, 0, 0.2, 1) */
 }
 
 .n8n-chat-window.open {

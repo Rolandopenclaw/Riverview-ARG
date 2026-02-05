@@ -246,12 +246,13 @@
      * - linear: Constant speed
      */
 
-    /* Duration Tokens */
+    /* Duration Tokens - Feature #50 */
     --duration-instant: 100ms;           /* Instant feedback */
-    --duration-fast: 150ms;              /* Hover states, focus */
-    --duration-normal: 200ms;            /* Default transitions */
-    --duration-slow: 300ms;              /* Slide-in animations */
-    --duration-slower: 500ms;            /* Complex animations */
+    --duration-fast: 150ms;              /* Hover states, focus - Feature #50 requirement */
+    --duration-base: 300ms;              /* Base animations, slide-ins - Feature #50 requirement */
+    --duration-normal: 200ms;            /* Default transitions (legacy) */
+    --duration-slow: 500ms;              /* Complex animations - Feature #50 requirement */
+    --duration-slower: 500ms;            /* Complex animations (legacy alias) */
     --duration-slowest: 1000ms;          /* Page transitions */
 
     /* Easing Tokens */
@@ -261,10 +262,12 @@
     --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
     --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
 
-    /* Combined Animation Tokens (duration + easing) */
+    /* Combined Animation Tokens (duration + easing) - Feature #50 */
+    --transition-instant: var(--duration-instant) var(--ease-out);
     --transition-fast: var(--duration-fast) var(--ease-out);
+    --transition-base: var(--duration-base) var(--ease-out);        /* Feature #50 */
     --transition-normal: var(--duration-normal) var(--ease-out);
-    --transition-slow: var(--duration-slow) var(--ease-in-out);
+    --transition-slow: var(--duration-slow) var(--ease-in-out);     /* Feature #50 */
 
     /* ==========================================================================
      * BORDER RADIUS TOKENS
@@ -518,7 +521,7 @@
     z-index: 9999;
     font-weight: 600;
     font-size: 16px;
-    transition: top 0.3s ease;
+    transition: top var(--duration-base) var(--ease-out); /* Feature #50: migrated from 0.3s */
     outline: none;
     border-radius: 0 0 4px 0;
   }
@@ -612,7 +615,7 @@
 
   /* Respect reduced motion preference for focus transitions */
   *:focus-visible {
-    transition: outline-color 0.1s ease;
+    transition: outline-color var(--duration-instant) var(--ease-out); /* Feature #50: migrated from 0.1s */
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -624,13 +627,13 @@
   /*
    * Feature #28: Smooth mobile menu slide-in animation
    *
-   * Mobile menu animations with 300ms ease-out timing:
+   * Mobile menu animations with var(--duration-base) (300ms) ease-out timing - Feature #50:
    * - Backdrop fade-in with keyframe animation
    * - Smooth slide-in from right transform (applied inline)
    * - Respects prefers-reduced-motion for accessibility
    */
   .fade-in-backdrop {
-    animation: fadeIn 300ms ease-out;
+    animation: fadeIn var(--duration-base) var(--ease-out); /* Feature #50: migrated from 300ms */
   }
 
   @keyframes fadeIn {

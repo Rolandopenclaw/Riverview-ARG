@@ -131,7 +131,7 @@ export default function RiverviewChatWidget({
           /* Layout matching GoHighLevel */
           --chat--spacing: 0.875rem;
           --chat--border-radius: 0.5rem;
-          --chat--transition-duration: 0.2s;
+          --chat--transition-duration: var(--duration-fast); /* Feature #50: migrated from 0.2s */
 
           --chat--window--width: 360px;
           --chat--window--height: 550px;
@@ -209,7 +209,7 @@ export default function RiverviewChatWidget({
         /* Chat toggle button hover effects */
         #riverview-chat-widget [data-key="toggle"] {
           box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
-          transition: all 0.3s ease !important;
+          transition: all var(--duration-base) var(--ease-out) !important; /* Feature #50: migrated from 0.3s */
         }
 
         #riverview-chat-widget [data-key="toggle"]:hover {

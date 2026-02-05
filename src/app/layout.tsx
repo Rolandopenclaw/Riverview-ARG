@@ -13,6 +13,7 @@ import { GA_MEASUREMENT_ID } from "@/lib/ga4";
 import Script from "next/script";
 import { GA4Tracker } from "@/components/analytics/GA4Tracker";
 import { ClarityTracker } from "@/components/analytics/ClarityTracker";
+import { PerformanceTracker } from "@/components/analytics/PerformanceTracker";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -166,6 +167,9 @@ export default function RootLayout({
 
         {/* Feature #88: Microsoft Clarity Heat Mapping & Analytics */}
         <ClarityTracker />
+
+        {/* Feature #94: Performance Monitoring & Core Web Vitals Tracking */}
+        <PerformanceTracker />
       </body>
     </html>
   );

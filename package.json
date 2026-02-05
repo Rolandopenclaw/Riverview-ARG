@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "images:audit": "node scripts/audit-images.js",
+    "images:optimize": "node scripts/optimize-images.js",
+    "build:with-images": "npm run images:optimize && npm run build"
   },
   "dependencies": {
     "@ducanh2912/next-pwa": "^10.2.9",

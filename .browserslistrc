@@ -1,0 +1,22 @@
+# Browserslist configuration for Riverview Assets Recovery
+# See: https://browsersl.ist/
+
+# Last 2 versions of modern browsers (covers last ~2 years)
+> 0.5%
+last 2 versions
+not dead
+not IE 11
+
+# Specific browser support
+Chrome >= 90
+Firefox >= 88
+Safari >= 14
+Edge >= 90
+iOS >= 14
+Android >= 90
+
+# Modern browser features
+supports es6-module
+supports css-grid
+supports flexbox
+supports webp

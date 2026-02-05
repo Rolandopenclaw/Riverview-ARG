@@ -17,9 +17,39 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   
-  // Disable image optimization for static export
+  // Image optimization configuration
   images: {
-    unoptimized: true
+    // Enable Next.js Image Optimization API
+    unoptimized: false,
+
+    // Supported image formats for optimization
+    formats: ['image/avif', 'image/webp'],
+
+    // Image domains (if using external images)
+    domains: ['images.unsplash.com', 'plus.unsplash.com'],
+
+    // Remote patterns for external images
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'plus.unsplash.com',
+        pathname: '/**',
+      },
+    ],
+
+    // Device sizes for responsive images
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
+
+    // Image sizes for srcset
+    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+
+    // Minimum cache time (in seconds) for optimized images
+    minimumCacheTTL: 60 * 60 * 24 * 30, // 30 days
   },
   
   // SEO optimizations

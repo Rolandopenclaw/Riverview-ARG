@@ -83,23 +83,16 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <h1 id="hero-heading" className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Surplus Funds Recovery Across the Nation
+              Recover Surplus Funds From Property Sales
             </h1>
             <p className="mt-6 text-lg leading-8 text-blue-100">
-              Professional surplus funds recovery services in multiple states. We help former property owners
-              recover surplus funds from tax deed sales and foreclosures. Select your state to get started.
+              Check if you have unclaimed funds from tax deed sales or foreclosures. Free eligibility check.
             </p>
             <div className="mt-8 flex items-center justify-center gap-x-4 flex-wrap">
               <Button size="lg" variant="cta" asChild>
                 <a href="#select-state">
                   Find Your State
                   <ArrowRight className="ml-2 h-4 w-4" />
-                </a>
-              </Button>
-              <Button size="lg" variant="phone" asChild>
-                <a href="tel:+1-813-444-4241">
-                  <Shield className="mr-2 h-4 w-4" />
-                  Call (813) 444-4241
                 </a>
               </Button>
             </div>
@@ -110,7 +103,7 @@ export default function Home() {
       {/* Trust Indicators */}
       <section className="bg-blue-50 border-y border-blue-200 py-8">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
             <div className="flex items-center justify-center gap-2">
               <CheckCircle2 className="h-5 w-5 text-blue-600" />
               <span className="text-sm font-medium text-gray-700">Free Eligibility Check</span>
@@ -121,7 +114,11 @@ export default function Home() {
             </div>
             <div className="flex items-center justify-center gap-2">
               <CheckCircle2 className="h-5 w-5 text-blue-600" />
-              <span className="text-sm font-medium text-gray-700">94% Success Rate</span>
+              <span className="text-sm font-medium text-gray-700">Serving Multiple States</span>
+            </div>
+            <div className="flex items-center justify-center gap-2">
+              <CheckCircle2 className="h-5 w-5 text-blue-600" />
+              <span className="text-sm font-medium text-gray-700">Call (813) 444-4241</span>
             </div>
           </div>
         </div>

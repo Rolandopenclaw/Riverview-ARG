@@ -39,19 +39,19 @@ export function formatMarkdownContent(content: string): React.ReactNode[] {
     if (line.startsWith('## ')) {
       const headerText = line.replace('## ', '')
       elements.push(
-        <h2 key={currentIndex} className="text-2xl font-bold text-gray-900 mt-12 mb-6 scroll-mt-8" id={createAnchor(headerText)}>
+        <h2 key={currentIndex} className="text-2xl font-bold text-gray-900 mt-12 mb-6 scroll-mt-[100px]" id={createAnchor(headerText)}>
           {formatBoldText(headerText)}
         </h2>
       )
       currentIndex++
       continue
     }
-    
+
     // Handle H3 headers
     if (line.startsWith('### ')) {
       const headerText = line.replace('### ', '')
       elements.push(
-        <h3 key={currentIndex} className="text-xl font-bold text-gray-900 mt-10 mb-4 scroll-mt-8" id={createAnchor(headerText)}>
+        <h3 key={currentIndex} className="text-xl font-bold text-gray-900 mt-10 mb-4 scroll-mt-[100px]" id={createAnchor(headerText)}>
           {formatBoldText(headerText)}
         </h3>
       )

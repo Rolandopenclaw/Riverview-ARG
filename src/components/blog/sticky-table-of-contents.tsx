@@ -88,11 +88,11 @@ export function StickyTableOfContents({ items, className = "" }: StickyTableOfCo
       <div className="lg:hidden sticky top-4 z-40 mb-6">
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="flex items-center gap-2 bg-white border border-gray-200 rounded-lg px-4 py-2 shadow-sm text-sm font-medium text-gray-700 hover:bg-gray-50"
+          className="flex items-center gap-2 bg-white border border-gray-200 rounded-lg px-4 py-3 shadow-sm text-sm font-medium text-gray-700 hover:bg-gray-50 min-h-[44px]"
         >
-          <List className="h-4 w-4" aria-hidden="true" />
+          <List className="h-5 w-5" aria-hidden="true" />
           Table of Contents
-          <ChevronRight className={`h-4 w-4 transition-transform ${isOpen ? 'rotate-90' : ''}`} aria-hidden="true" />
+          <ChevronRight className={`h-5 w-5 transition-transform ${isOpen ? 'rotate-90' : ''}`} aria-hidden="true" />
         </button>
 
         {/* Mobile Dropdown */}
@@ -100,15 +100,15 @@ export function StickyTableOfContents({ items, className = "" }: StickyTableOfCo
           <div className="absolute top-full left-0 right-0 mt-2 bg-white border border-gray-200 rounded-lg shadow-lg max-h-96 overflow-y-auto z-50">
             <nav className="p-4" aria-label="Table of contents">
               <h4 className="text-sm font-bold text-gray-900 mb-3">Table of Contents</h4>
-              <ul className="space-y-2">
+              <ul className="space-y-1">
                 {items.map((item) => (
                   <li key={item.id}>
                     <button
                       onClick={() => handleClick(item.id)}
-                      className={`block w-full text-left text-sm transition-colors ${
+                      className={`block w-full text-left text-sm transition-colors py-2 px-2 -mx-2 rounded ${
                         activeId === item.id
-                          ? 'text-blue-600 font-medium'
-                          : 'text-gray-600 hover:text-blue-600'
+                          ? 'text-blue-600 font-medium bg-blue-50'
+                          : 'text-gray-600 hover:text-blue-600 hover:bg-gray-50'
                       } ${
                         item.level === 3 ? 'ml-4' : ''
                       }`}
@@ -131,15 +131,15 @@ export function StickyTableOfContents({ items, className = "" }: StickyTableOfCo
               Table of Contents
             </h4>
             <nav aria-label="Table of contents">
-              <ul className="space-y-2">
+              <ul className="space-y-1">
                 {items.map((item) => (
                   <li key={item.id}>
                     <button
                       onClick={() => handleClick(item.id)}
-                      className={`block w-full text-left text-sm transition-colors duration-200 ${
+                      className={`block w-full text-left text-sm transition-colors duration-200 py-2 px-2 -mx-2 rounded ${
                         activeId === item.id
-                          ? 'text-blue-600 font-medium bg-blue-50 -mx-2 px-2 py-1 rounded'
-                          : 'text-gray-600 hover:text-blue-600 -mx-2 px-2 py-1 rounded hover:bg-gray-50'
+                          ? 'text-blue-600 font-medium bg-blue-50'
+                          : 'text-gray-600 hover:text-blue-600 hover:bg-gray-50'
                       } ${
                         item.level === 3 ? 'ml-4' : ''
                       }`}

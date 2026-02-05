@@ -48,10 +48,10 @@ export function AnnouncementBanner() {
         {/* Close Button */}
         <button
           onClick={() => setIsVisible(false)}
-          className="absolute right-3 top-1/2 -translate-y-1/2 z-10 p-1.5 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-white/50 focus:ring-offset-2 focus:ring-offset-black"
+          className="absolute right-3 top-1/2 -translate-y-1/2 z-10 p-3 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-white/50 focus:ring-offset-2 focus:ring-offset-black"
           aria-label="Close announcement"
         >
-          <X className="h-4 w-4 text-white drop-shadow-sm" />
+          <X className="h-5 w-5 text-white drop-shadow-sm" />
         </button>
       </div>
     </div>

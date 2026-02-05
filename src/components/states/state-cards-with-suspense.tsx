@@ -1,6 +1,6 @@
 "use client"
 
-import { Suspense, useState, useEffect } from "react"
+import { useState, useEffect } from "react"
 import { StateCard } from "./state-card"
 import { StateData } from "@/lib/states-data"
 import { StateCardSkeleton } from "./state-card-skeleton"

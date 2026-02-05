@@ -17,8 +17,8 @@ export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const menuToggleRef = useRef<HTMLButtonElement>(null)
   const menuContainerRef = useRef<HTMLDivElement>(null)
-  const firstFocusableRef = useRef<HTMLAnchorElement>(null)
-  const lastFocusableRef = useRef<HTMLAnchorElement>(null)
+  const firstFocusableRef = useRef<HTMLAnchorElement | null>(null)
+  const lastFocusableRef = useRef<HTMLAnchorElement | null>(null)
 
   // Handle Escape key to close menu
   useEffect(() => {

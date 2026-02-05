@@ -87,17 +87,19 @@ export function FAQAccordion({ categories, className = "" }: FAQAccordionProps) 
                   >
                     <button
                       onClick={() => toggleItem(category.title, index)}
-                      className="w-full px-6 py-4 text-left flex items-center justify-between bg-white hover:bg-gray-50 transition-colors"
+                      className="w-full px-6 py-4 text-left flex items-center justify-between bg-white hover:bg-gray-50 transition-colors min-h-[44px]"
                       aria-expanded={isOpen}
                     >
                       <h3 className="text-lg font-semibold text-gray-900 pr-4">
                         {faq.question}
                       </h3>
-                      {isOpen ? (
-                        <ChevronUp className="h-5 w-5 text-blue-600 flex-shrink-0" aria-hidden="true" />
-                      ) : (
-                        <ChevronDown className="h-5 w-5 text-blue-600 flex-shrink-0" aria-hidden="true" />
-                      )}
+                      <div className="flex-shrink-0 p-1 -m-1 rounded hover:bg-gray-100 transition-colors">
+                        {isOpen ? (
+                          <ChevronUp className="h-6 w-6 text-blue-600" aria-hidden="true" />
+                        ) : (
+                          <ChevronDown className="h-6 w-6 text-blue-600" aria-hidden="true" />
+                        )}
+                      </div>
                     </button>
 
                     {isOpen && (

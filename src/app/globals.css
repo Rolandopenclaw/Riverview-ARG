@@ -34,6 +34,45 @@
   body {
     @apply bg-background text-foreground;
   }
+
+  /*
+   * Feature #26: Smooth scroll behavior for anchor links
+   *
+   * Smooth scrolling improves user experience when navigating to anchor links
+   * by animating the scroll position instead of jumping instantly. This provides
+   * better visual continuity and helps users maintain context.
+   *
+   * Configuration:
+   * - scroll-behavior: smooth - Animates scrolling for anchor links and navigation
+   * - scroll-padding-top: 100px - Offsets for sticky header to prevent overlap
+   */
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+  }
+
+  /*
+   * Respect user's motion preferences
+   * Users who prefer reduced motion get instant scrolling
+   */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  /*
+   * Scroll margin for anchor targets
+   * Ensures content isn't hidden behind fixed header when scrolled into view
+   * Applied to all elements that can be anchor targets (sections with IDs)
+   */
+  section[id],
+  h1[id],
+  h2[id],
+  h3[id],
+  div[id] {
+    scroll-margin-top: 100px;
+  }
 }
 
 @layer utilities {

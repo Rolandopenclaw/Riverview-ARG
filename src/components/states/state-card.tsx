@@ -71,7 +71,9 @@ export function StateCard({ state, index = 0 }: StateCardProps) {
           <span className="text-sm font-medium text-blue-600 group-hover:text-blue-700">
             Explore {state.name}
           </span>
-          <ArrowRight className="h-4 w-4 text-blue-600 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
+          <div className="p-1.5 -m-1.5 rounded hover:bg-blue-50 transition-colors">
+            <ArrowRight className="h-5 w-5 text-blue-600 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
+          </div>
         </div>
       </div>
     </Link>

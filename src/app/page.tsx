@@ -8,6 +8,7 @@ import { StickyMobileSearch } from "@/components/states/sticky-mobile-search"
 import { GeoDetectionPrompt } from "@/components/states/geo-detection-prompt"
 import { RegionFilter } from "@/components/states/region-filter"
 import { RegionSection } from "@/components/states/region-section"
+import { NoResults } from "@/components/states/no-results"
 import { statesData, getStatesBySearch, getStateById, getStatesByRegion, getStatesByRegionFiltered, Region } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { TrustBar } from "@/components/sections/trust-bar"
@@ -41,6 +42,7 @@ export default function Home() {
   const [highlightedStateId, setHighlightedStateId] = useState<string | null>(null)
   const [selectedRegion, setSelectedRegion] = useState<Region | 'All'>('All')
   const [collapsedRegions, setCollapsedRegions] = useState<Set<Region>>(new Set())
+  const [searchQuery, setSearchQuery] = useState("")
 
   // Simulate initial page load to show skeleton
   useEffect(() => {
@@ -66,6 +68,9 @@ export default function Home() {
       clearTimeout(filterTimeoutRef.current)
     }
 
+    // Store the search query for NoResults component
+    setSearchQuery(query)
+
     // Show shimmer during filtering
     setIsFiltering(true)
 
@@ -86,7 +91,7 @@ export default function Home() {
       setFilteredStates(results)
       setIsFiltering(false)
       setHighlightedStateId(null) // Clear highlight when searching
-    }, 800) // 800ms shimmer during filtering (increased for visibility)
+    }, 300) // 300ms shimmer during filtering
   }
 
   const handleRegionChange = (region: Region | 'All') => {
@@ -123,6 +128,13 @@ export default function Home() {
   const handleBrowseAll = () => {
     setFilteredStates(statesData)
     setHighlightedStateId(null)
+    setSearchQuery("")
+    setSelectedRegion('All')
+  }
+
+  const handleResetSearch = () => {
+    setSearchQuery("")
+    setFilteredStates(statesData)
   }
 
   const scrollToSearch = () => {
@@ -272,11 +284,11 @@ export default function Home() {
                 })()}
               </div>
             ) : (
-              <div className="text-center py-12 fade-in">
-                <MapPin className="h-16 w-16 text-gray-300 mx-auto mb-4" />
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">No states found</h3>
-                <p className="text-gray-600">Try adjusting your search terms or region filter</p>
-              </div>
+              <NoResults
+                searchQuery={searchQuery}
+                onResetSearch={handleResetSearch}
+                onBrowseAll={handleBrowseAll}
+              />
             )}
           </div>
 

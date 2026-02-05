@@ -1,4 +1,5 @@
 import withPWA from '@ducanh2912/next-pwa';
+import { withSentryConfig } from "@sentry/nextjs";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -67,9 +68,33 @@ const nextConfig = {
   },
 }
 
-export default withPWA({
-  dest: 'public',
-  disable: process.env.NODE_ENV === 'development',
-  register: true,
-  skipWaiting: true,
-})(nextConfig);
+export default withSentryConfig(
+  withPWA({
+    dest: 'public',
+    disable: process.env.NODE_ENV === 'development',
+    register: true,
+    skipWaiting: true,
+  })(nextConfig),
+  {
+    // Sentry configuration
+    silent: true,
+    org: process.env.SENTRY_ORG,
+    project: process.env.SENTRY_PROJECT,
+
+    // Upload source maps in production
+    sourceMapsUploadOptions: {
+      // Disable in development
+      enabled: process.env.NODE_ENV === 'production',
+    },
+
+    // Suppress logs
+    widenClientFileUpload: true,
+    tunnelRoute: '/monitoring',
+
+    // Hide source maps from client bundle
+    hideSourceMaps: true,
+
+    // Disable client component wrapping in development
+    disableClientWebpackPlugin: process.env.NODE_ENV === 'development',
+  }
+);

@@ -5,7 +5,7 @@ import { generateHreflangTags, hreflangToMetadata } from "@/lib/hreflang"
 import { Breadcrumbs, NeighboringCounties, PopularCounties } from "@/components/seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { CourthouseImage, GoogleMapsEmbed } from "@/components/county"
+import { CourthouseImage, GoogleMapsEmbed, MobileFloatingCTA } from "@/components/county"
 import {
   ArrowRight,
   MapPin,
@@ -730,6 +730,9 @@ export function CountyPageTemplate({ county, statePath }: CountyPageTemplateProp
             </div>
           </div>
         </section>
+
+        {/* Mobile Floating CTA - Thumb Zone Optimized */}
+        <MobileFloatingCTA countyName={county.name} statePath={statePath} />
       </div>
     </>
   )

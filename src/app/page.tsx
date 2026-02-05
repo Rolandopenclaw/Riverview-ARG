@@ -7,8 +7,9 @@ import { StateSearch } from "@/components/states/state-search"
 import { StickyMobileSearch } from "@/components/states/sticky-mobile-search"
 import { statesData, getStatesBySearch } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
+import { TrustBar } from "@/components/sections/trust-bar"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Shield, Users, DollarSign, MapPin, CheckCircle2 } from "lucide-react"
+import { ArrowRight, Shield, Users, DollarSign, MapPin } from "lucide-react"
 
 const benefits = [
   {
@@ -100,29 +101,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Trust Indicators */}
-      <section className="bg-blue-50 border-y border-blue-200 py-8">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
-            <div className="flex items-center justify-center gap-2">
-              <CheckCircle2 className="h-5 w-5 text-blue-600" />
-              <span className="text-sm font-medium text-gray-700">Free Eligibility Check</span>
-            </div>
-            <div className="flex items-center justify-center gap-2">
-              <CheckCircle2 className="h-5 w-5 text-blue-600" />
-              <span className="text-sm font-medium text-gray-700">No Upfront Fees</span>
-            </div>
-            <div className="flex items-center justify-center gap-2">
-              <CheckCircle2 className="h-5 w-5 text-blue-600" />
-              <span className="text-sm font-medium text-gray-700">Serving Multiple States</span>
-            </div>
-            <div className="flex items-center justify-center gap-2">
-              <CheckCircle2 className="h-5 w-5 text-blue-600" />
-              <span className="text-sm font-medium text-gray-700">Call (813) 444-4241</span>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Trust Bar */}
+      <TrustBar />
 
       {/* State Selection Section */}
       <section id="select-state" aria-labelledby="state-selection-heading" className="py-16 sm:py-24 bg-white">

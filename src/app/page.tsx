@@ -12,7 +12,9 @@ import { NoResults } from "@/components/states/no-results"
 import { statesData, getStatesBySearch, getStateById, getStatesByRegion, getStatesByRegionFiltered, getStatesByPopulationRange, getStatesByCountyCountRange, sortStates, SortOption, Region } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { TrustBar } from "@/components/sections/trust-bar"
+import { MediaLogos } from "@/components/sections/media-logos"
 import { PartnerLogos } from "@/components/sections/partner-logos"
+import { ReviewsWidget } from "@/components/sections/reviews-widget"
 import { Testimonials } from "@/components/sections/testimonials"
 import { CaseStudies } from "@/components/sections/case-studies"
 import { Button } from "@/components/ui/button"
@@ -243,6 +245,12 @@ export default function Home() {
 
       {/* Trust Bar */}
       <TrustBar />
+
+      {/* Reviews Widget - Trustpilot/Google Reviews Integration */}
+      <ReviewsWidget />
+
+      {/* Media Logos Section */}
+      <MediaLogos />
 
       {/* Partner Logos Section */}
       <PartnerLogos />

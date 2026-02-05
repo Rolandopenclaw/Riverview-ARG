@@ -56,11 +56,15 @@ const ReadMore = React.forwardRef<HTMLDivElement, ReadMoreProps>(
     const contentWrapperRef = React.useRef<HTMLDivElement>(null)
 
     // Check if content is tall enough to need collapsing
-    React.useLayoutEffect(() => {
-      if (contentWrapperRef.current) {
-        const height = contentWrapperRef.current.scrollHeight
-        setContentHeight(height)
-      }
+    // Use useEffect with a small timeout to ensure DOM is fully rendered
+    React.useEffect(() => {
+      const timer = setTimeout(() => {
+        if (contentWrapperRef.current) {
+          const height = contentWrapperRef.current.scrollHeight
+          setContentHeight(height)
+        }
+      }, 0)
+      return () => clearTimeout(timer)
     }, [children])
 
     const needsCollapse = contentHeight !== null && contentHeight > collapsedHeight

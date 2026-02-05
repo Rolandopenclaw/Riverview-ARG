@@ -684,6 +684,7 @@ export function CountyPageTemplate({ county, statePath }: CountyPageTemplateProp
               <NeighboringCounties
                 currentCounty={county.name}
                 neighboringCounties={county.geography.neighbors}
+                currentState={county.state}
               />
             </div>
           </section>

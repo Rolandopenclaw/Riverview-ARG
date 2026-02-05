@@ -10,6 +10,7 @@
 
 import Link from "next/link"
 import { MapPin, ArrowRight } from "lucide-react"
+import { getAllCounties, CountyData } from "@/lib/counties-data"
 
 export interface CountyLink {
   name: string
@@ -127,24 +128,67 @@ export function RelatedCounties({
 interface NeighboringCountiesProps {
   currentCounty: string
   neighboringCounties: string[]
+  currentState?: string
   className?: string
+}
+
+/**
+ * Helper function to find a county by its name (with or without " County" suffix)
+ */
+function findCountyByName(name: string): CountyData | undefined {
+  const allCounties = getAllCounties()
+
+  // Try exact match first
+  let county = allCounties.find(c => c.name === name)
+
+  // Try with " County" suffix if not found
+  if (!county && !name.endsWith(" County")) {
+    county = allCounties.find(c => c.name === `${name} County`)
+  }
+
+  // Try without " County" suffix if not found
+  if (!county && name.endsWith(" County")) {
+    const nameWithoutSuffix = name.replace(" County", "")
+    county = allCounties.find(c => c.name === nameWithoutSuffix || c.name === `${nameWithoutSuffix} County`)
+  }
+
+  return county
 }
 
 export function NeighboringCounties({
   currentCounty,
   neighboringCounties,
+  currentState,
   className = ""
 }: NeighboringCountiesProps) {
-  const countyLinks: CountyLink[] = neighboringCounties.map((name) => ({
-    name,
-    slug: name.toLowerCase().replace(/\s+/g, "-"),
-    description: `Surplus funds recovery in ${name} County`,
-    state: "Florida",
-  }))
+  // Look up actual county data to get correct slugs and states
+  const countyLinks: CountyLink[] = neighboringCounties
+    .map((name) => {
+      const county = findCountyByName(name)
+
+      if (!county) {
+        // Fallback to simple slug generation if county not found in database
+        console.warn(`County not found in database: ${name}`)
+        return {
+          name,
+          slug: name.toLowerCase().replace(/\s+/g, "-"),
+          description: `Surplus funds recovery in ${name}`,
+          state: currentState || "Florida",
+        }
+      }
+
+      return {
+        name: county.name,
+        slug: county.slug,
+        description: `Surplus funds recovery in ${county.name}, ${county.stateCode}`,
+        state: county.state,
+      }
+    })
+    .filter((link): link is CountyLink => link !== undefined)
 
   return (
     <RelatedCounties
-      title={`Counties Bordering ${currentCounty} County`}
+      title={`Counties Bordering ${currentCounty}`}
       counties={countyLinks}
       variant="grid"
       className={className}

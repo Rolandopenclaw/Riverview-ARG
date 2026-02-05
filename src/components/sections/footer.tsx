@@ -27,6 +27,7 @@ const company = [
 const legal = [
   { name: "Privacy Policy", href: "/privacy" },
   { name: "Terms of Service", href: "/terms" },
+  { name: "Sitemap", href: "/sitemap" },
 ]
 
 export function Footer() {

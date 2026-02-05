@@ -12,8 +12,8 @@ interface RegionFilterProps {
 const regions: (Region | 'All')[] = ['All', 'South', 'Midwest', 'Northeast', 'West']
 
 const regionColors: Record<Region, string> = {
-  'South': 'bg-green-100 text-green-800 border-green-300 hover:bg-green-200',
-  'Midwest': 'bg-blue-100 text-blue-800 border-blue-300 hover:bg-blue-200',
+  'South': 'bg-success/10 text-success border-success/30 hover:bg-success/20',
+  'Midwest': 'bg-primary/10 text-primary border-primary/30 hover:bg-primary/20',
   'Northeast': 'bg-purple-100 text-purple-800 border-purple-300 hover:bg-purple-200',
   'West': 'bg-orange-100 text-orange-800 border-orange-300 hover:bg-orange-200'
 }

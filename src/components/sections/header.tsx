@@ -117,7 +117,7 @@ export function Header() {
       {/* Skip to main content link for accessibility */}
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-md focus:font-medium"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md focus:font-medium"
       >
         Skip to main content
       </a>
@@ -129,10 +129,10 @@ export function Header() {
         }}
       >
       <nav role="navigation" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
-        <div className="flex w-full items-center justify-between border-b border-blue-500 py-6 lg:border-none">
+        <div className="flex w-full items-center justify-between border-b border-primary py-6 lg:border-none">
           <div className="flex items-center">
             <Link href="/">
-              <span className="text-2xl font-bold text-blue-900">
+              <span className="text-2xl font-bold text-primary">
                 Riverview Assets Recovery
               </span>
             </Link>
@@ -146,14 +146,14 @@ export function Header() {
                   href={link.href}
                   className={`text-base font-medium transition-colors relative ${
                     active
-                      ? "text-blue-700 font-semibold"
-                      : "text-blue-900 hover:text-blue-700"
+                      ? "text-primary hover:font-semibold"
+                      : "text-foreground hover:text-primary"
                   }`}
                   aria-current={active ? "page" : undefined}
                 >
                   {link.name}
                   {active && (
-                    <span className="absolute -bottom-1 left-0 right-0 h-0.5 bg-blue-700 rounded-full" />
+                    <span className="absolute -bottom-1 left-0 right-0 h-0.5 bg-primary rounded-full" />
                   )}
                 </Link>
               )

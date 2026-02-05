@@ -15,11 +15,11 @@ interface RegionSectionProps {
 const regionInfo: Record<Region, { description: string; color: string }> = {
   'South': {
     description: 'Southern states with warm climates and diverse recovery procedures',
-    color: 'from-green-600 to-green-800'
+    color: 'from-success to-success-hover'
   },
   'Midwest': {
     description: 'Midwestern states with established surplus recovery processes',
-    color: 'from-blue-600 to-blue-800'
+    color: 'from-primary to-primary-hover'
   },
   'Northeast': {
     description: 'Northeastern states with unique county-level procedures',

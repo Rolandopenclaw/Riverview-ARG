@@ -39,7 +39,7 @@ export function formatMarkdownContent(content: string): React.ReactNode[] {
     if (line.startsWith('## ')) {
       const headerText = line.replace('## ', '')
       elements.push(
-        <h2 key={currentIndex} className="text-2xl font-bold text-gray-900 mt-12 mb-6 scroll-mt-[100px]" id={createAnchor(headerText)}>
+        <h2 key={currentIndex} className="text-2xl font-bold text-gray-900 mt-12 mb-6 scroll-mt-24" id={createAnchor(headerText)}>
           {formatBoldText(headerText)}
         </h2>
       )
@@ -51,7 +51,7 @@ export function formatMarkdownContent(content: string): React.ReactNode[] {
     if (line.startsWith('### ')) {
       const headerText = line.replace('### ', '')
       elements.push(
-        <h3 key={currentIndex} className="text-xl font-bold text-gray-900 mt-10 mb-4 scroll-mt-[100px]" id={createAnchor(headerText)}>
+        <h3 key={currentIndex} className="text-xl font-bold text-gray-900 mt-10 mb-4 scroll-mt-24" id={createAnchor(headerText)}>
           {formatBoldText(headerText)}
         </h3>
       )
@@ -104,11 +104,11 @@ export function formatMarkdownContent(content: string): React.ReactNode[] {
     if (line.includes('Real Example') || line.includes('Consider this actual case')) {
       const { content: exampleContent, nextIndex } = extractSpecialBlock(lines, currentIndex)
       elements.push(
-        <div key={currentIndex} className="mb-8 p-6 bg-blue-50 border-l-4 border-blue-400 rounded-lg">
-          <h4 className="text-lg font-bold text-blue-900 mb-4">Real Example</h4>
+        <div key={currentIndex} className="mb-8 p-6 bg-primary-light border-l-4 border-primary rounded-lg">
+          <h4 className="text-lg font-bold text-primary mb-4">Real Example</h4>
           <div className="space-y-3">
             {exampleContent.map((item, idx) => (
-              <p key={idx} className="text-blue-800 font-medium">
+              <p key={idx} className="text-foreground/90 font-medium">
                 {formatBoldText(item)}
               </p>
             ))}

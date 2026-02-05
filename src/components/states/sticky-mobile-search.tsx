@@ -29,7 +29,7 @@ export function StickyMobileSearch({ onSearch, resultCount, totalCount }: Sticky
   }
 
   return (
-    <div className="sticky top-[72px] z-40 bg-white/95 backdrop-blur-sm border-b border-gray-200 sm:hidden">
+    <div className="sticky top-20 z-40 bg-white/95 backdrop-blur-sm border-b border-gray-200 sm:hidden">
       {/* When collapsed, show a small bar to reopen */}
       {isCollapsed ? (
         <button

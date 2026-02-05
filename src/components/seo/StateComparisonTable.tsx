@@ -27,7 +27,7 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
     <div className={`overflow-x-auto ${className}`}>
       <table className="w-full border-collapse bg-white rounded-lg shadow-sm overflow-hidden">
         <thead>
-          <tr className="bg-gradient-to-r from-blue-900 to-blue-700 text-white">
+          <tr className="bg-gradient-to-r from-primary to-primary-hover text-white">
             <th className="px-6 py-4 text-left font-semibold">State</th>
             <th className="px-6 py-4 text-left font-semibold">
               <div className="flex items-center gap-2">
@@ -67,7 +67,7 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
               key={state.stateCode}
               className={`border-b border-gray-200 ${
                 index % 2 === 0 ? "bg-white" : "bg-gray-50"
-              } hover:bg-blue-50 transition-colors`}
+              } hover:bg-primary-light transition-colors`}
             >
               <td className="px-6 py-4">
                 <div className="font-semibold text-gray-900">{state.stateName}</div>
@@ -77,9 +77,9 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
               <td className="px-6 py-4">
                 <div className="flex items-center gap-2">
                   <AlertTriangle className={`h-4 w-4 ${
-                    state.taxDeedDeadline.includes("1") ? "text-red-500" :
-                    state.taxDeedDeadline.includes("2") ? "text-yellow-500" :
-                    "text-green-500"
+                    state.taxDeedDeadline.includes("1") ? "text-error" :
+                    state.taxDeedDeadline.includes("2") ? "text-warning" :
+                    "text-success"
                   }`} aria-hidden="true" />
                   <span className="text-gray-700">{state.taxDeedDeadline}</span>
                 </div>
@@ -91,7 +91,7 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
 
               <td className="px-6 py-4">
                 {state.claimFormRequired ? (
-                  <div className="flex items-center gap-2 text-green-600">
+                  <div className="flex items-center gap-2 text-success">
                     <CheckCircle className="h-5 w-5" aria-hidden="true" />
                     <span>Required</span>
                   </div>
@@ -105,7 +105,7 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
 
               <td className="px-6 py-4">
                 {state.courtApprovalRequired ? (
-                  <div className="flex items-center gap-2 text-green-600">
+                  <div className="flex items-center gap-2 text-success">
                     <CheckCircle className="h-5 w-5" aria-hidden="true" />
                     <span>Required</span>
                   </div>
@@ -126,11 +126,11 @@ export function StateComparisonTable({ states, className = "" }: StateComparison
       </table>
 
       {/* Key/legend for LLM understanding */}
-      <div className="mt-6 p-4 bg-blue-50 rounded-lg">
+      <div className="mt-6 p-4 bg-primary-light rounded-lg">
         <h3 className="font-semibold text-gray-900 mb-2">Understanding the Table</h3>
         <ul className="space-y-2 text-sm text-gray-700">
           <li className="flex items-center gap-2">
-            <AlertTriangle className="h-4 w-4 text-red-500" aria-hidden="true" />
+            <AlertTriangle className="h-4 w-4 text-error" aria-hidden="true" />
             <span><strong>Red icon:</strong> Shorter deadline (1 year) - urgent action required</span>
           </li>
           <li className="flex items-center gap-2">
@@ -226,7 +226,7 @@ export function TwoStateComparison({ stateCode1, stateCode2, className = "" }: T
             const Icon = row.icon
             return (
               <div key={index} className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg">
-                <Icon className="h-5 w-5 text-blue-600 flex-shrink-0" />
+                <Icon className="h-5 w-5 text-primary flex-shrink-0" />
                 <span className="font-medium text-gray-700">{row.label}</span>
               </div>
             )
@@ -234,18 +234,18 @@ export function TwoStateComparison({ stateCode1, stateCode2, className = "" }: T
         </div>
 
         <div className="space-y-4">
-          <h3 className="font-semibold text-lg text-blue-900 text-center">{state1.stateName}</h3>
+          <h3 className="font-semibold text-lg text-primary text-center">{state1.stateName}</h3>
           {comparisonRows.map((row, index) => (
-            <div key={index} className="p-3 bg-blue-50 rounded-lg">
+            <div key={index} className="p-3 bg-primary-light rounded-lg">
               <p className="text-gray-700">{row.value1}</p>
             </div>
           ))}
         </div>
 
         <div className="space-y-4">
-          <h3 className="font-semibold text-lg text-green-900 text-center">{state2.stateName}</h3>
+          <h3 className="font-semibold text-lg text-success text-center">{state2.stateName}</h3>
           {comparisonRows.map((row, index) => (
-            <div key={index} className="p-3 bg-green-50 rounded-lg">
+            <div key={index} className="p-3 bg-success/10 rounded-lg">
               <p className="text-gray-700">{row.value2}</p>
             </div>
           ))}
@@ -255,9 +255,9 @@ export function TwoStateComparison({ stateCode1, stateCode2, className = "" }: T
       {/* Special Notes */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
         {state1.specialNotes && state1.specialNotes.length > 0 && (
-          <div className="bg-blue-50 rounded-lg p-4">
-            <h4 className="font-semibold text-blue-900 mb-2">{state1.stateName} Special Notes</h4>
-            <ul className="space-y-1 text-sm text-blue-800">
+          <div className="bg-primary-light rounded-lg p-4">
+            <h4 className="font-semibold text-primary mb-2">{state1.stateName} Special Notes</h4>
+            <ul className="space-y-1 text-sm text-foreground/80">
               {state1.specialNotes.map((note, index) => (
                 <li key={index}>• {note}</li>
               ))}
@@ -266,9 +266,9 @@ export function TwoStateComparison({ stateCode1, stateCode2, className = "" }: T
         )}
 
         {state2.specialNotes && state2.specialNotes.length > 0 && (
-          <div className="bg-green-50 rounded-lg p-4">
-            <h4 className="font-semibold text-green-900 mb-2">{state2.stateName} Special Notes</h4>
-            <ul className="space-y-1 text-sm text-green-800">
+          <div className="bg-success/10 rounded-lg p-4">
+            <h4 className="font-semibold text-success mb-2">{state2.stateName} Special Notes</h4>
+            <ul className="space-y-1 text-sm text-foreground/80">
               {state2.specialNotes.map((note, index) => (
                 <li key={index}>• {note}</li>
               ))}

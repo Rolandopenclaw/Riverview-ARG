@@ -73,6 +73,11 @@
     --color-accent-hover: 142.1 76.2% 31.4%;      /* Darker green for hover */
     --color-accent-foreground: 0 0% 100%;         /* White text on accent */
 
+    /* Success Colors (Semantic alias for accent) */
+    --color-success: 142.1 76.2% 36.3%;           /* #10b981 - Success green */
+    --color-success-hover: 142.1 76.2% 31.4%;     /* Darker green for hover */
+    --color-success-foreground: 0 0% 100%;        /* White text on success */
+
     /* Warning Colors */
     --color-warning: 38.9 92.1% 50.2%;            /* #f59e0b - Amber */
     --color-warning-hover: 38.9 92.1% 45.1%;      /* Darker amber for hover */
@@ -82,6 +87,11 @@
     --color-destructive: 0 84.2% 60.2%;           /* #ef4444 - Error red */
     --color-destructive-hover: 0 84.2% 55.1%;     /* Darker red for hover */
     --color-destructive-foreground: 0 0% 98%;     /* White text on destructive */
+
+    /* Error Colors (Semantic alias for destructive) */
+    --color-error: 0 84.2% 60.2%;                 /* #ef4444 - Error red */
+    --color-error-hover: 0 84.2% 55.1%;           /* Darker red for hover */
+    --color-error-foreground: 0 0% 98%;           /* White text on error */
 
     /* Neutral Colors (Gray Scale) */
     --color-background: 0 0% 100%;                /* Pure white */
@@ -103,13 +113,25 @@
     --color-link-hover: 221.2 83.2% 47.1%;        /* Link hover state */
 
     /* ==========================================================================
-     * SPACING TOKENS (8px Base Unit System)
+     * SPACING TOKENS (8px Base Unit System) - Feature #47
      * ==========================================================================
      *
      * Spacing follows an 8px base unit scale for consistent rhythm.
-     * Scale: 0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128, 192, 256
+     * All spacing MUST use predefined tokens - arbitrary pixel values are NOT allowed.
      *
-     * Usage: padding: var(--spacing-4);
+     * Scale: 0, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128, 160, 192, 224, 256
+     *
+     * ✅ CORRECT: className="p-4", className="m-6", className="gap-2"
+     * ❌ INCORRECT: className="p-[15px]", className="m-[72px]", className="gap-[10px]"
+     *
+     * In JSX/TSX: Use Tailwind utilities (p-4, m-6, gap-2, etc.)
+     * In CSS: Use CSS custom properties (var(--spacing-4), var(--spacing-6), etc.)
+     *
+     * Available Tailwind classes: p-0, p-0_5, p-1, p-2, p-3, p-4, p-5, p-6, p-8, p-10, p-12, p-16, p-20, p-24, p-32, p-40, p-48, p-56, p-64
+     * Also available: px-{n}, py-{n}, pt-{n}, pr-{n}, pb-{n}, pl-{n}, m-{n}, mx-{n}, my-{n}, mt-{n}, mb-{n}, ml-{n}, mr-{n}, gap-{n}
+     *
+     * ESLint enforces this - arbitrary spacing values will cause build errors.
+     * See /docs/SPACING_SCALE.md for complete documentation.
      */
 
     --spacing-0: 0;
@@ -332,6 +354,10 @@
     --accent-foreground: var(--color-accent-foreground);
     --destructive: var(--color-destructive);
     --destructive-foreground: var(--color-destructive-foreground);
+    --success: var(--color-success);
+    --success-foreground: var(--color-success-foreground);
+    --error: var(--color-error);
+    --error-foreground: var(--color-error-foreground);
     --border: var(--color-border);
     --input: var(--color-input);
     --ring: var(--color-ring);

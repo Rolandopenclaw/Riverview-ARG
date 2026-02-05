@@ -1,12 +1,17 @@
 "use client"
 
 import { CheckCircle2, MapPin, Building2, Calendar, Phone } from "lucide-react"
+import { AnimatedCounter } from "@/components/ui/animated-counter"
 
 export interface TrustIndicator {
   icon: React.ComponentType<{ className?: string }>
   label: string
   value: string
   ariaLabel?: string
+  numericValue?: number // For animated counters
+  prefix?: string
+  suffix?: string
+  animate?: boolean // Whether to animate this value
 }
 
 const trustIndicators: TrustIndicator[] = [
@@ -14,31 +19,43 @@ const trustIndicators: TrustIndicator[] = [
     icon: MapPin,
     label: "States Served",
     value: "12",
-    ariaLabel: "We serve 12 states"
+    ariaLabel: "We serve 12 states",
+    numericValue: 12,
+    animate: true
   },
   {
     icon: Building2,
     label: "Counties Covered",
     value: "500+",
-    ariaLabel: "We cover over 500 counties"
+    ariaLabel: "We cover over 500 counties",
+    numericValue: 500,
+    suffix: "+",
+    animate: true
   },
   {
     icon: Calendar,
     label: "Years Experience",
     value: "15+",
-    ariaLabel: "Over 15 years of experience"
+    ariaLabel: "Over 15 years of experience",
+    numericValue: 15,
+    suffix: "+",
+    animate: true
   },
   {
     icon: CheckCircle2,
     label: "Success Rate",
     value: "94%",
-    ariaLabel: "94 percent success rate"
+    ariaLabel: "94 percent success rate",
+    numericValue: 94,
+    suffix: "%",
+    animate: true
   },
   {
     icon: Phone,
     label: "Call Us",
     value: "(813) 444-4241",
-    ariaLabel: "Call us at 813-444-4241"
+    ariaLabel: "Call us at 813-444-4241",
+    animate: false // Phone number doesn't need animation
   }
 ]
 
@@ -72,7 +89,16 @@ export function TrustBar({ className = "" }: TrustBarProps) {
                     aria-hidden="true"
                   />
                   <div className="text-xl font-bold text-gray-900 mb-1">
-                    {indicator.value}
+                    {indicator.animate && indicator.numericValue !== undefined ? (
+                      <AnimatedCounter
+                        end={indicator.numericValue}
+                        duration={2000}
+                        prefix={indicator.prefix || ""}
+                        suffix={indicator.suffix || ""}
+                      />
+                    ) : (
+                      indicator.value
+                    )}
                   </div>
                   <div className="text-xs font-medium text-gray-600">
                     {indicator.label}
@@ -116,7 +142,16 @@ export function TrustBar({ className = "" }: TrustBarProps) {
                 aria-hidden="true"
               />
               <div className="text-xl font-bold text-gray-900 mb-1">
-                {indicator.value}
+                {indicator.animate && indicator.numericValue !== undefined ? (
+                  <AnimatedCounter
+                    end={indicator.numericValue}
+                    duration={2000}
+                    prefix={indicator.prefix || ""}
+                    suffix={indicator.suffix || ""}
+                  />
+                ) : (
+                  indicator.value
+                )}
               </div>
               <div className="text-sm font-medium text-gray-600">
                 {indicator.label}

@@ -12,6 +12,7 @@ import { NoResults } from "@/components/states/no-results"
 import { statesData, getStatesBySearch, getStateById, getStatesByRegion, getStatesByRegionFiltered, getStatesByPopulationRange, getStatesByCountyCountRange, sortStates, SortOption, Region } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { TrustBar } from "@/components/sections/trust-bar"
+import { PartnerLogos } from "@/components/sections/partner-logos"
 import { Testimonials } from "@/components/sections/testimonials"
 import { CaseStudies } from "@/components/sections/case-studies"
 import { Button } from "@/components/ui/button"
@@ -242,6 +243,9 @@ export default function Home() {
 
       {/* Trust Bar */}
       <TrustBar />
+
+      {/* Partner Logos Section */}
+      <PartnerLogos />
 
       {/* State Selection Section */}
       <section id="select-state" aria-labelledby="state-selection-heading" className="py-16 sm:py-24 bg-white">

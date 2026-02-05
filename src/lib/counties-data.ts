@@ -93,8 +93,7 @@ export const floridaCounties: CountyData[] = [
       fax: "(305) 275-1120",
       email: "clerk@jud11.flcourts.org",
       website: "https://www.miami-dadeclerk.com",
-      hours: "Mon-Fri: 9:00 AM - 4:30 PM",
-      imageUrl: "/images/courthouses/miami-dade-county-courthouse.jpg"
+      hours: "Mon-Fri: 9:00 AM - 4:30 PM"
     },
     clerk: {
       name: "Harvey Ruvin",
@@ -143,8 +142,7 @@ export const floridaCounties: CountyData[] = [
       fax: "(954) 831-4015",
       email: "courts@browardclerk.org",
       website: "https://www.browardclerk.org",
-      hours: "Mon-Fri: 9:00 AM - 5:00 PM",
-      imageUrl: "/images/courthouses/broward-county-courthouse.jpg"
+      hours: "Mon-Fri: 9:00 AM - 5:00 PM"
     },
     clerk: {
       name: "Brenda D. Forman",
@@ -186,8 +184,7 @@ export const floridaCounties: CountyData[] = [
       phone: "(561) 355-2996",
       fax: "(561) 355-2981",
       website: "https://www.mypalmbeachclerk.com",
-      hours: "Mon-Fri: 8:30 AM - 5:00 PM",
-      imageUrl: "/images/courthouses/palm-beach-county-courthouse.jpg"
+      hours: "Mon-Fri: 8:30 AM - 5:00 PM"
     },
     clerk: {
       name: "Joseph Abruzzo",

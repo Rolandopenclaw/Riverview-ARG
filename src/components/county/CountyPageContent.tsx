@@ -5,7 +5,7 @@ import { generateHreflangTags, hreflangToMetadata } from "@/lib/hreflang"
 import { Breadcrumbs, NeighboringCounties, PopularCounties } from "@/components/seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { CourthouseImage, GoogleMapsEmbed, MobileFloatingCTA, CountyPageWithSidebar } from "@/components/county"
+import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, CountyPageWithSidebar } from "@/components/county"
 import {
   ArrowRight,
   MapPin,
@@ -273,7 +273,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">{county.name} Courthouse</h3>
                 <CourthouseImage
-                  src={county.courthouse.imageUrl || "/images/courthouses/default-courthouse.jpg"}
+                  src={county.courthouse.imageUrl}
                   alt={`${county.name} Courthouse building located at ${county.courthouse.address}, ${county.courthouse.city}, ${county.stateCode}`}
                   countyName={county.name}
                   className="w-full h-80"
@@ -294,6 +294,27 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                   className="h-80"
                 />
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* County Boundary Map */}
+        <section className="py-12 sm:py-16 bg-gray-50">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                {county.name} County Boundary Map
+              </h2>
+              <p className="mt-4 text-lg leading-8 text-gray-600">
+                Interactive map showing the geographical boundaries of {county.name} County, {county.stateCode}.
+              </p>
+            </div>
+            <div className="max-w-4xl mx-auto">
+              <CountyBoundaryMap
+                countyName={county.name}
+                stateCode={county.stateCode}
+                className="w-full h-[400px]"
+              />
             </div>
           </div>
         </section>

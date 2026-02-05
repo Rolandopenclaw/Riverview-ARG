@@ -79,9 +79,37 @@
   .text-balance {
     text-wrap: balance;
   }
-  
+
   .text-shadow {
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+
+  /*
+   * Feature #30: Hide scrollbar for horizontal scrolling containers
+   *
+   * Hides the scrollbar while maintaining scroll functionality for touch and mouse.
+   * This provides a cleaner visual appearance while keeping usability.
+   *
+   * Browser support:
+   * - WebKit (Chrome, Safari, Edge): scrollbar-width not supported, uses WebKit pseudo
+   * - Firefox: scrollbar-width supported
+   * - Fallback: Scrollbar still visible on older browsers
+   */
+  .scrollbar-hide {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;  /* Chrome, Safari, Opera */
+  }
+
+  .scrollbar-hide::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar-thumb {
+    background: transparent;
   }
 }
 

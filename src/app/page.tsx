@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useEffect, useRef } from "react"
+import { useState, useEffect, useRef, startTransition } from "react"
 import { StateCard } from "@/components/states/state-card"
 import { StateCardSkeleton } from "@/components/states/state-card-skeleton"
 import { StateSearch } from "@/components/states/state-search"
@@ -32,6 +32,7 @@ export default function Home() {
   const [filteredStates, setFilteredStates] = useState(statesData)
   const [isLoading, setIsLoading] = useState(true)
   const [isFiltering, setIsFiltering] = useState(false)
+  const isFilteringRef = useRef(false) // Use ref for immediate access
   const filterTimeoutRef = useRef<NodeJS.Timeout | null>(null)
 
   // Simulate initial page load to show skeleton
@@ -53,23 +54,27 @@ export default function Home() {
   }, [])
 
   const handleSearch = (query: string) => {
-    // Clear any existing timeout to prevent stacking
+    // Clear any existing timeout
     if (filterTimeoutRef.current) {
       clearTimeout(filterTimeoutRef.current)
     }
 
-    // Show shimmer during filtering
+    console.log('[handleSearch] Called with query:', query)
+
+    // Show shimmer immediately
+    console.log('[handleSearch] Setting isFiltering to TRUE')
     setIsFiltering(true)
 
-    // Small delay to demonstrate the shimmer effect (simulating filter operation)
+    // After 300ms, update results and hide shimmer
     filterTimeoutRef.current = setTimeout(() => {
+      console.log('[handleSearch] Updating filteredStates and setting isFiltering to FALSE')
       if (!query.trim()) {
         setFilteredStates(statesData)
       } else {
         setFilteredStates(getStatesBySearch(query))
       }
       setIsFiltering(false)
-    }, 1000) // TEMP: Increased to 1000ms for testing - should be 300ms
+    }, 300)
   }
 
   return (
@@ -154,7 +159,7 @@ export default function Home() {
             />
           </div>
 
-          {/* State Cards Grid */}
+          {/* State Cards Grid - Horizontal scroll on mobile, grid on desktop */}
           <div role="region" aria-live="polite" aria-atomic="true">
             {isLoading || isFiltering ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
@@ -164,10 +169,44 @@ export default function Home() {
                 ))}
               </div>
             ) : filteredStates.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 fade-in">
-                {filteredStates.map((state, index) => (
-                  <StateCard key={state.id} state={state} index={index} />
-                ))}
+              <div className="relative">
+                {/* Mobile: Horizontal scroll container with scroll snap */}
+                <div className="sm:hidden -mx-6 px-6">
+                  <div className="flex overflow-x-auto gap-4 pb-4 snap-x snap-mandatory scrollbar-hide">
+                    {filteredStates.map((state, index) => (
+                      <div
+                        key={state.id}
+                        className="flex-none w-[85vw] max-w-[340px] snap-center"
+                      >
+                        <StateCard state={state} index={index} />
+                      </div>
+                    ))}
+                  </div>
+                  {/* Scroll hint indicator */}
+                  {filteredStates.length > 1 && (
+                    <div className="flex justify-center mt-2">
+                      <div className="flex gap-1.5">
+                        {filteredStates.map((_, i) => (
+                          <div
+                            key={i}
+                            className="h-1.5 rounded-full bg-blue-200"
+                            style={{
+                              width: i === 0 ? '24px' : '8px',
+                              backgroundColor: i === 0 ? '#3b82f6' : '#bfdbfe'
+                            }}
+                          />
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+
+                {/* Desktop: Grid layout */}
+                <div className="hidden sm:grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 fade-in">
+                  {filteredStates.map((state, index) => (
+                    <StateCard key={state.id} state={state} index={index} />
+                  ))}
+                </div>
               </div>
             ) : (
               <div className="text-center py-12 fade-in">

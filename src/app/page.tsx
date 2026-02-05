@@ -62,11 +62,10 @@ export default function Home() {
       clearTimeout(filterTimeoutRef.current)
     }
 
-    // Show shimmer during filtering
-    setIsFiltering(true)
+    // Show shimmer during filtering - use a nested timeout to force React to render
+    setTimeout(() => {
+      setIsFiltering(true)
 
-    // Use requestAnimationFrame to ensure the shimmer renders before filtering
-    requestAnimationFrame(() => {
       // Small delay to demonstrate the shimmer effect (simulating filter operation)
       filterTimeoutRef.current = setTimeout(() => {
         if (!query.trim()) {
@@ -77,7 +76,7 @@ export default function Home() {
         setIsFiltering(false)
         setHighlightedStateId(null) // Clear highlight when searching
       }, 300) // 300ms shimmer during filtering
-    })
+    }, 0)
   }
 
   const handleStateSelect = (stateId: string) => {

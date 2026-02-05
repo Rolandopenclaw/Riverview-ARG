@@ -4,13 +4,25 @@ import { ArrowRight, Users, MapPin } from "lucide-react"
 
 interface StateCardProps {
   state: StateData
+  index?: number
 }
 
-export function StateCard({ state }: StateCardProps) {
+export function StateCard({ state, index = 0 }: StateCardProps) {
+  // Apply content-visibility optimization to cards below the fold (after index 3)
+  // This improves initial render performance by skipping rendering work for off-screen content
+  const isBelowFold = index > 3
+  const contentVisibilityStyle = isBelowFold
+    ? {
+        contentVisibility: 'auto' as const,
+        containIntrinsicSize: 'auto 430px' as const, // More accurate height to minimize layout shift
+      }
+    : {}
+
   return (
     <Link
       href={`/states/${state.slug}`}
       className="group relative bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200 hover:border-blue-500"
+      style={contentVisibilityStyle}
     >
       {/* Gradient Background Header */}
       <div className={`h-32 bg-gradient-to-br ${state.color} relative overflow-hidden`}>

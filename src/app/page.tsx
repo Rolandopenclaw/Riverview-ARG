@@ -142,8 +142,8 @@ export default function Home() {
               </div>
             ) : filteredStates.length > 0 ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 fade-in">
-                {filteredStates.map((state) => (
-                  <StateCard key={state.id} state={state} />
+                {filteredStates.map((state, index) => (
+                  <StateCard key={state.id} state={state} index={index} />
                 ))}
               </div>
             ) : (

@@ -36,8 +36,8 @@ export function StateCardsWithSuspense({ initialStates }: StateCardsWithSuspense
 
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-      {states.map((state) => (
-        <StateCard key={state.id} state={state} />
+      {states.map((state, index) => (
+        <StateCard key={state.id} state={state} index={index} />
       ))}
     </div>
   )

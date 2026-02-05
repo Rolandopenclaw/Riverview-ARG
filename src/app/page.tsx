@@ -54,27 +54,23 @@ export default function Home() {
   }, [])
 
   const handleSearch = (query: string) => {
-    // Clear any existing timeout
+    // Clear any existing timeout to prevent stacking
     if (filterTimeoutRef.current) {
       clearTimeout(filterTimeoutRef.current)
     }
 
-    console.log('[handleSearch] Called with query:', query)
-
-    // Show shimmer immediately
-    console.log('[handleSearch] Setting isFiltering to TRUE')
+    // Show shimmer during filtering
     setIsFiltering(true)
 
-    // After 300ms, update results and hide shimmer
+    // Small delay to demonstrate the shimmer effect (simulating filter operation)
     filterTimeoutRef.current = setTimeout(() => {
-      console.log('[handleSearch] Updating filteredStates and setting isFiltering to FALSE')
       if (!query.trim()) {
         setFilteredStates(statesData)
       } else {
         setFilteredStates(getStatesBySearch(query))
       }
       setIsFiltering(false)
-    }, 300)
+    }, 300) // 300ms shimmer during filtering
   }
 
   return (

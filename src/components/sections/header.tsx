@@ -53,7 +53,7 @@ export function Header() {
 
   // Focus trap within menu
   useEffect(() => {
-    if (!mobileMenuOpen || !menuContainerRef.current) return
+    if (!mobileMenuOpen) return
 
     const handleTab = (event: KeyboardEvent) => {
       if (event.key !== "Tab") return

@@ -6,6 +6,7 @@ import { Header } from "@/components/sections/header";
 import { Footer } from "@/components/sections/footer";
 import RiverviewChatWidget from "@/components/chat/RiverviewChatWidget";
 import { BackToTop } from "@/components/ui/back-to-top";
+import { ErrorProvider } from "@/components/error-provider";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -109,15 +110,21 @@ export default function RootLayout({
             paddingRight: 'env(safe-area-inset-right, 0px)',
           }}
         >
-          {children}
+          <ErrorProvider>
+            {children}
+          </ErrorProvider>
         </main>
         <Footer />
 
         {/* N8N Chat Widget - Custom Riverview Styled */}
-        <RiverviewChatWidget />
+        <ErrorProvider>
+          <RiverviewChatWidget />
+        </ErrorProvider>
 
         {/* Feature #57: Back to top floating button */}
-        <BackToTop />
+        <ErrorProvider>
+          <BackToTop />
+        </ErrorProvider>
       </body>
     </html>
   );

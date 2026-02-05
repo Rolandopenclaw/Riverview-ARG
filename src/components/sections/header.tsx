@@ -120,7 +120,7 @@ export function Header() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="text-base font-medium text-gray-900 hover:text-blue-900 transition-colors"
+                className="text-base font-medium text-blue-900 hover:text-blue-700 transition-colors"
               >
                 {link.name}
               </Link>
@@ -169,7 +169,7 @@ export function Header() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="block rounded-md px-3 py-2 text-base font-medium text-gray-900 hover:bg-gray-50 hover:text-blue-900"
+                  className="block rounded-md px-3 py-2 text-base font-medium text-blue-900 hover:bg-gray-50 hover:text-blue-700"
                   onClick={closeMobileMenu}
                   role="menuitem"
                 >

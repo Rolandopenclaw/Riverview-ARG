@@ -5,6 +5,7 @@ import { MapPin, Loader2, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { useGeoDetection } from "@/hooks/useGeoDetection"
 import { LocationAwareMessage } from "@/components/sections/location-aware-message"
+import { trackCTAClick, debugGA4Event } from "@/lib/ga4"
 
 interface HeroWithGeoDetectionProps {
   title?: string
@@ -40,6 +41,14 @@ export function HeroWithGeoDetection({
 
   const handleStateClick = () => {
     if (state) {
+      // Track CTA click
+      trackCTAClick('hero-geo-detection', state.abbreviation, `/states/${state.id}/`)
+      debugGA4Event('riverview_cta_click', {
+        cta_location: 'hero-geo-detection',
+        cta_text: state.abbreviation,
+        destination_url: `/states/${state.id}/`,
+      })
+
       // Navigate to the detected state
       window.location.href = `/states/${state.id}/`
     }

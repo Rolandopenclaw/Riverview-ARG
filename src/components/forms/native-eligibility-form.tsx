@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { CheckCircle, AlertCircle } from "lucide-react"
 import { FormSuccessAnimation, ButtonSuccessAnimation } from "../animations/success-microanimation"
+import { trackFormSubmission, trackFormFieldInteraction, debugGA4Event } from "@/lib/ga4"
 
 interface EligibilityFormData {
   propertyAddress: string
@@ -34,8 +35,25 @@ export function NativeEligibilityForm() {
     try {
       // Simulate API call
       await new Promise(resolve => setTimeout(resolve, 1500))
+
+      // Track form submission success
+      trackFormSubmission('eligibility', 'native-eligibility-form', true)
+      debugGA4Event('riverview_form_submit', {
+        form_type: 'eligibility',
+        form_id: 'native-eligibility-form',
+        success: true,
+      })
+
       setSubmitStatus("success")
     } catch (error) {
+      // Track form submission error
+      trackFormSubmission('eligibility', 'native-eligibility-form', false)
+      debugGA4Event('riverview_form_submit', {
+        form_type: 'eligibility',
+        form_id: 'native-eligibility-form',
+        success: false,
+      })
+
       setSubmitStatus("error")
     } finally {
       setIsSubmitting(false)
@@ -44,6 +62,14 @@ export function NativeEligibilityForm() {
 
   const handleChange = (field: keyof EligibilityFormData) => (e: React.ChangeEvent<HTMLInputElement>) => {
     setFormData(prev => ({ ...prev, [field]: e.target.value }))
+
+    // Track form field interaction
+    trackFormFieldInteraction('eligibility', field, 'change')
+    debugGA4Event('riverview_form_field_interaction', {
+      form_type: 'eligibility',
+      field_name: field,
+      interaction_type: 'change',
+    })
   }
 
   const nextStep = () => {

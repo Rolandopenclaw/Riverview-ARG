@@ -9,6 +9,9 @@ import { BackToTop } from "@/components/ui/back-to-top";
 import { ErrorProvider } from "@/components/error-provider";
 import { OfflineBanner } from "@/components/offline-banner";
 import { ThemeProvider } from "@/components/theme-provider";
+import { GA_MEASUREMENT_ID } from "@/lib/ga4";
+import Script from "next/script";
+import { GA4Tracker } from "@/components/analytics/GA4Tracker";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -94,6 +97,26 @@ export default function RootLayout({
             __html: JSON.stringify(generateMultiLocationOrganizationSchema()),
           }}
         />
+        {/* Feature #85: Google Analytics 4 */}
+        {GA_MEASUREMENT_ID && (
+          <Script
+            src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+            strategy="afterInteractive"
+          />
+        )}
+        {GA_MEASUREMENT_ID && (
+          <Script id="google-analytics" strategy="afterInteractive">
+            {`
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', '${GA_MEASUREMENT_ID}', {
+                anonymize_ip: true,
+                allow_google_signals: true,
+              });
+            `}
+          </Script>
+        )}
       </head>
       <body className={`${geistSans.variable} font-sans antialiased`}>
         <ThemeProvider
@@ -136,6 +159,9 @@ export default function RootLayout({
           <BackToTop />
         </ErrorProvider>
         </ThemeProvider>
+
+        {/* Feature #85: GA4 Route Change Tracking */}
+        <GA4Tracker />
       </body>
     </html>
   );

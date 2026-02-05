@@ -3,6 +3,7 @@ import { StateData } from "@/lib/states-data"
 import { ArrowRight, Users, MapPin } from "lucide-react"
 import { highlightText } from "@/lib/text-highlight"
 import { SearchSuccess } from "../animations/success-microanimation"
+import { trackStateSelection } from "@/lib/ga4"
 
 interface StateCardProps {
   state: StateData
@@ -47,6 +48,7 @@ export function StateCard({ state, index = 0, isHighlighted = false, searchQuery
       }`}
       style={contentVisibilityStyle}
       aria-label={`${isHighlighted ? "Detected location: " : ""}${state.name} state page`}
+      onClick={() => trackStateSelection(state.name, state.abbreviation)}
     >
       {/* Gradient Background Header */}
       <div className={`h-32 bg-gradient-to-br ${state.color} relative overflow-hidden`}>

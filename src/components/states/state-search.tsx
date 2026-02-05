@@ -6,6 +6,7 @@ import { SearchAutocomplete } from "./search-autocomplete"
 import { SortOptions } from "./sort-options"
 import { RecentSearches, saveRecentSearch } from "./recent-searches"
 import { StateData, getStatesBySearch, SortOption } from "@/lib/states-data"
+import { trackSearch, debugGA4Event } from "@/lib/ga4"
 
 interface StateSearchProps {
   onSearch: (query: string) => void
@@ -49,6 +50,13 @@ export function StateSearch({
     // Save to recent searches when user submits a search
     if (value.trim().length >= 2) {
       saveRecentSearch(value.trim())
+
+      // Track search query with result count
+      trackSearch(value.trim(), resultCount)
+      debugGA4Event('search', {
+        search_term: value.trim(),
+        results_count: resultCount,
+      })
     }
     onSearch(value)
   }

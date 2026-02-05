@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Image from 'next/image'
 import { Building2 } from 'lucide-react'
+import { generateBlurPlaceholder, getPlaceholderForType, blurUpAnimation } from '@/lib/blur-placeholder'
 
 interface CourthouseImageProps {
   src?: string
@@ -19,13 +20,15 @@ interface CourthouseImageProps {
  * Falls back to a placeholder if no image is provided.
  *
  * Features:
+ * - Progressive image loading with blur-up effect
  * - Next.js Image optimization (WebP/AVIF formats)
  * - Lazy loading for performance
  * - Responsive sizing
  * - Placeholder fallback with county name
- * - Loading skeleton
+ * - Loading skeleton with blur-up animation
  * - Error handling with graceful fallback
  * - Accessibility compliance with descriptive alt text
+ * - fetchpriority for above-fold images
  */
 export function CourthouseImage({
   src,
@@ -36,6 +39,9 @@ export function CourthouseImage({
 }: CourthouseImageProps) {
   const [isLoading, setIsLoading] = useState(true)
   const [hasError, setHasError] = useState(false)
+
+  // Generate blur placeholder
+  const blurPlaceholder = getPlaceholderForType('courthouse')
 
   // If no image source or error occurred, show placeholder with error announcement
   if (!src || hasError) {
@@ -55,23 +61,38 @@ export function CourthouseImage({
   }
 
   return (
-    <div className={`relative overflow-hidden rounded-lg bg-gray-100 ${className}`}>
-      {/* Loading skeleton */}
+    <div className={`relative overflow-hidden rounded-lg ${className}`}>
+      {/* Blur-up placeholder */}
       {isLoading && (
-        <div className="absolute inset-0 bg-gray-200 animate-pulse flex items-center justify-center">
-          <Building2 className="h-12 w-12 text-gray-400" aria-hidden="true" />
+        <div
+          className={`absolute inset-0 bg-gradient-to-br from-blue-100 to-blue-200 ${blurUpAnimation.loading} ${blurUpAnimation.placeholder}`}
+          style={{
+            backgroundImage: `url(${blurPlaceholder})`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center'
+          }}
+        >
+          <Building2 className="absolute inset-0 m-auto h-12 w-12 text-blue-300 opacity-50" aria-hidden="true" />
         </div>
       )}
 
-      {/* Optimized Next.js Image */}
+      {/* Optimized Next.js Image with blur-up effect */}
       <Image
         src={src}
         alt={alt}
         fill
         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-        className={`object-cover transition-opacity duration-300 ${isLoading ? 'opacity-0' : 'opacity-100'}`}
+        className={`object-cover transition-all duration-500 ease-in-out ${isLoading ? 'opacity-0' : 'opacity-100'}`}
+        style={{
+          filter: isLoading ? 'blur(10px)' : 'blur(0)',
+          transform: isLoading ? 'scale(1.05)' : 'scale(1)'
+        }}
         priority={priority}
-        onLoad={() => setIsLoading(false)}
+        fetchPriority={priority ? 'high' : 'auto'}
+        onLoad={() => {
+          // Small delay for smooth transition
+          setTimeout(() => setIsLoading(false), 100)
+        }}
         onError={() => {
           setIsLoading(false)
           setHasError(true)

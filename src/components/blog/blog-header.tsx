@@ -1,5 +1,9 @@
+'use client'
+
 import Image from "next/image"
+import { useState } from "react"
 import { Calendar, Clock } from "lucide-react"
+import { getPlaceholderForType } from "@/lib/blur-placeholder"
 
 interface BlogHeaderProps {
   title: string
@@ -22,6 +26,9 @@ export function BlogHeader({
   featuredImage,
   featuredImageAlt
 }: BlogHeaderProps) {
+  const [isImageLoading, setIsImageLoading] = useState(true)
+  const blurPlaceholder = getPlaceholderForType('blog')
+
   return (
     <div className="bg-white py-12">
       <div className="mx-auto max-w-7xl px-6">
@@ -30,14 +37,37 @@ export function BlogHeader({
           <div className="lg:col-span-3 order-2 lg:order-1">
             <div className="relative aspect-[16/9] w-full rounded-lg overflow-hidden bg-gray-100">
               {featuredImage ? (
-                <Image
-                  src={featuredImage}
-                  alt={featuredImageAlt || title}
-                  fill
-                  className="object-cover"
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 60vw"
-                />
+                <>
+                  {/* Blur-up placeholder */}
+                  {isImageLoading && (
+                    <div
+                      className="absolute inset-0 bg-gradient-to-br from-sky-50 to-sky-100 transition-all duration-500"
+                      style={{
+                        backgroundImage: `url(${blurPlaceholder})`,
+                        backgroundSize: 'cover',
+                        backgroundPosition: 'center'
+                      }}
+                    />
+                  )}
+
+                  <Image
+                    src={featuredImage}
+                    alt={featuredImageAlt || title}
+                    fill
+                    className="object-cover transition-all duration-500 ease-in-out"
+                    style={{
+                      opacity: isImageLoading ? 0 : 1,
+                      filter: isImageLoading ? 'blur(10px)' : 'blur(0)',
+                      transform: isImageLoading ? 'scale(1.05)' : 'scale(1)'
+                    }}
+                    priority
+                    fetchPriority="high"
+                    sizes="(max-width: 1024px) 100vw, 60vw"
+                    onLoad={() => {
+                      setTimeout(() => setIsImageLoading(false), 100)
+                    }}
+                  />
+                </>
               ) : (
                 <div className="flex items-center justify-center h-full bg-gradient-to-br from-blue-50 to-blue-100">
                   <div className="text-center p-8">

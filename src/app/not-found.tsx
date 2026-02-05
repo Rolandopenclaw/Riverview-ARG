@@ -7,7 +7,7 @@ export default function Custom404() {
   // Popular pages for quick navigation
   const popularPages = [
     { href: "/", label: "Home", icon: Home },
-    { href: "/states", label: "States", icon: Map },
+    { href: "/counties", label: "Counties", icon: Map },
     { href: "/how-it-works", label: "How It Works", icon: HelpCircle },
     { href: "/faq", label: "FAQ", icon: FileText },
   ]

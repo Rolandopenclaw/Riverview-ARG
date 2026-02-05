@@ -2,28 +2,340 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * =============================================================================
+ * DESIGN TOKEN SYSTEM - Feature #45
+ * =============================================================================
+ *
+ * Comprehensive design token system using CSS custom properties.
+ * Tokens provide a single source of truth for design values throughout
+ * the application, making it easier to maintain consistency and make
+ * system-wide changes.
+ *
+ * TOKEN CATEGORIES:
+ * 1. Color tokens (semantic and palette)
+ * 2. Spacing scale (8px base unit system)
+ * 3. Typography scale (rem-based with modular scale)
+ * 4. Elevation (shadow system)
+ * 5. Animation (duration and easing)
+ * 6. Border radius
+ * 7. Z-index layers
+ * 8. Breakpoints
+ *
+ * NAMING CONVENTIONS:
+ * - Use kebab-case for all token names
+ * - Group by category with consistent prefix
+ * - Use semantic names where possible (e.g., --color-primary, not --color-blue)
+ * - Use numeric scale for spacing/typography (e.g., --spacing-4, not --spacing-medium)
+ * - Document units in comments for clarity
+ *
+ * USAGE:
+ * .my-element {
+ *   color: hsl(var(--color-primary));
+ *   padding: var(--spacing-4);
+ *   font-size: var(--font-size-lg);
+ *   box-shadow: var(--elevation-md);
+ * }
+ * =============================================================================
+ */
+
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-    --primary: 221.2 83.2% 53.3%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 210 40% 96%;
-    --secondary-foreground: 222.2 84% 4.9%;
-    --muted: 210 40% 96%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 40% 96%;
-    --accent-foreground: 222.2 84% 4.9%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 221.2 83.2% 53.3%;
-    --radius: 0.5rem;
+    /* ==========================================================================
+     * COLOR TOKENS
+     * ==========================================================================
+     *
+     * Color tokens use HSL format for easy manipulation.
+     * Values are stored as H, S, L components (without the hsl() wrapper)
+     * to allow for opacity adjustments: hsla(var(--color-primary), 0.5)
+     *
+     * Semantic Colors:
+     * - Primary: Brand blue for main actions and links
+     * - Secondary: Supporting color for less prominent elements
+     * - Accent: Highlight color for special features
+     * - Muted: Subtle backgrounds and borders
+     * - Destructive: Error states and destructive actions
+     */
+
+    /* Primary Colors */
+    --color-primary: 221.2 83.2% 53.3%;           /* #3b82f6 - Brand blue */
+    --color-primary-hover: 221.2 83.2% 47.1%;     /* Darker blue for hover */
+    --color-primary-light: 221.2 83.2% 90%;       /* Very light blue for backgrounds */
+    --color-primary-foreground: 210 40% 98%;      /* White text on primary */
+
+    /* Secondary Colors */
+    --color-secondary: 210 40% 96%;               /* Light gray background */
+    --color-secondary-hover: 210 40% 92%;         /* Slightly darker for hover */
+    --color-secondary-foreground: 222.2 84% 4.9%; /* Dark text on secondary */
+
+    /* Accent Colors */
+    --color-accent: 142.1 76.2% 36.3%;            /* #10b981 - Success green */
+    --color-accent-hover: 142.1 76.2% 31.4%;      /* Darker green for hover */
+    --color-accent-foreground: 0 0% 100%;         /* White text on accent */
+
+    /* Warning Colors */
+    --color-warning: 38.9 92.1% 50.2%;            /* #f59e0b - Amber */
+    --color-warning-hover: 38.9 92.1% 45.1%;      /* Darker amber for hover */
+    --color-warning-foreground: 0 0% 100%;        /* White text on warning */
+
+    /* Destructive Colors */
+    --color-destructive: 0 84.2% 60.2%;           /* #ef4444 - Error red */
+    --color-destructive-hover: 0 84.2% 55.1%;     /* Darker red for hover */
+    --color-destructive-foreground: 0 0% 98%;     /* White text on destructive */
+
+    /* Neutral Colors (Gray Scale) */
+    --color-background: 0 0% 100%;                /* Pure white */
+    --color-foreground: 222.2 84% 4.9%;           /* Almost black for text */
+    --color-muted: 210 40% 96.1%;                 /* Light gray for backgrounds */
+    --color-muted-foreground: 215.4 16.3% 46.9%;  /* Medium gray for secondary text */
+    --color-border: 214.3 31.8% 91.4%;            /* Light gray for borders */
+    --color-input: 214.3 31.8% 91.4%;             /* Input field borders */
+    --color-card: 0 0% 100%;                      /* Card background */
+    --color-card-foreground: 222.2 84% 4.9%;      /* Card text */
+    --color-popover: 0 0% 100%;                   /* Popover background */
+    --color-popover-foreground: 222.2 84% 4.9%;   /* Popover text */
+
+    /* Ring/Focus Colors */
+    --color-ring: 221.2 83.2% 53.3%;              /* Focus ring (same as primary) */
+
+    /* Additional Semantic Colors */
+    --color-link: 221.2 83.2% 53.3%;              /* Link color (same as primary) */
+    --color-link-hover: 221.2 83.2% 47.1%;        /* Link hover state */
+
+    /* ==========================================================================
+     * SPACING TOKENS (8px Base Unit System)
+     * ==========================================================================
+     *
+     * Spacing follows an 8px base unit scale for consistent rhythm.
+     * Scale: 0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128, 192, 256
+     *
+     * Usage: padding: var(--spacing-4);
+     */
+
+    --spacing-0: 0;
+    --spacing-px: 1px;           /* For precise borders */
+    --spacing-0_5: 2px;          /* Half unit */
+    --spacing-1: 4px;            /* 0.5x base unit */
+    --spacing-2: 8px;            /* 1x base unit */
+    --spacing-3: 12px;           /* 1.5x base unit */
+    --spacing-4: 16px;           /* 2x base unit */
+    --spacing-5: 20px;           /* 2.5x base unit */
+    --spacing-6: 24px;           /* 3x base unit */
+    --spacing-8: 32px;           /* 4x base unit */
+    --spacing-10: 40px;          /* 5x base unit */
+    --spacing-12: 48px;          /* 6x base unit */
+    --spacing-16: 64px;          /* 8x base unit */
+    --spacing-20: 80px;          /* 10x base unit */
+    --spacing-24: 96px;          /* 12x base unit */
+    --spacing-32: 128px;         /* 16x base unit */
+    --spacing-40: 160px;         /* 20x base unit */
+    --spacing-48: 192px;         /* 24x base unit */
+    --spacing-56: 224px;         /* 28x base unit */
+    --spacing-64: 256px;         /* 32x base unit */
+
+    /* Container padding */
+    --container-padding: var(--spacing-6);
+    --section-spacing: var(--spacing-20);
+
+    /* ==========================================================================
+     * TYPOGRAPHY TOKENS
+     * ==========================================================================
+     *
+     * Typography uses a modular scale based on perfect fourth (1.333).
+     * All sizes use rem units for accessibility (respects user's browser settings).
+     * Base font size: 16px (1rem) at browser default.
+     *
+     * Font Family Tokens
+     */
+    --font-family-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                       "Helvetica Neue", Arial, sans-serif;
+    --font-family-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+                       "Liberation Mono", monospace;
+
+    /* Font Size Scale (Major Third - 1.250) */
+    --font-size-xs: 0.75rem;     /* 12px - Small labels */
+    --font-size-sm: 0.875rem;    /* 14px - Secondary text */
+    --font-size-base: 1rem;      /* 16px - Body text (browser default) */
+    --font-size-lg: 1.125rem;    /* 18px - Emphasized text */
+    --font-size-xl: 1.25rem;     /* 20px - Small headings */
+    --font-size-2xl: 1.5rem;     /* 24px - Medium headings */
+    --font-size-3xl: 1.875rem;   /* 30px - Large headings */
+    --font-size-4xl: 2.25rem;    /* 36px - XL headings */
+    --font-size-5xl: 3rem;       /* 48px - Hero headings */
+    --font-size-6xl: 3.75rem;    /* 60px - Display headings */
+
+    /* Font Weights */
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+
+    /* Line Heights */
+    --line-height-tight: 1.25;      /* For headings */
+    --line-height-snug: 1.375;      /* For subheadings */
+    --line-height-normal: 1.5;      /* For body text */
+    --line-height-relaxed: 1.625;   /* For readable paragraphs */
+    --line-height-loose: 2;         /* For single-line text */
+
+    /* Letter Spacing */
+    --letter-spacing-tighter: -0.05em;
+    --letter-spacing-tight: -0.025em;
+    --letter-spacing-normal: 0;
+    --letter-spacing-wide: 0.025em;
+    --letter-spacing-wider: 0.05em;
+    --letter-spacing-widest: 0.1em;
+
+    /* ==========================================================================
+     * ELEVATION TOKENS (Shadow System)
+     * ==========================================================================
+     *
+     * Elevation tokens create visual hierarchy through depth.
+     * Higher elevation = stronger shadow = closer to viewer.
+     *
+     * Scale: none, sm, md, lg, xl, 2xl
+     */
+
+    --elevation-none: none;
+    --elevation-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1),
+                    0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --elevation-md: 0 4px 6px -1px rgb(0 0 0 / 0.1),
+                    0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --elevation-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1),
+                    0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --elevation-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1),
+                    0 8px 10px -6px rgb(0 0 0 / 0.1);
+    --elevation-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    --elevation-inner: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+
+    /* ==========================================================================
+     * ANIMATION TOKENS
+     * ==========================================================================
+     *
+     * Animation tokens ensure consistent motion timing.
+     * Faster durations for small elements, slower for large movements.
+     *
+     * Easing functions:
+     * - ease: Quick start, slow end (default)
+     * - ease-in: Slow start, quick end
+     * - ease-out: Quick start, slow end
+     * - ease-in-out: Slow start and end
+     * - linear: Constant speed
+     */
+
+    /* Duration Tokens */
+    --duration-instant: 100ms;           /* Instant feedback */
+    --duration-fast: 150ms;              /* Hover states, focus */
+    --duration-normal: 200ms;            /* Default transitions */
+    --duration-slow: 300ms;              /* Slide-in animations */
+    --duration-slower: 500ms;            /* Complex animations */
+    --duration-slowest: 1000ms;          /* Page transitions */
+
+    /* Easing Tokens */
+    --ease-linear: linear;
+    --ease-in: cubic-bezier(0.4, 0, 1, 1);
+    --ease-out: cubic-bezier(0, 0, 0.2, 1);
+    --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+    --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Combined Animation Tokens (duration + easing) */
+    --transition-fast: var(--duration-fast) var(--ease-out);
+    --transition-normal: var(--duration-normal) var(--ease-out);
+    --transition-slow: var(--duration-slow) var(--ease-in-out);
+
+    /* ==========================================================================
+     * BORDER RADIUS TOKENS
+     * ==========================================================================
+     *
+     * Border radius creates rounded corners.
+     * Scale: none, sm, md, lg, xl, 2xl, 3xl, full
+     */
+
+    --radius-none: 0;
+    --radius-sm: 2px;
+    --radius-base: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-xl: 12px;
+    --radius-2xl: 16px;
+    --radius-3xl: 24px;
+    --radius-full: 9999px;              /* Pill shape */
+
+    /* ==========================================================================
+     * Z-INDEX TOKENS
+     * ==========================================================================
+     *
+     * Z-index tokens manage stacking context.
+     * Higher values = closer to viewer = stacked on top.
+     *
+     * Usage: z-index: var(--z-index-dropdown);
+     */
+
+    --z-index-base: 0;
+    --z-index-dropdown: 1000;
+    --z-index-sticky: 1100;
+    --z-index-fixed: 1200;
+    --z-index-modal-backdrop: 1300;
+    --z-index-modal: 1400;
+    --z-index-popover: 1500;
+    --z-index-tooltip: 1600;
+    --z-index-skip-link: 9999;          /* Highest for accessibility */
+
+    /* ==========================================================================
+     * BREAKPOINT TOKENS (for reference in CSS media queries)
+     * ==========================================================================
+     *
+     * Breakpoint tokens for responsive design.
+     * Note: These are for reference; use Tailwind's breakpoint utilities in JSX.
+     */
+
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1280px;
+    --breakpoint-2xl: 1536px;
+
+    /* ==========================================================================
+     * LAYOUT TOKENS
+     * ==========================================================================
+     *
+     * Layout tokens for common structural dimensions.
+     */
+
+    --container-max-width: 1280px;
+    --header-height: 80px;
+    --footer-height: auto;
+    --sidebar-width: 280px;
+
+    /* ==========================================================================
+     * LEGACY TOKENS (for backward compatibility)
+     * ==========================================================================
+     *
+     * These maintain compatibility with existing code.
+     * New code should use the semantic token names above.
+     */
+
+    --background: var(--color-background);
+    --foreground: var(--color-foreground);
+    --card: var(--color-card);
+    --card-foreground: var(--color-card-foreground);
+    --popover: var(--color-popover);
+    --popover-foreground: var(--color-popover-foreground);
+    --primary: var(--color-primary);
+    --primary-foreground: var(--color-primary-foreground);
+    --secondary: var(--color-secondary);
+    --secondary-foreground: var(--color-secondary-foreground);
+    --muted: var(--color-muted);
+    --muted-foreground: var(--color-muted-foreground);
+    --accent: var(--color-accent);
+    --accent-foreground: var(--color-accent-foreground);
+    --destructive: var(--color-destructive);
+    --destructive-foreground: var(--color-destructive-foreground);
+    --border: var(--color-border);
+    --input: var(--color-input);
+    --ring: var(--color-ring);
+    --radius: var(--radius-lg);
   }
 }
 

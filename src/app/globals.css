@@ -94,4 +94,95 @@
     outline-offset: 2px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   }
+
+  /*
+   * Feature #20: Visible focus indicators on all interactive elements
+   *
+   * WCAG 2.1 Success Criterion 2.4.7: Focus Visible
+   * - Minimum 2px focus indicator
+   * - Offset to prevent layout shift
+   * - High contrast for visibility on all backgrounds
+   */
+
+  /* Base focus styles for all interactive elements */
+  *:focus-visible {
+    outline: 3px solid #3b82f6; /* Brand blue, exceeds 2px minimum */
+    outline-offset: 3px; /* Prevents layout shift */
+    border-radius: 2px;
+  }
+
+  /* Stronger focus for links to ensure visibility */
+  a:focus-visible {
+    outline: 3px solid #3b82f6;
+    outline-offset: 3px;
+    border-radius: 2px;
+    text-decoration: underline;
+  }
+
+  /* Focus styles for buttons (overrides default ring styles) */
+  button:focus-visible,
+  [role="button"]:focus-visible {
+    outline: 3px solid #3b82f6;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* Focus styles for form elements */
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 3px solid #3b82f6;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* Focus for checkbox and radio inputs */
+  input[type="checkbox"]:focus-visible,
+  input[type="radio"]:focus-visible {
+    outline: 3px solid #3b82f6;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* Focus for custom interactive elements */
+  [tabindex="0"]:focus-visible,
+  [tabindex="1"]:focus-visible,
+  [tabindex="2"]:focus-visible,
+  [tabindex="3"]:focus-visible {
+    outline: 3px solid #3b82f6;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Ensure focus is visible on dark backgrounds */
+  .dark *:focus-visible,
+  [data-theme="dark"] *:focus-visible {
+    outline: 3px solid #60a5fa; /* Lighter blue for dark backgrounds */
+    outline-offset: 3px;
+  }
+
+  /* High contrast mode support */
+  @media (prefers-contrast: high) {
+    *:focus-visible {
+      outline: 4px solid #000;
+      outline-offset: 2px;
+    }
+
+    a:focus-visible {
+      outline: 4px solid #000;
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+    }
+  }
+
+  /* Respect reduced motion preference for focus transitions */
+  *:focus-visible {
+    transition: outline-color 0.1s ease;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *:focus-visible {
+      transition: none;
+    }
+  }
 }

@@ -48,13 +48,19 @@ export function CourthouseImage({
     return (
       <div
         className={`bg-gradient-to-br from-blue-100 to-blue-200 rounded-lg flex items-center justify-center ${className}`}
+        style={{ minHeight: '300px' }}
         role="img"
         aria-label={`${alt} - Image not available`}
       >
-        <div className="text-center p-8" role="alert" aria-live="assertive" aria-atomic="true">
-          <Building2 className="h-16 w-16 text-blue-400 mx-auto mb-4" aria-hidden="true" />
-          <p className="text-blue-600 font-medium">{countyName}</p>
-          <p className="text-blue-500 text-sm mt-2">Courthouse</p>
+        <div className="text-center p-8" role="alert" aria-live="polite" aria-atomic="true">
+          <div className="w-20 h-20 mx-auto mb-4 bg-blue-300 rounded-lg flex items-center justify-center">
+            <Building2 className="h-10 w-10 text-blue-600" aria-hidden="true" />
+          </div>
+          <p className="text-blue-700 font-semibold text-lg">{countyName}</p>
+          <p className="text-blue-600 text-sm mt-1">Courthouse Image</p>
+          {hasError && (
+            <p className="text-blue-500 text-xs mt-2">Image unavailable</p>
+          )}
         </div>
       </div>
     )

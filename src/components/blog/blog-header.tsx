@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import { useState } from "react"
-import { Calendar, Clock } from "lucide-react"
+import { Calendar, Clock, FileText } from "lucide-react"
 import { getPlaceholderForType } from "@/lib/blur-placeholder"
 
 interface BlogHeaderProps {
@@ -27,6 +27,7 @@ export function BlogHeader({
   featuredImageAlt
 }: BlogHeaderProps) {
   const [isImageLoading, setIsImageLoading] = useState(true)
+  const [hasImageError, setHasImageError] = useState(false)
   const blurPlaceholder = getPlaceholderForType('blog')
 
   return (
@@ -36,7 +37,7 @@ export function BlogHeader({
           {/* Featured Image - Left Side (60% on large screens) */}
           <div className="lg:col-span-3 order-2 lg:order-1">
             <div className="relative aspect-[16/9] w-full rounded-lg overflow-hidden bg-gray-100">
-              {featuredImage ? (
+              {featuredImage && !hasImageError ? (
                 <>
                   {/* Blur-up placeholder */}
                   {isImageLoading && (
@@ -66,17 +67,30 @@ export function BlogHeader({
                     onLoad={() => {
                       setTimeout(() => setIsImageLoading(false), 100)
                     }}
+                    onError={() => {
+                      setIsImageLoading(false)
+                      setHasImageError(true)
+                    }}
                   />
                 </>
               ) : (
-                <div className="flex items-center justify-center h-full bg-gradient-to-br from-blue-50 to-blue-100">
-                  <div className="text-center p-8">
-                    <div className="w-16 h-16 mx-auto mb-4 bg-blue-200 rounded-lg flex items-center justify-center">
-                      <svg className="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                      </svg>
+                <div
+                  className="flex items-center justify-center h-full bg-gradient-to-br from-blue-50 to-blue-100"
+                  role="img"
+                  aria-label={featuredImageAlt || `${title} - Image not available`}
+                >
+                  <div className="text-center p-8" role="alert" aria-live="polite" aria-atomic="true">
+                    <div className="w-20 h-20 mx-auto mb-4 bg-blue-200 rounded-lg flex items-center justify-center">
+                      <FileText className="w-10 h-10 text-blue-600" aria-hidden="true" />
                     </div>
-                    <p className="text-sm text-blue-600 font-medium">Featured Article</p>
+                    <p className="text-sm text-blue-600 font-medium">
+                      {hasImageError ? 'Image not available' : 'Featured Article'}
+                    </p>
+                    {hasImageError && (
+                      <p className="text-xs text-blue-500 mt-2">
+                        {featuredImageAlt || title}
+                      </p>
+                    )}
                   </div>
                 </div>
               )}

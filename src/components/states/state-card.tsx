@@ -22,9 +22,9 @@ export function StateCard({ state, index = 0, isHighlighted = false }: StateCard
   return (
     <Link
       href={`/states/${state.slug}`}
-      className={`group relative bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border ${
+      className={`group relative bg-white rounded-lg shadow-elevation-md hover:shadow-elevation-xl hover:-translate-y-1 transition-all duration-300 ease-out overflow-hidden border ${
         isHighlighted
-          ? "border-blue-500 ring-4 ring-blue-200 shadow-lg"
+          ? "border-blue-500 ring-4 ring-blue-200 shadow-elevation-lg"
           : "border-gray-200 hover:border-blue-500"
       }`}
       style={contentVisibilityStyle}
@@ -32,9 +32,9 @@ export function StateCard({ state, index = 0, isHighlighted = false }: StateCard
     >
       {/* Gradient Background Header */}
       <div className={`h-32 bg-gradient-to-br ${state.color} relative overflow-hidden`}>
-        <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors" />
+        <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors duration-300" />
         <div className="absolute bottom-4 left-4 right-4">
-          <h3 className="text-2xl font-bold text-white">{state.name}</h3>
+          <h3 className="text-2xl font-bold text-white group-hover:scale-105 transition-transform duration-300 origin-left">{state.name}</h3>
           <p className="text-white/90 text-sm">{state.abbreviation}</p>
         </div>
       </div>

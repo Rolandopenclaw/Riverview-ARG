@@ -56,7 +56,7 @@ export function PulseSuccess({ children }: { children: React.ReactNode }) {
     >
       {children}
       <motion.span
-        className="absolute inset-0 rounded-lg bg-green-400/30"
+        className="absolute inset-0 rounded-lg bg-green-400/30 pointer-events-none"
         initial={{ scale: 0, opacity: 0.8 }}
         animate={{ scale: 1.5, opacity: 0 }}
         transition={{ duration: 0.5 }}
@@ -118,7 +118,7 @@ export function ShimmerSuccess({ children }: { children: React.ReactNode }) {
     >
       {children}
       <motion.div
-        className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent"
+        className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent pointer-events-none"
         initial={{ x: "-100%" }}
         animate={{ x: "100%" }}
         transition={{ duration: 0.4, ease: "easeInOut" }}
@@ -227,15 +227,16 @@ export function ButtonSuccessAnimation({
   isSubmitting = false,
   variant = "pulse"
 }: ButtonSuccessProps) {
+  // Don't wrap with motion.button to avoid nesting button elements
+  // Instead, wrap with motion.div and apply animations to the div
   const content = (
-    <motion.button
-      disabled={isSubmitting}
+    <motion.div
       className="relative inline-flex items-center justify-center"
       whileHover={{ scale: isSubmitting ? 1 : 1.02 }}
       whileTap={isSubmitting ? {} : { scale: 0.98 }}
     >
       {children}
-    </motion.button>
+    </motion.div>
   )
 
   if (variant === "pulse") {
@@ -265,7 +266,7 @@ export function SearchSuccess({ children }: { children: React.ReactNode }) {
     >
       {children}
       <motion.div
-        className="absolute inset-0 rounded-lg bg-blue-400/20"
+        className="absolute inset-0 rounded-lg bg-blue-400/20 pointer-events-none"
         initial={{ opacity: 0.5 }}
         animate={{ opacity: 0 }}
         transition={{ duration: 0.4, delay: 0.1 }}

@@ -157,7 +157,7 @@ interface TestimonialCardProps {
 
 function TestimonialCard({ testimonial }: TestimonialCardProps) {
   return (
-    <article className="relative bg-gradient-to-br from-gray-50 to-blue-50 rounded-xl p-6 border border-gray-200 h-full flex flex-col">
+    <article className="group relative bg-gradient-to-br from-gray-50 to-blue-50 rounded-xl p-6 border border-gray-200 h-full flex flex-col shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-150 ease-out">
       {/* Quote Icon */}
       <Quote className="absolute top-4 right-4 h-8 w-8 text-blue-200 opacity-50" aria-hidden="true" />
 

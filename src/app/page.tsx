@@ -12,6 +12,8 @@ import { NoResults } from "@/components/states/no-results"
 import { statesData, getStatesBySearch, getStateById, getStatesByRegion, getStatesByRegionFiltered, getStatesByPopulationRange, getStatesByCountyCountRange, sortStates, SortOption, Region } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { TrustBar } from "@/components/sections/trust-bar"
+import { Testimonials } from "@/components/sections/testimonials"
+import { CaseStudies } from "@/components/sections/case-studies"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Shield, Users, DollarSign, MapPin } from "lucide-react"
 
@@ -419,6 +421,12 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Testimonials Section */}
+      <Testimonials />
+
+      {/* Case Studies Section */}
+      <CaseStudies />
 
       {/* Final CTA Section */}
       <section aria-labelledby="cta-heading" className="bg-blue-900 py-16 sm:py-24">

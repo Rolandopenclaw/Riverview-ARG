@@ -6,10 +6,10 @@ import { StateCardSkeleton } from "@/components/states/state-card-skeleton"
 import { StateSearch } from "@/components/states/state-search"
 import { StickyMobileSearch } from "@/components/states/sticky-mobile-search"
 import { GeoDetectionPrompt } from "@/components/states/geo-detection-prompt"
-import { RegionFilter } from "@/components/states/region-filter"
+import { FilterPanel } from "@/components/states/filter-panel"
 import { RegionSection } from "@/components/states/region-section"
 import { NoResults } from "@/components/states/no-results"
-import { statesData, getStatesBySearch, getStateById, getStatesByRegion, getStatesByRegionFiltered, Region } from "@/lib/states-data"
+import { statesData, getStatesBySearch, getStateById, getStatesByRegion, getStatesByRegionFiltered, getStatesByPopulationRange, getStatesByCountyCountRange, sortStates, SortOption, Region } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { TrustBar } from "@/components/sections/trust-bar"
 import { Button } from "@/components/ui/button"
@@ -43,6 +43,10 @@ export default function Home() {
   const [selectedRegion, setSelectedRegion] = useState<Region | 'All'>('All')
   const [collapsedRegions, setCollapsedRegions] = useState<Set<Region>>(new Set())
   const [searchQuery, setSearchQuery] = useState("")
+  const [populationRange, setPopulationRange] = useState<[number | null, number | null]>([null, null])
+  const [countyCountRange, setCountyCountRange] = useState<[number | null, number | null]>([null, null])
+  const [isFilterPanelOpen, setIsFilterPanelOpen] = useState(true)
+  const [sortBy, setSortBy] = useState<SortOption>('name-asc')
 
   // Simulate initial page load to show skeleton
   useEffect(() => {
@@ -62,6 +66,15 @@ export default function Home() {
     }
   }, [])
 
+  // Load saved sort preference from localStorage on mount
+  useEffect(() => {
+    const saved = localStorage.getItem('stateSortPreference')
+    if (saved && ['name-asc', 'name-desc', 'population-desc', 'population-asc', 'counties-desc', 'counties-asc'].includes(saved)) {
+      setSortBy(saved as SortOption)
+      setFilteredStates(sortStates(statesData, saved as SortOption))
+    }
+  }, [])
+
   const handleSearch = (query: string) => {
     // Clear any existing timeout to prevent stacking
     if (filterTimeoutRef.current) {
@@ -76,19 +89,7 @@ export default function Home() {
 
     // Small delay to demonstrate the shimmer effect (simulating filter operation)
     filterTimeoutRef.current = setTimeout(() => {
-      let results: typeof statesData
-      if (!query.trim()) {
-        results = statesData
-      } else {
-        results = getStatesBySearch(query)
-      }
-
-      // Apply region filter if one is selected
-      if (selectedRegion !== 'All') {
-        results = results.filter(state => state.region === selectedRegion)
-      }
-
-      setFilteredStates(results)
+      applyAllFilters(query, selectedRegion, populationRange, countyCountRange, sortBy)
       setIsFiltering(false)
       setHighlightedStateId(null) // Clear highlight when searching
     }, 300) // 300ms shimmer during filtering
@@ -96,13 +97,76 @@ export default function Home() {
 
   const handleRegionChange = (region: Region | 'All') => {
     setSelectedRegion(region)
-
-    if (region === 'All') {
-      setFilteredStates(statesData)
-    } else {
-      setFilteredStates(statesData.filter(state => state.region === region))
-    }
+    applyAllFilters(searchQuery, region, populationRange, countyCountRange, sortBy)
     setHighlightedStateId(null)
+  }
+
+  const handlePopulationChange = (range: [number | null, number | null]) => {
+    setPopulationRange(range)
+    applyAllFilters(searchQuery, selectedRegion, range, countyCountRange, sortBy)
+    setHighlightedStateId(null)
+  }
+
+  const handleCountyCountChange = (range: [number | null, number | null]) => {
+    setCountyCountRange(range)
+    applyAllFilters(searchQuery, selectedRegion, populationRange, range, sortBy)
+    setHighlightedStateId(null)
+  }
+
+  const applyAllFilters = (
+    query: string,
+    region: Region | 'All',
+    popRange: [number | null, number | null],
+    countyRange: [number | null, number | null],
+    sort: SortOption = sortBy
+  ) => {
+    let results: typeof statesData
+
+    // Start with search filter
+    if (!query.trim()) {
+      results = statesData
+    } else {
+      results = getStatesBySearch(query)
+    }
+
+    // Apply region filter
+    if (region !== 'All') {
+      results = results.filter(state => state.region === region)
+    }
+
+    // Apply population range filter
+    results = getStatesByPopulationRange(results, popRange[0], popRange[1])
+
+    // Apply county count filter
+    results = getStatesByCountyCountRange(results, countyRange[0], countyRange[1])
+
+    // Apply sorting
+    results = sortStates(results, sort)
+
+    setFilteredStates(results)
+  }
+
+  const handleSortChange = (sort: SortOption) => {
+    setSortBy(sort)
+    applyAllFilters(searchQuery, selectedRegion, populationRange, countyCountRange, sort)
+  }
+
+  const handleClearFilters = () => {
+    setSelectedRegion('All')
+    setPopulationRange([null, null])
+    setCountyCountRange([null, null])
+    setSearchQuery("")
+    setFilteredStates(sortStates(statesData, sortBy))
+    setHighlightedStateId(null)
+  }
+
+  const getActiveFilterCount = () => {
+    let count = 0
+    if (selectedRegion !== 'All') count++
+    if (populationRange[0] !== null || populationRange[1] !== null) count++
+    if (countyCountRange[0] !== null || countyCountRange[1] !== null) count++
+    if (searchQuery.trim()) count++
+    return count
   }
 
   const toggleRegionCollapse = (region: Region) => {
@@ -126,15 +190,17 @@ export default function Home() {
   }
 
   const handleBrowseAll = () => {
-    setFilteredStates(statesData)
+    setFilteredStates(sortStates(statesData, sortBy))
     setHighlightedStateId(null)
     setSearchQuery("")
     setSelectedRegion('All')
+    setPopulationRange([null, null])
+    setCountyCountRange([null, null])
   }
 
   const handleResetSearch = () => {
     setSearchQuery("")
-    setFilteredStates(statesData)
+    setFilteredStates(sortStates(statesData, sortBy))
   }
 
   const scrollToSearch = () => {
@@ -206,16 +272,26 @@ export default function Home() {
           <div className="mb-8 hidden sm:block">
             <StateSearch
               onSearch={handleSearch}
+              onSortChange={handleSortChange}
               resultCount={filteredStates.length}
               totalCount={statesData.length}
               onStateSelect={handleStateSelect}
+              currentSort={sortBy}
             />
           </div>
 
-          {/* Region Filter - Always visible */}
-          <RegionFilter
+          {/* Filter Panel */}
+          <FilterPanel
             selectedRegion={selectedRegion}
             onRegionChange={handleRegionChange}
+            populationRange={populationRange}
+            onPopulationChange={handlePopulationChange}
+            countyCountRange={countyCountRange}
+            onCountyCountChange={handleCountyCountChange}
+            onClearFilters={handleClearFilters}
+            activeFilterCount={getActiveFilterCount()}
+            isOpen={isFilterPanelOpen}
+            onToggle={() => setIsFilterPanelOpen(!isFilterPanelOpen)}
           />
 
           {/* State Cards by Region - Grouped layout */}

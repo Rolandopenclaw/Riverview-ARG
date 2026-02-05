@@ -2,6 +2,8 @@ import Fuse from 'fuse.js'
 
 export type Region = 'South' | 'Midwest' | 'Northeast' | 'West'
 
+export type SortOption = 'name-asc' | 'name-desc' | 'population-desc' | 'population-asc' | 'counties-desc' | 'counties-asc'
+
 export interface StateData {
   id: string
   name: string
@@ -304,4 +306,105 @@ export function getNearbyStates(stateId: string): StateData[] {
   return state.nearbyStates
     .map(nearbyId => getStateById(nearbyId))
     .filter((nearby): nearby is StateData => nearby !== undefined)
+}
+
+// Helper function to parse population string (e.g., "23.3M" -> 23.3)
+function parsePopulation(popStr: string): number {
+  const match = popStr.match(/^([\d.]+)(M|K)?$/)
+  if (!match) return 0
+
+  const value = parseFloat(match[1])
+  const unit = match[2]
+
+  if (unit === 'M') return value
+  if (unit === 'K') return value / 1000
+  return value
+}
+
+// Filter states by population range
+export function getStatesByPopulationRange(
+  states: StateData[],
+  min: number | null,
+  max: number | null
+): StateData[] {
+  if (min === null && max === null) return states
+
+  return states.filter(state => {
+    const population = parsePopulation(state.population)
+
+    if (min !== null && max !== null) {
+      return population >= min && population <= max
+    } else if (min !== null) {
+      return population >= min
+    } else if (max !== null) {
+      return population <= max
+    }
+
+    return true
+  })
+}
+
+// Filter states by county count range
+export function getStatesByCountyCountRange(
+  states: StateData[],
+  min: number | null,
+  max: number | null
+): StateData[] {
+  if (min === null && max === null) return states
+
+  return states.filter(state => {
+    const count = state.countiesCount
+
+    if (min !== null && max !== null) {
+      return count >= min && count <= max
+    } else if (min !== null) {
+      return count >= min
+    } else if (max !== null) {
+      return count <= max
+    }
+
+    return true
+  })
+}
+
+// Sort states by various criteria
+export function sortStates(states: StateData[], sortBy: SortOption): StateData[] {
+  const sorted = [...states]
+
+  switch (sortBy) {
+    case 'name-asc':
+      return sorted.sort((a, b) => a.name.localeCompare(b.name))
+    case 'name-desc':
+      return sorted.sort((a, b) => b.name.localeCompare(a.name))
+    case 'population-desc':
+      return sorted.sort((a, b) => parsePopulation(b.population) - parsePopulation(a.population))
+    case 'population-asc':
+      return sorted.sort((a, b) => parsePopulation(a.population) - parsePopulation(b.population))
+    case 'counties-desc':
+      return sorted.sort((a, b) => b.countiesCount - a.countiesCount)
+    case 'counties-asc':
+      return sorted.sort((a, b) => a.countiesCount - b.countiesCount)
+    default:
+      return sorted
+  }
+}
+
+// Get sort option label for display
+export function getSortOptionLabel(sortBy: SortOption): string {
+  switch (sortBy) {
+    case 'name-asc':
+      return 'A-Z'
+    case 'name-desc':
+      return 'Z-A'
+    case 'population-desc':
+      return 'Population (High-Low)'
+    case 'population-asc':
+      return 'Population (Low-High)'
+    case 'counties-desc':
+      return 'County Count (High-Low)'
+    case 'counties-asc':
+      return 'County Count (Low-High)'
+    default:
+      return 'A-Z'
+  }
 }

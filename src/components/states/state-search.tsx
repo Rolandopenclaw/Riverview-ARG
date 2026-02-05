@@ -3,16 +3,26 @@
 import { useState, useRef, useEffect } from "react"
 import { Search, X } from "lucide-react"
 import { SearchAutocomplete } from "./search-autocomplete"
-import { StateData, getStatesBySearch } from "@/lib/states-data"
+import { SortOptions } from "./sort-options"
+import { StateData, getStatesBySearch, SortOption } from "@/lib/states-data"
 
 interface StateSearchProps {
   onSearch: (query: string) => void
+  onSortChange: (sortBy: SortOption) => void
   resultCount: number
   totalCount: number
   onStateSelect?: (stateId: string) => void
+  currentSort?: SortOption
 }
 
-export function StateSearch({ onSearch, resultCount, totalCount, onStateSelect }: StateSearchProps) {
+export function StateSearch({
+  onSearch,
+  onSortChange,
+  resultCount,
+  totalCount,
+  onStateSelect,
+  currentSort = 'name-asc'
+}: StateSearchProps) {
   const [query, setQuery] = useState("")
   const [showAutocomplete, setShowAutocomplete] = useState(false)
   const [suggestions, setSuggestions] = useState<StateData[]>([])
@@ -96,6 +106,11 @@ export function StateSearch({ onSearch, resultCount, totalCount, onStateSelect }
             <X className="h-5 w-5" />
           </button>
         )}
+      </div>
+
+      {/* Sort Options */}
+      <div className="mt-4 flex items-center justify-center">
+        <SortOptions currentSort={currentSort} onSortChange={onSortChange} />
       </div>
 
       {/* Autocomplete Dropdown */}

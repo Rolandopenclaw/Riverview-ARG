@@ -1,0 +1,204 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - navigation "Main navigation" [ref=e5]:
+      - generic [ref=e6]:
+        - link "Riverview Assets Recovery" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e9]:
+          - link "How It Works" [ref=e10] [cursor=pointer]:
+            - /url: /how-it-works/
+          - link "Services" [ref=e11] [cursor=pointer]:
+            - /url: /services/
+          - link "Counties" [ref=e12] [cursor=pointer]:
+            - /url: /counties/
+          - link "FAQ" [ref=e13] [cursor=pointer]:
+            - /url: /faq/
+          - link "Blog" [ref=e14] [cursor=pointer]:
+            - /url: /blog/
+        - generic [ref=e15]:
+          - link "Check Eligibility" [ref=e16] [cursor=pointer]:
+            - /url: /eligibility-checker/
+          - link "Call Now" [ref=e17] [cursor=pointer]:
+            - /url: tel:+1-813-444-4241
+            - img [ref=e18]
+            - text: Call Now
+  - main [ref=e20]:
+    - generic [ref=e21]:
+      - generic [ref=e24]:
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e28]: 🎉
+            - generic [ref=e29]: "WE NOW COVER THE WHOLE NATION:"
+            - generic [ref=e30]: Riverview Assets Recovery joined a network of specialized attorneys and recovery specialists. Therefore no matter your state or your situation we can help recover your funds
+          - generic [ref=e31]:
+            - generic [ref=e32]: 🎉
+            - generic [ref=e33]: "WE NOW COVER THE WHOLE NATION:"
+            - generic [ref=e34]: Riverview Assets Recovery joined a network of specialized attorneys and recovery specialists. Therefore no matter your state or your situation we can help recover your funds
+          - generic [ref=e35]:
+            - generic [ref=e36]: 🎉
+            - generic [ref=e37]: "WE NOW COVER THE WHOLE NATION:"
+            - generic [ref=e38]: Riverview Assets Recovery joined a network of specialized attorneys and recovery specialists. Now no matter your state or your situation we can help recover your funds
+        - button "Close announcement" [ref=e39] [cursor=pointer]:
+          - img [ref=e40]
+      - region "Recover Surplus Funds From Property Sales" [ref=e43]:
+        - generic [ref=e45]:
+          - heading "Recover Surplus Funds From Property Sales" [level=1] [ref=e46]
+          - paragraph [ref=e47]: Check if you have unclaimed funds from tax deed sales or foreclosures. Free eligibility check.
+          - link "Find Your State" [ref=e49] [cursor=pointer]:
+            - /url: "#select-state"
+            - text: Find Your State
+            - img [ref=e50]
+      - region "Trust indicators and credentials" [ref=e52]:
+        - list "Trust indicators" [ref=e54]:
+          - listitem [ref=e55]:
+            - img [ref=e56]
+            - generic [ref=e59]: "12"
+            - generic [ref=e60]: States Served
+          - listitem [ref=e61]:
+            - img [ref=e62]
+            - generic [ref=e66]: 500+
+            - generic [ref=e67]: Counties Covered
+          - listitem [ref=e68]:
+            - img [ref=e69]
+            - generic [ref=e71]: 15+
+            - generic [ref=e72]: Years Experience
+          - listitem [ref=e73]:
+            - img [ref=e74]
+            - generic [ref=e77]: 94%
+            - generic [ref=e78]: Success Rate
+          - listitem [ref=e79]:
+            - img [ref=e80]
+            - generic [ref=e82]: (813) 444-4241
+            - generic [ref=e83]: Call Us
+      - region "Select Your State" [ref=e84]:
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - heading "Select Your State" [level=2] [ref=e87]
+            - paragraph [ref=e88]: We currently serve 12 states. Find yours to learn more about surplus recovery in your area.
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - img [ref=e92]
+              - textbox "Search by state name, abbreviation, or county..." [ref=e95]
+            - paragraph [ref=e97]: Showing all 12 states
+          - region [ref=e98]
+          - generic [ref=e308]:
+            - heading "Don't See Your State?" [level=3] [ref=e309]
+            - paragraph [ref=e310]: We're constantly expanding our services. Contact us to see if we can help with surplus recovery in your state, even if it's not listed above.
+            - link "Contact Us" [ref=e311] [cursor=pointer]:
+              - /url: /contact
+              - text: Contact Us
+              - img [ref=e312]
+      - region "Why Choose Riverview Assets Recovery?" [ref=e314]:
+        - generic [ref=e315]:
+          - generic [ref=e316]:
+            - heading "Why Choose Riverview Assets Recovery?" [level=2] [ref=e317]
+            - paragraph [ref=e318]: We're committed to recovering what's rightfully yours with complete transparency and professionalism.
+          - generic [ref=e320]:
+            - generic [ref=e321]:
+              - term [ref=e322]:
+                - img [ref=e323]
+                - text: No Upfront Fees
+              - definition [ref=e325]:
+                - paragraph [ref=e326]: We only get paid when you get paid. Our fees are contingency-based.
+            - generic [ref=e327]:
+              - term [ref=e328]:
+                - img [ref=e329]
+                - text: Transparent Process
+              - definition [ref=e331]:
+                - paragraph [ref=e332]: You'll know exactly what's happening every step of the way.
+            - generic [ref=e333]:
+              - term [ref=e334]:
+                - img [ref=e335]
+                - text: Expert Team
+              - definition [ref=e340]:
+                - paragraph [ref=e341]: Our experienced team knows surplus recovery inside and out.
+      - region "Ready to Check Your Eligibility?" [ref=e342]:
+        - generic [ref=e344]:
+          - heading "Ready to Check Your Eligibility?" [level=2] [ref=e345]
+          - paragraph [ref=e346]: Don't let your money sit unclaimed. Our free eligibility check takes just 2 minutes and could reveal thousands of dollars you're owed.
+          - link "Select Your State" [ref=e348] [cursor=pointer]:
+            - /url: "#select-state"
+            - text: Select Your State
+            - img [ref=e349]
+  - contentinfo "Footer" [ref=e351]:
+    - heading "Footer" [level=2] [ref=e352]
+    - generic [ref=e353]:
+      - generic [ref=e354]:
+        - generic [ref=e355]:
+          - generic [ref=e356]:
+            - text: Riverview Assets Recovery
+            - paragraph [ref=e357]: Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures across all 67 counties.
+          - generic [ref=e359]:
+            - img [ref=e360]
+            - link "(813) 444-4241" [ref=e362] [cursor=pointer]:
+              - /url: tel:+1-813-444-4241
+          - generic [ref=e364]:
+            - img [ref=e365]
+            - link "contact@riverviewassetsrecoverygroup.com" [ref=e368] [cursor=pointer]:
+              - /url: mailto:contact@riverviewassetsrecoverygroup.com
+          - generic [ref=e370]:
+            - img [ref=e371]
+            - generic [ref=e374]: Florida, United States
+        - generic [ref=e375]:
+          - generic [ref=e376]:
+            - generic [ref=e377]:
+              - heading "Services" [level=3] [ref=e378]
+              - list [ref=e379]:
+                - listitem [ref=e380]:
+                  - link "Surplus Recovery" [ref=e381] [cursor=pointer]:
+                    - /url: /services/surplus-recovery/
+                - listitem [ref=e382]:
+                  - link "Tax Deed Surplus" [ref=e383] [cursor=pointer]:
+                    - /url: /services/tax-deed-surplus/
+                - listitem [ref=e384]:
+                  - link "Foreclosure Surplus" [ref=e385] [cursor=pointer]:
+                    - /url: /services/foreclosure-surplus/
+            - generic [ref=e386]:
+              - heading "Florida Counties" [level=3] [ref=e387]
+              - list [ref=e388]:
+                - listitem [ref=e389]:
+                  - link "Miami-Dade County" [ref=e390] [cursor=pointer]:
+                    - /url: /counties/miami-dade/
+                - listitem [ref=e391]:
+                  - link "Pinellas County" [ref=e392] [cursor=pointer]:
+                    - /url: /counties/pinellas/
+                - listitem [ref=e393]:
+                  - link "Orange County" [ref=e394] [cursor=pointer]:
+                    - /url: /counties/orange/
+                - listitem [ref=e395]:
+                  - link "Broward County" [ref=e396] [cursor=pointer]:
+                    - /url: /counties/broward/
+          - generic [ref=e397]:
+            - generic [ref=e398]:
+              - heading "Company" [level=3] [ref=e399]
+              - list [ref=e400]:
+                - listitem [ref=e401]:
+                  - link "About Us" [ref=e402] [cursor=pointer]:
+                    - /url: /about/
+                - listitem [ref=e403]:
+                  - link "How It Works" [ref=e404] [cursor=pointer]:
+                    - /url: /how-it-works/
+                - listitem [ref=e405]:
+                  - link "FAQ" [ref=e406] [cursor=pointer]:
+                    - /url: /faq/
+                - listitem [ref=e407]:
+                  - link "Contact" [ref=e408] [cursor=pointer]:
+                    - /url: /contact/
+            - generic [ref=e409]:
+              - heading "Legal" [level=3] [ref=e410]
+              - list [ref=e411]:
+                - listitem [ref=e412]:
+                  - link "Privacy Policy" [ref=e413] [cursor=pointer]:
+                    - /url: /privacy/
+                - listitem [ref=e414]:
+                  - link "Terms of Service" [ref=e415] [cursor=pointer]:
+                    - /url: /terms/
+      - generic [ref=e417]:
+        - paragraph [ref=e418]:
+          - strong [ref=e419]: "DISCLAIMER:"
+          - text: Riverview Assets Recovery is not a law firm and does not provide legal advice. We are a professional service company that assists with surplus funds recovery. Results are not guaranteed, and fees are contingency-based only upon successful recovery.
+        - paragraph [ref=e420]: © 2026 Riverview Assets Recovery. All rights reserved.

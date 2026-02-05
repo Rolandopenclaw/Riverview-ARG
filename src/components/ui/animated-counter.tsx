@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useState, useRef } from "react"
+import { useReducedMotion } from "@/hooks/use-reduced-motion"
 
 interface AnimatedCounterProps {
   end: number
@@ -22,6 +23,19 @@ export function AnimatedCounter({
   const [count, setCount] = useState(0)
   const hasAnimatedRef = useRef(false)
   const elementRef = useRef<HTMLSpanElement>(null)
+  const prefersReducedMotion = useReducedMotion()
+
+  // If user prefers reduced motion, show the final number immediately
+  if (prefersReducedMotion) {
+    return (
+      <span ref={elementRef} className={className}>
+        {prefix}{end.toLocaleString("en-US", {
+          minimumFractionDigits: decimals,
+          maximumFractionDigits: decimals
+        })}{suffix}
+      </span>
+    )
+  }
 
   useEffect(() => {
     if (hasAnimatedRef.current) return

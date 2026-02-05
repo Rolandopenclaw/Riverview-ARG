@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion"
 import { Check, CheckCircle, Sparkles } from "lucide-react"
+import { useReducedMotion } from "@/hooks/use-reduced-motion"
 
 /**
  * Success Microanimation Component
@@ -12,22 +13,32 @@ import { Check, CheckCircle, Sparkles } from "lucide-react"
 
 // Variant 1: Checkmark animation for form success
 export function CheckmarkSuccess({ size = 64 }: { size?: number }) {
+  const prefersReducedMotion = useReducedMotion()
+
   return (
     <motion.div
       className="relative flex items-center justify-center"
-      initial={{ scale: 0, opacity: 0 }}
+      initial={prefersReducedMotion ? { opacity: 0 } : { scale: 0, opacity: 0 }}
       animate={{ scale: 1, opacity: 1 }}
-      transition={{
-        type: "spring",
-        stiffness: 200,
-        damping: 15,
-        duration: 0.4
-      }}
+      transition={
+        prefersReducedMotion
+          ? { duration: 0 }
+          : {
+              type: "spring",
+              stiffness: 200,
+              damping: 15,
+              duration: 0.4,
+            }
+      }
     >
       <motion.div
-        initial={{ rotate: -90, opacity: 0 }}
+        initial={prefersReducedMotion ? {} : { rotate: -90, opacity: 0 }}
         animate={{ rotate: 0, opacity: 1 }}
-        transition={{ delay: 0.1, duration: 0.3 }}
+        transition={
+          prefersReducedMotion
+            ? { duration: 0 }
+            : { delay: 0.1, duration: 0.3 }
+        }
       >
         <CheckCircle
           size={size}
@@ -36,9 +47,13 @@ export function CheckmarkSuccess({ size = 64 }: { size?: number }) {
         />
       </motion.div>
       <motion.div
-        initial={{ pathLength: 0, opacity: 0 }}
+        initial={prefersReducedMotion ? {} : { pathLength: 0, opacity: 0 }}
         animate={{ pathLength: 1, opacity: 1 }}
-        transition={{ delay: 0.2, duration: 0.3 }}
+        transition={
+          prefersReducedMotion
+            ? { duration: 0 }
+            : { delay: 0.2, duration: 0.3 }
+        }
         className="absolute"
       >
         <Check size={size * 0.5} className="text-white" strokeWidth={4} />
@@ -49,24 +64,29 @@ export function CheckmarkSuccess({ size = 64 }: { size?: number }) {
 
 // Variant 2: Pulse animation for CTA clicks
 export function PulseSuccess({ children }: { children: React.ReactNode }) {
+  const prefersReducedMotion = useReducedMotion()
+
   return (
     <motion.div
       className="relative inline-flex items-center justify-center"
-      whileTap={{ scale: 0.95 }}
+      whileTap={prefersReducedMotion ? {} : { scale: 0.95 }}
     >
       {children}
-      <motion.span
-        className="absolute inset-0 rounded-lg bg-green-400/30 pointer-events-none"
-        initial={{ scale: 0, opacity: 0.8 }}
-        animate={{ scale: 1.5, opacity: 0 }}
-        transition={{ duration: 0.5 }}
-      />
+      {!prefersReducedMotion && (
+        <motion.span
+          className="absolute inset-0 rounded-lg bg-green-400/30 pointer-events-none"
+          initial={{ scale: 0, opacity: 0.8 }}
+          animate={{ scale: 1.5, opacity: 0 }}
+          transition={{ duration: 0.5 }}
+        />
+      )}
     </motion.div>
   )
 }
 
 // Variant 3: Confetti burst for major successes
 export function ConfettiSuccess() {
+  const prefersReducedMotion = useReducedMotion()
   const colors = ["#10B981", "#3B82F6", "#F59E0B", "#EF4444", "#8B5CF6"]
   const particles = Array.from({ length: 12 }, (_, i) => ({
     id: i,
@@ -76,6 +96,11 @@ export function ConfettiSuccess() {
     angle: (i * 30) * (Math.PI / 180),
     velocity: 50 + Math.random() * 50
   }))
+
+  // Don't render confetti at all for reduced motion users
+  if (prefersReducedMotion) {
+    return null
+  }
 
   return (
     <div className="relative w-full h-full flex items-center justify-center pointer-events-none">
@@ -111,24 +136,34 @@ export function ConfettiSuccess() {
 
 // Variant 4: Subtle shimmer for button clicks
 export function ShimmerSuccess({ children }: { children: React.ReactNode }) {
+  const prefersReducedMotion = useReducedMotion()
+
   return (
     <motion.div
       className="relative overflow-hidden"
-      whileTap={{ scale: 0.97 }}
+      whileTap={prefersReducedMotion ? {} : { scale: 0.97 }}
     >
       {children}
-      <motion.div
-        className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent pointer-events-none"
-        initial={{ x: "-100%" }}
-        animate={{ x: "100%" }}
-        transition={{ duration: 0.4, ease: "easeInOut" }}
-      />
+      {!prefersReducedMotion && (
+        <motion.div
+          className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent pointer-events-none"
+          initial={{ x: "-100%" }}
+          animate={{ x: "100%" }}
+          transition={{ duration: 0.4, ease: "easeInOut" }}
+        />
+      )}
     </motion.div>
   )
 }
 
 // Variant 5: Sparkle effect for special interactions
 export function SparkleSuccess() {
+  const prefersReducedMotion = useReducedMotion()
+
+  if (prefersReducedMotion) {
+    return null
+  }
+
   return (
     <div className="relative">
       {[0, 1, 2].map((i) => (
@@ -160,12 +195,18 @@ export function SparkleSuccess() {
 
 // Variant 6: Bounce success for subtle feedback
 export function BounceSuccess({ children }: { children: React.ReactNode }) {
+  const prefersReducedMotion = useReducedMotion()
+
   return (
     <motion.div
-      whileTap={{
-        scale: [1, 0.9, 1.05, 1],
-        transition: { duration: 0.3 }
-      }}
+      whileTap={
+        prefersReducedMotion
+          ? {}
+          : {
+              scale: [1, 0.9, 1.05, 1],
+              transition: { duration: 0.3 },
+            }
+      }
     >
       {children}
     </motion.div>
@@ -182,12 +223,14 @@ export function FormSuccessAnimation({
   message,
   variant = "checkmark"
 }: FormSuccessProps) {
+  const prefersReducedMotion = useReducedMotion()
+
   return (
     <motion.div
       className="flex items-center space-x-3 p-4 bg-green-50 border border-green-200 rounded-lg"
-      initial={{ opacity: 0, y: -10 }}
+      initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: -10 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.3 }}
+      transition={prefersReducedMotion ? { duration: 0 } : { duration: 0.3 }}
       role="alert"
     >
       {variant === "checkmark" && <CheckmarkSuccess size={24} />}
@@ -205,9 +248,9 @@ export function FormSuccessAnimation({
       )}
       <motion.p
         className="text-green-800 font-medium"
-        initial={{ opacity: 0 }}
+        initial={prefersReducedMotion ? {} : { opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 0.2, duration: 0.3 }}
+        transition={prefersReducedMotion ? { duration: 0 } : { delay: 0.2, duration: 0.3 }}
       >
         {message}
       </motion.p>
@@ -227,13 +270,23 @@ export function ButtonSuccessAnimation({
   isSubmitting = false,
   variant = "pulse"
 }: ButtonSuccessProps) {
+  const prefersReducedMotion = useReducedMotion()
+
   // Don't wrap with motion.button to avoid nesting button elements
   // Instead, wrap with motion.div and apply animations to the div
   const content = (
     <motion.div
       className="relative inline-flex items-center justify-center"
-      whileHover={{ scale: isSubmitting ? 1 : 1.02 }}
-      whileTap={isSubmitting ? {} : { scale: 0.98 }}
+      whileHover={
+        prefersReducedMotion || isSubmitting
+          ? {}
+          : { scale: 1.02 }
+      }
+      whileTap={
+        prefersReducedMotion || isSubmitting
+          ? {}
+          : { scale: 0.98 }
+      }
     >
       {children}
     </motion.div>
@@ -254,23 +307,31 @@ export function ButtonSuccessAnimation({
 
 // Search success animation for state cards
 export function SearchSuccess({ children }: { children: React.ReactNode }) {
+  const prefersReducedMotion = useReducedMotion()
+
   return (
     <motion.div
-      initial={{ opacity: 0, scale: 0.95 }}
+      initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.95 }}
       animate={{ opacity: 1, scale: 1 }}
-      transition={{
-        duration: 0.3,
-        ease: "easeOut"
-      }}
+      transition={
+        prefersReducedMotion
+          ? { duration: 0 }
+          : {
+              duration: 0.3,
+              ease: "easeOut",
+            }
+      }
       className="relative"
     >
       {children}
-      <motion.div
-        className="absolute inset-0 rounded-lg bg-blue-400/20 pointer-events-none"
-        initial={{ opacity: 0.5 }}
-        animate={{ opacity: 0 }}
-        transition={{ duration: 0.4, delay: 0.1 }}
-      />
+      {!prefersReducedMotion && (
+        <motion.div
+          className="absolute inset-0 rounded-lg bg-blue-400/20 pointer-events-none"
+          initial={{ opacity: 0.5 }}
+          animate={{ opacity: 0 }}
+          transition={{ duration: 0.4, delay: 0.1 }}
+        />
+      )}
     </motion.div>
   )
 }

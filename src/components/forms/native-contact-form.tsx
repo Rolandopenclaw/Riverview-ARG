@@ -3,22 +3,35 @@
 import { useState } from "react"
 import { Phone, Mail, User, DollarSign } from "lucide-react"
 import { FormSuccessAnimation, ButtonSuccessAnimation } from "../animations/success-microanimation"
+import { FormField, FormInput, FormTextarea, FormInputIcon } from "../ui/form-field"
+import { useFormValidation } from "@/hooks/useFormValidation"
+import { contactFormSchema, type ContactFormData, formatPhoneNumber, formatCurrency, normalizeEmail } from "@/lib/validation-schemas"
 
-interface FormData {
-  name: string
-  email: string
-  phone: string
-  estimatedAmount: string
-  message: string
+const initialValues: ContactFormData = {
+  name: "",
+  email: "",
+  phone: "",
+  estimatedAmount: "",
+  message: ""
 }
 
 export function NativeContactForm() {
-  const [formData, setFormData] = useState<FormData>({
-    name: "",
-    email: "",
-    phone: "",
-    estimatedAmount: "",
-    message: ""
+  const {
+    values,
+    errors,
+    touched,
+    isValid,
+    handleChange,
+    handleBlur,
+    validateAll,
+    validateField,
+    isFieldValid,
+    getFieldError,
+    reset
+  } = useFormValidation({
+    schema: contactFormSchema,
+    initialValues,
+    validateOn: "blur"
   })
 
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -26,6 +39,18 @@ export function NativeContactForm() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
+
+    // Validate all fields
+    const result = validateAll()
+
+    if (!result.isValid) {
+      // Focus on first error field
+      const firstErrorField = Object.keys(result.errors)[0] as keyof ContactFormData
+      const firstErrorInput = document.getElementById(firstErrorField) as HTMLInputElement
+      firstErrorInput?.focus()
+      return
+    }
+
     setIsSubmitting(true)
 
     try {
@@ -33,13 +58,7 @@ export function NativeContactForm() {
       // For now, we'll simulate a successful submission
       await new Promise(resolve => setTimeout(resolve, 1000))
       setSubmitStatus("success")
-      setFormData({
-        name: "",
-        email: "",
-        phone: "",
-        estimatedAmount: "",
-        message: ""
-      })
+      reset()
     } catch (error) {
       setSubmitStatus("error")
     } finally {
@@ -47,136 +66,164 @@ export function NativeContactForm() {
     }
   }
 
-  const handleChange = (field: keyof FormData) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData(prev => ({ ...prev, [field]: e.target.value }))
+  // Custom handlers with input formatting
+  const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const formatted = formatPhoneNumber(e.target.value)
+    handleChange("phone")(formatted)
+  }
+
+  const handleAmountChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const formatted = formatCurrency(e.target.value)
+    handleChange("estimatedAmount")(formatted)
+  }
+
+  const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const normalized = normalizeEmail(e.target.value)
+    handleChange("email")(normalized)
   }
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6" noValidate>
       {/* Name Field */}
-      <div>
-        <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-          Full Name
-        </label>
+      <FormField
+        id="name"
+        label="Full Name"
+        error={getFieldError("name")}
+        isValid={isFieldValid("name")}
+        hint="Enter your full legal name"
+        required
+      >
         <div className="relative">
-          <User className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" aria-hidden="true" />
-          <input
-            type="text"
+          <FormInputIcon>
+            <User className="h-5 w-5" />
+          </FormInputIcon>
+          <FormInput
             id="name"
+            type="text"
             name="name"
-            value={formData.name}
-            onChange={handleChange("name")}
-            required
-            className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all"
+            value={values.name}
+            onChange={(e) => handleChange("name")(e.target.value)}
+            onBlur={handleBlur("name")}
+            error={!!getFieldError("name")}
+            hasIcon
             placeholder="John Doe"
-            aria-describedby="name-hint"
+            aria-describedby={getFieldError("name") ? "name-error" : "name-hint"}
+            autoComplete="name"
           />
         </div>
-        <p id="name-hint" className="mt-1 text-sm text-gray-500">
-          Enter your full legal name
-        </p>
-      </div>
+      </FormField>
 
       {/* Email Field */}
-      <div>
-        <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-          Email Address
-        </label>
+      <FormField
+        id="email"
+        label="Email Address"
+        error={getFieldError("email")}
+        isValid={isFieldValid("email")}
+        hint="We'll never share your email with anyone else"
+        required
+      >
         <div className="relative">
-          <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" aria-hidden="true" />
-          <input
-            type="email"
+          <FormInputIcon>
+            <Mail className="h-5 w-5" />
+          </FormInputIcon>
+          <FormInput
             id="email"
+            type="email"
             name="email"
             inputMode="email"
-            value={formData.email}
-            onChange={handleChange("email")}
-            required
-            pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$"
-            className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all"
+            value={values.email}
+            onChange={handleEmailChange}
+            onBlur={handleBlur("email")}
+            error={!!getFieldError("email")}
+            hasIcon
             placeholder="john@example.com"
-            aria-describedby="email-hint"
-            {/* Feature #88: Mask email in heat map recordings for privacy */}
+            aria-describedby={getFieldError("email") ? "email-error" : "email-hint"}
+            autoComplete="email"
             data-clarity-mask="true"
           />
         </div>
-        <p id="email-hint" className="mt-1 text-sm text-gray-500">
-          We'll never share your email with anyone else
-        </p>
-      </div>
+      </FormField>
 
-      {/* Phone Field - Numeric inputmode */}
-      <div>
-        <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-2">
-          Phone Number
-        </label>
+      {/* Phone Field */}
+      <FormField
+        id="phone"
+        label="Phone Number"
+        error={getFieldError("phone")}
+        isValid={isFieldValid("phone")}
+        hint="10-digit phone number (no spaces or dashes)"
+        required
+      >
         <div className="relative">
-          <Phone className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" aria-hidden="true" />
-          <input
-            type="tel"
+          <FormInputIcon>
+            <Phone className="h-5 w-5" />
+          </FormInputIcon>
+          <FormInput
             id="phone"
+            type="tel"
             name="phone"
             inputMode="numeric"
-            value={formData.phone}
-            onChange={handleChange("phone")}
-            required
-            pattern="[0-9]{10}"
-            className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all"
+            value={values.phone}
+            onChange={handlePhoneChange}
+            onBlur={handleBlur("phone")}
+            error={!!getFieldError("phone")}
+            hasIcon
             placeholder="8134444241"
-            aria-describedby="phone-hint"
-            {/* Feature #88: Mask phone in heat map recordings for privacy */}
+            aria-describedby={getFieldError("phone") ? "phone-error" : "phone-hint"}
+            autoComplete="tel"
+            maxLength={10}
             data-clarity-mask="true"
           />
         </div>
-        <p id="phone-hint" className="mt-1 text-sm text-gray-500">
-          10-digit phone number (no spaces or dashes)
-        </p>
-      </div>
+      </FormField>
 
-      {/* Estimated Amount - Decimal inputmode */}
-      <div>
-        <label htmlFor="estimatedAmount" className="block text-sm font-medium text-gray-700 mb-2">
-          Estimated Surplus Amount (optional)
-        </label>
+      {/* Estimated Amount Field */}
+      <FormField
+        id="estimatedAmount"
+        label="Estimated Surplus Amount"
+        error={getFieldError("estimatedAmount")}
+        isValid={isFieldValid("estimatedAmount")}
+        hint="Enter the estimated surplus amount (if known)"
+      >
         <div className="relative">
-          <DollarSign className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" aria-hidden="true" />
-          <input
-            type="text"
+          <div className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-500 font-semibold">
+            $
+          </div>
+          <FormInput
             id="estimatedAmount"
+            type="text"
             name="estimatedAmount"
             inputMode="decimal"
-            value={formData.estimatedAmount}
-            onChange={handleChange("estimatedAmount")}
-            pattern="^\d+(\.\d{1,2})?$"
-            className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all"
+            value={values.estimatedAmount}
+            onChange={handleAmountChange}
+            onBlur={handleBlur("estimatedAmount")}
+            error={!!getFieldError("estimatedAmount")}
+            className="pl-10"
             placeholder="5000.00"
-            aria-describedby="amount-hint"
+            aria-describedby={getFieldError("estimatedAmount") ? "amount-error" : "amount-hint"}
           />
         </div>
-        <p id="amount-hint" className="mt-1 text-sm text-gray-500">
-          Enter the estimated surplus amount (if known)
-        </p>
-      </div>
+      </FormField>
 
       {/* Message Field */}
-      <div>
-        <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
-          Your Message
-        </label>
-        <textarea
+      <FormField
+        id="message"
+        label="Your Message"
+        error={getFieldError("message")}
+        isValid={isFieldValid("message")}
+        hint="Please provide details about your surplus funds case"
+      >
+        <FormTextarea
           id="message"
           name="message"
-          value={formData.message}
-          onChange={handleChange("message")}
+          value={values.message}
+          onChange={(e) => handleChange("message")(e.target.value)}
+          onBlur={handleBlur("message")}
+          error={!!getFieldError("message")}
           rows={4}
-          className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all resize-none"
           placeholder="Tell us about your situation..."
-          aria-describedby="message-hint"
+          aria-describedby={getFieldError("message") ? "message-error" : "message-hint"}
         />
-        <p id="message-hint" className="mt-1 text-sm text-gray-500">
-          Please provide details about your surplus funds case
-        </p>
-      </div>
+      </FormField>
 
       {/* Submit Status Messages */}
       {submitStatus === "success" && (

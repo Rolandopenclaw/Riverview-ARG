@@ -852,3 +852,259 @@
 .dark select:focus-visible {
   outline-color: #60a5fa;
 }
+
+/*
+ * =============================================================================
+ * FEATURE #92: REDUCED MOTION PREFERENCE SUPPORT
+ * =============================================================================
+ *
+ * Comprehensive support for users who prefer reduced motion due to:
+ * - Vestibular disorders (motion sickness)
+ * - Motion sensitivity
+ * - Cognitive preferences
+ * - Performance needs on low-end devices
+ *
+ * Implementation:
+ * - Disables ALL animations for prefers-reduced-motion users
+ * - Removes ALL transitions for prefers-reduced-motion users
+ * - Keeps essential feedback through instant state changes
+ * - Uses CSS media queries for system-wide preference detection
+ * - Falls back gracefully on unsupported browsers
+ *
+ * WCAG 2.1 Success Criterion 2.3.3: Animation from Interactions
+ * - Motion can be disabled unless essential to functionality
+ * - Users must be able to disable animation
+ *
+ * Browser Support:
+ * - Chrome 74+ (full support)
+ * - Firefox 63+ (full support)
+ * - Safari 10.1+ (full support)
+ * - Edge 79+ (full support)
+ * - Fallback: Animations simply play on older browsers
+ * =============================================================================
+ */
+
+/*
+ * ============================================================================
+ * GLOBAL REDUCED MOTION MEDIA QUERY
+ * ============================================================================
+ *
+ * This media query applies to ALL animations and transitions sitewide.
+ * When a user prefers reduced motion, we disable all motion while
+ * maintaining functionality through instant state changes.
+ */
+
+@media (prefers-reduced-motion: reduce) {
+  /*
+   * Disable ALL transitions
+   * Instant state changes instead of animated transitions
+   */
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-delay: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  /*
+   * Disable scroll-behavior: smooth
+   * Instant scrolling for anchor links and navigation
+   */
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  /*
+   * Disable all CSS animations
+   * Set to completed state instantly
+   */
+  [style*="animation"] {
+    animation: none !important;
+  }
+
+  /*
+   * Preserve scroll-margin for anchor positioning
+   * Keep accessibility without smooth scroll animation
+   */
+  section[id],
+  h1[id],
+  h2[id],
+  h3[id],
+  div[id] {
+    scroll-margin-top: 100px;
+  }
+}
+
+/*
+ * ============================================================================
+ * COMPONENT-SPECIFIC REDUCED MOTION RULES
+ * ============================================================================
+ *
+ * Individual components that need special handling for reduced motion.
+ * These rules ensure that essential feedback remains without motion.
+ */
+
+@media (prefers-reduced-motion: reduce) {
+  /*
+   * Skip link: Instant appearance instead of slide-down
+   * Maintains accessibility without motion
+   */
+  .skip-link {
+    transition: none !important;
+  }
+
+  .skip-link:focus {
+    top: 0; /* Instant appearance */
+  }
+
+  /*
+   * Fade-in backdrop: Instant opacity change
+   * Maintains modal visibility without animation
+   */
+  .fade-in-backdrop {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+
+  /*
+   * Shimmer loading: Static placeholder instead of animated shimmer
+   * Maintains loading state indication without motion
+   */
+  .shimmer {
+    animation: none !important;
+    background: var(--color-muted) !important;
+  }
+
+  /*
+   * Scroll banner: Static instead of scrolling
+   * Maintains content visibility without motion
+   */
+  .animate-scroll-banner {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  /*
+   * Focus transitions: Instant color change
+   * Maintains visibility without motion
+   */
+  *:focus-visible {
+    transition: none !important;
+  }
+
+  /*
+   * Theme transitions: Instant color change
+   * Maintains theme switching without animation
+   */
+  .dark *,
+  .dark *::before,
+  .dark *::after {
+    transition: none !important;
+  }
+}
+
+/*
+ * ============================================================================
+ * REDUCED MOTION WITH ESSENTIAL FEEDBACK
+ * ============================================================================
+ *
+ * Some interactions need feedback even with reduced motion.
+ * We provide instant visual changes instead of animations.
+ */
+
+@media (prefers-reduced-motion: reduce) {
+  /*
+   * Hover states: Instant color/background change
+   * No scale or transform animations
+   */
+  a:hover,
+  button:hover,
+  [role="button"]:hover {
+    transform: none !important;
+  }
+
+  /*
+   * Active/tap states: Instant feedback
+   * No bounce or scale animations
+   */
+  button:active,
+  [role="button"]:active {
+    transform: none !important;
+  }
+
+  /*
+   * Loading states: Static spinner or text
+   * No spinning animations
+   */
+  [role="status"],
+  [aria-busy="true"] {
+    animation: none !important;
+  }
+
+  /*
+   * Carousel/auto-scroll: Disable auto-scroll
+   * Users manually navigate instead
+   */
+  [data-autoscroll] {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/*
+ * ============================================================================
+ * PREFERENCE OVERRIDES
+ * ============================================================================
+ *
+ * Allow users to override reduced motion for specific elements if needed.
+ * Use data-preserve-motion attribute to enable essential animations.
+ */
+
+@media (prefers-reduced-motion: reduce) {
+  /*
+   * Preserve motion for explicitly marked elements
+   * Use sparingly - only for essential animations
+   * Example: <div data-preserve-motion>...</div>
+   */
+  [data-preserve-motion] {
+    transition-duration: var(--duration-base) !important;
+    animation-duration: var(--duration-slow) !important;
+  }
+
+  /*
+   * Preserve motion for critical user feedback
+   * Example: Form submission success indicators
+   */
+  [data-preserve-motion][role="alert"] {
+    animation-duration: var(--duration-fast) !important;
+  }
+}
+
+/*
+ * ============================================================================
+ * ACCESSIBILITY STATEMENT
+ * ============================================================================
+ *
+ * This section is for documentation purposes.
+ *
+ * Our reduced motion implementation:
+ * 1. Respects the OS-level prefers-reduced-motion setting
+ * 2. Disables all non-essential animations
+ * 3. Maintains functionality through instant state changes
+ * 4. Provides visual feedback without motion
+ * 5. Falls back gracefully on older browsers
+ *
+ * Testing:
+ * - Mac: System Preferences → Accessibility → Display → Reduce motion
+ * - Windows: Settings → Ease of Access → Display → Show animations
+ * - Linux: Depends on desktop environment (GNOME, KDE, etc.)
+ * - iOS: Settings → Accessibility → Motion → Reduce Motion
+ * - Android: Settings → Accessibility → Remove animations
+ *
+ * Browser Testing:
+ * - Chrome DevTools: Rendering → Emulate CSS media feature → prefers-reduced-motion: reduce
+ * - Firefox DevTools: Style Editor → @media simulation → prefers-reduced-motion: reduce
+ */

@@ -1,6 +1,6 @@
 import { Metadata } from "next"
 import { generateSEO } from "@/lib/seo"
-import { ContactForm } from "@/components/forms/contact-form"
+import { NativeContactForm } from "@/components/forms/native-contact-form"
 import { Phone, Mail, MapPin, Clock } from "lucide-react"
 
 export const metadata: Metadata = generateSEO({
@@ -128,7 +128,7 @@ export default function ContactPage() {
             </div>
             
             <div className="bg-white rounded-lg shadow-lg p-8">
-              <ContactForm />
+              <NativeContactForm />
             </div>
           </div>
         </section>

@@ -5,7 +5,8 @@ import { StateCard } from "@/components/states/state-card"
 import { StateCardSkeleton } from "@/components/states/state-card-skeleton"
 import { StateSearch } from "@/components/states/state-search"
 import { StickyMobileSearch } from "@/components/states/sticky-mobile-search"
-import { statesData, getStatesBySearch } from "@/lib/states-data"
+import { GeoDetectionPrompt } from "@/components/states/geo-detection-prompt"
+import { statesData, getStatesBySearch, getStateById } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { TrustBar } from "@/components/sections/trust-bar"
 import { Button } from "@/components/ui/button"
@@ -35,6 +36,7 @@ export default function Home() {
   const [isFiltering, setIsFiltering] = useState(false)
   const isFilteringRef = useRef(false) // Use ref for immediate access
   const filterTimeoutRef = useRef<NodeJS.Timeout | null>(null)
+  const [highlightedStateId, setHighlightedStateId] = useState<string | null>(null)
 
   // Simulate initial page load to show skeleton
   useEffect(() => {
@@ -63,15 +65,40 @@ export default function Home() {
     // Show shimmer during filtering
     setIsFiltering(true)
 
-    // Small delay to demonstrate the shimmer effect (simulating filter operation)
-    filterTimeoutRef.current = setTimeout(() => {
-      if (!query.trim()) {
-        setFilteredStates(statesData)
-      } else {
-        setFilteredStates(getStatesBySearch(query))
-      }
-      setIsFiltering(false)
-    }, 300) // 300ms shimmer during filtering
+    // Use requestAnimationFrame to ensure the shimmer renders before filtering
+    requestAnimationFrame(() => {
+      // Small delay to demonstrate the shimmer effect (simulating filter operation)
+      filterTimeoutRef.current = setTimeout(() => {
+        if (!query.trim()) {
+          setFilteredStates(statesData)
+        } else {
+          setFilteredStates(getStatesBySearch(query))
+        }
+        setIsFiltering(false)
+        setHighlightedStateId(null) // Clear highlight when searching
+      }, 300) // 300ms shimmer during filtering
+    })
+  }
+
+  const handleStateSelect = (stateId: string) => {
+    const state = getStateById(stateId)
+    if (state) {
+      setFilteredStates([state])
+      setHighlightedStateId(stateId)
+    }
+  }
+
+  const handleBrowseAll = () => {
+    setFilteredStates(statesData)
+    setHighlightedStateId(null)
+  }
+
+  const scrollToSearch = () => {
+    // Scroll to the search section
+    const searchSection = document.getElementById("select-state")
+    if (searchSection) {
+      searchSection.scrollIntoView({ behavior: "smooth" })
+    }
   }
 
   return (
@@ -114,6 +141,13 @@ export default function Home() {
         />
 
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          {/* Geo-Detection Prompt */}
+          <GeoDetectionPrompt
+            onStateSelect={handleStateSelect}
+            onBrowseAll={handleBrowseAll}
+            onSearch={scrollToSearch}
+          />
+
           <div className="mx-auto max-w-3xl text-center mb-12">
             <h2 id="state-selection-heading" className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
               Select Your State
@@ -151,7 +185,11 @@ export default function Home() {
                         key={state.id}
                         className="flex-none w-[85vw] max-w-[340px] snap-center"
                       >
-                        <StateCard state={state} index={index} />
+                        <StateCard
+                          state={state}
+                          index={index}
+                          isHighlighted={highlightedStateId === state.id}
+                        />
                       </div>
                     ))}
                   </div>
@@ -177,7 +215,12 @@ export default function Home() {
                 {/* Desktop: Grid layout */}
                 <div className="hidden sm:grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 fade-in">
                   {filteredStates.map((state, index) => (
-                    <StateCard key={state.id} state={state} index={index} />
+                    <StateCard
+                      key={state.id}
+                      state={state}
+                      index={index}
+                      isHighlighted={highlightedStateId === state.id}
+                    />
                   ))}
                 </div>
               </div>

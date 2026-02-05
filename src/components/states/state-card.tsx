@@ -5,9 +5,10 @@ import { ArrowRight, Users, MapPin } from "lucide-react"
 interface StateCardProps {
   state: StateData
   index?: number
+  isHighlighted?: boolean
 }
 
-export function StateCard({ state, index = 0 }: StateCardProps) {
+export function StateCard({ state, index = 0, isHighlighted = false }: StateCardProps) {
   // Apply content-visibility optimization to cards below the fold (after index 3)
   // This improves initial render performance by skipping rendering work for off-screen content
   const isBelowFold = index > 3
@@ -21,8 +22,13 @@ export function StateCard({ state, index = 0 }: StateCardProps) {
   return (
     <Link
       href={`/states/${state.slug}`}
-      className="group relative bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200 hover:border-blue-500"
+      className={`group relative bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border ${
+        isHighlighted
+          ? "border-blue-500 ring-4 ring-blue-200 shadow-lg"
+          : "border-gray-200 hover:border-blue-500"
+      }`}
       style={contentVisibilityStyle}
+      aria-label={`${isHighlighted ? "Detected location: " : ""}${state.name} state page`}
     >
       {/* Gradient Background Header */}
       <div className={`h-32 bg-gradient-to-br ${state.color} relative overflow-hidden`}>

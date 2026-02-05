@@ -43,10 +43,10 @@ export default function Home() {
       <AnnouncementBanner />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+      <section aria-labelledby="hero-heading" className="relative bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 id="hero-heading" className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
               Surplus Funds Recovery Across the Nation
             </h1>
             <p className="mt-6 text-lg leading-8 text-blue-100">
@@ -92,10 +92,10 @@ export default function Home() {
       </section>
 
       {/* State Selection Section */}
-      <section id="select-state" className="py-16 sm:py-24 bg-white">
+      <section id="select-state" aria-labelledby="state-selection-heading" className="py-16 sm:py-24 bg-white">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-12">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+            <h2 id="state-selection-heading" className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
               Select Your State
             </h2>
             <p className="mt-4 text-lg text-gray-600">
@@ -147,10 +147,10 @@ export default function Home() {
       </section>
 
       {/* Benefits Section */}
-      <section className="py-16 sm:py-24 bg-gray-50">
+      <section aria-labelledby="benefits-heading" className="py-16 sm:py-24 bg-gray-50">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+            <h2 id="benefits-heading" className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
               Why Choose Riverview Assets Recovery?
             </h2>
             <p className="mt-4 text-lg text-gray-600">
@@ -176,10 +176,10 @@ export default function Home() {
       </section>
 
       {/* Final CTA Section */}
-      <section className="bg-blue-900 py-16 sm:py-24">
+      <section aria-labelledby="cta-heading" className="bg-blue-900 py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            <h2 id="cta-heading" className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
               Ready to Check Your Eligibility?
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-blue-100">

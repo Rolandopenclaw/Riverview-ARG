@@ -36,18 +36,30 @@ export function Header() {
       if (event.key === "Escape" && mobileMenuOpen) {
         setMobileMenuOpen(false)
         // Return focus to toggle button after closing
-        menuToggleRef.current?.focus()
+        setTimeout(() => {
+          menuToggleRef.current?.focus()
+        }, 0)
       }
     }
 
-    if (mobileMenuOpen) {
-      document.addEventListener("keydown", handleEscape)
-      // Focus first menu item when menu opens
-      firstFocusableRef.current?.focus()
-    }
+    document.addEventListener("keydown", handleEscape)
 
     return () => {
       document.removeEventListener("keydown", handleEscape)
+    }
+  }, [mobileMenuOpen])
+
+  // Set inert attribute on main content when menu is open
+  useEffect(() => {
+    const mainContent = document.getElementById('main-content')
+    if (mobileMenuOpen) {
+      mainContent?.setAttribute('inert', '')
+    } else {
+      mainContent?.removeAttribute('inert')
+    }
+
+    return () => {
+      mainContent?.removeAttribute('inert')
     }
   }, [mobileMenuOpen])
 
@@ -71,15 +83,18 @@ export function Header() {
       firstFocusableRef.current = firstElement as HTMLAnchorElement
       lastFocusableRef.current = lastElement as HTMLAnchorElement
 
+      // Check if current active element is within the menu
+      const isFocusInMenu = menuContainerRef.current?.contains(document.activeElement as Node)
+
       if (event.shiftKey) {
-        // Shift + Tab
-        if (document.activeElement === firstElement) {
+        // Shift + Tab - if at first element or focus not in menu, wrap to last
+        if (document.activeElement === firstElement || !isFocusInMenu) {
           event.preventDefault()
           lastElement.focus()
         }
       } else {
-        // Tab
-        if (document.activeElement === lastElement) {
+        // Tab - if at last element or focus not in menu, wrap to first
+        if (document.activeElement === lastElement || !isFocusInMenu) {
           event.preventDefault()
           firstElement.focus()
         }

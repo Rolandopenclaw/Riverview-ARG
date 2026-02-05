@@ -86,7 +86,7 @@ export default function Home() {
       setFilteredStates(results)
       setIsFiltering(false)
       setHighlightedStateId(null) // Clear highlight when searching
-    }, 300) // 300ms shimmer during filtering
+    }, 800) // 800ms shimmer during filtering (increased for visibility)
   }
 
   const handleRegionChange = (region: Region | 'All') => {

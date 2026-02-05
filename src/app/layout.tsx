@@ -7,6 +7,7 @@ import { Footer } from "@/components/sections/footer";
 import RiverviewChatWidget from "@/components/chat/RiverviewChatWidget";
 import { BackToTop } from "@/components/ui/back-to-top";
 import { ErrorProvider } from "@/components/error-provider";
+import { OfflineBanner } from "@/components/offline-banner";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -100,6 +101,10 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
+
+        {/* Feature #62: Offline detection banner */}
+        <OfflineBanner />
+
         <Header />
         <main
           id="main-content"

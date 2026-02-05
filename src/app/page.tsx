@@ -15,6 +15,7 @@ import { TrustBar } from "@/components/sections/trust-bar"
 import { MediaLogos } from "@/components/sections/media-logos"
 import { PartnerLogos } from "@/components/sections/partner-logos"
 import { ReviewsWidget } from "@/components/sections/reviews-widget"
+import { ActivityFeed } from "@/components/sections/activity-feed"
 import { Testimonials } from "@/components/sections/testimonials"
 import { CaseStudies } from "@/components/sections/case-studies"
 import { Button } from "@/components/ui/button"
@@ -248,6 +249,9 @@ export default function Home() {
 
       {/* Reviews Widget - Trustpilot/Google Reviews Integration */}
       <ReviewsWidget />
+
+      {/* Activity Feed - Real-time Recovery Activities */}
+      <ActivityFeed />
 
       {/* Media Logos Section */}
       <MediaLogos />

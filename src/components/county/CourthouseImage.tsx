@@ -37,7 +37,7 @@ export function CourthouseImage({
   const [isLoading, setIsLoading] = useState(true)
   const [hasError, setHasError] = useState(false)
 
-  // If no image source or error occurred, show placeholder
+  // If no image source or error occurred, show placeholder with error announcement
   if (!src || hasError) {
     return (
       <div
@@ -45,7 +45,7 @@ export function CourthouseImage({
         role="img"
         aria-label={`${alt} - Image not available`}
       >
-        <div className="text-center p-8">
+        <div className="text-center p-8" role="alert" aria-live="assertive" aria-atomic="true">
           <Building2 className="h-16 w-16 text-blue-400 mx-auto mb-4" />
           <p className="text-blue-600 font-medium">{countyName}</p>
           <p className="text-blue-500 text-sm mt-2">Courthouse</p>

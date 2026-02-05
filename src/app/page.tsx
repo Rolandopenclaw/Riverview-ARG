@@ -113,19 +113,21 @@ export default function Home() {
           </div>
 
           {/* State Cards Grid */}
-          {filteredStates.length > 0 ? (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-              {filteredStates.map((state) => (
-                <StateCard key={state.id} state={state} />
-              ))}
-            </div>
-          ) : (
-            <div className="text-center py-12">
-              <MapPin className="h-16 w-16 text-gray-300 mx-auto mb-4" />
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">No states found</h3>
-              <p className="text-gray-600">Try adjusting your search terms</p>
-            </div>
-          )}
+          <div role="region" aria-live="polite" aria-atomic="true">
+            {filteredStates.length > 0 ? (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                {filteredStates.map((state) => (
+                  <StateCard key={state.id} state={state} />
+                ))}
+              </div>
+            ) : (
+              <div className="text-center py-12">
+                <MapPin className="h-16 w-16 text-gray-300 mx-auto mb-4" />
+                <h3 className="text-xl font-semibold text-gray-900 mb-2">No states found</h3>
+                <p className="text-gray-600">Try adjusting your search terms</p>
+              </div>
+            )}
+          </div>
 
           {/* CTA for Other States */}
           <div className="mt-16 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl p-8 text-center border border-blue-200">

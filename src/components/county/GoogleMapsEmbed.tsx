@@ -73,8 +73,13 @@ export function GoogleMapsEmbed({
         {/* Map Embed or Fallback */}
         <div className="relative w-full" style={{ paddingBottom: '56.25%' /* 16:9 aspect ratio */ }}>
           {hasError ? (
-            // Fallback: Static map link
-            <div className="absolute inset-0 bg-gradient-to-br from-blue-50 to-blue-100 flex items-center justify-center">
+            // Fallback: Static map link with error announcement
+            <div
+              className="absolute inset-0 bg-gradient-to-br from-blue-50 to-blue-100 flex items-center justify-center"
+              role="alert"
+              aria-live="assertive"
+              aria-atomic="true"
+            >
               <a
                 href={mapsUrl}
                 target="_blank"

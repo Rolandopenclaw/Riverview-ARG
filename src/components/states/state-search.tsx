@@ -29,16 +29,18 @@ export function StateSearch({ onSearch, resultCount, totalCount }: StateSearchPr
           className="w-full pl-12 pr-4 py-4 text-lg border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all"
         />
       </div>
-      {query && (
-        <p className="mt-3 text-center text-gray-600">
-          Found {resultCount} {resultCount === 1 ? "state" : "states"} matching &quot;{query}&quot;
-        </p>
-      )}
-      {!query && (
-        <p className="mt-3 text-center text-gray-600">
-          Showing all {totalCount} states
-        </p>
-      )}
+      <div aria-live="polite" aria-atomic="true">
+        {query && (
+          <p className="mt-3 text-center text-gray-600">
+            Found {resultCount} {resultCount === 1 ? "state" : "states"} matching &quot;{query}&quot;
+          </p>
+        )}
+        {!query && (
+          <p className="mt-3 text-center text-gray-600">
+            Showing all {totalCount} states
+          </p>
+        )}
+      </div>
     </div>
   )
 }

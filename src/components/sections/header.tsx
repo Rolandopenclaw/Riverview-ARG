@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Phone, Menu, X } from "lucide-react"
-import { useState } from "react"
+import { useState, useEffect, useRef } from "react"
 
 const navigation = [
   { name: "How It Works", href: "/how-it-works" },
@@ -15,6 +15,86 @@ const navigation = [
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const menuToggleRef = useRef<HTMLButtonElement>(null)
+  const menuContainerRef = useRef<HTMLDivElement>(null)
+  const firstFocusableRef = useRef<HTMLAnchorElement>(null)
+  const lastFocusableRef = useRef<HTMLAnchorElement>(null)
+
+  // Handle Escape key to close menu
+  useEffect(() => {
+    const handleEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape" && mobileMenuOpen) {
+        setMobileMenuOpen(false)
+        // Return focus to toggle button after closing
+        menuToggleRef.current?.focus()
+      }
+    }
+
+    if (mobileMenuOpen) {
+      document.addEventListener("keydown", handleEscape)
+      // Focus first menu item when menu opens
+      firstFocusableRef.current?.focus()
+    }
+
+    return () => {
+      document.removeEventListener("keydown", handleEscape)
+    }
+  }, [mobileMenuOpen])
+
+  // Focus trap within menu
+  useEffect(() => {
+    if (!mobileMenuOpen || !menuContainerRef.current) return
+
+    const handleTab = (event: KeyboardEvent) => {
+      if (event.key !== "Tab") return
+
+      const focusableElements = menuContainerRef.current?.querySelectorAll(
+        'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      )
+
+      if (!focusableElements || focusableElements.length === 0) return
+
+      const firstElement = focusableElements[0] as HTMLElement
+      const lastElement = focusableElements[focusableElements.length - 1] as HTMLElement
+
+      // Update refs for first and last focusable elements
+      firstFocusableRef.current = firstElement as HTMLAnchorElement
+      lastFocusableRef.current = lastElement as HTMLAnchorElement
+
+      if (event.shiftKey) {
+        // Shift + Tab
+        if (document.activeElement === firstElement) {
+          event.preventDefault()
+          lastElement.focus()
+        }
+      } else {
+        // Tab
+        if (document.activeElement === lastElement) {
+          event.preventDefault()
+          firstElement.focus()
+        }
+      }
+    }
+
+    document.addEventListener("keydown", handleTab)
+
+    return () => {
+      document.removeEventListener("keydown", handleTab)
+    }
+  }, [mobileMenuOpen])
+
+  // Close menu and return focus to toggle button
+  const closeMobileMenu = () => {
+    setMobileMenuOpen(false)
+    setTimeout(() => {
+      menuToggleRef.current?.focus()
+    }, 0)
+  }
+
+  // Handle menu toggle
+  const toggleMobileMenu = () => {
+    setMobileMenuOpen(!mobileMenuOpen)
+  }
 
   return (
     <>
@@ -59,9 +139,14 @@ export function Header() {
           </div>
           <div className="lg:hidden">
             <Button
+              ref={menuToggleRef}
               variant="ghost"
               size="icon"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              onClick={toggleMobileMenu}
+              aria-expanded={mobileMenuOpen}
+              aria-haspopup="menu"
+              aria-controls="mobile-menu"
+              aria-label={mobileMenuOpen ? "Close mobile menu" : "Open mobile menu"}
             >
               {mobileMenuOpen ? (
                 <X className="h-6 w-6" />
@@ -72,24 +157,42 @@ export function Header() {
           </div>
         </div>
         {mobileMenuOpen && (
-          <div className="lg:hidden">
-            <div className="space-y-1 px-2 pb-3 pt-2" role="navigation" aria-label="Mobile navigation">
+          <div
+            ref={menuContainerRef}
+            id="mobile-menu"
+            className="lg:hidden"
+            role="menu"
+            aria-label="Mobile navigation"
+          >
+            <div className="space-y-1 px-2 pb-3 pt-2">
               {navigation.map((link) => (
                 <Link
                   key={link.name}
                   href={link.href}
                   className="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-blue-900"
-                  onClick={() => setMobileMenuOpen(false)}
+                  onClick={closeMobileMenu}
+                  role="menuitem"
                 >
                   {link.name}
                 </Link>
               ))}
               <div className="mt-4 space-y-2">
                 <Button asChild className="w-full">
-                  <Link href="/eligibility-checker">Check Eligibility</Link>
+                  <Link
+                    href="/eligibility-checker"
+                    onClick={closeMobileMenu}
+                    role="menuitem"
+                  >
+                    Check Eligibility
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="w-full">
-                  <Link href="tel:+1-813-444-4241" className="flex items-center justify-center">
+                  <Link
+                    href="tel:+1-813-444-4241"
+                    className="flex items-center justify-center"
+                    onClick={closeMobileMenu}
+                    role="menuitem"
+                  >
                     <Phone className="h-4 w-4 mr-2" />
                     Call Now
                   </Link>

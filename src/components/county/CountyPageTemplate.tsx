@@ -180,7 +180,7 @@ export function CountyPageTemplate({ county, statePath }: CountyPageTemplateProp
             <Breadcrumbs items={[
               { name: "Home", href: "/" },
               { name: "Counties", href: "/counties" },
-              { name: `${county.name} County`, href: `/counties/${county.slug}`, current: true }
+              { name: county.name, href: `/counties/${county.slug}`, current: true }
             ]} />
           </div>
         </div>

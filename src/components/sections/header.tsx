@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Phone, Menu, X } from "lucide-react"
 import { useState, useEffect, useRef } from "react"
@@ -14,11 +15,20 @@ const navigation = [
 ]
 
 export function Header() {
+  const pathname = usePathname()
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const menuToggleRef = useRef<HTMLButtonElement>(null)
   const menuContainerRef = useRef<HTMLDivElement>(null)
   const firstFocusableRef = useRef<HTMLAnchorElement | null>(null)
   const lastFocusableRef = useRef<HTMLAnchorElement | null>(null)
+
+  // Helper function to check if a link is active
+  const isActive = (href: string) => {
+    if (href === "/") {
+      return pathname === "/"
+    }
+    return pathname === href || pathname?.startsWith(href + "/")
+  }
 
   // Handle Escape key to close menu
   useEffect(() => {
@@ -128,15 +138,26 @@ export function Header() {
             </Link>
           </div>
           <div className="ml-10 space-x-4 hidden lg:block">
-            {navigation.map((link) => (
-              <Link
-                key={link.name}
-                href={link.href}
-                className="text-base font-medium text-blue-900 hover:text-blue-700 transition-colors"
-              >
-                {link.name}
-              </Link>
-            ))}
+            {navigation.map((link) => {
+              const active = isActive(link.href)
+              return (
+                <Link
+                  key={link.name}
+                  href={link.href}
+                  className={`text-base font-medium transition-colors relative ${
+                    active
+                      ? "text-blue-700 font-semibold"
+                      : "text-blue-900 hover:text-blue-700"
+                  }`}
+                  aria-current={active ? "page" : undefined}
+                >
+                  {link.name}
+                  {active && (
+                    <span className="absolute -bottom-1 left-0 right-0 h-0.5 bg-blue-700 rounded-full" />
+                  )}
+                </Link>
+              )
+            })}
           </div>
           <div className="ml-10 space-x-4 hidden lg:flex">
             <Button asChild>
@@ -208,17 +229,30 @@ export function Header() {
               </Button>
             </div>
             <div className="flex-1 overflow-y-auto px-2 py-6 space-y-1">
-              {navigation.map((link) => (
-                <Link
-                  key={link.name}
-                  href={link.href}
-                  className="block rounded-md px-3 py-3 text-base font-medium text-blue-900 hover:bg-gray-50 hover:text-blue-700 transition-colors duration-150"
-                  onClick={closeMobileMenu}
-                  role="menuitem"
-                >
-                  {link.name}
-                </Link>
-              ))}
+              {navigation.map((link) => {
+                const active = isActive(link.href)
+                return (
+                  <Link
+                    key={link.name}
+                    href={link.href}
+                    className={`block rounded-md px-3 py-3 text-base font-medium transition-colors duration-150 relative ${
+                      active
+                        ? "bg-blue-50 text-blue-700 font-semibold"
+                        : "text-blue-900 hover:bg-gray-50 hover:text-blue-700"
+                    }`}
+                    onClick={closeMobileMenu}
+                    role="menuitem"
+                    aria-current={active ? "page" : undefined}
+                  >
+                    <span className="flex items-center">
+                      {link.name}
+                      {active && (
+                        <span className="ml-2 h-2 w-2 rounded-full bg-blue-700" aria-hidden="true" />
+                      )}
+                    </span>
+                  </Link>
+                )
+              })}
               <div className="mt-6 space-y-3 pt-6 border-t border-gray-200">
                 <Button asChild className="w-full">
                   <Link

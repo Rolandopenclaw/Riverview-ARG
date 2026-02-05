@@ -1,4 +1,7 @@
+"use client"
+
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { Phone, Mail, MapPin } from "lucide-react"
 
 const services = [
@@ -27,6 +30,16 @@ const legal = [
 ]
 
 export function Footer() {
+  const pathname = usePathname()
+
+  // Helper function to check if a link is active
+  const isActive = (href: string) => {
+    if (href === "/") {
+      return pathname === "/"
+    }
+    return pathname === href || pathname?.startsWith(href + "/")
+  }
+
   return (
     <footer
       role="contentinfo"
@@ -78,25 +91,53 @@ export function Footer() {
               <div>
                 <h3 className="text-sm font-semibold leading-6 text-white">Services</h3>
                 <ul role="list" className="mt-6 space-y-4">
-                  {services.map((item) => (
-                    <li key={item.name}>
-                      <Link href={item.href} className="text-sm leading-6 text-gray-300 hover:text-white">
-                        {item.name}
-                      </Link>
-                    </li>
-                  ))}
+                  {services.map((item) => {
+                    const active = isActive(item.href)
+                    return (
+                      <li key={item.name}>
+                        <Link
+                          href={item.href}
+                          className={`text-sm leading-6 transition-colors relative ${
+                            active
+                              ? "text-white font-semibold"
+                              : "text-gray-300 hover:text-white"
+                          }`}
+                          aria-current={active ? "page" : undefined}
+                        >
+                          {item.name}
+                          {active && (
+                            <span className="absolute -bottom-0.5 left-0 right-0 h-0.5 bg-white rounded-full" aria-hidden="true" />
+                          )}
+                        </Link>
+                      </li>
+                    )
+                  })}
                 </ul>
               </div>
               <div className="mt-10 md:mt-0">
                 <h3 className="text-sm font-semibold leading-6 text-white">Florida Counties</h3>
                 <ul role="list" className="mt-6 space-y-4">
-                  {counties.map((item) => (
-                    <li key={item.name}>
-                      <Link href={item.href} className="text-sm leading-6 text-gray-300 hover:text-white">
-                        {item.name}
-                      </Link>
-                    </li>
-                  ))}
+                  {counties.map((item) => {
+                    const active = isActive(item.href)
+                    return (
+                      <li key={item.name}>
+                        <Link
+                          href={item.href}
+                          className={`text-sm leading-6 transition-colors relative ${
+                            active
+                              ? "text-white font-semibold"
+                              : "text-gray-300 hover:text-white"
+                          }`}
+                          aria-current={active ? "page" : undefined}
+                        >
+                          {item.name}
+                          {active && (
+                            <span className="absolute -bottom-0.5 left-0 right-0 h-0.5 bg-white rounded-full" aria-hidden="true" />
+                          )}
+                        </Link>
+                      </li>
+                    )
+                  })}
                 </ul>
               </div>
             </div>
@@ -104,25 +145,53 @@ export function Footer() {
               <div>
                 <h3 className="text-sm font-semibold leading-6 text-white">Company</h3>
                 <ul role="list" className="mt-6 space-y-4">
-                  {company.map((item) => (
-                    <li key={item.name}>
-                      <Link href={item.href} className="text-sm leading-6 text-gray-300 hover:text-white">
-                        {item.name}
-                      </Link>
-                    </li>
-                  ))}
+                  {company.map((item) => {
+                    const active = isActive(item.href)
+                    return (
+                      <li key={item.name}>
+                        <Link
+                          href={item.href}
+                          className={`text-sm leading-6 transition-colors relative ${
+                            active
+                              ? "text-white font-semibold"
+                              : "text-gray-300 hover:text-white"
+                          }`}
+                          aria-current={active ? "page" : undefined}
+                        >
+                          {item.name}
+                          {active && (
+                            <span className="absolute -bottom-0.5 left-0 right-0 h-0.5 bg-white rounded-full" aria-hidden="true" />
+                          )}
+                        </Link>
+                      </li>
+                    )
+                  })}
                 </ul>
               </div>
               <div className="mt-10 md:mt-0">
                 <h3 className="text-sm font-semibold leading-6 text-white">Legal</h3>
                 <ul role="list" className="mt-6 space-y-4">
-                  {legal.map((item) => (
-                    <li key={item.name}>
-                      <Link href={item.href} className="text-sm leading-6 text-gray-300 hover:text-white">
-                        {item.name}
-                      </Link>
-                    </li>
-                  ))}
+                  {legal.map((item) => {
+                    const active = isActive(item.href)
+                    return (
+                      <li key={item.name}>
+                        <Link
+                          href={item.href}
+                          className={`text-sm leading-6 transition-colors relative ${
+                            active
+                              ? "text-white font-semibold"
+                              : "text-gray-300 hover:text-white"
+                          }`}
+                          aria-current={active ? "page" : undefined}
+                        >
+                          {item.name}
+                          {active && (
+                            <span className="absolute -bottom-0.5 left-0 right-0 h-0.5 bg-white rounded-full" aria-hidden="true" />
+                          )}
+                        </Link>
+                      </li>
+                    )
+                  })}
                 </ul>
               </div>
             </div>

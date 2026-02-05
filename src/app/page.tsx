@@ -11,6 +11,7 @@ import { RegionSection } from "@/components/states/region-section"
 import { NoResults } from "@/components/states/no-results"
 import { statesData, getStatesBySearch, getStateById, getStatesByRegion, getStatesByRegionFiltered, getStatesByPopulationRange, getStatesByCountyCountRange, sortStates, SortOption, Region } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
+import { HeroWithGeoDetection } from "@/components/sections/hero-with-geo-detection"
 import { TrustBar } from "@/components/sections/trust-bar"
 import { MediaLogos } from "@/components/sections/media-logos"
 import { PartnerLogos } from "@/components/sections/partner-logos"
@@ -222,27 +223,8 @@ export default function Home() {
       {/* Announcement Banner */}
       <AnnouncementBanner />
 
-      {/* Hero Section */}
-      <section aria-labelledby="hero-heading" className="relative bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center">
-            <h1 id="hero-heading" className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Recover Surplus Funds From Property Sales
-            </h1>
-            <p className="mt-6 text-lg leading-8 text-blue-100">
-              Check if you have unclaimed funds from tax deed sales or foreclosures. Free eligibility check.
-            </p>
-            <div className="mt-8 flex items-center justify-center gap-x-4 flex-wrap">
-              <Button size="lg" variant="cta" asChild>
-                <a href="#select-state">
-                  Find Your State
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </a>
-              </Button>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Hero Section with IP-based Geo-Detection */}
+      <HeroWithGeoDetection />
 
       {/* Trust Bar */}
       <TrustBar />

@@ -179,7 +179,7 @@ export default function FloridaCountiesPage() {
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {highlightedCounties.map((county) => (
-              <div key={county.slug} className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
+              <div key={county.slug} className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-150 ease-out">
                 <div className="flex items-center mb-4">
                   <MapPin className="h-5 w-5 text-blue-600 mr-2" />
                   <h3 className="text-lg font-semibold text-gray-900">{county.name} County</h3>

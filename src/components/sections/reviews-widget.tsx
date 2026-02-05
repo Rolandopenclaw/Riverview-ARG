@@ -147,7 +147,7 @@ function PlatformRatingCard({ platform, rating, totalReviews, isVisible }: Platf
       href={reviewUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex items-center gap-3 ${colors.bg} ${colors.border} border-2 rounded-xl px-5 py-3 transition-all duration-300 hover:shadow-lg ${isLoaded ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}
+      className={`inline-flex items-center gap-3 ${colors.bg} ${colors.border} border-2 rounded-xl px-5 py-3 transition-all duration-150 ease-out hover:shadow-xl hover:-translate-y-1 ${isLoaded ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}
       aria-label={`Read ${totalReviews} reviews on ${platform}`}
     >
       {/* Platform Logo/Icon */}

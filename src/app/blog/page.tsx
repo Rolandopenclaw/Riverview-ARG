@@ -175,7 +175,7 @@ export default async function BlogPage() {
                   <Link 
                     key={post.slug}
                     href={`/blog/${post.slug}`}
-                    className={`group block bg-white border border-gray-200 rounded-xl p-8 shadow-sm hover:shadow-lg hover:border-blue-200 transition-all duration-200 flex flex-col ${cardClasses}`}
+                    className={`group block bg-white border border-gray-200 rounded-xl p-8 shadow-sm hover:shadow-lg hover:border-blue-200 hover:-translate-y-1 transition-all duration-150 ease-out flex flex-col ${cardClasses}`}
                   >
                     {cardContent}
                   </Link>

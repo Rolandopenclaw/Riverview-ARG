@@ -168,11 +168,11 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
         <section className="mt-16 pt-16 border-t border-gray-200">
           <h2 className="text-2xl font-bold text-gray-900 mb-8">Related Articles</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <Link href="/services/surplus-recovery" className="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow border border-gray-200">
+            <Link href="/services/surplus-recovery" className="bg-white p-6 rounded-lg shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-150 ease-out border border-gray-200">
               <h3 className="font-bold text-gray-900 mb-2">Our Surplus Recovery Services</h3>
               <p className="text-gray-600">Learn about our professional surplus fund recovery services across all 67 Florida counties.</p>
             </Link>
-            <Link href="/counties" className="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow border border-gray-200">
+            <Link href="/counties" className="bg-white p-6 rounded-lg shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-150 ease-out border border-gray-200">
               <h3 className="font-bold text-gray-900 mb-2">Florida County Information</h3>
               <p className="text-gray-600">Find specific information about surplus fund procedures in your Florida county.</p>
             </Link>

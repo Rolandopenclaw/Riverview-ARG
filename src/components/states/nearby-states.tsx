@@ -26,7 +26,7 @@ export function NearbyStates({ states }: NearbyStatesProps) {
               <Link
                 key={state.id}
                 href={`/states/${state.slug}`}
-                className="group bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200 hover:border-blue-500"
+                className="group bg-white rounded-lg shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-150 ease-out overflow-hidden border border-gray-200 hover:border-blue-500"
               >
                 <div className={`h-24 bg-gradient-to-br ${state.color} relative`}>
                   <div className="absolute bottom-3 left-4">

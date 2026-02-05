@@ -68,7 +68,7 @@ export function RelatedCounties({
               <Link
                 key={county.slug}
                 href={`/counties/${county.slug}`}
-                className="group bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-all border border-gray-200 hover:border-primary"
+                className="group bg-white p-4 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-150 ease-out border border-gray-200 hover:border-primary"
               >
                 <div className="flex items-start gap-3">
                   <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" aria-hidden="true" />
@@ -96,7 +96,7 @@ export function RelatedCounties({
               <Link
                 key={county.slug}
                 href={`/counties/${county.slug}`}
-                className="group block bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-all border border-gray-200 hover:border-primary"
+                className="group block bg-white p-4 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-150 ease-out border border-gray-200 hover:border-primary"
               >
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-3">
@@ -295,7 +295,7 @@ export function RegionalCounties({ regions, className = "" }: RegionalCountiesPr
               <Link
                 key={county.slug}
                 href={`/counties/${county.slug}`}
-                className="flex items-center gap-2 bg-white p-3 rounded border border-gray-200 hover:border-primary hover:shadow-sm transition-all"
+                className="flex items-center gap-2 bg-white p-3 rounded border border-gray-200 hover:border-primary hover:shadow-md hover:-translate-y-1 transition-all duration-150 ease-out"
               >
                 <MapPin className="h-4 w-4 text-primary flex-shrink-0" />
                 <span className="text-sm font-medium text-gray-900 hover:text-primary">

@@ -183,7 +183,7 @@ export default function ServicesPage() {
 
             <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
               {services.map((service) => (
-                <div key={service.slug} className="bg-white border border-gray-200 rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
+                <div key={service.slug} className="bg-white border border-gray-200 rounded-lg p-8 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-150 ease-out">
                   <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-100 mb-6">
                     <service.icon className="h-6 w-6 text-blue-600" />
                   </div>

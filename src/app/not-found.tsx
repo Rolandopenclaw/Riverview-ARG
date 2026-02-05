@@ -51,7 +51,7 @@ export default function Custom404() {
                 <Link
                   key={page.href}
                   href={page.href}
-                  className="flex items-center gap-2 px-4 py-3 bg-white border border-gray-200 rounded-lg hover:border-primary hover:shadow-md transition-all group"
+                  className="flex items-center gap-2 px-4 py-3 bg-white border border-gray-200 rounded-lg hover:border-primary hover:shadow-md hover:-translate-y-1 transition-all duration-150 ease-out group"
                 >
                   <Icon className="h-5 w-5 text-primary group-hover:scale-110 transition-transform" aria-hidden="true" />
                   <span className="text-gray-700 group-hover:text-primary transition-colors font-medium">

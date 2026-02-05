@@ -40,7 +40,7 @@ export function StateCard({ state, index = 0, isHighlighted = false, searchQuery
   const cardContent = (
     <Link
       href={`/states/${state.slug}`}
-      className={`group relative bg-white rounded-lg shadow-elevation-md hover:shadow-elevation-xl hover:-translate-y-1 transition-all duration-300 ease-out overflow-hidden border ${
+      className={`group relative bg-white rounded-lg shadow-elevation-md hover:shadow-elevation-xl hover:-translate-y-1 transition-all duration-150 ease-out overflow-hidden border ${
         isHighlighted
           ? "border-blue-500 ring-4 ring-blue-200 shadow-elevation-lg"
           : "border-gray-200 hover:border-blue-500"

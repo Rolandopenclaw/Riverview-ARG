@@ -83,7 +83,7 @@ export function FAQAccordion({ categories, className = "" }: FAQAccordionProps) 
                 return (
                   <div
                     key={index}
-                    className="border border-gray-200 rounded-lg overflow-hidden bg-white shadow-sm hover:shadow-md transition-shadow"
+                    className="border border-gray-200 rounded-lg overflow-hidden bg-white shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-150 ease-out"
                   >
                     <button
                       onClick={() => toggleItem(category.title, index)}

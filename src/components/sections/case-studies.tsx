@@ -204,7 +204,7 @@ interface CaseStudyCardProps {
 
 function CaseStudyCard({ caseStudy }: CaseStudyCardProps) {
   return (
-    <article className="bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200 h-full flex flex-col">
+    <article className="group bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200 h-full flex flex-col hover:shadow-2xl hover:-translate-y-1 transition-all duration-150 ease-out">
       {/* Image */}
       <div className="relative h-48 bg-gray-200 overflow-hidden">
         <Image

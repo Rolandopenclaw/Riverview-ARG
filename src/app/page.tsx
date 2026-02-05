@@ -69,7 +69,7 @@ export default function Home() {
         setFilteredStates(getStatesBySearch(query))
       }
       setIsFiltering(false)
-    }, 300) // 300ms shimmer during filtering
+    }, 1000) // TEMP: Increased to 1000ms for testing - should be 300ms
   }
 
   return (

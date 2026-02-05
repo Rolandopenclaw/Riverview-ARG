@@ -98,7 +98,7 @@ export function StickyTableOfContents({ items, className = "" }: StickyTableOfCo
         {/* Mobile Dropdown */}
         {isOpen && (
           <div className="absolute top-full left-0 right-0 mt-2 bg-white border border-gray-200 rounded-lg shadow-lg max-h-96 overflow-y-auto z-50">
-            <nav className="p-4">
+            <nav className="p-4" aria-label="Table of contents">
               <h4 className="text-sm font-bold text-gray-900 mb-3">Table of Contents</h4>
               <ul className="space-y-2">
                 {items.map((item) => (
@@ -130,7 +130,7 @@ export function StickyTableOfContents({ items, className = "" }: StickyTableOfCo
             <h4 className="text-sm font-bold text-gray-900 mb-4 uppercase tracking-wide">
               Table of Contents
             </h4>
-            <nav>
+            <nav aria-label="Table of contents">
               <ul className="space-y-2">
                 {items.map((item) => (
                   <li key={item.id}>

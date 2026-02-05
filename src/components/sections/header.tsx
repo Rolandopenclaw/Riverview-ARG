@@ -17,8 +17,16 @@ export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 
   return (
-    <header className="bg-white shadow-sm">
-      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Top">
+    <>
+      {/* Skip to main content link for accessibility */}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-md focus:font-medium"
+      >
+        Skip to main content
+      </a>
+      <header role="banner" className="bg-white shadow-sm">
+      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
         <div className="flex w-full items-center justify-between border-b border-blue-500 py-6 lg:border-none">
           <div className="flex items-center">
             <Link href="/">
@@ -65,7 +73,7 @@ export function Header() {
         </div>
         {mobileMenuOpen && (
           <div className="lg:hidden">
-            <div className="space-y-1 px-2 pb-3 pt-2">
+            <div className="space-y-1 px-2 pb-3 pt-2" role="navigation" aria-label="Mobile navigation">
               {navigation.map((link) => (
                 <Link
                   key={link.name}
@@ -92,5 +100,6 @@ export function Header() {
         )}
       </nav>
     </header>
+    </>
   )
 }

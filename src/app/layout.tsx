@@ -85,8 +85,16 @@ export default function RootLayout({
         />
       </head>
       <body className={`${geistSans.variable} font-sans antialiased`}>
+        <a
+          href="#main-content"
+          className="skip-link"
+        >
+          Skip to main content
+        </a>
         <Header />
-        <main>{children}</main>
+        <main id="main-content" role="main" tabIndex={-1}>
+          {children}
+        </main>
         <Footer />
 
         {/* N8N Chat Widget - Custom Riverview Styled */}

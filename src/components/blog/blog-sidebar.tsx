@@ -4,7 +4,7 @@ import { Phone, CheckCircle, MapPin, FileText, Clock, DollarSign } from "lucide-
 
 export function BlogSidebar() {
   return (
-    <div className="space-y-6">
+    <aside role="complementary" aria-label="Blog sidebar" className="space-y-6">
       {/* Primary CTA */}
       <div className="sticky top-24">
         <div className="bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-lg p-6 shadow-lg">
@@ -148,6 +148,6 @@ export function BlogSidebar() {
           <p className="text-xs text-gray-600">Based on 150+ recovered cases</p>
         </div>
       </div>
-    </div>
+    </aside>
   )
 }

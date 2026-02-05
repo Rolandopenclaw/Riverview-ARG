@@ -5,6 +5,7 @@ import { generateMultiLocationOrganizationSchema } from "@/lib/schema";
 import { Header } from "@/components/sections/header";
 import { Footer } from "@/components/sections/footer";
 import RiverviewChatWidget from "@/components/chat/RiverviewChatWidget";
+import { BackToTop } from "@/components/ui/back-to-top";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -114,6 +115,9 @@ export default function RootLayout({
 
         {/* N8N Chat Widget - Custom Riverview Styled */}
         <RiverviewChatWidget />
+
+        {/* Feature #57: Back to top floating button */}
+        <BackToTop />
       </body>
     </html>
   );

@@ -52,16 +52,18 @@ const ReadMore = React.forwardRef<HTMLDivElement, ReadMoreProps>(
     ...props
   }, ref) => {
     const [isExpanded, setIsExpanded] = React.useState(false)
-    const contentRef = React.useRef<HTMLDivElement>(null)
-    const [needsCollapse, setNeedsCollapse] = React.useState(false)
+    const [contentHeight, setContentHeight] = React.useState<number | null>(null)
+    const contentWrapperRef = React.useRef<HTMLDivElement>(null)
 
     // Check if content is tall enough to need collapsing
     React.useLayoutEffect(() => {
-      if (contentRef.current) {
-        const contentHeight = contentRef.current.scrollHeight
-        setNeedsCollapse(contentHeight > collapsedHeight)
+      if (contentWrapperRef.current) {
+        const height = contentWrapperRef.current.scrollHeight
+        setContentHeight(height)
       }
-    }, [children, collapsedHeight])
+    }, [children])
+
+    const needsCollapse = contentHeight !== null && contentHeight > collapsedHeight
 
     const toggleExpanded = () => {
       setIsExpanded(!isExpanded)
@@ -77,31 +79,22 @@ const ReadMore = React.forwardRef<HTMLDivElement, ReadMoreProps>(
           {summary}
         </div>
 
-        {/* Detailed content - collapsible */}
-        {needsCollapse && (
-          <div
-            ref={contentRef}
-            className="overflow-hidden transition-all ease-out"
-            style={{
-              maxHeight: isExpanded ? contentRef.current?.scrollHeight : collapsedHeight,
-              transitionDuration: transitionDuration,
-              transitionTimingFunction: "cubic-bezier(0.4, 0, 0.2, 1)",
-            }}
-          >
-            <div className="text-sm text-gray-600 leading-relaxed">
-              {children}
-            </div>
-          </div>
-        )}
-
-        {/* Show full content if it doesn't need collapsing */}
-        {!needsCollapse && (
+        {/* Detailed content - always rendered but height controlled */}
+        <div
+          ref={contentWrapperRef}
+          className="overflow-hidden transition-all ease-out"
+          style={{
+            maxHeight: isExpanded || !needsCollapse ? (contentHeight ?? 'none') : collapsedHeight,
+            transitionDuration: needsCollapse ? transitionDuration : '0ms',
+            transitionTimingFunction: "cubic-bezier(0.4, 0, 0.2, 1)",
+          }}
+        >
           <div className="text-sm text-gray-600 leading-relaxed">
             {children}
           </div>
-        )}
+        </div>
 
-        {/* Toggle button */}
+        {/* Toggle button - only show if content needs collapsing */}
         {needsCollapse && (
           <button
             onClick={toggleExpanded}

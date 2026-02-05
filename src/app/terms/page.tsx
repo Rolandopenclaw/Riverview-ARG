@@ -1,6 +1,7 @@
 import { Metadata } from "next"
 import { generateSEO } from "@/lib/seo"
 import Link from "next/link"
+import { ReadMore } from "@/components/ui/read-more"
 
 export const metadata: Metadata = generateSEO({
   title: "Terms of Service - Riverview Assets Recovery",
@@ -67,11 +68,18 @@ export default function TermsPage() {
 
                 <div>
                   <h3 className="text-lg font-semibold mb-2">No Guarantee of Results</h3>
-                  <p>
-                    <strong>RESULTS NOT GUARANTEED:</strong> While we work diligently to recover surplus funds for our clients, 
-                    we cannot guarantee specific results or outcomes. Success depends on various factors including 
+                  <ReadMore
+                    summary="Success depends on various factors beyond our control."
+                    collapsedHeight={80}
+                  >
+                    <strong>RESULTS NOT GUARANTEED:</strong> While we work diligently to recover surplus funds for our clients,
+                    we cannot guarantee specific results or outcomes. Success depends on various factors including
                     property records, county procedures, and eligibility requirements that are beyond our control.
-                  </p>
+                    Past results do not guarantee future outcomes. Each case is unique and must be evaluated on its own merits.
+                    We make no representations or warranties, express or implied, regarding the likelihood of success or the
+                    amount of surplus funds that may be recovered. You should carefully consider all factors before proceeding
+                    with any surplus funds recovery claim.
+                  </ReadMore>
                 </div>
 
                 <div>
@@ -121,9 +129,12 @@ export default function TermsPage() {
 
             <section>
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Limitation of Liability</h2>
-              <p className="text-gray-700 mb-6">
-                To the maximum extent permitted by law, Riverview Assets Recovery&apos;s liability is limited to the amount of fees actually paid by you for our services. We are not liable for any indirect, incidental, consequential, or punitive damages arising from our services or any delays in the surplus recovery process.
-              </p>
+              <ReadMore
+                summary="Our liability is limited to fees paid for services rendered."
+                collapsedHeight={100}
+              >
+                To the maximum extent permitted by law, Riverview Assets Recovery&apos;s liability is limited to the amount of fees actually paid by you for our services. We are not liable for any indirect, incidental, consequential, or punitive damages arising from our services or any delays in the surplus recovery process. This limitation applies to all claims, whether based on warranty, contract, tort (including negligence), or any other legal theory. Some jurisdictions do not allow the exclusion of certain damages or the limitation of liability for consequential or incidental damages, so the above limitations may not apply to you. In no event shall our total liability to you for all claims exceed the amount of fees actually paid by you for the specific services giving rise to the claim.
+              </ReadMore>
             </section>
 
             <section>
@@ -144,10 +155,18 @@ export default function TermsPage() {
 
             <section>
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Governing Law</h2>
-              <p className="text-gray-700 mb-6">
-                These terms are governed by the laws of the State of Florida. Any disputes arising from these 
-                terms or our services will be resolved in the appropriate courts of Florida.
-              </p>
+              <ReadMore
+                summary="These terms are governed by Florida law."
+                collapsedHeight={80}
+              >
+                These terms are governed by the laws of the State of Florida. Any disputes arising from these
+                terms or our services will be resolved in the appropriate courts of Florida. You agree to submit
+                to the personal jurisdiction of the courts located within Florida for the purpose of litigating
+                all such claims or disputes. Florida law shall govern all matters relating to these terms and any
+                disputes, whether sounding in contract, tort, or otherwise, without regard to its conflict of
+                law provisions. In the event that any provision of these terms is determined to be unenforceable
+                or invalid, the remaining provisions shall continue in full force and effect.
+              </ReadMore>
             </section>
 
             <section>

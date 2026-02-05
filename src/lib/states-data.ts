@@ -1,3 +1,5 @@
+import Fuse from 'fuse.js'
+
 export type Region = 'South' | 'Midwest' | 'Northeast' | 'West'
 
 export interface StateData {
@@ -234,12 +236,26 @@ export function getStateBySlug(slug: string): StateData | undefined {
 }
 
 export function getStatesBySearch(query: string): StateData[] {
-  const lowerQuery = query.toLowerCase()
-  return statesData.filter(state =>
-    state.name.toLowerCase().includes(lowerQuery) ||
-    state.abbreviation.toLowerCase().includes(lowerQuery) ||
-    state.topCounties.some(county => county.toLowerCase().includes(lowerQuery))
-  )
+  if (!query.trim()) {
+    return statesData
+  }
+
+  // Configure Fuse.js for fuzzy search with typo tolerance
+  const fuse = new Fuse(statesData, {
+    keys: [
+      { name: 'name', weight: 2.0 },      // State name has highest priority
+      { name: 'abbreviation', weight: 1.5 }, // Abbreviation is second priority
+      { name: 'topCounties', weight: 1.0 },  // Counties are referenced
+    ],
+    threshold: 0.3,        // 0.0 = perfect match, 1.0 = match anything. 0.3 is forgiving but precise
+    distance: 100,         // Maximum distance to match pattern (higher = more lenient)
+    minMatchCharLength: 2, // Minimum character length to trigger matching
+    ignoreLocation: true,  // Ignore where in the string the match appears
+    includeScore: false,   // Don't include score in results for performance
+  })
+
+  const results = fuse.search(query)
+  return results.map(result => result.item)
 }
 
 export const REGIONS: Region[] = ['South', 'Midwest', 'Northeast', 'West']

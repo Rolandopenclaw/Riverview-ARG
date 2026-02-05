@@ -9,18 +9,14 @@ Sentry.init({
   // of transactions for performance monitoring.
   tracesSampleRate: 1.0,
 
-  // Filter out development errors
+  // Single beforeSend hook combining all filtering logic
   beforeSend(event, hint) {
     // Don't send events in development
     if (process.env.NODE_ENV === "development") {
       return null;
     }
 
-    return event;
-  },
-
-  // Sanitize request headers
-  beforeSend(event) {
+    // Sanitize request headers
     if (event.request?.headers) {
       // Remove sensitive headers
       const headers = { ...event.request.headers };
@@ -38,26 +34,18 @@ Sentry.init({
       delete event.user.ip_address;
     }
 
-    return event;
-  },
-
-  // Capture request context
-  beforeSend(event, hint) {
-    // Add request data for debugging
-    if (event.request) {
-      // Remove query parameters that might be sensitive
-      if (event.request.query_string) {
-        try {
-          const params = new URLSearchParams(event.request.query_string);
-          params.delete("token");
-          params.delete("password");
-          params.delete("secret");
-          params.delete("key");
-          event.request.query_string = params.toString();
-        } catch (e) {
-          // If parsing fails, remove entire query string
-          delete event.request.query_string;
-        }
+    // Sanitize query parameters
+    if (event.request?.query_string) {
+      try {
+        const params = new URLSearchParams(event.request.query_string);
+        params.delete("token");
+        params.delete("password");
+        params.delete("secret");
+        params.delete("key");
+        event.request.query_string = params.toString();
+      } catch (e) {
+        // If parsing fails, remove entire query string
+        delete event.request.query_string;
       }
     }
 

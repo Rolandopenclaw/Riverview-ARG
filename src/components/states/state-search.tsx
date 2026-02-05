@@ -1,36 +1,114 @@
 "use client"
 
-import { useState } from "react"
-import { Search } from "lucide-react"
+import { useState, useRef, useEffect } from "react"
+import { Search, X } from "lucide-react"
+import { SearchAutocomplete } from "./search-autocomplete"
+import { StateData, getStatesBySearch } from "@/lib/states-data"
 
 interface StateSearchProps {
   onSearch: (query: string) => void
   resultCount: number
   totalCount: number
+  onStateSelect?: (stateId: string) => void
 }
 
-export function StateSearch({ onSearch, resultCount, totalCount }: StateSearchProps) {
+export function StateSearch({ onSearch, resultCount, totalCount, onStateSelect }: StateSearchProps) {
   const [query, setQuery] = useState("")
+  const [showAutocomplete, setShowAutocomplete] = useState(false)
+  const [suggestions, setSuggestions] = useState<StateData[]>([])
+  const searchRef = useRef<HTMLDivElement>(null)
+  const inputRef = useRef<HTMLInputElement>(null)
 
   const handleSearch = (value: string) => {
     setQuery(value)
     onSearch(value)
+
+    // Get autocomplete suggestions
+    if (value.trim().length >= 1) {
+      const results = getStatesBySearch(value)
+      setSuggestions(results)
+      setShowAutocomplete(true)
+    } else {
+      setShowAutocomplete(false)
+      setSuggestions([])
+    }
   }
 
+  const handleClear = () => {
+    setQuery("")
+    onSearch("")
+    setShowAutocomplete(false)
+    setSuggestions([])
+    inputRef.current?.focus()
+  }
+
+  const handleSuggestionSelect = (state: StateData) => {
+    setQuery(state.name)
+    setShowAutocomplete(false)
+    onSearch(state.name)
+
+    // If onStateSelect callback provided, use it to filter to just that state
+    if (onStateSelect) {
+      onStateSelect(state.id)
+    }
+  }
+
+  // Close autocomplete when clicking outside
+  useEffect(() => {
+    const handleClickOutside = (event: MouseEvent) => {
+      if (searchRef.current && !searchRef.current.contains(event.target as Node)) {
+        setShowAutocomplete(false)
+      }
+    }
+
+    document.addEventListener('mousedown', handleClickOutside)
+    return () => document.removeEventListener('mousedown', handleClickOutside)
+  }, [])
+
   return (
-    <div className="max-w-2xl mx-auto">
+    <div className="max-w-2xl mx-auto" ref={searchRef}>
       <div className="relative">
         <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" aria-hidden="true" />
         <input
+          ref={inputRef}
           type="text"
           value={query}
           onChange={(e) => handleSearch(e.target.value)}
+          onFocus={() => {
+            if (query.trim().length >= 1) {
+              setShowAutocomplete(true)
+            }
+          }}
           placeholder="Search by state name, abbreviation, or county..."
-          className="w-full pl-12 pr-4 py-4 text-lg border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all"
+          className="w-full pl-12 pr-12 py-4 text-lg border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all"
+          aria-label="Search states"
+          aria-autocomplete="list"
+          aria-controls="autocomplete-list"
+          aria-expanded={showAutocomplete}
+          role="combobox"
         />
-      </div>
-      <div aria-live="polite" aria-atomic="true">
         {query && (
+          <button
+            onClick={handleClear}
+            className="absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors p-1 rounded-full hover:bg-gray-100"
+            aria-label="Clear search"
+          >
+            <X className="h-5 w-5" />
+          </button>
+        )}
+      </div>
+
+      {/* Autocomplete Dropdown */}
+      <SearchAutocomplete
+        query={query}
+        suggestions={suggestions}
+        isVisible={showAutocomplete}
+        onSelect={handleSuggestionSelect}
+        onClose={() => setShowAutocomplete(false)}
+      />
+
+      <div aria-live="polite" aria-atomic="true">
+        {query && !showAutocomplete && (
           <p className="mt-3 text-center text-gray-600">
             Found {resultCount} {resultCount === 1 ? "state" : "states"} matching &quot;{query}&quot;
           </p>

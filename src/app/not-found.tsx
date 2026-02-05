@@ -68,7 +68,7 @@ export default function Custom404() {
           <p className="text-gray-600 mb-4">
             Or browse our complete site structure
           </p>
-          <Link href="/sitemap">
+          <Link href="/site-map">
             <Button variant="outline" size="lg" className="group">
               View Sitemap
               <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />

@@ -9,23 +9,20 @@ Sentry.init({
   // of transactions for performance monitoring.
   tracesSampleRate: 1.0,
 
-  // Filter out development errors
+  // Single beforeSend hook combining all filtering logic
   beforeSend(event, hint) {
     // Don't send events in development
     if (process.env.NODE_ENV === "development") {
       return null;
     }
 
-    return event;
-  },
-
-  // Sanitize data
-  beforeSend(event) {
+    // Sanitize user data
     if (event.user) {
       delete event.user.email;
       delete event.user.ip_address;
     }
 
+    // Sanitize request headers
     if (event.request?.headers) {
       delete event.request.headers["authorization"];
       delete event.request.headers["cookie"];

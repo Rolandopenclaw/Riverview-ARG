@@ -1,4 +1,5 @@
 import * as Sentry from "@sentry/nextjs";
+import { replayIntegration } from "@sentry/nextjs";
 
 Sentry.init({
   dsn: process.env.NEXT_PUBLIC_SENTRY_DSN || "",
@@ -17,16 +18,15 @@ Sentry.init({
 
   // Integrations
   integrations: [
-    new Sentry.Replay({
+    replayIntegration({
       // Mask sensitive text
       maskAllText: true,
       // Block media elements
       blockAllMedia: true,
     }),
-    new Sentry.BrowserTracing(),
   ],
 
-  // Filter out development errors
+  // Single beforeSend hook that combines all filtering logic
   beforeSend(event, hint) {
     // Don't send events in development
     if (process.env.NODE_ENV === "development") {
@@ -47,33 +47,21 @@ Sentry.init({
       }
     }
 
-    return event;
-  },
-
-  // Sanitize user data
-  beforeSend(event) {
+    // Sanitize user data
     if (event.user) {
       // Remove email from user object
       delete event.user.email;
-    }
-
-    // Sanitize request headers
-    if (event.request?.headers) {
-      delete event.request.headers["authorization"];
-      delete event.request.headers["cookie"];
-      delete event.request.headers["x-csrf-token"];
-    }
-
-    return event;
-  },
-
-  // Filter out IP addresses
-  beforeSend(event) {
-    if (event.user) {
+      // Remove IP address
       delete event.user.ip_address;
     }
 
+    // Sanitize request headers and IP
     if (event.request) {
+      if (event.request.headers) {
+        delete event.request.headers["authorization"];
+        delete event.request.headers["cookie"];
+        delete event.request.headers["x-csrf-token"];
+      }
       delete event.request.ip_address;
     }
 

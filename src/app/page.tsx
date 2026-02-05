@@ -182,6 +182,7 @@ export default function Home() {
           onSearch={handleSearch}
           resultCount={filteredStates.length}
           totalCount={statesData.length}
+          onStateSelect={handleStateSelect}
         />
 
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -207,6 +208,7 @@ export default function Home() {
               onSearch={handleSearch}
               resultCount={filteredStates.length}
               totalCount={statesData.length}
+              onStateSelect={handleStateSelect}
             />
           </div>
 

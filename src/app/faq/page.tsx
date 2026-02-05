@@ -3,6 +3,12 @@ import { generateSEO } from "@/lib/seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Phone } from "lucide-react"
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion"
 
 export const metadata: Metadata = generateSEO({
   title: "Frequently Asked Questions - Surplus Funds Recovery in Florida",
@@ -194,18 +200,18 @@ export default function FAQPage() {
                   <h2 className="text-2xl font-bold text-gray-900 mb-8 pb-4 border-b border-gray-200">
                     {category.title}
                   </h2>
-                  <div className="space-y-8">
+                  <Accordion type="single" collapsible className="space-y-4">
                     {category.faqs.map((faq, index) => (
-                      <div key={index} className="bg-gray-50 p-6 rounded-lg">
-                        <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                      <AccordionItem key={index} value={`${category.title}-${index}`} className="bg-gray-50 px-6 rounded-lg border-0">
+                        <AccordionTrigger className="text-lg font-semibold text-gray-900 hover:text-blue-700 hover:no-underline">
                           {faq.question}
-                        </h3>
-                        <p className="text-gray-700 leading-relaxed">
+                        </AccordionTrigger>
+                        <AccordionContent className="text-gray-700 leading-relaxed">
                           {faq.answer}
-                        </p>
-                      </div>
+                        </AccordionContent>
+                      </AccordionItem>
                     ))}
-                  </div>
+                  </Accordion>
                 </div>
               ))}
             </div>

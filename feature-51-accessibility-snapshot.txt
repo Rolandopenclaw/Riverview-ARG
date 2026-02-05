@@ -1,0 +1,236 @@
+- generic [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - navigation "Main navigation" [ref=e5]:
+      - generic [ref=e6]:
+        - link "Riverview Assets Recovery" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - button "Open mobile menu" [ref=e242] [cursor=pointer]:
+          - img [ref=e243]
+      - menu "Mobile navigation" [ref=e244]:
+        - generic [ref=e245]:
+          - generic [ref=e246]:
+            - link "Riverview Assets Recovery" [ref=e247] [cursor=pointer]:
+              - /url: /
+            - button "Close mobile menu" [ref=e248] [cursor=pointer]:
+              - img [ref=e249]
+          - generic [ref=e252]:
+            - menuitem "How It Works" [ref=e253] [cursor=pointer]:
+              - generic [ref=e254]: How It Works
+            - menuitem "Services" [ref=e255] [cursor=pointer]:
+              - generic [ref=e256]: Services
+            - menuitem "Counties" [ref=e257] [cursor=pointer]:
+              - generic [ref=e258]: Counties
+            - menuitem "FAQ" [ref=e259] [cursor=pointer]:
+              - generic [ref=e260]: FAQ
+            - menuitem "Blog" [ref=e262] [cursor=pointer]:
+              - generic [ref=e263]: Blog
+            - generic [ref=e264]:
+              - menuitem "Check Eligibility" [ref=e265] [cursor=pointer]
+              - menuitem "Call Now" [ref=e266] [cursor=pointer]:
+                - img [ref=e267]
+                - text: Call Now
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e25]:
+        - heading "Frequently Asked Questions" [level=1] [ref=e26]
+        - paragraph [ref=e27]: Get answers to common questions about surplus funds recovery in Florida. Can't find what you're looking for? Contact us for personalized help.
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - heading "General Questions" [level=2] [ref=e32]
+          - generic [ref=e33]:
+            - button "What are surplus funds?" [ref=e35] [cursor=pointer]:
+              - text: What are surplus funds?
+              - img [ref=e36]
+            - button "How do I know if I'm owed surplus funds?" [ref=e39] [cursor=pointer]:
+              - text: How do I know if I'm owed surplus funds?
+              - img [ref=e40]
+            - button "How much could I be owed?" [active] [ref=e43] [cursor=pointer]:
+              - text: How much could I be owed?
+              - img [ref=e44]
+            - button "Is there a deadline to claim surplus funds?" [ref=e47] [cursor=pointer]:
+              - text: Is there a deadline to claim surplus funds?
+              - img [ref=e48]
+        - generic [ref=e50]:
+          - heading "Our Services & Process" [level=2] [ref=e51]
+          - generic [ref=e52]:
+            - button "What are your fees?" [ref=e54] [cursor=pointer]:
+              - text: What are your fees?
+              - img [ref=e55]
+            - button "How long does the recovery process take?" [ref=e58] [cursor=pointer]:
+              - text: How long does the recovery process take?
+              - img [ref=e59]
+            - button "What documents do I need to provide?" [ref=e62] [cursor=pointer]:
+              - text: What documents do I need to provide?
+              - img [ref=e63]
+            - button "Do you guarantee recovery of my surplus funds?" [ref=e66] [cursor=pointer]:
+              - text: Do you guarantee recovery of my surplus funds?
+              - img [ref=e67]
+        - generic [ref=e69]:
+          - heading "Eligibility & Requirements" [level=2] [ref=e70]
+          - generic [ref=e71]:
+            - button "Who is eligible for surplus funds recovery?" [ref=e73] [cursor=pointer]:
+              - text: Who is eligible for surplus funds recovery?
+              - img [ref=e74]
+            - button "What if I wasn't the original owner of the property?" [ref=e77] [cursor=pointer]:
+              - text: What if I wasn't the original owner of the property?
+              - img [ref=e78]
+            - button "Can I claim surplus funds if I filed bankruptcy?" [ref=e81] [cursor=pointer]:
+              - text: Can I claim surplus funds if I filed bankruptcy?
+              - img [ref=e82]
+            - button "What if there are multiple claimants?" [ref=e85] [cursor=pointer]:
+              - text: What if there are multiple claimants?
+              - img [ref=e86]
+        - generic [ref=e88]:
+          - heading "Legal & Compliance" [level=2] [ref=e89]
+          - generic [ref=e90]:
+            - button "Are you a law firm?" [ref=e92] [cursor=pointer]:
+              - text: Are you a law firm?
+              - img [ref=e93]
+            - button "Are you affiliated with the government or courts?" [ref=e96] [cursor=pointer]:
+              - text: Are you affiliated with the government or courts?
+              - img [ref=e97]
+            - button "Is this legitimate or a scam?" [ref=e100] [cursor=pointer]:
+              - text: Is this legitimate or a scam?
+              - img [ref=e101]
+            - button "Can I file the claim myself?" [ref=e104] [cursor=pointer]:
+              - text: Can I file the claim myself?
+              - img [ref=e105]
+        - generic [ref=e107]:
+          - heading "Specific Situations" [level=2] [ref=e108]
+          - generic [ref=e109]:
+            - button "What's the difference between tax deed and foreclosure surplus?" [ref=e111] [cursor=pointer]:
+              - text: What's the difference between tax deed and foreclosure surplus?
+              - img [ref=e112]
+            - button "What if my property was sold years ago?" [ref=e115] [cursor=pointer]:
+              - text: What if my property was sold years ago?
+              - img [ref=e116]
+            - button "What if I live out of state?" [ref=e119] [cursor=pointer]:
+              - text: What if I live out of state?
+              - img [ref=e120]
+            - button "What if my claim is denied?" [ref=e123] [cursor=pointer]:
+              - text: What if my claim is denied?
+              - img [ref=e124]
+        - generic [ref=e126]:
+          - heading "Working with Riverview Assets Recovery" [level=2] [ref=e127]
+          - generic [ref=e128]:
+            - button "Why should I choose your company?" [ref=e130] [cursor=pointer]:
+              - text: Why should I choose your company?
+              - img [ref=e131]
+            - button "How do I get started?" [ref=e134] [cursor=pointer]:
+              - text: How do I get started?
+              - img [ref=e135]
+            - button "How will you communicate with me during the process?" [ref=e138] [cursor=pointer]:
+              - text: How will you communicate with me during the process?
+              - img [ref=e139]
+            - button "What happens after you recover my surplus funds?" [ref=e142] [cursor=pointer]:
+              - text: What happens after you recover my surplus funds?
+              - img [ref=e143]
+      - generic [ref=e147]:
+        - heading "Still Have Questions?" [level=2] [ref=e148]
+        - paragraph [ref=e149]: Our surplus recovery experts are here to help with personalized answers to your specific situation.
+        - generic [ref=e150]:
+          - link "Free Eligibility Check" [ref=e151] [cursor=pointer]:
+            - /url: /eligibility-checker/
+            - text: Free Eligibility Check
+            - img [ref=e152]
+          - link "Call (813) 444-4241" [ref=e154] [cursor=pointer]:
+            - /url: tel:+1-813-444-4241
+            - img [ref=e155]
+            - text: Call (813) 444-4241
+      - generic [ref=e159]:
+        - heading "Ready to Recover Your Surplus Funds?" [level=2] [ref=e160]
+        - paragraph [ref=e161]: Don't let deadlines pass. Our free eligibility check takes just 2 minutes and could reveal thousands of dollars you're owed.
+        - generic [ref=e162]:
+          - link "Start Free Assessment" [ref=e163] [cursor=pointer]:
+            - /url: /eligibility-checker/
+            - text: Start Free Assessment
+            - img [ref=e164]
+          - link "Contact Our Experts" [ref=e166] [cursor=pointer]:
+            - /url: /contact/
+        - paragraph [ref=e167]: No upfront fees • Contingency-based pricing • Licensed in all 67 Florida counties
+  - contentinfo "Footer" [ref=e168]:
+    - heading "Footer" [level=2] [ref=e169]
+    - generic [ref=e170]:
+      - generic [ref=e171]:
+        - generic [ref=e172]:
+          - generic [ref=e173]:
+            - text: Riverview Assets Recovery
+            - paragraph [ref=e174]: Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures across all 67 counties.
+          - generic [ref=e176]:
+            - img [ref=e177]
+            - link "(813) 444-4241" [ref=e179] [cursor=pointer]:
+              - /url: tel:+1-813-444-4241
+          - generic [ref=e181]:
+            - img [ref=e182]
+            - link "contact@riverviewassetsrecoverygroup.com" [ref=e185] [cursor=pointer]:
+              - /url: mailto:contact@riverviewassetsrecoverygroup.com
+          - generic [ref=e187]:
+            - img [ref=e188]
+            - generic [ref=e191]: Florida, United States
+        - generic [ref=e192]:
+          - generic [ref=e193]:
+            - generic [ref=e194]:
+              - heading "Services" [level=3] [ref=e195]
+              - list [ref=e196]:
+                - listitem [ref=e197]:
+                  - link "Surplus Recovery" [ref=e198] [cursor=pointer]:
+                    - /url: /services/surplus-recovery/
+                - listitem [ref=e199]:
+                  - link "Tax Deed Surplus" [ref=e200] [cursor=pointer]:
+                    - /url: /services/tax-deed-surplus/
+                - listitem [ref=e201]:
+                  - link "Foreclosure Surplus" [ref=e202] [cursor=pointer]:
+                    - /url: /services/foreclosure-surplus/
+            - generic [ref=e203]:
+              - heading "Florida Counties" [level=3] [ref=e204]
+              - list [ref=e205]:
+                - listitem [ref=e206]:
+                  - link "Miami-Dade County" [ref=e207] [cursor=pointer]:
+                    - /url: /counties/miami-dade/
+                - listitem [ref=e208]:
+                  - link "Pinellas County" [ref=e209] [cursor=pointer]:
+                    - /url: /counties/pinellas/
+                - listitem [ref=e210]:
+                  - link "Orange County" [ref=e211] [cursor=pointer]:
+                    - /url: /counties/orange/
+                - listitem [ref=e212]:
+                  - link "Broward County" [ref=e213] [cursor=pointer]:
+                    - /url: /counties/broward/
+          - generic [ref=e214]:
+            - generic [ref=e215]:
+              - heading "Company" [level=3] [ref=e216]
+              - list [ref=e217]:
+                - listitem [ref=e218]:
+                  - link "About Us" [ref=e219] [cursor=pointer]:
+                    - /url: /about/
+                - listitem [ref=e220]:
+                  - link "How It Works" [ref=e221] [cursor=pointer]:
+                    - /url: /how-it-works/
+                - listitem [ref=e222]:
+                  - link "FAQ" [ref=e223] [cursor=pointer]:
+                    - /url: /faq/
+                    - text: FAQ
+                - listitem [ref=e225]:
+                  - link "Contact" [ref=e226] [cursor=pointer]:
+                    - /url: /contact/
+            - generic [ref=e227]:
+              - heading "Legal" [level=3] [ref=e228]
+              - list [ref=e229]:
+                - listitem [ref=e230]:
+                  - link "Privacy Policy" [ref=e231] [cursor=pointer]:
+                    - /url: /privacy/
+                - listitem [ref=e232]:
+                  - link "Terms of Service" [ref=e233] [cursor=pointer]:
+                    - /url: /terms/
+                - listitem [ref=e234]:
+                  - link "Sitemap" [ref=e235] [cursor=pointer]:
+                    - /url: /sitemap/
+      - generic [ref=e237]:
+        - paragraph [ref=e238]:
+          - strong [ref=e239]: "DISCLAIMER:"
+          - text: Riverview Assets Recovery is not a law firm and does not provide legal advice. We are a professional service company that assists with surplus funds recovery. Results are not guaranteed, and fees are contingency-based only upon successful recovery.
+        - paragraph [ref=e240]: © 2026 Riverview Assets Recovery. All rights reserved.

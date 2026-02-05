@@ -1,0 +1,33 @@
+"use client"
+
+import { CountyData } from "@/lib/counties-data"
+import { CountyPageWrapper } from "./CountyPageWrapper"
+import { CountySidebar } from "./CountySidebar"
+import { ReactNode } from "react"
+
+interface CountyPageWithSidebarProps {
+  county: CountyData
+  children: ReactNode
+}
+
+/**
+ * Client-side wrapper that adds sidebar layout to county pages
+ * and tracks recently viewed counties
+ */
+export function CountyPageWithSidebar({ county, children }: CountyPageWithSidebarProps) {
+  return (
+    <CountyPageWrapper county={county}>
+      <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
+        {/* Main Content */}
+        <div className="lg:col-span-3">
+          {children}
+        </div>
+
+        {/* Sidebar */}
+        <div className="lg:col-span-1">
+          <CountySidebar currentCountyId={county.id} />
+        </div>
+      </div>
+    </CountyPageWrapper>
+  )
+}

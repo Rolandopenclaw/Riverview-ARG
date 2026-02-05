@@ -1,9 +1,10 @@
-import { getStateBySlug, statesData } from "@/lib/states-data"
+import { getStateBySlug, statesData, getNearbyStates } from "@/lib/states-data"
 import { notFound } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, MapPin, Users, Clock, FileText, CheckCircle2 } from "lucide-react"
 import Link from "next/link"
 import { Breadcrumbs, generateStateBreadcrumbs } from "@/components/seo"
+import { NearbyStates } from "@/components/states/nearby-states"
 
 interface StatePageProps {
   params: {
@@ -155,6 +156,9 @@ export default function StatePage({ params }: StatePageProps) {
           </div>
         </div>
       </section>
+
+      {/* Nearby States Section */}
+      <NearbyStates states={getNearbyStates(state.id)} />
 
       {/* Why Choose Us */}
       <section className="py-16 sm:py-24 bg-white">

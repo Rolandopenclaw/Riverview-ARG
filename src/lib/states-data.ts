@@ -15,6 +15,7 @@ export interface StateData {
   deadline: string
   color: string
   region: Region
+  nearbyStates: string[] // Array of state IDs that are geographically adjacent
 }
 
 export const statesData: StateData[] = [
@@ -32,7 +33,8 @@ export const statesData: StateData[] = [
     topCounties: ["Miami-Dade", "Broward", "Palm Beach", "Hillsborough", "Orange"],
     deadline: "Varies by county (1-4 years)",
     color: "from-blue-600 to-blue-800",
-    region: "South"
+    region: "South",
+    nearbyStates: ["georgia", "alabama"]
   },
   {
     id: "texas",
@@ -48,7 +50,8 @@ export const statesData: StateData[] = [
     topCounties: ["Harris", "Dallas", "Tarrant", "Bexar", "Travis"],
     deadline: "Varies by county (1-2 years)",
     color: "from-red-600 to-red-800",
-    region: "South"
+    region: "South",
+    nearbyStates: ["louisiana", "oklahoma", "arkansas", "new-mexico"]
   },
   {
     id: "georgia",
@@ -64,7 +67,8 @@ export const statesData: StateData[] = [
     topCounties: ["Fulton", "Gwinnett", "Cobb", "DeKalb", "Chatham"],
     deadline: "Varies by county",
     color: "from-green-600 to-green-800",
-    region: "South"
+    region: "South",
+    nearbyStates: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"]
   },
   {
     id: "alabama",
@@ -80,7 +84,8 @@ export const statesData: StateData[] = [
     topCounties: ["Jefferson", "Mobile", "Madison", "Baldwin", "Shelby"],
     deadline: "Varies by county (6-12 months)",
     color: "from-yellow-600 to-yellow-800",
-    region: "South"
+    region: "South",
+    nearbyStates: ["florida", "georgia", "tennessee", "mississippi"]
   },
   {
     id: "north-carolina",
@@ -96,7 +101,8 @@ export const statesData: StateData[] = [
     topCounties: ["Wake", "Mecklenburg", "Guilford", "Forsyth", "Durham"],
     deadline: "Varies by county",
     color: "from-blue-500 to-blue-700",
-    region: "South"
+    region: "South",
+    nearbyStates: ["virginia", "tennessee", "georgia", "south-carolina"]
   },
   {
     id: "tennessee",
@@ -112,7 +118,8 @@ export const statesData: StateData[] = [
     topCounties: ["Shelby", "Davidson", "Knox", "Hamilton", "Sumner"],
     deadline: "Varies by county",
     color: "from-indigo-600 to-indigo-800",
-    region: "South"
+    region: "South",
+    nearbyStates: ["kentucky", "virginia", "north-carolina", "georgia", "alabama", "mississippi", "arkansas", "missouri"]
   },
   {
     id: "california",
@@ -128,7 +135,8 @@ export const statesData: StateData[] = [
     topCounties: ["Los Angeles", "San Diego", "Orange", "Riverside", "San Bernardino"],
     deadline: "Varies by county (1-3 years)",
     color: "from-yellow-500 to-orange-600",
-    region: "West"
+    region: "West",
+    nearbyStates: ["oregon", "nevada", "arizona"]
   },
   {
     id: "colorado",
@@ -144,7 +152,8 @@ export const statesData: StateData[] = [
     topCounties: ["Denver", "El Paso", "Arapahoe", "Jefferson", "Douglas"],
     deadline: "Varies by county",
     color: "from-cyan-600 to-cyan-800",
-    region: "West"
+    region: "West",
+    nearbyStates: ["wyoming", "nebraska", "kansas", "oklahoma", "new-mexico", "utah"]
   },
   {
     id: "louisiana",
@@ -160,7 +169,8 @@ export const statesData: StateData[] = [
     topCounties: ["East Baton Rouge", "Jefferson", "Orleans", "St. Tammany", "Lafayette"],
     deadline: "Varies by parish (up to 7 years)",
     color: "from-blue-700 to-purple-700",
-    region: "South"
+    region: "South",
+    nearbyStates: ["texas", "arkansas", "mississippi"]
   },
   {
     id: "virginia",
@@ -176,7 +186,8 @@ export const statesData: StateData[] = [
     topCounties: ["Fairfax", "Virginia Beach", "Prince William", "Loudoun", "Chesterfield"],
     deadline: "Varies by county (1-2 years)",
     color: "from-red-700 to-red-900",
-    region: "South"
+    region: "South",
+    nearbyStates: ["maryland", "washington-dc", "north-carolina", "tennessee", "kentucky", "west-virginia"]
   },
   {
     id: "south-carolina",
@@ -192,7 +203,8 @@ export const statesData: StateData[] = [
     topCounties: ["Greenville", "Richland", "Charleston", "Spartanburg", "Lexington"],
     deadline: "45 days from sale",
     color: "from-blue-800 to-blue-900",
-    region: "South"
+    region: "South",
+    nearbyStates: ["north-carolina", "georgia"]
   },
   {
     id: "ohio",
@@ -208,7 +220,8 @@ export const statesData: StateData[] = [
     topCounties: ["Franklin", "Cuyahoga", "Hamilton", "Summit", "Montgomery"],
     deadline: "Act immediately upon discovery",
     color: "from-red-600 to-slate-700",
-    region: "Midwest"
+    region: "Midwest",
+    nearbyStates: ["michigan", "indiana", "kentucky", "west-virginia", "pennsylvania"]
   }
 ]
 
@@ -264,4 +277,15 @@ export function getStatesByRegionFiltered(filteredStates: StateData[]): RegionGr
     region,
     states: grouped[region] || []
   })).filter(group => group.states.length > 0)
+}
+
+export function getNearbyStates(stateId: string): StateData[] {
+  const state = getStateById(stateId)
+  if (!state || !state.nearbyStates || state.nearbyStates.length === 0) {
+    return []
+  }
+
+  return state.nearbyStates
+    .map(nearbyId => getStateById(nearbyId))
+    .filter((nearby): nearby is StateData => nearby !== undefined)
 }

@@ -109,21 +109,19 @@ export function middleware(request: NextRequest) {
 
   // Handle state subdomain routing
   if (subdomain && subdomain in STATE_SUBDOMAINS) {
-    const stateCode = STATE_SUBDOMAINS[subdomain]
-
-    // Rewrite to state-specific pages
+    // Rewrite to state-specific pages using state slug (not code)
     // For example: texas.riverviewassetsrecoverygroup.com/counties/harris
-    // becomes: riverviewassetsrecoverygroup.com/texas/counties/harris
+    // becomes: riverviewassetsrecoverygroup.com/states/texas/counties/harris
 
     // Check if the URL is already a state path
-    if (url.pathname.startsWith(`/${stateCode}`)) {
+    if (url.pathname.startsWith(`/states/${subdomain}`)) {
       // URL is already correct, just continue
       return NextResponse.rewrite(url)
     }
 
-    // Rewrite to include state code in path
+    // Rewrite to include state slug in path
     const stateUrl = request.nextUrl.clone()
-    stateUrl.pathname = `/${stateCode}${url.pathname}`
+    stateUrl.pathname = `/states/${subdomain}${url.pathname}`
 
     // Add canonical URL header for SEO
     const response = NextResponse.rewrite(stateUrl)

@@ -337,6 +337,7 @@ export default function Home() {
                                       state={state}
                                       index={index}
                                       isHighlighted={highlightedStateId === state.id}
+                                      searchQuery={searchQuery}
                                     />
                                   </div>
                                 ))}
@@ -351,6 +352,7 @@ export default function Home() {
                                   state={state}
                                   index={index}
                                   isHighlighted={highlightedStateId === state.id}
+                                  searchQuery={searchQuery}
                                 />
                               ))}
                             </div>

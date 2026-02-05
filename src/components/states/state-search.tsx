@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from "react"
 import { Search, X } from "lucide-react"
 import { SearchAutocomplete } from "./search-autocomplete"
 import { SortOptions } from "./sort-options"
+import { RecentSearches, saveRecentSearch } from "./recent-searches"
 import { StateData, getStatesBySearch, SortOption } from "@/lib/states-data"
 
 interface StateSearchProps {
@@ -44,6 +45,14 @@ export function StateSearch({
     }
   }
 
+  const handleSearchSubmit = (value: string) => {
+    // Save to recent searches when user submits a search
+    if (value.trim().length >= 2) {
+      saveRecentSearch(value.trim())
+    }
+    onSearch(value)
+  }
+
   const handleClear = () => {
     setQuery("")
     onSearch("")
@@ -55,7 +64,7 @@ export function StateSearch({
   const handleSuggestionSelect = (state: StateData) => {
     setQuery(state.name)
     setShowAutocomplete(false)
-    onSearch(state.name)
+    handleSearchSubmit(state.name)
 
     // If onStateSelect callback provided, use it to filter to just that state
     if (onStateSelect) {
@@ -84,6 +93,12 @@ export function StateSearch({
           type="text"
           value={query}
           onChange={(e) => handleSearch(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' && query.trim()) {
+              handleSearchSubmit(query.trim())
+              setShowAutocomplete(false)
+            }
+          }}
           onFocus={() => {
             if (query.trim().length >= 1) {
               setShowAutocomplete(true)
@@ -112,6 +127,17 @@ export function StateSearch({
       <div className="mt-4 flex items-center justify-center">
         <SortOptions currentSort={currentSort} onSortChange={onSortChange} />
       </div>
+
+      {/* Recent Searches */}
+      <RecentSearches
+        onSelectSearch={(searchQuery) => {
+          setQuery(searchQuery)
+          handleSearchSubmit(searchQuery)
+          setShowAutocomplete(false)
+          inputRef.current?.focus()
+        }}
+        currentQuery={query}
+      />
 
       {/* Autocomplete Dropdown */}
       <SearchAutocomplete

@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import { CheckCircle, AlertCircle } from "lucide-react"
+import { FormSuccessAnimation, ButtonSuccessAnimation } from "../animations/success-microanimation"
 
 interface EligibilityFormData {
   propertyAddress: string
@@ -227,17 +228,10 @@ export function NativeEligibilityForm() {
 
           {/* Submit Status Messages */}
           {submitStatus === "success" && (
-            <div className="p-4 bg-green-50 border border-green-200 rounded-lg" role="alert">
-              <div className="flex items-start">
-                <CheckCircle className="h-5 w-5 text-green-600 mt-0.5 mr-3" aria-hidden="true" />
-                <div>
-                  <p className="text-green-800 font-medium">Eligibility Check Complete!</p>
-                  <p className="text-green-700 text-sm mt-1">
-                    Thank you! We've received your information and will review your case. A specialist will contact you within 24-48 hours with your eligibility results.
-                  </p>
-                </div>
-              </div>
-            </div>
+            <FormSuccessAnimation
+              message="Eligibility Check Complete! Thank you! We've received your information and will review your case. A specialist will contact you within 24-48 hours with your eligibility results."
+              variant="confetti"
+            />
           )}
 
           {submitStatus === "error" && (
@@ -262,13 +256,15 @@ export function NativeEligibilityForm() {
             >
               Back
             </button>
-            <button
-              type="submit"
-              disabled={isSubmitting}
-              className="flex-1 bg-blue-600 text-white py-4 px-6 rounded-lg font-semibold hover:bg-blue-700 focus:ring-4 focus:ring-blue-200 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
-            >
-              {isSubmitting ? "Checking..." : "Check Eligibility"}
-            </button>
+            <ButtonSuccessAnimation isSubmitting={isSubmitting} variant="shimmer">
+              <button
+                type="submit"
+                disabled={isSubmitting}
+                className="flex-1 bg-blue-600 text-white py-4 px-6 rounded-lg font-semibold hover:bg-blue-700 focus:ring-4 focus:ring-blue-200 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+              >
+                {isSubmitting ? "Checking..." : "Check Eligibility"}
+              </button>
+            </ButtonSuccessAnimation>
           </div>
 
           <p className="text-xs text-gray-500 text-center">

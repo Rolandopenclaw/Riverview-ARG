@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import { Phone, Mail, User, DollarSign } from "lucide-react"
+import { FormSuccessAnimation, ButtonSuccessAnimation } from "../animations/success-microanimation"
 
 interface FormData {
   name: string
@@ -175,9 +176,10 @@ export function NativeContactForm() {
 
       {/* Submit Status Messages */}
       {submitStatus === "success" && (
-        <div className="p-4 bg-green-50 border border-green-200 rounded-lg" role="alert">
-          <p className="text-green-800 font-medium">Thank you! Your message has been sent successfully. We'll contact you within 24 hours.</p>
-        </div>
+        <FormSuccessAnimation
+          message="Thank you! Your message has been sent successfully. We'll contact you within 24 hours."
+          variant="sparkle"
+        />
       )}
 
       {submitStatus === "error" && (
@@ -187,13 +189,18 @@ export function NativeContactForm() {
       )}
 
       {/* Submit Button */}
-      <button
-        type="submit"
-        disabled={isSubmitting}
-        className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg font-semibold hover:bg-blue-700 focus:ring-4 focus:ring-blue-200 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+      <ButtonSuccessAnimation
+        isSubmitting={isSubmitting}
+        variant="pulse"
       >
-        {isSubmitting ? "Sending..." : "Send Message"}
-      </button>
+        <button
+          type="submit"
+          disabled={isSubmitting}
+          className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg font-semibold hover:bg-blue-700 focus:ring-4 focus:ring-blue-200 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+        >
+          {isSubmitting ? "Sending..." : "Send Message"}
+        </button>
+      </ButtonSuccessAnimation>
 
       <p className="text-xs text-gray-500 text-center">
         By submitting this form, you agree to our{" "}

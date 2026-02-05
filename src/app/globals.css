@@ -652,6 +652,44 @@
       opacity: 1;
     }
   }
+
+  /*
+   * Feature #79: Refined Shimmer Effect for Loading States
+   *
+   * A polished shimmer effect that creates a smooth gradient sweep across
+   * skeleton loading elements. This provides better visual feedback than
+   * the basic animate-pulse by:
+   *
+   * - Creating a natural light sweep effect from left to right
+   * - Using gradient transitions for subtle highlights
+   * - 1.75s duration (within 1.5-2s range for smoothness)
+   * - Infinite loop with ease-in-out timing for natural motion
+   * - Respects prefers-reduced-motion for accessibility
+   *
+   * Usage: Apply .shimmer class to skeleton elements with a gradient background
+   * Example: <div className="shimmer bg-gradient-to-r from-gray-200 via-gray-100 to-gray-200" />
+   */
+  .shimmer {
+    position: relative;
+    overflow: hidden;
+    animation: shimmer 1.75s ease-in-out infinite;
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+
+  /* Respect reduced motion preference - disable shimmer animation */
+  @media (prefers-reduced-motion: reduce) {
+    .shimmer {
+      animation: none;
+    }
+  }
 }
 
 /*

@@ -2,6 +2,7 @@ import Link from "next/link"
 import { StateData } from "@/lib/states-data"
 import { ArrowRight, Users, MapPin } from "lucide-react"
 import { highlightText } from "@/lib/text-highlight"
+import { SearchSuccess } from "../animations/success-microanimation"
 
 interface StateCardProps {
   state: StateData
@@ -33,7 +34,10 @@ export function StateCard({ state, index = 0, isHighlighted = false, searchQuery
       ))
     : state.topCounties.slice(0, 3).join(', ')
 
-  return (
+  // Show search success animation when there's an active search query
+  const showSearchAnimation = searchQuery.length > 0
+
+  const cardContent = (
     <Link
       href={`/states/${state.slug}`}
       className={`group relative bg-white rounded-lg shadow-elevation-md hover:shadow-elevation-xl hover:-translate-y-1 transition-all duration-300 ease-out overflow-hidden border ${
@@ -99,5 +103,12 @@ export function StateCard({ state, index = 0, isHighlighted = false, searchQuery
         </div>
       </div>
     </Link>
+  )
+
+  // Wrap with search success animation if there's a search query
+  return showSearchAnimation ? (
+    <SearchSuccess>{cardContent}</SearchSuccess>
+  ) : (
+    cardContent
   )
 }

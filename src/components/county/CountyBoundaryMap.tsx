@@ -166,14 +166,14 @@ export function CountyBoundaryMap({
 
   return (
     <div className={`relative bg-gray-100 rounded-lg overflow-hidden ${className}`}>
-      {/* Loading skeleton */}
+      {/* Loading skeleton with shimmer effect */}
       {isLoading && (
         <div className="absolute inset-0 flex items-center justify-center bg-gray-100 z-10">
           <div className="text-center">
-            <div className="animate-pulse flex flex-col items-center">
-              <MapPin className="h-12 w-12 text-blue-300 mb-3" aria-hidden="true" />
-              <div className="h-4 bg-gray-200 rounded w-48 mb-2"></div>
-              <div className="h-3 bg-gray-200 rounded w-32"></div>
+            <div className="flex flex-col items-center">
+              <MapPin className="h-12 w-12 text-blue-300 mb-3 shimmer bg-gradient-to-r from-blue-200 via-blue-100 to-blue-200 bg-[length:200%_100%] rounded-full" aria-hidden="true" />
+              <div className="h-4 bg-gray-200 rounded w-48 mb-2 shimmer bg-gradient-to-r from-gray-200 via-gray-100 to-gray-200 bg-[length:200%_100%]"></div>
+              <div className="h-3 bg-gray-200 rounded w-32 shimmer bg-gradient-to-r from-gray-200 via-gray-100 to-gray-200 bg-[length:200%_100%]"></div>
             </div>
           </div>
         </div>

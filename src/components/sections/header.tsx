@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Phone, Menu, X } from "lucide-react"
 import { useState, useEffect, useRef } from "react"
+import { ThemeToggle } from "@/components/ui/theme-toggle"
 
 const navigation = [
   { name: "How It Works", href: "/how-it-works" },
@@ -174,7 +175,8 @@ export function Header() {
               )
             })}
           </div>
-          <div className="ml-10 space-x-4 hidden lg:flex">
+          <div className="ml-10 space-x-4 hidden lg:flex items-center">
+            <ThemeToggle />
             <Button asChild>
               <Link href="/eligibility-checker">Check Eligibility</Link>
             </Button>
@@ -269,6 +271,12 @@ export function Header() {
                 )
               })}
               <div className="mt-6 space-y-3 pt-6 border-t border-gray-200">
+                <div className="flex items-center justify-between px-3 py-2">
+                  <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                    Theme
+                  </span>
+                  <ThemeToggle />
+                </div>
                 <Button asChild className="w-full">
                   <Link
                     href="/eligibility-checker"

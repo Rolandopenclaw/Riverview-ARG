@@ -2,6 +2,7 @@
 
 import { CheckCircle2, MapPin, Building2, Calendar, Phone } from "lucide-react"
 import { AnimatedCounter } from "@/components/ui/animated-counter"
+import { LocationAwareMessage } from "@/components/sections/location-aware-message"
 
 export interface TrustIndicator {
   icon: React.ComponentType<{ className?: string }>
@@ -70,6 +71,15 @@ export function TrustBar({ className = "" }: TrustBarProps) {
       aria-label="Trust indicators and credentials"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        {/* Location-Aware Message */}
+        <div className="text-center mb-6">
+          <LocationAwareMessage
+            detectedMessage="Serving {state} residents"
+            genericMessage="Serving residents nationwide"
+            variant="subtle"
+            className="justify-center"
+          />
+        </div>
         {/* Mobile: Horizontal scrollable */}
         <div className="sm:hidden">
           <div

@@ -4,6 +4,7 @@ import { useState } from "react"
 import { MapPin, Loader2, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { useGeoDetection } from "@/hooks/useGeoDetection"
+import { LocationAwareMessage } from "@/components/sections/location-aware-message"
 
 interface HeroWithGeoDetectionProps {
   title?: string
@@ -60,6 +61,16 @@ export function HeroWithGeoDetection({
           <p className="mt-6 text-lg leading-8 text-blue-100">
             {description}
           </p>
+
+          {/* Location-Aware Message - Subtle personalized messaging */}
+          <div className="mt-4">
+            <LocationAwareMessage
+              detectedMessage="Helping {state} residents recover surplus funds"
+              genericMessage="Helping residents nationwide recover surplus funds"
+              variant="subtle"
+              className="text-blue-100"
+            />
+          </div>
 
           {/* IP-based Geo-Detection Suggestion */}
           {!dismissed && isDetected && state && (

@@ -8,6 +8,7 @@ import RiverviewChatWidget from "@/components/chat/RiverviewChatWidget";
 import { BackToTop } from "@/components/ui/back-to-top";
 import { ErrorProvider } from "@/components/error-provider";
 import { OfflineBanner } from "@/components/offline-banner";
+import { ThemeProvider } from "@/components/theme-provider";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -85,7 +86,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"
@@ -95,6 +96,10 @@ export default function RootLayout({
         />
       </head>
       <body className={`${geistSans.variable} font-sans antialiased`}>
+        <ThemeProvider
+          defaultTheme="system"
+          storageKey="riverview-theme"
+        >
         <a
           href="#main-content"
           className="skip-link"
@@ -130,6 +135,7 @@ export default function RootLayout({
         <ErrorProvider>
           <BackToTop />
         </ErrorProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

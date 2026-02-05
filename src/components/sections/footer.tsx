@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Phone, Mail, MapPin } from "lucide-react"
+import { LocationAwareMessage } from "@/components/sections/location-aware-message"
 
 const services = [
   { name: "Surplus Recovery", href: "/services/surplus-recovery" },
@@ -63,6 +64,15 @@ export function Footer() {
               <p className="mt-4 text-sm leading-6 text-gray-300">
                 Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures across all 67 counties.
               </p>
+              {/* Location-Aware Message in Footer */}
+              <div className="mt-4">
+                <LocationAwareMessage
+                  detectedMessage="Trusted by {state} residents"
+                  genericMessage="Trusted by residents nationwide"
+                  variant="compact"
+                  className="text-gray-400"
+                />
+              </div>
             </div>
             <div className="flex space-x-6">
               <div className="flex items-center text-gray-300">

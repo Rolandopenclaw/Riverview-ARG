@@ -54,12 +54,31 @@ export function NativeContactForm() {
     setIsSubmitting(true)
 
     try {
-      // In a real implementation, this would send to your backend/API
-      // For now, we'll simulate a successful submission
-      await new Promise(resolve => setTimeout(resolve, 1000))
+      // Send to the backend API
+      const response = await fetch('/api/employer/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: values.name,
+          email: values.email,
+          phone: values.phone,
+          estimatedAmount: values.estimatedAmount || null,
+          message: values.message
+        })
+      })
+
+      const data = await response.json()
+
+      if (!response.ok) {
+        throw new Error(data.error || 'Failed to submit form')
+      }
+
       setSubmitStatus("success")
       reset()
     } catch (error) {
+      console.error('Form submission error:', error)
       setSubmitStatus("error")
     } finally {
       setIsSubmitting(false)

@@ -25,14 +25,39 @@ const EMAIL_REGEX = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
 const PHONE_REGEX = /^(\+\d{1,2}\s?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}$/;
 
 /**
- * Type definition for contact form submission
+ * Type definition for employer contact form submission
  */
-interface ContactSubmission {
+interface EmployerContactSubmission {
   company_name: string;
   contact_name: string;
   email: string;
   phone?: string;
   requirements: string;
+}
+
+/**
+ * Type definition for individual contact form submission
+ */
+interface IndividualContactSubmission {
+  name: string;
+  email: string;
+  phone: string;
+  estimatedAmount?: string | null;
+  message: string;
+}
+
+/**
+ * Type definition for API request body (supports both formats)
+ */
+interface ContactSubmission {
+  company_name?: string;
+  contact_name?: string;
+  name?: string;
+  email: string;
+  phone?: string;
+  requirements?: string;
+  estimatedAmount?: string | null;
+  message?: string;
 }
 
 /**
@@ -85,58 +110,118 @@ function sanitizeInput(input: string): string {
 }
 
 /**
- * Validate contact form submission data
+ * Validate contact form submission data (handles both employer and individual formats)
  */
 function validateSubmission(data: Partial<ContactSubmission>): {
   valid: boolean;
   errors: Record<string, string>;
+  submissionType: 'employer' | 'individual';
 } {
   const errors: Record<string, string> = {};
 
-  // Validate company_name
-  if (!data.company_name || data.company_name.trim().length === 0) {
-    errors.company_name = 'Company name is required';
-  } else if (data.company_name.trim().length > 255) {
-    errors.company_name = 'Company name must be less than 255 characters';
+  // Determine submission type
+  const isEmployer = 'company_name' in data && 'contact_name' in data;
+  const isIndividual = 'name' in data && 'message' in data;
+
+  if (!isEmployer && !isIndividual) {
+    return {
+      valid: false,
+      errors: { form: 'Invalid form submission format' },
+      submissionType: 'employer'
+    };
   }
 
-  // Validate contact_name
-  if (!data.contact_name || data.contact_name.trim().length === 0) {
-    errors.contact_name = 'Contact name is required';
-  } else if (data.contact_name.trim().length > 255) {
-    errors.contact_name = 'Contact name must be less than 255 characters';
-  }
+  const submissionType = isEmployer ? 'employer' : 'individual';
 
-  // Validate email
-  if (!data.email || data.email.trim().length === 0) {
-    errors.email = 'Email address is required';
-  } else if (!isValidEmail(data.email)) {
-    errors.email = 'Invalid email address format';
-  } else if (data.email.trim().length > 255) {
-    errors.email = 'Email address must be less than 255 characters';
-  }
+  // Validate employer submission
+  if (isEmployer) {
+    const employerData = data as ContactSubmission;
 
-  // Validate phone (optional)
-  if (data.phone && data.phone.trim().length > 0) {
-    if (!isValidPhone(data.phone)) {
-      errors.phone = 'Invalid phone number format';
-    } else if (data.phone.trim().length > 50) {
-      errors.phone = 'Phone number must be less than 50 characters';
+    // Validate company_name
+    if (!employerData.company_name || employerData.company_name.trim().length === 0) {
+      errors.company_name = 'Company name is required';
+    } else if (employerData.company_name.trim().length > 255) {
+      errors.company_name = 'Company name must be less than 255 characters';
+    }
+
+    // Validate contact_name
+    if (!employerData.contact_name || employerData.contact_name.trim().length === 0) {
+      errors.contact_name = 'Contact name is required';
+    } else if (employerData.contact_name.trim().length > 255) {
+      errors.contact_name = 'Contact name must be less than 255 characters';
+    }
+
+    // Validate email
+    if (!employerData.email || employerData.email.trim().length === 0) {
+      errors.email = 'Email address is required';
+    } else if (!isValidEmail(employerData.email)) {
+      errors.email = 'Invalid email address format';
+    } else if (employerData.email.trim().length > 255) {
+      errors.email = 'Email address must be less than 255 characters';
+    }
+
+    // Validate phone (optional)
+    if (employerData.phone && employerData.phone.trim().length > 0) {
+      if (!isValidPhone(employerData.phone)) {
+        errors.phone = 'Invalid phone number format';
+      } else if (employerData.phone.trim().length > 50) {
+        errors.phone = 'Phone number must be less than 50 characters';
+      }
+    }
+
+    // Validate requirements
+    if (!employerData.requirements || employerData.requirements.trim().length === 0) {
+      errors.requirements = 'Requirements field is required';
+    } else if (employerData.requirements.trim().length < 10) {
+      errors.requirements = 'Please provide more details (at least 10 characters)';
+    } else if (employerData.requirements.trim().length > 5000) {
+      errors.requirements = 'Requirements must be less than 5000 characters';
     }
   }
 
-  // Validate requirements
-  if (!data.requirements || data.requirements.trim().length === 0) {
-    errors.requirements = 'Requirements field is required';
-  } else if (data.requirements.trim().length < 10) {
-    errors.requirements = 'Please provide more details (at least 10 characters)';
-  } else if (data.requirements.trim().length > 5000) {
-    errors.requirements = 'Requirements must be less than 5000 characters';
+  // Validate individual submission
+  if (isIndividual) {
+    const individualData = data as ContactSubmission;
+
+    // Validate name
+    if (!individualData.name || individualData.name.trim().length === 0) {
+      errors.name = 'Name is required';
+    } else if (individualData.name.trim().length > 255) {
+      errors.name = 'Name must be less than 255 characters';
+    }
+
+    // Validate email
+    if (!individualData.email || individualData.email.trim().length === 0) {
+      errors.email = 'Email address is required';
+    } else if (!isValidEmail(individualData.email)) {
+      errors.email = 'Invalid email address format';
+    } else if (individualData.email.trim().length > 255) {
+      errors.email = 'Email address must be less than 255 characters';
+    }
+
+    // Validate phone
+    if (!individualData.phone || individualData.phone.trim().length === 0) {
+      errors.phone = 'Phone number is required';
+    } else if (!isValidPhone(individualData.phone)) {
+      errors.phone = 'Invalid phone number format';
+    } else if (individualData.phone.trim().length > 50) {
+      errors.phone = 'Phone number must be less than 50 characters';
+    }
+
+    // Validate message
+    if (!individualData.message || individualData.message.trim().length === 0) {
+      errors.message = 'Message is required';
+    } else if (individualData.message.trim().length < 10) {
+      errors.message = 'Please provide more details (at least 10 characters)';
+    } else if (individualData.message.trim().length > 5000) {
+      errors.message = 'Message must be less than 5000 characters';
+    }
   }
 
   return {
     valid: Object.keys(errors).length === 0,
     errors,
+    submissionType
   };
 }
 
@@ -186,13 +271,33 @@ export async function POST(request: NextRequest): Promise<NextResponse<SuccessRe
       );
     }
 
+    // Normalize individual submission to employer format for database
+    let company_name: string;
+    let contact_name: string;
+    let requirements: string;
+
+    if (validation.submissionType === 'individual') {
+      const individualData = requestBody as ContactSubmission;
+      // Map individual fields to employer schema
+      company_name = 'Individual'; // Placeholder for individual submissions
+      contact_name = sanitizeInput(individualData.name!);
+      requirements = sanitizeInput(
+        `Estimated Amount: ${individualData.estimatedAmount || 'Not specified'}\n\nMessage: ${individualData.message}`
+      );
+    } else {
+      const employerData = requestBody as ContactSubmission;
+      company_name = sanitizeInput(employerData.company_name!);
+      contact_name = sanitizeInput(employerData.contact_name!);
+      requirements = sanitizeInput(employerData.requirements!);
+    }
+
     // Sanitize inputs
-    const sanitizedData: ContactSubmission = {
-      company_name: sanitizeInput(requestBody.company_name!),
-      contact_name: sanitizeInput(requestBody.contact_name!),
+    const sanitizedData = {
+      company_name,
+      contact_name,
       email: sanitizeInput(requestBody.email!),
       phone: requestBody.phone ? sanitizeInput(requestBody.phone) : null,
-      requirements: sanitizeInput(requestBody.requirements!),
+      requirements,
     };
 
     // Insert into database

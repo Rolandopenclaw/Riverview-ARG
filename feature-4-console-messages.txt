@@ -1,0 +1,7 @@
+Total messages: 17 (Errors: 4, Warnings: 4)
+Returning 4 messages for level "error"
+
+[ERROR] Geolocation error: GeolocationPositionError @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37
+[ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3002/api/employer/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3002/api/employer/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3002/api/employer/contact/:0

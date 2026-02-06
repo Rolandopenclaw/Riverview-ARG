@@ -5,7 +5,11 @@
  * from the API test were actually saved.
  */
 
+import { config } from 'dotenv';
 import { sql } from '@vercel/postgres';
+
+// Load environment variables
+config({ path: '.env.local' });
 
 async function verifyData() {
   console.log('========================================');

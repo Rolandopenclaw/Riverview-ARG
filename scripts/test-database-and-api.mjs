@@ -429,12 +429,8 @@ async function testChatTables() {
       insertSessionDuration
     );
 
-    // Verify session exists before inserting message
-    const verifyResult = await sql`SELECT id FROM chat_sessions WHERE id = ${sessionDbId}`;
-    console.log(`[DEBUG] Session verification: found ${verifyResult.rows.length} rows`);
-
     // Test inserting chat messages
-    console.log(`[DEBUG] Inserting message with sessionDbId: ${sessionDbId} (type: ${typeof sessionDbId})`);
+    // Note: chat_messages.session_id is a VARCHAR that references chat_sessions.session_id (the string), not the integer id
     const { result: insertMessageResult, duration: insertMessageDuration } = await timeTest(
       'Test chat message insertion',
       async () => {
@@ -444,7 +440,7 @@ async function testChatTables() {
             role,
             content
           ) VALUES (
-            ${sessionDbId},
+            ${testSessionId},
             'user',
             'Test message for database verification'
           ) RETURNING id, role, content
@@ -470,9 +466,9 @@ async function testChatTables() {
       'Test foreign key relationship',
       async () => {
         return await sql`
-          SELECT cm.*, cs.session_id
+          SELECT cm.*, cs.session_id as session_session_id, cs.id as session_db_id
           FROM chat_messages cm
-          JOIN chat_sessions cs ON cm.session_id = cs.id
+          JOIN chat_sessions cs ON cm.session_id = cs.session_id
           WHERE cm.id = ${messageId}
         `;
       }
@@ -482,7 +478,7 @@ async function testChatTables() {
       printResult(
         'Foreign key relationship',
         true,
-        `Message correctly linked to session ${relationResult.rows[0].session_id}`,
+        `Message correctly linked to session ${relationResult.rows[0].session_session_id}`,
         relationDuration
       );
     } else {
@@ -492,7 +488,7 @@ async function testChatTables() {
     // Clean up test data (wrapped in try-catch to avoid hiding test results)
     try {
       await sql`DELETE FROM chat_messages WHERE id = ${messageId}`;
-      await sql`DELETE FROM chat_sessions WHERE id = ${sessionDbId}`;
+      await sql`DELETE FROM chat_sessions WHERE session_id = ${testSessionId}`;
     } catch (cleanupError) {
       // Don't fail the test if cleanup fails
       console.warn('Warning: Could not clean up test data:', cleanupError.message);
@@ -907,7 +903,7 @@ async function testDatabasePerformance() {
           cs.session_id,
           COUNT(cm.id) as message_count
         FROM chat_sessions cs
-        LEFT JOIN chat_messages cm ON cs.id = cm.session_id
+        LEFT JOIN chat_messages cm ON cs.session_id = cm.session_id
         GROUP BY cs.id, cs.session_id
         LIMIT 10
       `;

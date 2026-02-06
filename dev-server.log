@@ -70,3 +70,21 @@ Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
   responseLength: 100
 }
  POST /api/chat/ 200 in 1101ms
+ ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ GET / 200 in 183ms
+ GET /favicon.ico 200 in 15ms
+ ○ Compiling /eligibility-checker ...
+ ✓ Compiled /eligibility-checker in 710ms (2996 modules)
+ ✓ Compiled /_not-found in 287ms (2999 modules)
+ ⚠ Unsupported metadata viewport is configured in metadata export in /eligibility-checker/. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/webpack/d4376fd2efd5e768.webpack.hot-update.json. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ GET /eligibility-checker/?_rsc=r1nd8 200 in 416ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/d4376fd2efd5e768.webpack.hot-update.json 404 in 473ms
+ ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ GET / 200 in 58ms
+ GET /favicon.ico 200 in 13ms

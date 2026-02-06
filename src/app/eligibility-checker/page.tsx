@@ -1,6 +1,6 @@
 import { Metadata } from "next"
 import { generateSEO } from "@/lib/seo"
-import { EligibilityForm } from "@/components/forms/eligibility-form"
+import { NativeEligibilityForm } from "@/components/forms/native-eligibility-form"
 import { CheckCircle, Clock, Shield, DollarSign } from "lucide-react"
 
 export const metadata: Metadata = generateSEO({
@@ -127,7 +127,7 @@ export default function EligibilityCheckerPage() {
             </div>
             
             <div className="bg-white rounded-lg shadow-lg p-8">
-              <EligibilityForm />
+              <NativeEligibilityForm />
             </div>
           </div>
         </section>

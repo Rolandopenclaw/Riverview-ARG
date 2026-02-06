@@ -1,0 +1,276 @@
+[
+  {
+    "category": "data",
+    "name": "Set up Vercel Postgres (Neon) database connection",
+    "description": "Configure Next.js project to connect to Neon PostgreSQL database with environment variables and connection pooling",
+    "steps": [
+      "Install @vercel/postgres package: npm install @vercel/postgres",
+      "Create .env.local file with DATABASE_URL and other Neon connection strings",
+      "Add environment variables to .env.example for documentation",
+      "Create lib/db.ts file with sql export from @vercel/postgres",
+      "Test database connection with simple query in development",
+      "Set up connection pooling configuration for production",
+      "Verify SSL mode is enabled in connection string",
+      "Add database error handling utilities"
+    ]
+  },
+  {
+    "category": "data",
+    "name": "Create contact_submissions table schema",
+    "description": "Design and create database table for storing contact form submissions with all required fields",
+    "steps": [
+      "Design schema with fields: id, company_name, contact_name, email, phone, requirements, submitted_at, status",
+      "Create migration SQL file for contact_submissions table",
+      "Add indexes on email and submitted_at for query performance",
+      "Set up enum type for status field (pending, contacted, qualified, closed)",
+      "Create database seed file with sample data for testing",
+      "Add NOT NULL constraints on required fields",
+      "Set default status to 'pending'",
+      "Add created_at and updated_at timestamp columns"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Create contact form API endpoint (POST /api/contact)",
+    "description": "Build Next.js API route to handle contact form submissions and store in Neon database",
+    "steps": [
+      "Create app/api/contact/route.ts file",
+      "Implement POST handler to receive form data",
+      "Add server-side validation (email format, required fields, length checks)",
+      "Insert validated data into contact_submissions table using sql template",
+      "Return proper HTTP status codes (201 on success, 400 on validation error, 500 on server error)",
+      "Add error logging for failed submissions",
+      "Implement rate limiting to prevent abuse (max 5 submissions per hour per IP)",
+      "Add CORS headers if needed for external access",
+      "Test with curl/Postman sending valid and invalid data",
+      "Verify data is correctly stored in database"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Create admin API endpoint for viewing submissions (GET /api/admin/contact)",
+    "description": "Build admin API route to retrieve contact form submissions with filtering and pagination",
+    "steps": [
+      "Create app/api/admin/contact/route.ts file",
+      "Implement GET handler with optional query parameters (status, limit, offset)",
+      "Add basic authentication check (API key or simple token)",
+      "Query contact_submissions table with filters applied",
+      "Return JSON array of submissions or empty array if none found",
+      "Add pagination support (limit default 50, max 100)",
+      "Implement filtering by status field",
+      "Add error handling for database query failures",
+      "Test endpoint returns proper JSON structure",
+      "Verify authentication blocks unauthorized requests"
+    ]
+  },
+  {
+    "category": "style",
+    "name": "Create split-panel contact form component with Navy/Electric Yellow theme",
+    "description": "Build modern split-panel contact form matching technical specifications with brand colors",
+    "steps": [
+      "Create components/contact-form-split.tsx file",
+      "Implement 2:5 split grid layout (left info panel, right form panel)",
+      "Apply Navy (#001A33) background to left panel with white text",
+      "Add Electric Yellow (#F8FF00) accent colors to buttons and highlights",
+      "Add contact information in left panel (email, phone, address) with icons",
+      "Implement rounded-2xl border radius on form inputs and button",
+      "Add shadow-2xl to container for depth",
+      "Ensure responsive behavior (stacks vertically on mobile)",
+      "Add bg-secondary/20 to outer section background",
+      "Apply proper padding (py-32 section, p-12 internal)",
+      "Verify dark mode compatibility"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Implement contact form client-side validation",
+    "description": "Add real-time form validation with error display and field clearing on focus",
+    "steps": [
+      "Create FormData interface with all form fields (companyName, contactName, email, phone, requirements)",
+      "Implement validateEmail function with regex pattern",
+      "Create validateForm function that checks all required fields",
+      "Add FormErrors state object to track validation errors",
+      "Display error messages in red text below invalid fields",
+      "Add aria-invalid and aria-describedby attributes for accessibility",
+      "Clear errors when user focuses on input field",
+      "Show red asterisk (*) for required fields",
+      "Validate email format with proper error message",
+      "Enforce minimum 10 characters on requirements field"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Implement contact form submission with loading and success states",
+    "description": "Handle form submission to API endpoint with loading spinner and success animation",
+    "steps": [
+      "Add isSubmitting state for loading indicator",
+      "Add isSubmitted state for success message display",
+      "Implement handleSubmit function with preventDefault",
+      "Call validateForm() before submission and return if invalid",
+      "Show loading spinner on submit button during API call",
+      "Make POST request to /api/contact with JSON body",
+      "Handle successful response (201) and display success message",
+      "Handle error responses (400, 500) and display error to user",
+      "Reset form fields after successful submission",
+      "Display checkmark animation on success",
+      "Disable submit button during submission to prevent double-submit"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Replace all existing contact forms with new split-panel design",
+    "description": "Remove old GoHighLevel forms and replace with new contact form component across all pages",
+    "steps": [
+      "Find all pages with existing contact forms (home, about, contact page)",
+      "Remove GoHighLevel iframe embeds from all pages",
+      "Remove any GoHighLevel-related scripts and dependencies",
+      "Import ContactFormSplit component on all contact form pages",
+      "Replace old form markup with new ContactFormSplit component",
+      "Test form loads correctly on all pages",
+      "Verify form submits successfully from all pages",
+      "Check responsive behavior on mobile, tablet, desktop",
+      "Ensure no broken UI after replacement",
+      "Confirm all validation works consistently"
+    ]
+  },
+  {
+    "category": "style",
+    "name": "Create floating chat widget button with Electric Yellow design",
+    "description": "Build circular floating chat button with brand colors and hover effects",
+    "steps": [
+      "Create components/chat-widget.tsx file",
+      "Add fixed positioning (bottom-6 right-6) with z-50",
+      "Implement circular button (w-14 h-14 rounded-full)",
+      "Apply Electric Yellow (#F8FF00) background with Navy text",
+      "Add shadow-lg and hover:shadow-xl for depth",
+      "Implement hover:scale-105 transform on hover",
+      "Add transition-all duration-200 for smooth animations",
+      "Insert chat icon SVG from lucide-react",
+      "Add isOpen state to toggle chat window",
+      "Ensure button is always visible above other content"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Create expandable chat window with message history",
+    "description": "Build chat window container with header, messages area, and input section",
+    "steps": [
+      "Create chat window div with fixed positioning",
+      "Implement responsive sizing (fullscreen on mobile, 380x600px on desktop)",
+      "Add header with Navy background, white text, and minimize/close buttons",
+      "Create scrollable messages area with flex layout",
+      "Add input area with text input and send button at bottom",
+      "Implement Message interface (id, role, content, timestamp, isTyping)",
+      "Initialize messages state with greeting message",
+      "Add unique sessionId state for conversation tracking",
+      "Style with white background and rounded-lg corners (desktop only)",
+      "Ensure window opens/closes smoothly with transitions"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Implement chat message bubbles with typing effect animation",
+    "description": "Create user/bot message bubbles with 25ms per character typing animation",
+    "steps": [
+      "Style user messages with Navy background and Electric Yellow text",
+      "Style bot messages with white background and gray text",
+      "Add bot avatar circle with Navy bg and accent letter",
+      "Implement typing effect with 25ms delay per character",
+      "Create isTyping state to track animation progress",
+      "Use character-by-character loop with setTimeout for each character",
+      "Update message content progressively during typing",
+      "Mark typing as complete when animation finishes",
+      "Ensure auto-scroll to bottom as message types",
+      "Add messagesEndRef and scrollToBottom function"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Create chat API route with n8n webhook integration",
+    "description": "Build Next.js API route to forward chat messages to n8n webhook and return responses",
+    "steps": [
+      "Create app/api/chat/route.ts file",
+      "Add N8N_WEBHOOK_URL constant with provided webhook URL",
+      "Implement POST handler receiving message and sessionId",
+      "Add input validation (message required, string type)",
+      "Forward request to n8n webhook with chatInput and sessionId",
+      "Parse n8n response (handle both JSONL and single JSON formats)",
+      "Extract full message content from response",
+      "Return JSON with message field to client",
+      "Add error handling for webhook failures",
+      "Test with curl sending sample messages to n8n",
+      "Verify n8n responses are correctly parsed"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Implement chat widget loading state with bounce animation",
+    "description": "Add loading indicator with three bouncing dots while waiting for n8n response",
+    "steps": [
+      "Add isLoading state to track API request status",
+      "Create loading indicator component with three dots",
+      "Apply animate-bounce with staggered delays (0ms, 150ms, 300ms)",
+      "Style dots as gray circles (w-2 h-2 bg-gray-400 rounded-full)",
+      "Display loading message in bot-style bubble with avatar",
+      "Show loading indicator when sendMessage is processing",
+      "Hide indicator when response is received",
+      "Disable input field and send button while loading",
+      "Ensure loading state clears on error or success",
+      "Test loading animation displays correctly"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Implement chat widget message sending and receiving flow",
+    "description": "Complete chat functionality with user input, API calls, and bot response display",
+    "steps": [
+      "Add inputValue state for text input control",
+      "Create sendMessage function to handle message submission",
+      "Add user message to messages array immediately on send",
+      "Clear input field after sending",
+      "Set isLoading to true before API call",
+      "Call POST /api/chat with message and sessionId",
+      "Create empty bot message with isTyping: true",
+      "Parse API response and trigger typing effect for bot message",
+      "Set isLoading to false after response received",
+      "Add error handling with fallback error message",
+      "Implement Enter key to send (onKeyPress handler)",
+      "Auto-scroll to bottom after each new message"
+    ]
+  },
+  {
+    "category": "functional",
+    "name": "Integrate chat widget into root layout",
+    "description": "Add ChatWidget component to app layout so it appears on all pages",
+    "steps": [
+      "Import ChatWidget component in app/layout.tsx",
+      "Place ChatWidget in body after children content",
+      "Ensure widget renders on all pages (home, about, state pages, county pages)",
+      "Test widget is interactive on all routes",
+      "Verify widget doesn't interfere with page content",
+      "Check z-index ensures widget stays above other elements",
+      "Confirm widget persists across page navigations",
+      "Test mobile responsive behavior on all pages",
+      "Ensure no console errors related to widget",
+      "Verify chat state persists or resets appropriately on navigation"
+    ]
+  },
+  {
+    "category": "accessibility",
+    "name": "Add accessibility features to contact form and chat widget",
+    "description": "Ensure WCAG compliance for form inputs, error messages, and chat interface",
+    "steps": [
+      "Add proper ARIA labels to all form inputs",
+      "Implement aria-invalid on inputs with validation errors",
+      "Add aria-describedby linking inputs to error messages",
+      "Ensure keyboard navigation works for chat widget",
+      "Add proper focus management for chat window open/close",
+      "Implement escape key to close chat window",
+      "Add visually-hidden labels for icon-only buttons",
+      "Ensure color contrast meets WCAG AA standards",
+      "Test with screen reader (form announcements, chat messages)",
+      "Verify all interactive elements are keyboard accessible",
+      "Add focus indicators to all interactive elements"
+    ]
+  }
+]

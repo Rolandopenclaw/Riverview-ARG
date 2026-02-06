@@ -511,3 +511,20 @@ Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
  POST /api/chat/ 400 in 4ms
 [Chat API] Validation failed: { sessionId: 'Invalid session ID format' }
  POST /api/chat/ 400 in 4ms
+ ○ Compiling /test-split-panel-form ...
+ ✓ Compiled /test-split-panel-form in 1109ms (3573 modules)
+ ⚠ Unsupported metadata viewport is configured in metadata export in /test-split-panel-form/. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ GET /test-split-panel-form/ 200 in 1310ms
+ ✓ Compiled /favicon.ico in 153ms (1761 modules)
+ GET /favicon.ico 200 in 183ms
+ ✓ Compiled /api/employer/contact in 248ms (1815 modules)
+[Contact API] Submission #116 created in 184ms {
+  company: 'TEST_F6_Regression_12345',
+  email: 'test_f6_regression@example.com'
+}
+ POST /api/employer/contact/ 200 in 476ms
+ ⚠ Unsupported metadata viewport is configured in metadata export in /test-split-panel-form/. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ GET /test-split-panel-form/ 200 in 91ms
+ GET /favicon.ico 200 in 26ms

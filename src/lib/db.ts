@@ -55,7 +55,7 @@ export async function executeQuery<T = any>(
 }
 
 /**
- * Type-safe query builder for contact_submissions table
+ * Type-safe query builder for contact_submissions and chat tables
  */
 export const db = {
   /**
@@ -142,6 +142,173 @@ export const db = {
      */
     delete: (id: number) => sql`
       DELETE FROM contact_submissions WHERE id = ${id}
+    `,
+  },
+
+  /**
+   * Chat sessions table queries
+   */
+  chatSessions: {
+    /**
+     * Create a new chat session
+     */
+    create: (data: {
+      session_id: string;
+      visitor_name?: string;
+      visitor_email?: string;
+      status?: string;
+    }) => sql`
+      INSERT INTO chat_sessions (
+        session_id,
+        visitor_name,
+        visitor_email,
+        status
+      ) VALUES (
+        ${data.session_id},
+        ${data.visitor_name || null},
+        ${data.visitor_email || null},
+        ${data.status || 'active'}
+      ) RETURNING id, session_id, created_at
+    `,
+
+    /**
+     * Get session by session_id
+     */
+    getBySessionId: (session_id: string) => sql`
+      SELECT * FROM chat_sessions WHERE session_id = ${session_id}
+    `,
+
+    /**
+     * Get session by database ID
+     */
+    getById: (id: number) => sql`
+      SELECT * FROM chat_sessions WHERE id = ${id}
+    `,
+
+    /**
+     * Get all sessions with filters
+     */
+    getAll: (filters?: {
+      status?: string;
+      limit?: number;
+      offset?: number;
+    }) => {
+      let query = sql`SELECT * FROM chat_sessions WHERE 1=1`;
+
+      if (filters?.status) {
+        query = sql`${query} AND status = ${filters.status}`;
+      }
+
+      if (filters?.limit) {
+        query = sql`${query} ORDER BY last_activity DESC LIMIT ${filters.limit}`;
+        if (filters?.offset) {
+          query = sql`${query} OFFSET ${filters.offset}`;
+        }
+      }
+
+      return query;
+    },
+
+    /**
+     * Update session status
+     */
+    updateStatus: (session_id: string, status: string) => sql`
+      UPDATE chat_sessions
+      SET status = ${status}, updated_at = CURRENT_TIMESTAMP
+      WHERE session_id = ${session_id}
+      RETURNING *
+    `,
+
+    /**
+     * Update visitor info
+     */
+    updateVisitorInfo: (session_id: string, data: {
+      visitor_name?: string;
+      visitor_email?: string;
+    }) => sql`
+      UPDATE chat_sessions
+      SET
+        visitor_name = COALESCE(${data.visitor_name || null}, visitor_name),
+        visitor_email = COALESCE(${data.visitor_email || null}, visitor_email),
+        updated_at = CURRENT_TIMESTAMP
+      WHERE session_id = ${session_id}
+      RETURNING *
+    `,
+
+    /**
+     * Delete session by session_id
+     */
+    delete: (session_id: string) => sql`
+      DELETE FROM chat_sessions WHERE session_id = ${session_id}
+    `,
+  },
+
+  /**
+   * Chat messages table queries
+   */
+  chatMessages: {
+    /**
+     * Insert a new message
+     */
+    insert: (data: {
+      session_id: string;
+      role: string;
+      content: string;
+      metadata?: object;
+    }) => sql`
+      INSERT INTO chat_messages (
+        session_id,
+        role,
+        content,
+        metadata
+      ) VALUES (
+        ${data.session_id},
+        ${data.role},
+        ${data.content},
+        ${data.metadata ? JSON.stringify(data.metadata) : '{}'}::jsonb
+      ) RETURNING id, timestamp
+    `,
+
+    /**
+     * Get all messages for a session
+     */
+    getBySessionId: (session_id: string) => sql`
+      SELECT * FROM chat_messages
+      WHERE session_id = ${session_id}
+      ORDER BY timestamp ASC
+    `,
+
+    /**
+     * Get messages by role
+     */
+    getByRole: (session_id: string, role: string) => sql`
+      SELECT * FROM chat_messages
+      WHERE session_id = ${session_id} AND role = ${role}
+      ORDER BY timestamp ASC
+    `,
+
+    /**
+     * Get recent messages (last N)
+     */
+    getRecent: (session_id: string, limit: number = 50) => sql`
+      SELECT * FROM chat_messages
+      WHERE session_id = ${session_id}
+      ORDER BY timestamp DESC
+      LIMIT ${limit}
+    `,
+
+    /**
+     * Delete message by ID
+     */
+    delete: (id: number) => sql`
+      DELETE FROM chat_messages WHERE id = ${id}
+    `,
+
+    /**
+     * Delete all messages for a session
+     */
+    deleteBySessionId: (session_id: string) => sql`
+      DELETE FROM chat_messages WHERE session_id = ${session_id}
     `,
   },
 };

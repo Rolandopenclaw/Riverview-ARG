@@ -1,0 +1,8 @@
+[GET] http://localhost:3001/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3001/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3001/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3001/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3001/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3001/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3001/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3001/api/geolocation => [FAILED] net::ERR_ABORTED

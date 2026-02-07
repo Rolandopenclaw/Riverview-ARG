@@ -1,0 +1,25 @@
+
+> florida.riverviewassetsrecovery@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.31
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+   Creating an optimized production build ...
+ ✓ (pwa) Compiling for server...
+ ✓ (pwa) Compiling for server...
+ ✓ (pwa) Compiling for client (static)...
+ ○ (pwa) Service worker: /Users/chrisnjonjo/Documents/riverview-assets-recovery/public/sw.js
+ ○ (pwa)   URL: /sw.js
+ ○ (pwa)   Scope: /
+ ✓ Compiled successfully
+   Skipping validation of types
+   Skipping linting
+   Collecting page data ...
+   Generating static pages (0/189) ...
+   Generating static pages (47/189) 
+   Generating static pages (94/189) 
+   Generating static pages (141/189) 
+ ✓ Generating static pages (189/189)

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { generateMultiLocationOrganizationSchema } from "@/lib/schema";
@@ -32,13 +32,6 @@ export const metadata: Metadata = {
   authors: [{ name: "Chris Njonjo", url: "https://riverviewassetsrecoverygroup.com" }],
   creator: "Riverview Assets Recovery",
   publisher: "Riverview Assets Recovery",
-  viewport: {
-    width: "device-width",
-    initialScale: 1,
-    maximumScale: 5,
-    userScalable: true,
-    viewportFit: "cover",
-  },
   robots: {
     index: true,
     follow: true,
@@ -84,6 +77,14 @@ export const metadata: Metadata = {
     description: "Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures.",
     images: ["/images/og-image.jpg"],
   },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+  userScalable: true,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({

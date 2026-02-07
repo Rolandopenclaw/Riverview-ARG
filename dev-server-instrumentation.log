@@ -1,0 +1,23 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3001
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+[@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
+ ✓ Ready in 1301ms
+ ✓ Compiled /src/middleware in 157ms (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 1604ms (3522 modules)
+ GET / 200 in 2048ms
+ ✓ Compiled in 573ms (1223 modules)
+ GET / 200 in 58ms
+ ✓ Compiled /favicon.ico in 324ms (2331 modules)
+ GET /favicon.ico 200 in 376ms

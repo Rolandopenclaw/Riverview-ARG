@@ -9,32 +9,37 @@
     · instrumentationHook
 
  ✓ Starting...
-[@sentry/nextjs] It appears you've configured a `sentry.server.config.ts` file. Please ensure to put this file's content into the `register()` function of a Next.js instrumentation file instead. To ensure correct functionality of the SDK, `Sentry.init` must be called inside of an instrumentation file. Learn more about setting up an instrumentation file in Next.js: https://nextjs.org/docs/app/building-your-application/optimizing/instrumentation. You can safely delete the `sentry.server.config.ts` file afterward.
-[@sentry/nextjs] It appears you've configured a `sentry.edge.config.ts` file. Please ensure to put this file's content into the `register()` function of a Next.js instrumentation file instead. To ensure correct functionality of the SDK, `Sentry.init` must be called inside of an instrumentation file. Learn more about setting up an instrumentation file in Next.js: https://nextjs.org/docs/app/building-your-application/optimizing/instrumentation. You can safely delete the `sentry.edge.config.ts` file afterward.
  ○ (pwa) PWA support is disabled.
 [@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
- ✓ Ready in 2.6s
- ○ Compiling /src/middleware ...
- ✓ Compiled /src/middleware in 542ms (404 modules)
+ ✓ Ready in 1259ms
+ ✓ Compiled /src/middleware in 48ms
+ ✓ Compiled (404 modules)
  ○ Compiling / ...
- ✓ Compiled / in 3.3s (3531 modules)
- ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ✓ Compiled in 504ms (1223 modules)
- GET / 200 in 3862ms
- ○ Compiling /favicon.ico ...
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
- ✓ Compiled /favicon.ico in 3.3s (2331 modules)
- GET /favicon.ico 200 in 3325ms
- ✓ Compiled /faq in 350ms (3574 modules)
- ⚠ Unsupported metadata viewport is configured in metadata export in /faq/. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET /faq/ 200 in 581ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /faq/. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET /faq/ 200 in 45ms
- GET /favicon.ico 200 in 6ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /faq/. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- HEAD /faq/ 200 in 22ms
+ ✓ Compiled / in 2.1s (3522 modules)
+ GET / 200 in 2806ms
+ ✓ Compiled in 746ms (1223 modules)
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 980ms (2331 modules)
+ GET /favicon.ico 200 in 1012ms
+ ✓ Compiled /_not-found in 333ms (3543 modules)
+ GET / 404 in 599ms
+ GET /_next/static/css/app/layout.css?v=1770496852331 404 in 36ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 45ms
+ GET /_next/static/chunks/app/layout.js 404 in 45ms
+ GET /_next/static/chunks/app/not-found.js 404 in 45ms
+ GET /_next/static/chunks/app/template.js 404 in 44ms
+ GET /_next/static/chunks/main-app.js?v=1770496852331 404 in 47ms
+ GET /_next/static/chunks/app/global-error.js 404 in 13ms
+ GET /favicon.ico 404 in 5ms
+ ✓ Compiled /faq in 433ms (3577 modules)
+ GET /faq/ 200 in 575ms
+ GET / 200 in 64ms
+ GET /favicon.ico 200 in 7ms
+ ✓ Compiled /contact in 494ms (3735 modules)
+ GET /contact/ 200 in 565ms
+ GET /favicon.ico 200 in 8ms
+ ✓ Compiled /api/employer/contact in 367ms (2488 modules)
+[Contact API] Submission #123 created in 1080ms { company: 'Individual', email: 'test@example.com' }
+ POST /api/employer/contact/ 200 in 1492ms

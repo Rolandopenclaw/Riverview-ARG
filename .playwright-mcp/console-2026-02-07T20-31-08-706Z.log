@@ -46,3 +46,43 @@ Fast Refresh requires at least one parent function component in your React tree.
     at startTransition (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react/cjs/react.development.js:2597:25)
     at processMessage (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:282:44)
     at WebSocket.handler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:403:17) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37
+[   72275ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:116
+[   72740ms] [ERROR] Failed to fetch RSC payload for http://localhost:3000/. Falling back to browser navigation. TypeError: Failed to fetch
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/router-reducer/fetch-server-response.js:78:25)
+    at step (webpack-internal:///(app-pages-browser)/./node_modules/tslib/tslib.es6.mjs:182:21)
+    at Object.eval [as next] (webpack-internal:///(app-pages-browser)/./node_modules/tslib/tslib.es6.mjs:163:51)
+    at asyncGeneratorStep (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:8:28)
+    at _next (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:25:17)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:32:13)
+    at new Promise (<anonymous>)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:21:16)
+    at fetchServerResponse (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/router-reducer/fetch-server-response.js:36:33)
+    at fastRefreshReducerImpl (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/router-reducer/reducers/fast-refresh-reducer.js:37:67)
+    at clientReducer (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/router-reducer/router-reducer.js:41:67)
+    at Object.eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/shared/lib/router/action-queue.js:172:57)
+    at step (webpack-internal:///(app-pages-browser)/./node_modules/tslib/tslib.es6.mjs:182:21)
+    at Object.eval [as next] (webpack-internal:///(app-pages-browser)/./node_modules/tslib/tslib.es6.mjs:163:51)
+    at asyncGeneratorStep (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:8:28)
+    at _next (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:25:17)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:32:13)
+    at new Promise (<anonymous>)
+    at Object.eval (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:21:16)
+    at Object.eval [as action] (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/shared/lib/router/action-queue.js:180:29)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/shared/lib/router/action-queue.js:79:40)
+    at step (webpack-internal:///(app-pages-browser)/./node_modules/tslib/tslib.es6.mjs:182:21)
+    at Object.eval [as next] (webpack-internal:///(app-pages-browser)/./node_modules/tslib/tslib.es6.mjs:163:51)
+    at asyncGeneratorStep (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:8:28)
+    at _next (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:25:17)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:32:13)
+    at new Promise (<anonymous>)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/@swc/helpers/esm/_async_to_generator.js:21:16)
+    at runAction (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/shared/lib/router/action-queue.js:53:23)
+    at runRemainingActions (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/shared/lib/router/action-queue.js:35:13)
+    at handleResult (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/shared/lib/router/action-queue.js:67:13) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37

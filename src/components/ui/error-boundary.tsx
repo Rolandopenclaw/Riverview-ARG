@@ -4,6 +4,8 @@ import * as React from "react"
 import { ErrorBoundary as ReactErrorBoundary } from "react-error-boundary"
 import { AlertCircle, RefreshCw, Home } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import * as Sentry from "@sentry/nextjs"
+import { captureError } from "@/lib/sentry-utils"
 
 interface ErrorFallbackProps {
   error: Error
@@ -11,9 +13,15 @@ interface ErrorFallbackProps {
 }
 
 function ErrorFallback({ error, resetErrorBoundary }: ErrorFallbackProps) {
-  // Log error to console for debugging
+  // Log error to console and send to Sentry
   React.useEffect(() => {
     console.error("Error caught by ErrorBoundary:", error)
+
+    // Send to Sentry for production monitoring
+    captureError(error, {
+      errorBoundary: "ErrorBoundary",
+      componentStack: error.stack,
+    })
   }, [error])
 
   return (
@@ -106,16 +114,16 @@ export const ErrorBoundary = React.forwardRef<
     // Log error details
     console.error("ErrorBoundary caught an error:", error, info)
 
+    // Send to Sentry with additional context
+    captureError(error, {
+      componentStack: info.componentStack,
+      errorBoundary: "ReactErrorBoundary",
+      digest: (error as any).digest,
+    })
+
     // Call custom error handler if provided
     if (onError) {
       onError(error, info)
-    }
-
-    // In production, you would send this to an error reporting service
-    // Example: Sentry, LogRocket, etc.
-    if (process.env.NODE_ENV === "production") {
-      // TODO: Send to error reporting service
-      console.log("Error logged to production error tracking")
     }
   }
 

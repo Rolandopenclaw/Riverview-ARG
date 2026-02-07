@@ -82,3 +82,4 @@
     at workLoop (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/scheduler/cjs/scheduler.development.js:256:34)
     at flushWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/scheduler/cjs/scheduler.development.js:225:14)
     at MessagePort.performWorkUntilDeadline (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/scheduler/cjs/scheduler.development.js:534:21) @ webpack-internal:///(app-pages-browser)/./src/hooks/useGeoDetection.ts:267
+[   10562ms] [ERROR] Geolocation error: GeolocationPositionError @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37

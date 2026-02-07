@@ -15,6 +15,7 @@ import Script from "next/script";
 import { GA4Tracker } from "@/components/analytics/GA4Tracker";
 import { ClarityTracker } from "@/components/analytics/ClarityTracker";
 import { PerformanceTracker } from "@/components/analytics/PerformanceTracker";
+import { Suspense } from "react";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -170,13 +171,19 @@ export default function RootLayout({
         </ThemeProvider>
 
         {/* Feature #85: GA4 Route Change Tracking */}
-        <GA4Tracker />
+        <Suspense fallback={null}>
+          <GA4Tracker />
+        </Suspense>
 
         {/* Feature #88: Microsoft Clarity Heat Mapping & Analytics */}
-        <ClarityTracker />
+        <Suspense fallback={null}>
+          <ClarityTracker />
+        </Suspense>
 
         {/* Feature #94: Performance Monitoring & Core Web Vitals Tracking */}
-        <PerformanceTracker />
+        <Suspense fallback={null}>
+          <PerformanceTracker />
+        </Suspense>
       </body>
     </html>
   );

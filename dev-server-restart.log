@@ -3,8 +3,9 @@
 > next dev
 
  ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3001
+  - Local:        http://localhost:3002
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
@@ -12,14 +13,14 @@
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
 [@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
- ✓ Ready in 1267ms
- ✓ Compiled /src/middleware in 490ms (404 modules)
+ ✓ Ready in 1326ms
+ ✓ Compiled /src/middleware in 375ms (404 modules)
  ○ Compiling /faq ...
- ✓ Compiled /faq in 3.2s (3385 modules)
- ✓ Compiled in 485ms (1149 modules)
- GET /faq/ 200 in 3769ms
- ○ Compiling /favicon.ico ...
+ ✓ Compiled /faq in 3.1s (3385 modules)
+ HEAD /faq/ 200 in 3490ms
+ ✓ Compiled in 437ms (1149 modules)
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
- ✓ Compiled /favicon.ico in 3.3s (2259 modules)
- GET /favicon.ico 200 in 3308ms
+ GET /faq/ 200 in 35ms
+ ✓ Compiled in 579ms (1149 modules)
+ ✓ Compiled in 238ms (1149 modules)

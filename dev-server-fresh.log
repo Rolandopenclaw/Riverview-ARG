@@ -29,3 +29,27 @@
  GET / 200 in 169ms
  GET /api/recoveries/historical?limit=10 200 in 5064ms
  GET /api/recoveries/historical?limit=10 200 in 6831ms
+ ✓ Compiled in 189ms (1190 modules)
+ GET /?_rsc=r3yhw 200 in 19ms
+ GET /?_rsc=r3yhw 200 in 19ms
+ ✓ Compiled in 100ms (1190 modules)
+ GET /?_rsc=r3yhw 200 in 13ms
+ GET /?_rsc=r3yhw 200 in 14ms
+ GET /?_rsc=r3yhw 200 in 78ms
+ GET /?_rsc=r3yhw 200 in 79ms
+ ✓ Compiled in 564ms (3844 modules)
+ GET /?_rsc=r3yhw 200 in 583ms
+ GET /?_rsc=r3yhw 200 in 583ms
+ GET /?_rsc=r3yhw 200 in 10ms
+ GET /?_rsc=r3yhw 200 in 10ms
+ ✓ Compiled in 91ms (1190 modules)
+ GET /?_rsc=r3yhw 200 in 12ms
+ GET /?_rsc=r3yhw 200 in 12ms
+ ✓ Compiled in 107ms (1190 modules)
+ GET /?_rsc=r3yhw 200 in 14ms
+ GET /?_rsc=r3yhw 200 in 15ms
+ GET /?_rsc=r3yhw 200 in 33ms
+ GET /?_rsc=r3yhw 200 in 82ms
+ ✓ Compiled in 360ms (3844 modules)
+ GET /?_rsc=r3yhw 200 in 24ms
+ GET /?_rsc=r3yhw 200 in 24ms

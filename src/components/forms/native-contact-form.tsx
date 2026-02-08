@@ -55,7 +55,7 @@ export function NativeContactForm() {
 
     try {
       // Send to the backend API
-      const response = await fetch('/api/employer/contact', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

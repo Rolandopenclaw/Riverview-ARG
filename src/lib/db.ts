@@ -311,4 +311,142 @@ export const db = {
       DELETE FROM chat_messages WHERE session_id = ${session_id}
     `,
   },
+
+  /**
+   * Historical recoveries table queries
+   */
+  historicalRecoveries: {
+    /**
+     * Get all recoveries with optional filters
+     */
+    getAll: (filters?: {
+      state?: string;
+      county?: string;
+      type?: 'received' | 'filing';
+      startDate?: Date;
+      endDate?: Date;
+      limit?: number;
+      offset?: number;
+    }) => {
+      let query = sql`SELECT * FROM historical_recoveries WHERE 1=1`;
+
+      if (filters?.state) {
+        query = sql`${query} AND state = ${filters.state}`;
+      }
+
+      if (filters?.county) {
+        query = sql`${query} AND county = ${filters.county}`;
+      }
+
+      if (filters?.type) {
+        query = sql`${query} AND type = ${filters.type}`;
+      }
+
+      if (filters?.startDate) {
+        query = sql`${query} AND date >= ${filters.startDate}`;
+      }
+
+      if (filters?.endDate) {
+        query = sql`${query} AND date <= ${filters.endDate}`;
+      }
+
+      query = sql`${query} ORDER BY date DESC`;
+
+      if (filters?.limit) {
+        query = sql`${query} LIMIT ${filters.limit}`;
+        if (filters?.offset) {
+          query = sql`${query} OFFSET ${filters.offset}`;
+        }
+      }
+
+      return query;
+    },
+
+    /**
+     * Get recoveries by state
+     */
+    getByState: (state: string, limit: number = 20) => sql`
+      SELECT * FROM historical_recoveries
+      WHERE state = ${state}
+      ORDER BY date DESC
+      LIMIT ${limit}
+    `,
+
+    /**
+     * Get recoveries by county
+     */
+    getByCounty: (county: string, limit: number = 20) => sql`
+      SELECT * FROM historical_recoveries
+      WHERE county = ${county}
+      ORDER BY date DESC
+      LIMIT ${limit}
+    `,
+
+    /**
+     * Get recent recoveries (homepage display)
+     */
+    getRecent: (limit: number = 10) => sql`
+      SELECT * FROM historical_recoveries
+      ORDER BY date DESC
+      LIMIT ${limit}
+    `,
+
+    /**
+     * Get recoveries by type
+     */
+    getByType: (type: 'received' | 'filing', limit: number = 20) => sql`
+      SELECT * FROM historical_recoveries
+      WHERE type = ${type}
+      ORDER BY date DESC
+      LIMIT ${limit}
+    `,
+
+    /**
+     * Get statistics by year
+     */
+    getStatsByYear: () => sql`
+      SELECT
+        EXTRACT(YEAR FROM date) as year,
+        type,
+        COUNT(*) as count,
+        SUM(amount) as total_amount,
+        AVG(amount) as avg_amount
+      FROM historical_recoveries
+      GROUP BY EXTRACT(YEAR FROM date), type
+      ORDER BY year DESC, type
+    `,
+
+    /**
+     * Get statistics by state
+     */
+    getStatsByState: () => sql`
+      SELECT
+        state,
+        COUNT(*) as count,
+        SUM(amount) as total_amount,
+        AVG(amount) as avg_amount
+      FROM historical_recoveries
+      GROUP BY state
+      ORDER BY total_amount DESC
+    `,
+
+    /**
+     * Get recovery by ID
+     */
+    getById: (id: number) => sql`
+      SELECT * FROM historical_recoveries WHERE id = ${id}
+    `,
+
+    /**
+     * Get total recovered amount
+     */
+    getTotalRecovered: () => sql`
+      SELECT
+        SUM(CASE WHEN type = 'received' THEN amount ELSE 0 END) as total_received,
+        SUM(CASE WHEN type = 'filing' THEN amount ELSE 0 END) as total_filing,
+        SUM(amount) as grand_total,
+        COUNT(*) as total_count
+      FROM historical_recoveries
+    `,
+  },
 };

@@ -20604,3 +20604,62 @@ All three state page hero contrast features are now complete!
 The dark overlay and text shadows ensure WCAG AA compliance across all 12 states.
 
 ================================================================================
+
+================================================================================
+SESSION COMPLETE - Features #39, #40, #41 - County Page Sidebar Improvements
+================================================================================
+
+Date: 2026-02-08
+Session: Assigned features #39, #40, #41
+Result: ALL THREE FEATURES PASSING ✅
+
+FEATURE #39: Reduce county page sidebar width from 30% to 15%
+Status: ✅ PASSING
+- Changed grid from 4-column to 20-column layout
+- Main content now 85% (17/20 columns)
+- Sidebar now 15% (3/20 columns)
+- Used arbitrary value: lg:grid-cols-[repeat(20,minmax(0,1fr))]
+- Tested on Miami-Dade and Broward county pages
+- Screenshot: feature-39-sidebar-width-15-percent.png
+
+FEATURE #40: Make county page sidebar responsive (hide on mobile)
+Status: ✅ PASSING
+- Added hidden lg:block to sidebar wrapper
+- Sidebar hidden on mobile and tablet (< 1024px)
+- Main content takes full width on mobile
+- Sidebar appears on desktop with 15% width
+- Tested on mobile (375px), tablet (768px), and desktop (1920px)
+- Screenshots: feature-40-sidebar-*.png
+
+FEATURE #41: Ensure county page main content has proper breathing room
+Status: ✅ PASSING
+- Added px-4 sm:px-6 padding to main content area
+- Content has 16px padding on mobile, 24px on small+ screens
+- Combined with 85% width for optimal spacing
+- Verified content readability and comfort
+- Screenshot: feature-41-content-breathing-room.png
+
+CHANGES MADE:
+- Modified: src/components/county/CountyPageWithSidebar.tsx
+  - Feature #39: Changed grid layout and column spans
+  - Feature #40: Added responsive hiding classes
+  - Feature #41: Added padding wrapper div
+
+SCREENSHOTS TAKEN:
+- feature-39-sidebar-width-15-percent.png
+- feature-40-sidebar-hidden-mobile.png
+- feature-40-sidebar-tablet-768px.png
+- feature-40-sidebar-desktop-1920px.png
+- feature-41-content-breathing-room.png
+
+Commits: 4fa6cfc, e124794, 41fdd6e
+
+OVERALL PROGRESS UPDATE:
+Previous: 31/47 passing (66.0%)
+Current: 36/47 passing (76.6%)
+Improvement: +5 features (+10.6%)
+
+All three county page sidebar improvements are now complete!
+The sidebar is now narrower (15%), responsive (hidden on mobile), and the main content has proper breathing room.
+
+================================================================================

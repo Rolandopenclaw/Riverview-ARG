@@ -96,3 +96,6 @@ Sentry.init({
     /^safari-web-extension:\/\//i,
   ],
 });
+
+// Export navigation instrumentation hook for Next.js App Router
+export const onRouterTransitionStart = Sentry.captureRouterTransitionStart;

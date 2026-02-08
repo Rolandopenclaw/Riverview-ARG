@@ -6,6 +6,13 @@ const config: Config = {
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
+  safelist: [
+    'text-shadow-sm',
+    'text-shadow',
+    'text-shadow-md',
+    'text-shadow-lg',
+    'text-shadow-xl',
+  ],
   theme: {
     extend: {
       colors: {
@@ -194,6 +201,13 @@ const config: Config = {
       },
       gridTemplateColumns: {
         '20': 'repeat(20, minmax(0, 1fr))',
+      },
+      textShadow: {
+        'sm': '0 1px 2px rgba(0, 0, 0, 0.3)',
+        'DEFAULT': '0 2px 4px rgba(0, 0, 0, 0.3)',
+        'md': '0 2px 4px rgba(0, 0, 0, 0.4)',
+        'lg': '0 4px 8px rgba(0, 0, 0, 0.5)',
+        'xl': '0 8px 16px rgba(0, 0, 0, 0.5)',
       },
     },
   },

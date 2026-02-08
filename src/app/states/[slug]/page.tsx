@@ -62,13 +62,13 @@ export default function StatePage({ params }: StatePageProps) {
 
         <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <Link href="/#select-state" className="inline-block text-white/80 hover:text-white text-sm mb-6 drop-shadow-md">
+            <Link href="/#select-state" className="inline-block text-white/80 hover:text-white text-sm mb-6 text-shadow-sm">
               ← Back to all states
             </Link>
-            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl drop-shadow-lg">
+            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl text-shadow-lg">
               {state.name} Surplus Funds Recovery
             </h1>
-            <p className="mt-6 text-lg leading-8 text-white/90 drop-shadow-md">
+            <p className="mt-6 text-lg leading-8 text-white/90 text-shadow-md">
               Professional surplus funds recovery services across all {state.countiesCount} {state.name} {countiesTermLower}.
               We help property owners recover what&apos;s rightfully theirs.
             </p>

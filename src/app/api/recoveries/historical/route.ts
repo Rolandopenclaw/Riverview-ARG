@@ -15,7 +15,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { sql } from '@vercel/postgres';
 
-export const runtime = 'edge';
 export const dynamic = 'force-dynamic';
 
 interface HistoricalRecovery {

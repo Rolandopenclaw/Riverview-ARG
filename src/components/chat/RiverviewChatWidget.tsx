@@ -22,14 +22,18 @@ export default function RiverviewChatWidget({
     const script = document.createElement('script');
     script.type = 'module';
 
-    // Escape the webhook URL to avoid template literal issues
-    const escapedWebhookUrl = webhookUrl.replace(/'/g, "\\'");
+    // Properly escape the webhook URL for use in JavaScript template literal
+    // We need to escape backslashes, backticks, and dollar signs
+    const escapedWebhookUrl = webhookUrl
+      .replace(/\\/g, '\\\\')  // Escape backslashes first
+      .replace(/`/g, '\\`')    // Escape backticks
+      .replace(/\$/g, '\\$');   // Escape dollar signs (template literal interpolation)
 
     script.innerHTML = `
       import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
 
       createChat({
-        webhookUrl: '${escapedWebhookUrl}',
+        webhookUrl: \`${escapedWebhookUrl}\`,
         target: '#riverview-chat-widget',
         mode: 'window',
         loadPreviousSession: true,

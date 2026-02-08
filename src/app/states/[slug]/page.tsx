@@ -19,7 +19,9 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: StatePageProps) {
-  const state = getStateBySlug(params.slug)
+  // Await params in Next.js 15+ (async function required for dynamic params)
+  const { slug } = await Promise.resolve(params)
+  const state = getStateBySlug(slug)
 
   if (!state) {
     return {
@@ -33,8 +35,10 @@ export async function generateMetadata({ params }: StatePageProps) {
   }
 }
 
-export default function StatePage({ params }: StatePageProps) {
-  const state = getStateBySlug(params.slug)
+export default async function StatePage({ params }: StatePageProps) {
+  // Await params in Next.js 15+ (async component required for dynamic params)
+  const { slug } = await Promise.resolve(params)
+  const state = getStateBySlug(slug)
 
   if (!state) {
     notFound()

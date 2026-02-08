@@ -57,15 +57,18 @@ export default function StatePage({ params }: StatePageProps) {
 
       {/* Hero Section */}
       <section className={`relative bg-gradient-to-br ${state.color} py-16 sm:py-24`}>
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        {/* Dark overlay for better text contrast */}
+        <div className="absolute inset-0 bg-black/40 pointer-events-none" aria-hidden="true"></div>
+
+        <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <Link href="/#select-state" className="inline-block text-white/80 hover:text-white text-sm mb-6">
+            <Link href="/#select-state" className="inline-block text-white/80 hover:text-white text-sm mb-6 drop-shadow-md">
               ← Back to all states
             </Link>
-            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl drop-shadow-lg">
               {state.name} Surplus Funds Recovery
             </h1>
-            <p className="mt-6 text-lg leading-8 text-white/90">
+            <p className="mt-6 text-lg leading-8 text-white/90 drop-shadow-md">
               Professional surplus funds recovery services across all {state.countiesCount} {state.name} {countiesTermLower}.
               We help property owners recover what&apos;s rightfully theirs.
             </p>

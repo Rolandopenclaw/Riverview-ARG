@@ -2,8 +2,9 @@
 > florida.riverviewassetsrecovery@0.1.0 dev
 > next dev
 
+ ⚠ Port 3000 is in use, trying 3001 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3000
+  - Local:        http://localhost:3001
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
@@ -11,5 +12,53 @@
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
 [@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
- ✓ Ready in 1388ms
+ ✓ Ready in 1663ms
+ ✓ Compiled /src/middleware in 194ms (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 1967ms (3458 modules)
+ ✓ Compiled in 364ms (1191 modules)
+ GET / 200 in 2554ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 640ms (2299 modules)
+ GET /favicon.ico 200 in 673ms
+ ✓ Compiled /api/chat in 345ms (2354 modules)
+[Chat API] Created new chat session: session_1770549683083_q4yvl5z8vz
+[Chat API] User message stored in database
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  sessionId: 'session_1770549683083_q4yvl5z8vz',
+  messageLength: 65
+}
+[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
+    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:251:29)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
+    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
+    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
+    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
+    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
+[Chat API] Bot response stored in database
+[Chat API] Chat message processed in 1966ms {
+  sessionId: 'session_1770549683083_q4yvl5z8vz',
+  messageLength: 65,
+  responseLength: 100
+}
+ POST /api/chat/ 200 in 2453ms
+ ✓ Compiled /_not-found in 357ms (3534 modules)
+ POST /api/chat/ 404 in 518ms
 [?25h

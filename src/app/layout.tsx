@@ -110,8 +110,11 @@ export default function RootLayout({
           />
         )}
         {GA_MEASUREMENT_ID && (
-          <Script id="google-analytics" strategy="afterInteractive">
-            {`
+          <Script
+            id="google-analytics"
+            strategy="afterInteractive"
+            dangerouslySetInnerHTML={{
+              __html: `
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
@@ -119,8 +122,9 @@ export default function RootLayout({
                 anonymize_ip: true,
                 allow_google_signals: true,
               });
-            `}
-          </Script>
+              `
+            }}
+          />
         )}
       </head>
       <body className={`${geistSans.variable} font-sans antialiased`}>

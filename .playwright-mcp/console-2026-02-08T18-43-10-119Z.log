@@ -25,3 +25,17 @@ Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (i
 
 Import trace for requested module:
 ./src/app/test-sentry/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[  110793ms] [WARNING] ./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry'). @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[  110793ms] [WARNING] ./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry'). @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[  119596ms] [WARNING] ./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[  119596ms] [WARNING] ./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43

@@ -2,146 +2,26 @@
 > florida.riverviewassetsrecovery@0.1.0 dev
 > next dev
 
- ⚠ Port 3000 is in use, trying 3001 instead.
- ⚠ Port 3001 is in use, trying 3002 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3002
+  - Local:        http://localhost:3000
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
 
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
- ✓ Ready in 2.3s
- ✓ Compiled /src/middleware in 164ms (404 modules)
- ○ Compiling /api/recoveries/historical ...
- ✓ Compiled /api/recoveries/historical in 570ms (864 modules)
-API Error - /api/recoveries/historical:  [NeonDbError: syntax error at or near "$1"] {
-  name: 'NeonDbError',
-  severity: 'ERROR',
-  code: '42601',
-  detail: undefined,
-  hint: undefined,
-  position: '1',
-  internalPosition: undefined,
-  internalQuery: undefined,
-  where: undefined,
-  schema: undefined,
-  table: undefined,
-  column: undefined,
-  dataType: undefined,
-  constraint: undefined,
-  file: 'scan.l',
-  line: '1244',
-  routine: 'scanner_yyerror',
-  sourceError: undefined
-}
- GET /api/recoveries/historical?limit=3 500 in 840ms
-NeonDbError: syntax error at or near "$1"
-    at execute (webpack-internal:///(rsc)/./node_modules/@neondatabase/serverless/index.mjs:1566:56)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
-  severity: 'ERROR',
-  code: '42601',
-  detail: undefined,
-  hint: undefined,
-  position: '1',
-  internalPosition: undefined,
-  internalQuery: undefined,
-  where: undefined,
-  schema: undefined,
-  table: undefined,
-  column: undefined,
-  dataType: undefined,
-  constraint: undefined,
-  file: 'scan.l',
-  line: '1244',
-  routine: 'scanner_yyerror',
-  sourceError: undefined
-}
- ⨯ unhandledRejection: NeonDbError: syntax error at or near "$1"
-    at execute (webpack-internal:///(rsc)/./node_modules/@neondatabase/serverless/index.mjs:1566:56)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
-  severity: 'ERROR',
-  code: '42601',
-  detail: undefined,
-  hint: undefined,
-  position: '1',
-  internalPosition: undefined,
-  internalQuery: undefined,
-  where: undefined,
-  schema: undefined,
-  table: undefined,
-  column: undefined,
-  dataType: undefined,
-  constraint: undefined,
-  file: 'scan.l',
-  line: '1244',
-  routine: 'scanner_yyerror',
-  sourceError: undefined
-}
- ⨯ unhandledRejection: NeonDbError: syntax error at or near "$1"
-    at execute (webpack-internal:///(rsc)/./node_modules/@neondatabase/serverless/index.mjs:1566:56)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
-  severity: 'ERROR',
-  code: '42601',
-  detail: undefined,
-  hint: undefined,
-  position: '1',
-  internalPosition: undefined,
-  internalQuery: undefined,
-  where: undefined,
-  schema: undefined,
-  table: undefined,
-  column: undefined,
-  dataType: undefined,
-  constraint: undefined,
-  file: 'scan.l',
-  line: '1244',
-  routine: 'scanner_yyerror',
-  sourceError: undefined
-}
+[@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
+ ✓ Ready in 2.4s
+ ✓ Compiled /src/middleware in 388ms (404 modules)
+ ○ Compiling / ...
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
- ✓ Compiled in 136ms (860 modules)
- ✓ Compiled in 72ms (863 modules)
-API Error - /api/recoveries/historical:  [NeonDbError: syntax error at or near "$1"] {
-  name: 'NeonDbError',
-  severity: 'ERROR',
-  code: '42601',
-  detail: undefined,
-  hint: undefined,
-  position: '1',
-  internalPosition: undefined,
-  internalQuery: undefined,
-  where: undefined,
-  schema: undefined,
-  table: undefined,
-  column: undefined,
-  dataType: undefined,
-  constraint: undefined,
-  file: 'scan.l',
-  line: '1244',
-  routine: 'scanner_yyerror',
-  sourceError: undefined
-}
- GET /api/recoveries/historical?limit=2 500 in 231ms
- ✓ Compiled in 76ms (863 modules)
- GET /api/recoveries/historical?limit=2 200 in 311ms
- GET /api/recoveries/historical?state=Florida&limit=3 200 in 250ms
- GET /api/recoveries/historical?type=received&limit=2 200 in 450ms
- GET /api/recoveries/historical?limit=5 200 in 2138ms
- ○ Compiling / ...
- ✓ Compiled / in 2.8s (3461 modules)
- ✓ Compiled in 533ms (1193 modules)
- GET / 200 in 3319ms
+ ✓ Compiled / in 3.4s (3471 modules)
+ ✓ Compiled in 474ms (1194 modules)
+ GET / 200 in 3858ms
+(node:27952) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
  ○ Compiling /favicon.ico ...
- ✓ Compiled /favicon.ico in 1210ms (2300 modules)
- GET /favicon.ico 200 in 1244ms
- GET /api/recoveries/historical?limit=10 200 in 801ms
- GET /api/recoveries/historical?limit=10 200 in 797ms
- GET /api/recoveries/historical?limit=10 200 in 1107ms
- ✓ Compiled in 204ms (1193 modules)
- GET /?_rsc=r3yhw 200 in 110ms
- ✓ Compiled in 183ms (1193 modules)
- ✓ Compiled in 305ms (1597 modules)
-[?25h
+ ✓ Compiled /favicon.ico in 605ms (2300 modules)
+ GET /favicon.ico 200 in 642ms
+ ⨯ Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery'

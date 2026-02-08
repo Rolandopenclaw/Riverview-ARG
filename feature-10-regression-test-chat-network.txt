@@ -1,0 +1,6 @@
+[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
+[POST] http://localhost:3000/api/employer/contact => [308] Permanent Redirect
+[POST] http://localhost:3000/api/employer/contact/ => [200] OK
+[POST] http://localhost:3000/api/chat => [308] Permanent Redirect
+[POST] http://localhost:3000/api/chat/ => [200] OK

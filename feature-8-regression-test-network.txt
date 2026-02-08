@@ -1,3 +1,16 @@
-Feature #8 Regression Test - Network Requests
-POST /api/employer/contact => [308] Permanent Redirect
-POST /api/employer/contact/ => [200] OK
+[GET] http://localhost:3002/_next/static/css/app/layout.css?v=1770518750529 => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3002/_next/static/chunks/main-app.js?v=1770518750529 => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app-pages-internals.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app/contact/page.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app/layout.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app/template.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app/not-found.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app/global-error.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/css/app/layout.css?v=1770518750529 => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3002/_next/static/chunks/main-app.js?v=1770518750529 => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app/layout.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app-pages-internals.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app/template.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app/contact/page.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app/not-found.js => [404] Not Found
+[GET] http://localhost:3002/_next/static/chunks/app/global-error.js => [404] Not Found

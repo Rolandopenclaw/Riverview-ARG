@@ -1,0 +1,18 @@
+[    1636ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/eligibility-checker/:0
+[    1828ms] TypeError: Cannot read properties of undefined (reading 'call')
+    at Object.__webpack_require__ [as require] (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at require (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:39:20088)
+    at <unknown> (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:108280)
+    at eo (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:108465)
+    at <unknown> (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:110694)
+    at Object._fromJSON (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:111250)
+    at JSON.parse (<anonymous>)
+    at eu (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:108959)
+    at en (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:108027)
+    at <unknown> (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:115169)
+    at <unknown> (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:115186)
+    at <unknown> (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:115219)
+    at <unknown> (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:115236)
+    at t (file:///Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:115459)
+[    1834ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/favicon.ico:0
+[    4905ms] [WARNING] The resource http://localhost:3002/_next/static/media/4473ecc91f70f139-s.p.woff was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3002/eligibility-checker/:0

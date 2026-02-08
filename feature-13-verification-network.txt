@@ -1,0 +1,2 @@
+[GET] http://localhost:3003/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3003/api/geolocation => [FAILED] net::ERR_ABORTED

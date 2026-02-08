@@ -1,0 +1,18 @@
+Total messages: 16 (Errors: 15, Warnings: 1)
+Returning 15 messages for level "error"
+
+[ERROR] Refused to apply style from 'http://localhost:3002/_next/static/css/app/layout.css?v=1770518128126' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/_next/static/chunks/app/layout.js:0
+[ERROR] Refused to execute script from 'http://localhost:3002/_next/static/chunks/app/layout.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/_next/static/chunks/main-app.js?v=1770518128126:0
+[ERROR] Refused to execute script from 'http://localhost:3002/_next/static/chunks/main-app.js?v=1770518128126' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/_next/static/chunks/app/template.js:0
+[ERROR] Refused to execute script from 'http://localhost:3002/_next/static/chunks/app/template.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/_next/static/chunks/app-pages-internals.js:0
+[ERROR] Refused to execute script from 'http://localhost:3002/_next/static/chunks/app-pages-internals.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/_next/static/chunks/app/page.js:0
+[ERROR] Refused to execute script from 'http://localhost:3002/_next/static/chunks/app/page.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/_next/static/chunks/app/not-found.js:0
+[ERROR] Refused to execute script from 'http://localhost:3002/_next/static/chunks/app/not-found.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/_next/static/chunks/app/global-error.js:0
+[ERROR] Refused to execute script from 'http://localhost:3002/_next/static/chunks/app/global-error.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ http://localhost:3002/:0

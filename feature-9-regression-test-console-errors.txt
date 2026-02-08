@@ -1,0 +1,15 @@
+Total messages: 13 (Errors: 13, Warnings: 0)
+
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/:0

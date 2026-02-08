@@ -1,0 +1,22 @@
+Total messages: 20 (Errors: 20, Warnings: 0)
+
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/contact/:0

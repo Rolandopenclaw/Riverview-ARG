@@ -1,14 +1,9 @@
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/contact/?_rsc=1wtp7 => [200] OK
-[GET] http://localhost:3000/contact/?_rsc=1gsox => [200] OK
-[POST] http://localhost:3000/api/employer/contact => [308] Permanent Redirect
-[POST] http://localhost:3000/api/employer/contact/ => [200] OK
-[POST] http://localhost:3000/api/chat => [308] Permanent Redirect
-[POST] http://localhost:3000/api/chat/ => [200] OK
+Feature #10 Regression Test - Network Requests
+===========================================
+Chat API Test:
+POST http://localhost:3000/api/chat => [308] Permanent Redirect
+POST http://localhost:3000/api/chat/ => [200] OK
+
+Server Logs:
+[Chat API] Bot response stored in database
+[Chat API] Chat message processed in 1259ms {

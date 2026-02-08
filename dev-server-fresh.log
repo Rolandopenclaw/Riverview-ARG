@@ -53,3 +53,35 @@
  ✓ Compiled in 360ms (3844 modules)
  GET /?_rsc=r3yhw 200 in 24ms
  GET /?_rsc=r3yhw 200 in 24ms
+ ○ Compiling /contact ...
+ ✓ Compiled /contact in 1060ms (3603 modules)
+ GET /contact 200 in 1313ms
+ GET / 200 in 60ms
+ ✓ Compiled /favicon.ico in 394ms (2382 modules)
+ GET /favicon.ico 200 in 429ms
+ ✓ Compiled /api/recoveries/historical in 193ms (2436 modules)
+ GET /api/recoveries/historical?limit=10 200 in 833ms
+ GET /api/recoveries/historical?limit=10 200 in 842ms
+ ✓ Compiled /eligibility-checker in 363ms (3702 modules)
+ GET /eligibility-checker 200 in 442ms
+ ✓ Compiled /states/[slug] in 343ms (3734 modules)
+ GET /states/north-carolina 200 in 854ms
+ ✓ Compiled /faq in 498ms (3782 modules)
+ GET /faq 200 in 562ms
+ ✓ Compiled /api/contact in 273ms (2501 modules)
+[Contact API] Submission #253 created in 301ms { company: 'Individual', email: 'test@example.com' }
+ POST /api/contact 200 in 598ms
+ ✓ Compiled in 76ms (1283 modules)
+ GET / 200 in 61ms
+ GET /api/recoveries/historical?limit=10 200 in 412ms
+ GET /api/recoveries/historical?limit=10 200 in 406ms
+ GET /api/recoveries/historical?limit=10 200 in 73ms
+ GET /eligibility-checker 200 in 28ms
+ GET / 200 in 27ms
+ GET /api/recoveries/historical?limit=10 200 in 2466ms
+ GET /api/recoveries/historical?limit=10 200 in 2463ms
+ GET / 200 in 25ms
+ GET /favicon.ico 200 in 12ms
+ GET /api/recoveries/historical?limit=10 200 in 194ms
+ GET /api/recoveries/historical?limit=10 200 in 192ms
+ GET /api/recoveries/historical?limit=10 200 in 210ms

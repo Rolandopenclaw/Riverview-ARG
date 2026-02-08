@@ -374,6 +374,12 @@
   }
   body {
     @apply bg-background text-foreground;
+    overflow-x: hidden;
+  }
+
+  /* Prevent buttons from causing horizontal overflow on small screens */
+  a, button {
+    max-width: 100%;
   }
 
   /*
@@ -420,6 +426,7 @@
      */
     scroll-behavior: smooth;
     scroll-padding-top: 100px;
+    overflow-x: hidden;
   }
 
   /*

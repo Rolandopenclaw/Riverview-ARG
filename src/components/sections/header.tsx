@@ -215,19 +215,19 @@ export function Header() {
         )}
 
         {/* Mobile menu with slide-in animation */}
-        <div
-          ref={menuContainerRef}
-          id="mobile-menu"
-          className={`fixed inset-y-0 right-0 w-full max-w-sm bg-white shadow-xl z-50 lg:hidden transform transition-transform duration-300 ease-out ${
-            mobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
-          }`}
-          role="menu"
-          aria-label="Mobile navigation"
-          style={{
-            paddingTop: 'env(safe-area-inset-top, 0px)',
-            paddingBottom: 'env(safe-area-inset-bottom, 0px)',
-          }}
-        >
+        {mobileMenuOpen && (
+          <div
+            ref={menuContainerRef}
+            id="mobile-menu"
+            className="fixed inset-y-0 right-0 w-full max-w-sm bg-white shadow-xl z-50 lg:hidden transform transition-transform duration-300 ease-out translate-x-0"
+            role="menu"
+            aria-label="Mobile navigation"
+            style={{
+              paddingTop: 'env(safe-area-inset-top, 0px)',
+              paddingBottom: 'env(safe-area-inset-bottom, 0px)',
+              willChange: 'transform',
+            }}
+          >
           <div className="flex flex-col h-full">
             <div className="flex items-center justify-between px-4 py-6 border-b border-gray-200">
               <Link href="/" onClick={closeMobileMenu}>
@@ -300,6 +300,7 @@ export function Header() {
             </div>
           </div>
         </div>
+        )}
       </nav>
     </header>
     </>

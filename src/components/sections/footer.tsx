@@ -76,16 +76,16 @@ export function Footer() {
             </div>
             <div className="flex space-x-6">
               <div className="flex items-center text-gray-300">
-                <Phone className="h-5 w-5 mr-2" aria-hidden="true" />
-                <a href="tel:+1-813-444-4241" className="hover:text-white">
+                <Phone className="h-5 w-5 mr-2 flex-shrink-0" aria-hidden="true" />
+                <a href="tel:+1-813-444-4241" className="hover:text-white break-all">
                   (813) 444-4241
                 </a>
               </div>
             </div>
             <div className="flex space-x-6">
               <div className="flex items-center text-gray-300">
-                <Mail className="h-5 w-5 mr-2" aria-hidden="true" />
-                <a href="mailto:contact@riverviewassetsrecoverygroup.com" className="hover:text-white">
+                <Mail className="h-5 w-5 mr-2 flex-shrink-0" aria-hidden="true" />
+                <a href="mailto:contact@riverviewassetsrecoverygroup.com" className="hover:text-white break-all">
                   contact@riverviewassetsrecoverygroup.com
                 </a>
               </div>

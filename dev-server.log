@@ -12,22 +12,55 @@
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
 [@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
- ✓ Ready in 1663ms
- ✓ Compiled /src/middleware in 194ms (404 modules)
+ ✓ Ready in 2s
+ ✓ Compiled /src/middleware in 173ms (404 modules)
  ○ Compiling / ...
- ✓ Compiled / in 1967ms (3458 modules)
- ✓ Compiled in 364ms (1191 modules)
- GET / 200 in 2554ms
+ ✓ Compiled / in 3.6s (3467 modules)
+ ✓ Compiled in 494ms (1191 modules)
+ GET / 200 in 4101ms
  ○ Compiling /favicon.ico ...
- ✓ Compiled /favicon.ico in 640ms (2299 modules)
- GET /favicon.ico 200 in 673ms
- ✓ Compiled /api/chat in 345ms (2354 modules)
-[Chat API] Created new chat session: session_1770549683083_q4yvl5z8vz
+ ✓ Compiled /favicon.ico in 3s (2299 modules)
+ GET /favicon.ico 200 in 2988ms
+ ✓ Compiled /faq in 459ms (3524 modules)
+ GET /faq/ 200 in 707ms
+ ✓ Compiled /states/[slug] in 433ms (3558 modules)
+ GET /states/florida/ 200 in 945ms
+ GET /states/alabama/ 200 in 28ms
+ GET /faq/ 200 in 48ms
+ ○ Compiling /counties/hillsborough ...
+ ✓ Compiled /counties/hillsborough in 566ms (3585 modules)
+County not found in database: Pasco
+County not found in database: Manatee
+ GET /counties/hillsborough/ 200 in 845ms
+ ⚠ Found a change in next.config.mjs. Restarting the server to apply the changes...
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+[@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
+ ✓ Ready in 1795ms
+ ✓ Compiled /src/middleware in 412ms (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 3.3s (3467 modules)
+ ✓ Compiled in 362ms (1191 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled /states/[slug] in 460ms (3480 modules)
+ GET /states/ohio?_rsc=12p2c 200 in 95ms
+ ○ Compiling /blog ...
+ ✓ Compiled /blog in 538ms (3537 modules)
+ GET /blog 200 in 594ms
+ ✓ Compiled /api/chat in 242ms (2315 modules)
+[Chat API] Created new chat session: session_1234567890_abcdefghij
 [Chat API] User message stored in database
 [Chat API] Sending request to N8N webhook: {
   url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
-  sessionId: 'session_1770549683083_q4yvl5z8vz',
-  messageLength: 65
+  sessionId: 'session_1234567890_abcdefghij',
+  messageLength: 4
 }
 [Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
     at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
@@ -53,12 +86,86 @@
     at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
     at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
 [Chat API] Bot response stored in database
-[Chat API] Chat message processed in 1966ms {
-  sessionId: 'session_1770549683083_q4yvl5z8vz',
-  messageLength: 65,
+[Chat API] Chat message processed in 1231ms {
+  sessionId: 'session_1234567890_abcdefghij',
+  messageLength: 4,
   responseLength: 100
 }
- POST /api/chat/ 200 in 2453ms
- ✓ Compiled /_not-found in 357ms (3534 modules)
- POST /api/chat/ 404 in 518ms
-[?25h
+ POST /api/chat 200 in 1526ms
+[Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'
+[Chat API] Created new chat session: session_test_12345
+[Chat API] User message stored in database
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  sessionId: 'session_test_12345',
+  messageLength: 21
+}
+[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
+    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:251:29)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
+    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
+    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
+    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
+    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
+[Chat API] Bot response stored in database
+[Chat API] Chat message processed in 1209ms {
+  sessionId: 'session_test_12345',
+  messageLength: 21,
+  responseLength: 100
+}
+ POST /api/chat 200 in 1217ms
+[Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'
+ ✓ Compiled /eligibility-checker in 436ms (3607 modules)
+ GET /eligibility-checker?_rsc=r1nd8 200 in 14ms

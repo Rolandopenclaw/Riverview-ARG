@@ -5,7 +5,7 @@ import { withSentryConfig } from "@sentry/nextjs";
 const nextConfig = {
   // Disable static export to enable middleware (required for subdomain routing)
   // output: 'export', // REMOVED: Middleware cannot work with static export
-  trailingSlash: true,
+  // trailingSlash: true, // REMOVED: Breaks API routes - causes 308 redirect + 404
 
   // Disable ESLint during builds (pre-existing linting issues)
   eslint: {

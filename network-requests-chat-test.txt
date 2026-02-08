@@ -1,0 +1,8 @@
+[GET] http://localhost:3000/api/geolocation => [308] Permanent Redirect
+[GET] http://localhost:3000/api/geolocation => [308] Permanent Redirect
+[GET] http://localhost:3000/api/geolocation => [FAILED] NS_BINDING_ABORTED
+[GET] http://localhost:3000/api/geolocation => [FAILED] NS_BINDING_ABORTED
+[GET] http://localhost:3000/api/geolocation => [308] Permanent Redirect
+[GET] http://localhost:3000/api/geolocation => [308] Permanent Redirect
+[POST] http://localhost:3000/api/chat => [308] Permanent Redirect
+[POST] http://localhost:3000/api/chat/ => [404] Not Found

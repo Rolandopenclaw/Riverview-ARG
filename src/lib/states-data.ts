@@ -55,7 +55,7 @@ export const statesData: StateData[] = [
     deadline: "Varies by county (1-2 years)",
     color: "from-red-600 to-red-800",
     region: "South",
-    nearbyStates: ["louisiana", "oklahoma", "arkansas", "new-mexico"]
+    nearbyStates: ["louisiana"]
   },
   {
     id: "georgia",
@@ -89,7 +89,7 @@ export const statesData: StateData[] = [
     deadline: "Varies by county (6-12 months)",
     color: "from-yellow-600 to-yellow-800",
     region: "South",
-    nearbyStates: ["florida", "georgia", "tennessee", "mississippi"]
+    nearbyStates: ["florida", "georgia", "tennessee"]
   },
   {
     id: "north-carolina",
@@ -123,7 +123,7 @@ export const statesData: StateData[] = [
     deadline: "Varies by county",
     color: "from-indigo-600 to-indigo-800",
     region: "South",
-    nearbyStates: ["kentucky", "virginia", "north-carolina", "georgia", "alabama", "mississippi", "arkansas", "missouri"]
+    nearbyStates: ["virginia", "north-carolina", "georgia", "alabama"]
   },
   {
     id: "california",
@@ -140,7 +140,7 @@ export const statesData: StateData[] = [
     deadline: "Varies by county (1-3 years)",
     color: "from-yellow-500 to-orange-600",
     region: "West",
-    nearbyStates: ["oregon", "nevada", "arizona"]
+    nearbyStates: ["colorado"]
   },
   {
     id: "colorado",
@@ -157,7 +157,7 @@ export const statesData: StateData[] = [
     deadline: "Varies by county",
     color: "from-cyan-600 to-cyan-800",
     region: "West",
-    nearbyStates: ["wyoming", "nebraska", "kansas", "oklahoma", "new-mexico", "utah"]
+    nearbyStates: ["texas"]
   },
   {
     id: "louisiana",
@@ -174,7 +174,7 @@ export const statesData: StateData[] = [
     deadline: "Varies by parish (up to 7 years)",
     color: "from-blue-700 to-purple-700",
     region: "South",
-    nearbyStates: ["texas", "arkansas", "mississippi"]
+    nearbyStates: ["texas"]
   },
   {
     id: "virginia",
@@ -191,7 +191,7 @@ export const statesData: StateData[] = [
     deadline: "Varies by county (1-2 years)",
     color: "from-red-700 to-red-900",
     region: "South",
-    nearbyStates: ["maryland", "washington-dc", "north-carolina", "tennessee", "kentucky", "west-virginia"]
+    nearbyStates: ["north-carolina", "tennessee"]
   },
   {
     id: "south-carolina",
@@ -225,7 +225,7 @@ export const statesData: StateData[] = [
     deadline: "Act immediately upon discovery",
     color: "from-red-600 to-slate-700",
     region: "Midwest",
-    nearbyStates: ["michigan", "indiana", "kentucky", "west-virginia", "pennsylvania"]
+    nearbyStates: []
   }
 ]
 

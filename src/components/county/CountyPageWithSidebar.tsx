@@ -18,9 +18,11 @@ export function CountyPageWithSidebar({ county, children }: CountyPageWithSideba
   return (
     <CountyPageWrapper county={county}>
       <div className="grid grid-cols-1 lg:grid-cols-[repeat(20,minmax(0,1fr))] gap-8">
-        {/* Main Content */}
+        {/* Main Content - with proper breathing room */}
         <div className="lg:col-span-17">
-          {children}
+          <div className="px-4 sm:px-6">
+            {children}
+          </div>
         </div>
 
         {/* Sidebar - hidden on mobile, visible on desktop */}

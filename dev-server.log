@@ -26,3 +26,6 @@
  GET /states/georgia 200 in 30ms
  GET /states/alabama 200 in 31ms
  ✓ Compiled in 1276ms (3367 modules)
+ ✓ Compiled in 475ms (1131 modules)
+ ✓ Compiled in 135ms (1131 modules)
+ ✓ Compiled in 151ms (1131 modules)

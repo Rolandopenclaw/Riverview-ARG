@@ -17,14 +17,14 @@ interface CountyPageWithSidebarProps {
 export function CountyPageWithSidebar({ county, children }: CountyPageWithSidebarProps) {
   return (
     <CountyPageWrapper county={county}>
-      <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
+      <div className="grid grid-cols-1 lg:grid-cols-[repeat(20,minmax(0,1fr))] gap-8">
         {/* Main Content */}
-        <div className="lg:col-span-3">
+        <div className="lg:col-span-17">
           {children}
         </div>
 
         {/* Sidebar */}
-        <div className="lg:col-span-1">
+        <div className="lg:col-span-3">
           <CountySidebar currentCountyId={county.id} />
         </div>
       </div>

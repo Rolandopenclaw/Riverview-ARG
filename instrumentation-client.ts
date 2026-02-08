@@ -1,5 +1,4 @@
 import * as Sentry from "@sentry/nextjs";
-import { replayIntegration } from "@sentry/nextjs";
 
 Sentry.init({
   dsn: process.env.NEXT_PUBLIC_SENTRY_DSN || "",
@@ -16,15 +15,14 @@ Sentry.init({
   // Capture Replay for errors
   replaysOnErrorSampleRate: 1.0, // 100% of errors
 
-  // Integrations
-  integrations: [
-    replayIntegration({
-      // Mask sensitive text
-      maskAllText: true,
-      // Block media elements
-      blockAllMedia: true,
-    }),
-  ],
+  // Replay configuration - Sentry automatically adds replay integration
+  // when replaysSessionSampleRate or replaysOnErrorSampleRate are set
+  replayOptions: {
+    // Mask sensitive text
+    maskAllText: true,
+    // Block media elements
+    blockAllMedia: true,
+  },
 
   // Single beforeSend hook that combines all filtering logic
   beforeSend(event, hint) {

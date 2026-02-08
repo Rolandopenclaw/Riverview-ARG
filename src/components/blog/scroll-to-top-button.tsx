@@ -50,7 +50,7 @@ export function ScrollToTopButton() {
       className={cn(
         // Base styling matching website design system
         'fixed bottom-24 right-8 z-[60]',
-        'h-12 w-12 rounded-full',
+        'h-[58px] w-[58px] rounded-full', // Feature #53: Match chat button size (58px)
         'bg-gradient-to-r from-blue-600 to-blue-700',
         'text-white shadow-lg hover:shadow-xl',
         'transition-all duration-300',
@@ -66,7 +66,7 @@ export function ScrollToTopButton() {
       aria-label="Scroll to top of page"
       title="Scroll to top"
     >
-      <ChevronUp className="h-5 w-5" aria-hidden="true" />
+      <ChevronUp className="h-6 w-6" aria-hidden="true" /> {/* Feature #53: Slightly larger icon */}
     </button>
   )
 }

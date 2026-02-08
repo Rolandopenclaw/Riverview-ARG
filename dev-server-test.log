@@ -25,3 +25,57 @@
  GET /favicon.ico 200 in 1902ms
  GET /api/recoveries/historical?limit=10 200 in 1577ms
  GET /api/recoveries/historical?limit=10 200 in 1635ms
+ ✓ Compiled in 228ms (1189 modules)
+ ✓ Compiled /_not-found in 445ms (3528 modules)
+ GET /?_rsc=r3yhw 200 in 513ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/a7b0ee44cd8300d9.webpack.hot-update.json 404 in 522ms
+ GET / 200 in 35ms
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ GET /_next/static/chunks/main-app.js?v=1770576965126 404 in 19ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 20ms
+ GET /_next/static/chunks/app/page.js 404 in 20ms
+ GET /_next/static/chunks/app/template.js 404 in 29ms
+ GET /_next/static/chunks/app/not-found.js 404 in 38ms
+ GET /_next/static/chunks/app/global-error.js 404 in 12ms
+ ✓ Compiled in 493ms (1190 modules)
+ ✓ Compiled in 295ms (1190 modules)
+[Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'
+ ✓ Compiled in 142ms (1190 modules)
+[Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'

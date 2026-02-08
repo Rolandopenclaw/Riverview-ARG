@@ -1,0 +1,45 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1502ms
+ ✓ Compiled /src/middleware in 69ms
+ ✓ Compiled (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 5.5s (3462 modules)
+ ○ Compiling /_not-found ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled /blog in 8s (3500 modules)
+ GET / 200 in 887ms
+ GET / 404 in 14107ms
+ GET /blog 200 in 4472ms
+ ✓ Compiled /favicon.ico in 244ms (2355 modules)
+(node:40700) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ GET /favicon.ico 200 in 302ms
+ GET / 200 in 95ms
+ GET / 200 in 25ms
+ ✓ Compiled /api/recoveries/historical in 340ms (2408 modules)
+ GET /api/recoveries/historical?limit=10 200 in 685ms
+ GET /api/recoveries/historical?limit=10 200 in 693ms
+ GET / 200 in 79ms
+ GET /api/recoveries/historical?limit=10 404 in 26ms
+ GET /api/recoveries/historical?limit=10 404 in 31ms
+ ○ Compiling /blog/[slug] ...
+ ✓ Compiled /blog/[slug] in 1019ms (3616 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/7165002a94c37467.webpack.hot-update.json 404 in 86ms
+ GET / 200 in 36ms
+ GET /blog/blog-post-1-what-are-surplus-funds?_rsc=d6knx 200 in 19ms
+ GET /api/recoveries/historical?limit=10 200 in 269ms
+ GET /api/recoveries/historical?limit=10 200 in 282ms
+ GET /blog 200 in 73ms

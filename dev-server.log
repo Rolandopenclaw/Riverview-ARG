@@ -4,8 +4,14 @@
 
  ⚠ Port 3000 is in use, trying 3001 instead.
  ⚠ Port 3001 is in use, trying 3002 instead.
+ ⚠ Port 3002 is in use, trying 3003 instead.
+ ⚠ Port 3003 is in use, trying 3004 instead.
+ ⚠ Port 3004 is in use, trying 3005 instead.
+ ⚠ Port 3005 is in use, trying 3006 instead.
+ ⚠ Port 3006 is in use, trying 3007 instead.
+ ⚠ Port 3007 is in use, trying 3008 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3002
+  - Local:        http://localhost:3008
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
@@ -13,19 +19,38 @@
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
 [@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
- ✓ Ready in 2.3s
- ✓ Compiled /src/middleware in 384ms (404 modules)
- ○ Compiling /states/[slug] ...
- ✓ Compiled /states/[slug] in 3.3s (3376 modules)
- ✓ Compiled in 356ms (1131 modules)
- GET /states/florida 200 in 4206ms
-<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
-<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
- GET /states/texas 200 in 40ms
- GET /states/california 200 in 30ms
- GET /states/georgia 200 in 30ms
- GET /states/alabama 200 in 31ms
- ✓ Compiled in 1276ms (3367 modules)
- ✓ Compiled in 475ms (1131 modules)
- ✓ Compiled in 135ms (1131 modules)
- ✓ Compiled in 151ms (1131 modules)
+ ✓ Ready in 1383ms
+ ✓ Compiled /src/middleware in 170ms (404 modules)
+ ○ Compiling /counties/dallas ...
+ ✓ Compiled /counties/dallas in 3.3s (3487 modules)
+ ✓ Compiled /_not-found in 305ms (3476 modules)
+ GET /counties/dallas 404 in 3971ms
+ ✓ Compiled /favicon.ico in 169ms (2332 modules)
+ GET /favicon.ico 200 in 204ms
+ ○ Compiling /counties/alachua ...
+ ✓ Compiled /counties/alachua in 731ms (3512 modules)
+ GET /counties/alachua 200 in 1033ms
+ ✓ Compiled /counties/clark in 314ms (3514 modules)
+County not found in database: Champaign
+County not found in database: Greene
+County not found in database: Miami
+ GET /counties/clark 200 in 433ms
+nd in 382ms (3361 modules)
+ GET /counties/alachua 404 in 845ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 766ms (3957 modules)
+ GET /_next/static/chunks/app-pages-internals.js 404 in 836ms
+ GET /_next/static/chunks/app/not-found.js 404 in 831ms
+ GET /_next/static/chunks/app/layout.js 404 in 831ms
+ GET /_next/static/chunks/app/template.js 404 in 830ms
+ GET /_next/static/chunks/app/global-error.js 404 in 830ms
+ GET /_next/static/css/app/layout.css?v=1770569529666 404 in 829ms
+ GET /_next/static/chunks/main-app.js?v=1770569529666 404 in 66ms
+ ○ Compiling / ...
+ ✓ Compiled / in 590ms (4087 modules)
+ GET / 200 in 693ms
+ ○ Compiling /counties/miami-dade ...
+ ✓ Compiled /counties/miami-dade in 1296ms (4192 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 1403ms

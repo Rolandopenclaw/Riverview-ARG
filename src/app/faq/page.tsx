@@ -5,12 +5,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { ReadingTime } from "@/components/ui/reading-time"
 import { ArrowRight, Phone } from "lucide-react"
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion"
+import { FAQAccordion } from "@/components/faq-accordion"
 
 export const metadata: Metadata = generateSEO({
   title: "Frequently Asked Questions - Surplus Funds Recovery in Florida",
@@ -205,27 +200,7 @@ export default function FAQPage() {
         {/* FAQ Categories */}
         <section className="py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="space-y-16">
-              {faqCategories.map((category) => (
-                <div key={category.title}>
-                  <h2 className="text-2xl font-bold text-gray-900 mb-8 pb-4 border-b border-gray-200">
-                    {category.title}
-                  </h2>
-                  <Accordion type="single" collapsible className="space-y-4">
-                    {category.faqs.map((faq, index) => (
-                      <AccordionItem key={index} value={`${category.title}-${index}`} className="bg-gray-50 px-6 rounded-lg border-0">
-                        <AccordionTrigger className="text-lg font-semibold text-gray-900 hover:text-blue-700 hover:no-underline">
-                          {faq.question}
-                        </AccordionTrigger>
-                        <AccordionContent className="text-gray-700 leading-relaxed">
-                          {faq.answer}
-                        </AccordionContent>
-                      </AccordionItem>
-                    ))}
-                  </Accordion>
-                </div>
-              ))}
-            </div>
+            <FAQAccordion categories={faqCategories} />
           </div>
         </section>
 

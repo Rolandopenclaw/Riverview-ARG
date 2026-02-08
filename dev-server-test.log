@@ -3,12 +3,25 @@
 > next dev
 
  ⚠ Port 3000 is in use, trying 3001 instead.
- ⚠ Port 3001 is in use, trying 3002 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3002
+  - Local:        http://localhost:3001
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
 
  ✓ Starting...
-[?25h
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1715ms
+ ✓ Compiled /src/middleware in 160ms (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 3.1s (3462 modules)
+ ✓ Compiled in 524ms (1189 modules)
+ GET / 200 in 3697ms
+(node:36990) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /api/recoveries/historical in 1547ms (2296 modules)
+ ✓ Compiled (2350 modules)
+ GET /favicon.ico 200 in 1902ms
+ GET /api/recoveries/historical?limit=10 200 in 1577ms
+ GET /api/recoveries/historical?limit=10 200 in 1635ms

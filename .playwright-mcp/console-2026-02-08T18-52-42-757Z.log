@@ -11,3 +11,4 @@
     at  (http://localhost:3000/_next/static/chunks/main-app.js?v=1770576763849:9:61)
 [    1806ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
 [   11359ms] [WARNING] [JavaScript Warning: "The resource at “http://localhost:3000/_next/static/media/4473ecc91f70f139-s.p.woff” preloaded with link preload was not used within a few seconds. Make sure all attributes of the preload tag are set correctly." {file: "http://localhost:3000/contact" line: 0}] @ http://localhost:3000/contact:0
+[   89242ms] [ERROR] Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery' @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37

@@ -85,3 +85,5 @@
  GET /api/recoveries/historical?limit=10 200 in 194ms
  GET /api/recoveries/historical?limit=10 200 in 192ms
  GET /api/recoveries/historical?limit=10 200 in 210ms
+ ⨯ Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery'
+[?25h

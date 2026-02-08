@@ -25,3 +25,57 @@
  ✓ Compiled /favicon.ico in 605ms (2300 modules)
  GET /favicon.ico 200 in 642ms
  ⨯ Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery'
+ ⨯ Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery'
+ ⨯ Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery'
+ ○ (pwa) PWA support is disabled.
+ ○ Compiling / ...
+ ⨯ Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery'
+ GET / 500 in 2397ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/favicon.ico'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/favicon.ico/route' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/favicon.ico/route.js', but to 'Error: Can't resolve '../../../../.next/server/app/favicon.ico/route' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/favicon.ico/route (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/favicon.ico/route.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+ ⨯ Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery'
+ GET / 500 in 15ms
+ ✓ Compiled /favicon.ico in 450ms (2336 modules)
+ GET /favicon.ico 500 in 479ms
+ ○ Compiling /faq ...
+ ⨯ Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery'
+ GET /faq 500 in 684ms
+ GET /favicon.ico 500 in 6ms
+ ✓ Compiled /faq in 312ms (1758 modules)
+ GET / 200 in 492ms
+ GET / 200 in 494ms
+ GET /faq 200 in 513ms
+ ✓ Compiled /_not-found in 456ms (4123 modules)
+ GET /_next/static/chunks/app-pages-internals.js 404 in 555ms
+ GET /_next/static/chunks/app/template.js 404 in 548ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 573ms
+ GET /_next/static/chunks/app/global-error.js 404 in 212ms
+ GET /_next/static/chunks/app/not-found.js 404 in 397ms
+ GET /_next/static/chunks/app/not-found.js 404 in 360ms
+ GET /_next/static/chunks/app/template.js 404 in 399ms
+ GET /_next/static/chunks/app/template.js 404 in 400ms
+ GET /_next/static/chunks/app/not-found.js 404 in 400ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 546ms
+ GET /_next/static/chunks/app/global-error.js 404 in 393ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 594ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 569ms
+ GET /_next/static/chunks/app/global-error.js 404 in 16ms
+ GET / 200 in 33ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 28ms
+ GET /_next/static/chunks/app/template.js 404 in 28ms
+ GET /_next/static/chunks/app/not-found.js 404 in 28ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 37ms
+ GET /_next/static/chunks/app/global-error.js 404 in 14ms
+[?25h

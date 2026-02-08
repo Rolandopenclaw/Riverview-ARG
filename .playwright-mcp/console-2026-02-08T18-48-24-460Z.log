@@ -1,0 +1,40 @@
+[     310ms] [ERROR] Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery' @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[     311ms] [ERROR] Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery' @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[     355ms] ModuleNotFoundError: Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery'
+    at getServerError (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/nodeStackFrames.js:40:15)
+    at _hydrate/_hydrate</</< (webpack-internal:///./node_modules/next/dist/client/index.js:797:43)
+    at sentryWrapped (webpack-internal:///./node_modules/@sentry/browser/build/npm/esm/dev/helpers.js:102:17)
+    at setTimeout handler*_wrapTimeFunction/< (webpack-internal:///./node_modules/@sentry/browser/build/npm/esm/dev/integrations/browserapierrors.js:101:21)
+    at _hydrate/_hydrate</< (webpack-internal:///./node_modules/next/dist/client/index.js:785:43)
+    at step (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:182:21)
+    at verb/< (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:163:51)
+    at asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:8:28)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at promise callback*asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:15:33)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at _async_to_generator/</< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:32:18)
+    at _async_to_generator/< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:21:16)
+    at _hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:871:21)
+    at hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:684:21)
+    at pageBootrap (webpack-internal:///./node_modules/next/dist/client/page-bootstrap.js:27:26)
+    at  (webpack-internal:///./node_modules/next/dist/client/next-dev.js:25:43)
+    at promise callback* (webpack-internal:///./node_modules/next/dist/client/next-dev.js:23:4)
+    at ./node_modules/next/dist/client/next-dev.js (http://localhost:3000/_next/static/chunks/fallback/main.js:820:1)
+    at options.factory (http://localhost:3000/_next/static/chunks/fallback/webpack.js:647:31)
+    at __webpack_require__ (http://localhost:3000/_next/static/chunks/fallback/webpack.js:37:33)
+    at __webpack_exec__ (http://localhost:3000/_next/static/chunks/fallback/main.js:2316:61)
+    at  (http://localhost:3000/_next/static/chunks/fallback/main.js:2317:53)
+    at webpackJsonpCallback (http://localhost:3000/_next/static/chunks/fallback/webpack.js:1195:46)
+    at  (http://localhost:3000/_next/static/chunks/fallback/main.js:9:61)
+[    5728ms] [ERROR] Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery' @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    5728ms] [ERROR] Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery' @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    5925ms] [ERROR] Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery' @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    5925ms] [ERROR] Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery' @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[   19185ms] [ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app-pages-internals.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[   19185ms] [WARNING] [JavaScript Warning: "Loading failed for the <script> with source “http://localhost:3000/_next/static/chunks/app-pages-internals.js”." {file: "http://localhost:3000/" line: 1}] @ http://localhost:3000/:1
+[   19188ms] [ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/not-found.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[   19188ms] [ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/template.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[   19189ms] [WARNING] [JavaScript Warning: "Loading failed for the <script> with source “http://localhost:3000/_next/static/chunks/app/not-found.js”." {file: "http://localhost:3000/" line: 1}] @ http://localhost:3000/:1
+[   19189ms] [WARNING] [JavaScript Warning: "Loading failed for the <script> with source “http://localhost:3000/_next/static/chunks/app/template.js”." {file: "http://localhost:3000/" line: 1}] @ http://localhost:3000/:1
+[   19202ms] [ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/global-error.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[   19203ms] [WARNING] [JavaScript Warning: "Loading failed for the <script> with source “http://localhost:3000/_next/static/chunks/app/global-error.js”." {file: "http://localhost:3000/" line: 1}] @ http://localhost:3000/:1

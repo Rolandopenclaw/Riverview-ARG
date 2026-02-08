@@ -22,3 +22,7 @@
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
  GET /states/texas 200 in 40ms
+ GET /states/california 200 in 30ms
+ GET /states/georgia 200 in 30ms
+ GET /states/alabama 200 in 31ms
+ ✓ Compiled in 1276ms (3367 modules)

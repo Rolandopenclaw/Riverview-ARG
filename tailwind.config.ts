@@ -16,6 +16,19 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        navy: {
+          50: '#E6E9F0',
+          100: '#CDD4E0',
+          200: '#A8B5C9',
+          300: '#8396B1',
+          400: '#5E7699',
+          500: '#395682',
+          600: '#253A5B',
+          700: '#1A2940',
+          800: '#001A33',
+          900: '#001022',
+          950: '#000811',
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

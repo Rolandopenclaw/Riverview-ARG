@@ -10,6 +10,7 @@ import { NoResults } from "@/components/states/no-results"
 import { statesData, getStatesBySearch, getStateById, getStatesByRegionFiltered, sortStates, SortOption, Region } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { HeroWithGeoDetection } from "@/components/sections/hero-with-geo-detection"
+import { HistoricalRecoveries } from "@/components/sections/historical-recoveries"
 import { PartnerLogos } from "@/components/sections/partner-logos"
 import { Testimonials } from "@/components/sections/testimonials"
 import { CaseStudies } from "@/components/sections/case-studies"
@@ -137,6 +138,9 @@ export default function Home() {
     <div className="min-h-screen">
       {/* Announcement Banner */}
       <AnnouncementBanner />
+
+      {/* Historical Recoveries - Recent Activity */}
+      <HistoricalRecoveries limit={10} autoRotate={true} rotationInterval={4} />
 
       {/* Hero Section with IP-based Geo-Detection */}
       <HeroWithGeoDetection />

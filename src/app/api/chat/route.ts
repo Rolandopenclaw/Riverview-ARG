@@ -274,15 +274,6 @@ export async function POST(request: NextRequest): Promise<NextResponse<SuccessRe
   const startTime = Date.now();
 
   try {
-    // Debug logging
-    console.log('[Chat API] N8N Configuration:', {
-      url: N8N_WEBHOOK_URL,
-      hasUsername: !!N8N_USERNAME,
-      hasPassword: !!N8N_PASSWORD,
-      usernameLength: N8N_USERNAME?.length,
-      passwordLength: N8N_PASSWORD?.length,
-    });
-
     // Check N8N configuration
     if (!N8N_WEBHOOK_URL) {
       console.error('[Chat API] N8N webhook URL not configured');

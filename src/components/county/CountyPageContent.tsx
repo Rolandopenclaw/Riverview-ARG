@@ -6,6 +6,7 @@ import { Breadcrumbs, NeighboringCounties, PopularCounties } from "@/components/
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Callout } from "@/components/ui/callout"
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, CountyPageWithSidebar } from "@/components/county"
 import {
   ArrowRight,
@@ -618,18 +619,20 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
             </div>
 
             <div className="mx-auto max-w-4xl">
-              <div className="space-y-8">
+              <Accordion type="single" collapsible className="w-full">
                 {faqs.map((faq, index) => (
-                  <div key={index} className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-3">
-                      {faq.question}
-                    </h3>
-                    <p className="text-gray-600 leading-relaxed">
-                      {faq.answer}
-                    </p>
-                  </div>
+                  <AccordionItem key={index} value={`item-${index}`}>
+                    <AccordionTrigger className="text-left hover:text-blue-600 hover:no-underline">
+                      <span className="text-lg font-semibold text-gray-900">{faq.question}</span>
+                    </AccordionTrigger>
+                    <AccordionContent>
+                      <p className="text-gray-600 leading-relaxed pt-2">
+                        {faq.answer}
+                      </p>
+                    </AccordionContent>
+                  </AccordionItem>
                 ))}
-              </div>
+              </Accordion>
             </div>
           </div>
         </section>

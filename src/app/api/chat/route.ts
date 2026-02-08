@@ -40,17 +40,18 @@ interface ChatRequest {
  * Type definition for N8N webhook request
  */
 interface N8NWebhookRequest {
-  message: string;
-  session_id: string;
-  visitor_name?: string;
-  visitor_email?: string;
-  timestamp: string;
+  chatInput: string;
+  sessionId: string;
+  visitorName?: string;
+  visitorEmail?: string;
+  timestamp?: string;
 }
 
 /**
- * Type definition for N8N response (JSONL format)
+ * Type definition for N8N response
  */
 interface N8NResponse {
+  output?: string;
   message?: string;
   text?: string;
   content?: string;
@@ -160,11 +161,10 @@ async function fetchN8NResponse(
   visitorEmail?: string
 ): Promise<string> {
   const requestBody: N8NWebhookRequest = {
-    message,
-    session_id: sessionId,
-    visitor_name: visitorName,
-    visitor_email: visitorEmail,
-    timestamp: new Date().toISOString(),
+    chatInput: message,
+    sessionId: sessionId,
+    visitorName: visitorName,
+    visitorEmail: visitorEmail,
   };
 
   console.log('[Chat API] Sending request to N8N webhook:', {
@@ -190,6 +190,7 @@ async function fetchN8NResponse(
     ]) as Response;
 
     if (!response.ok) {
+      console.error('[Chat API] N8N webhook HTTP error:', response.status, response.statusText);
       throw new Error(`N8N webhook returned ${response.status}: ${response.statusText}`);
     }
 
@@ -218,14 +219,15 @@ async function fetchN8NResponse(
 
         // Extract message from various possible fields
         const messageContent =
+          parsed.output ||
           parsed.message ||
           parsed.text ||
           parsed.content ||
           parsed.response ||
           '';
 
-        // Check if the message itself is an error
-        if (messageContent && messageContent.toLowerCase().includes('error in workflow')) {
+        // Check if the message itself is an error (case-insensitive check)
+        if (messageContent && /error\s+in\s+workflow/i.test(messageContent)) {
           console.error('[Chat API] N8N workflow error detected:', messageContent);
           return 'I apologize, but the chat service is experiencing technical difficulties. Please try again later.';
         }

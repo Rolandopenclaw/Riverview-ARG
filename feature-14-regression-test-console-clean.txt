@@ -1,0 +1,31 @@
+Feature #14 Regression Test - Console Output
+Date: Sat Feb  7 19:14:42 EST 2026
+URL: http://localhost:3000
+=================================================================
+
+Total messages: 13
+Errors: 0 (Sentry-related)
+Warnings: 4 (all geolocation-related, not Sentry)
+Sentry Errors: 0 ✅
+Sentry Warnings: 0 ✅
+
+Key Findings:
+- NO Sentry initialization errors
+- NO Sentry deprecation warnings
+- Sentry wrapper found in server logs: wrapRouteHandlerWithSentry.js
+- Application loads successfully
+- All features functional
+
+Console Messages (filtered):
+[INFO] React DevTools message (expected)
+[WARNING] Geolocation failures (unrelated to Sentry)
+[LOG] Clarity disabled in development (expected)
+[LOG] Performance tracking initialized (expected)
+
+Sentry Status: ✅ WORKING CORRECTLY
+- instrumentation.ts file loaded by Next.js
+- Sentry.init() called with proper configuration
+- No errors in development mode (Sentry configured to not send events)
+- Old config files exist but are not referenced in code
+
+

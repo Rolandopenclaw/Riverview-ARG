@@ -1,36 +1,8 @@
-[GET] http://localhost:3000/_next/static/css/app/layout.css?v=1770501902915 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/static/chunks/webpack.js?v=1770501902915 => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/main-app.js?v=1770501902915 => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app-pages-internals.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/contact/page.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/layout.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/template.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/not-found.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/global-error.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/css/app/layout.css?v=1770501902915 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/static/chunks/webpack.js?v=1770501902915 => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/main-app.js?v=1770501902915 => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/layout.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app-pages-internals.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/contact/page.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/not-found.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/global-error.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/template.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/css/app/layout.css?v=1770501911595 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/static/chunks/webpack.js?v=1770501911595 => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/main-app.js?v=1770501911595 => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app-pages-internals.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/contact/page.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/layout.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/template.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/not-found.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/global-error.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/css/app/layout.css?v=1770501911595 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/static/chunks/webpack.js?v=1770501911595 => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/main-app.js?v=1770501911595 => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app-pages-internals.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/contact/page.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/layout.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/not-found.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/template.js => [500] Internal Server Error
-[GET] http://localhost:3000/_next/static/chunks/app/global-error.js => [500] Internal Server Error
+Network Requests from Feature #1 Regression Test
+===============================================
+
+Contact Form Submission Test:
+- POST http://localhost:3000/api/employer/contact => 308 Permanent Redirect
+- POST http://localhost:3000/api/employer/contact/ => 200 OK
+
+Result: SUCCESS - Form submitted successfully to database

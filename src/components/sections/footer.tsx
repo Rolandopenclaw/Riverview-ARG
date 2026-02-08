@@ -74,26 +74,26 @@ export function Footer() {
                 />
               </div>
             </div>
-            <div className="flex space-x-6">
-              <div className="flex items-center text-gray-300">
+            <div className="flex flex-wrap gap-6">
+              <div className="flex items-center text-gray-300 min-w-0">
                 <Phone className="h-5 w-5 mr-2 flex-shrink-0" aria-hidden="true" />
-                <a href="tel:+1-813-444-4241" className="hover:text-white break-all">
+                <a href="tel:+1-813-444-4241" className="hover:text-white break-all min-w-0">
                   (813) 444-4241
                 </a>
               </div>
             </div>
-            <div className="flex space-x-6">
-              <div className="flex items-center text-gray-300">
+            <div className="flex flex-wrap gap-6">
+              <div className="flex items-center text-gray-300 min-w-0">
                 <Mail className="h-5 w-5 mr-2 flex-shrink-0" aria-hidden="true" />
-                <a href="mailto:contact@riverviewassetsrecoverygroup.com" className="hover:text-white break-all">
+                <a href="mailto:contact@riverviewassetsrecoverygroup.com" className="hover:text-white break-all min-w-0">
                   contact@riverviewassetsrecoverygroup.com
                 </a>
               </div>
             </div>
-            <div className="flex space-x-6">
-              <div className="flex items-center text-gray-300">
-                <MapPin className="h-5 w-5 mr-2" aria-hidden="true" />
-                <span>Florida, United States</span>
+            <div className="flex flex-wrap gap-6">
+              <div className="flex items-center text-gray-300 min-w-0">
+                <MapPin className="h-5 w-5 mr-2 flex-shrink-0" aria-hidden="true" />
+                <span className="break-all min-w-0">Florida, United States</span>
               </div>
             </div>
           </div>

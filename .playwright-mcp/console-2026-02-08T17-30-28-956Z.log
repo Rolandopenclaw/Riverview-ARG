@@ -1,0 +1,161 @@
+[     901ms] Error: Cannot find module './vendor-chunks/@opentelemetry.js'
+Require stack:
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/page.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/static-paths-worker.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/jest-worker/processChild.js
+    at getServerError (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/nodeStackFrames.js:40:15)
+    at _hydrate/_hydrate</</< (webpack-internal:///./node_modules/next/dist/client/index.js:797:43)
+    at setTimeout handler*_hydrate/_hydrate</< (webpack-internal:///./node_modules/next/dist/client/index.js:785:43)
+    at step (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:182:21)
+    at verb/< (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:163:51)
+    at asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:8:28)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at promise callback*asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:15:33)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at _async_to_generator/</< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:32:18)
+    at _async_to_generator/< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:21:16)
+    at _hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:871:21)
+    at hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:684:21)
+    at pageBootrap (webpack-internal:///./node_modules/next/dist/client/page-bootstrap.js:27:26)
+    at  (webpack-internal:///./node_modules/next/dist/client/next-dev.js:25:43)
+    at promise callback* (webpack-internal:///./node_modules/next/dist/client/next-dev.js:23:4)
+    at ./node_modules/next/dist/client/next-dev.js (http://localhost:3000/_next/static/chunks/main.js:831:1)
+    at options.factory (http://localhost:3000/_next/static/chunks/webpack.js:715:31)
+    at __webpack_require__ (http://localhost:3000/_next/static/chunks/webpack.js:37:33)
+    at __webpack_exec__ (http://localhost:3000/_next/static/chunks/main.js:2404:61)
+    at  (http://localhost:3000/_next/static/chunks/main.js:2405:53)
+    at webpackJsonpCallback (http://localhost:3000/_next/static/chunks/webpack.js:1387:46)
+    at  (http://localhost:3000/_next/static/chunks/main.js:9:61)
+[   17615ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:383
+[   18635ms] [ERROR] ./src/components/county/CountySidebar.tsx
+Error: 
+  x Unexpected token `aside`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/county/CountySidebar.tsx:11:1]
+ 11 | 
+ 12 | export function CountySidebar({ currentCountyId }: CountySidebarProps) {
+ 13 |   return (
+ 14 |     <aside role="complementary" aria-label="County page sidebar" className="space-y-6 hidden lg:block">
+    :      ^^^^^
+ 15 |       {/* Primary CTA */}
+ 16 |       <div className="sticky top-24">
+ 17 |         <div className="bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-lg p-6 shadow-lg">
+    `----
+
+Caused by:
+    Syntax Error @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[   20091ms] [ERROR] ./src/components/county/CountySidebar.tsx
+Error: 
+  x Unexpected token `aside`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/county/CountySidebar.tsx:11:1]
+ 11 | 
+ 12 | export function CountySidebar({ currentCountyId }: CountySidebarProps) {
+ 13 |   return (
+ 14 |     <aside role="complementary" aria-label="County page sidebar" className="space-y-6 hidden lg:block">
+    :      ^^^^^
+ 15 |       {/* Primary CTA */}
+ 16 |       <div className="sticky top-24">
+ 17 |         <div className="bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-lg p-6 shadow-lg">
+    `----
+
+Caused by:
+    Syntax Error @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[   20093ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: 
+  x Unexpected token `aside`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/county/CountySidebar.tsx:11:1]
+ 11 | 
+ 12 | export function CountySidebar({ currentCountyId }: CountySidebarProps) {
+ 13 |   return (
+ 14 |     <aside role="complementary" aria-label="County page sidebar" className="space-y-6 hidden lg:block">
+    :      ^^^^^
+ 15 |       {/* Primary CTA */}
+ 16 |       <div className="sticky top-24">
+ 17 |         <div className="bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-lg p-6 shadow-lg">
+    `----
+
+
+Caused by:
+    Syntax Error
+    at getServerError (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/nodeStackFrames.js:40:15)
+    at _hydrate/_hydrate</</< (webpack-internal:///./node_modules/next/dist/client/index.js:797:43)
+    at setTimeout handler*_hydrate/_hydrate</< (webpack-internal:///./node_modules/next/dist/client/index.js:785:43)
+    at step (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:182:21)
+    at verb/< (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:163:51)
+    at asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:8:28)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at promise callback*asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:15:33)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at _async_to_generator/</< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:32:18)
+    at _async_to_generator/< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:21:16)
+    at _hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:871:21)
+    at hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:684:21)
+    at pageBootrap (webpack-internal:///./node_modules/next/dist/client/page-bootstrap.js:27:26)
+    at  (webpack-internal:///./node_modules/next/dist/client/next-dev.js:25:43)
+    at promise callback* (webpack-internal:///./node_modules/next/dist/client/next-dev.js:23:4)
+    at ./node_modules/next/dist/client/next-dev.js (http://localhost:3000/_next/static/chunks/fallback/main.js:820:1)
+    at options.factory (http://localhost:3000/_next/static/chunks/fallback/webpack.js:647:31)
+    at __webpack_require__ (http://localhost:3000/_next/static/chunks/fallback/webpack.js:37:33)
+    at __webpack_exec__ (http://localhost:3000/_next/static/chunks/fallback/main.js:2316:61)
+    at  (http://localhost:3000/_next/static/chunks/fallback/main.js:2317:53)
+    at webpackJsonpCallback (http://localhost:3000/_next/static/chunks/fallback/webpack.js:1195:46)
+    at  (http://localhost:3000/_next/static/chunks/fallback/main.js:9:61)
+[   21450ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:381
+[   21967ms] Error: Cannot find module './vendor-chunks/@opentelemetry.js'
+Require stack:
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/page.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/static-paths-worker.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/jest-worker/processChild.js
+    at getServerError (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/nodeStackFrames.js:40:15)
+    at _hydrate/_hydrate</</< (webpack-internal:///./node_modules/next/dist/client/index.js:797:43)
+    at setTimeout handler*_hydrate/_hydrate</< (webpack-internal:///./node_modules/next/dist/client/index.js:785:43)
+    at step (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:182:21)
+    at verb/< (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:163:51)
+    at asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:8:28)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at promise callback*asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:15:33)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at _async_to_generator/</< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:32:18)
+    at _async_to_generator/< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:21:16)
+    at _hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:871:21)
+    at hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:684:21)
+    at pageBootrap (webpack-internal:///./node_modules/next/dist/client/page-bootstrap.js:27:26)
+    at  (webpack-internal:///./node_modules/next/dist/client/next-dev.js:25:43)
+    at promise callback* (webpack-internal:///./node_modules/next/dist/client/next-dev.js:23:4)
+    at ./node_modules/next/dist/client/next-dev.js (http://localhost:3000/_next/static/chunks/main.js:831:1)
+    at options.factory (http://localhost:3000/_next/static/chunks/webpack.js:715:31)
+    at __webpack_require__ (http://localhost:3000/_next/static/chunks/webpack.js:37:33)
+    at __webpack_exec__ (http://localhost:3000/_next/static/chunks/main.js:2404:61)
+    at  (http://localhost:3000/_next/static/chunks/main.js:2405:53)
+    at webpackJsonpCallback (http://localhost:3000/_next/static/chunks/webpack.js:1387:46)
+    at  (http://localhost:3000/_next/static/chunks/main.js:9:61)
+[   43557ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   44561ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   45562ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   46767ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   48573ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   53575ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   59203ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:381
+[   65244ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./src/hooks/useGeoDetection.ts:267
+[   74815ms] [WARNING] [JavaScript Warning: "The resource at “http://localhost:3000/_next/static/media/4473ecc91f70f139-s.p.woff” preloaded with link preload was not used within a few seconds. Make sure all attributes of the preload tag are set correctly." {file: "http://localhost:3000/states/alabama" line: 0}] @ http://localhost:3000/states/alabama:0

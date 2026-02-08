@@ -143,3 +143,5 @@ API Error - /api/recoveries/historical:  [NeonDbError: syntax error at or near "
  ✓ Compiled in 204ms (1193 modules)
  GET /?_rsc=r3yhw 200 in 110ms
  ✓ Compiled in 183ms (1193 modules)
+ ✓ Compiled in 305ms (1597 modules)
+[?25h

@@ -9,7 +9,7 @@ import ChatWidget from "@/components/ChatWidget";
 import { BackToTop } from "@/components/ui/back-to-top";
 import { ErrorProvider } from "@/components/error-provider";
 import { OfflineBanner } from "@/components/offline-banner";
-import { ThemeProvider } from "@/components/theme-provider";
+// Feature #54: Removed ThemeProvider - light theme only
 import { GA_MEASUREMENT_ID } from "@/lib/ga4";
 import Script from "next/script";
 import { GA4Tracker } from "@/components/analytics/GA4Tracker";
@@ -128,10 +128,7 @@ export default function RootLayout({
         )}
       </head>
       <body className={`${geistSans.variable} font-sans antialiased`}>
-        <ThemeProvider
-          defaultTheme="system"
-          storageKey="riverview-theme"
-        >
+        {/* Feature #54: Removed ThemeProvider - light theme only */}
         <a
           href="#main-content"
           className="skip-link"
@@ -174,7 +171,6 @@ export default function RootLayout({
         <ErrorProvider>
           <BackToTop />
         </ErrorProvider>
-        </ThemeProvider>
 
         {/* Feature #85: GA4 Route Change Tracking */}
         <Suspense fallback={null}>

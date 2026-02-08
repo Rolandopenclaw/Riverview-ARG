@@ -79,3 +79,49 @@
   path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'
 }
 <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'
+ ✓ Compiled in 938ms (1190 modules)
+ ✓ Compiled in 526ms (1190 modules)
+ ✓ Compiled in 2.2s (3446 modules)
+ ✓ Compiled in 518ms (3446 modules)
+ ✓ Compiled in 378ms (3446 modules)
+ ⨯ ./src/app/layout.tsx
+Error: 
+  [31mx[0m Unexpected token `html`. Expected jsx identifier
+     ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/layout.tsx[0m:94:1]
+ [2m 94[0m |   children: React.ReactNode;
+ [2m 95[0m | }>) {
+ [2m 96[0m |   return (
+ [2m 97[0m |     <html lang="en" suppressHydrationWarning>
+     : [31;1m     ^^^^[0m
+ [2m 98[0m |       <head>
+ [2m 99[0m |         <script
+ [2m100[0m |           type="application/ld+json"
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/layout.tsx
+ ✓ Compiled in 548ms (3443 modules)
+ ✓ Compiled in 109ms (1185 modules)
+ ✓ Compiled in 333ms (3443 modules)
+[Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'

@@ -1,8 +1,24 @@
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3000/ => [200] OK
+[GET] http://localhost:3000/_next/static/media/4473ecc91f70f139-s.p.woff => [200] OK
+[GET] http://localhost:3000/_next/static/css/app/layout.css?v=1770531482475 => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3000/_next/static/chunks/webpack.js?v=1770531482475 => [200] OK
+[GET] http://localhost:3000/_next/static/chunks/main-app.js?v=1770531482475 => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app-pages-internals.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app/page.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app/layout.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app/template.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app/not-found.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app/global-error.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/css/app/layout.css?v=1770531482475 => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1560518883-ce09059eeffa%3Fw%3D800%26h%3D600%26fit%3Dcrop&w=640&q=75 => [200] OK
+[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1579621970563-ebec7560ff3e%3Fw%3D800%26h%3D600%26fit%3Dcrop&w=640&q=75 => [200] OK
+[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1568605114967-8130f3a36994%3Fw%3D800%26h%3D600%26fit%3Dcrop&w=640&q=75 => [200] OK
+[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1512917774080-9991f1c4c750%3Fw%3D800%26h%3D600%26fit%3Dcrop&w=640&q=75 => [200] OK
+[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1580587771525-78b9dba3b914%3Fw%3D800%26h%3D600%26fit%3Dcrop&w=640&q=75 => [200] OK
+[GET] http://localhost:3000/_next/static/chunks/main-app.js?v=1770531482475 => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app/page.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app-pages-internals.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app/layout.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app/template.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app/not-found.js => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app/global-error.js => [404] Not Found

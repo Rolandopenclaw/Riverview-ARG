@@ -1,3 +1,8 @@
+[GET] http://localhost:3000/ => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3000/_next/static/webpack/2ca3c2bc96cafb17.webpack.hot-update.json => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3000/_next/static/webpack/2ca3c2bc96cafb17.webpack.hot-update.json => [404] Not Found
+[GET] http://localhost:3000/_next/static/webpack/2ca3c2bc96cafb17.webpack.hot-update.json => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3000/_next/static/webpack/2ca3c2bc96cafb17.webpack.hot-update.json => [404] Not Found
 [GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
 [GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
 [GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED

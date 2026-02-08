@@ -1,9 +1,2 @@
-Feature #10 Regression Test - Network Requests
-===========================================
-Chat API Test:
-POST http://localhost:3000/api/chat => [308] Permanent Redirect
-POST http://localhost:3000/api/chat/ => [200] OK
-
-Server Logs:
-[Chat API] Bot response stored in database
-[Chat API] Chat message processed in 1259ms {
+[POST] http://localhost:3000/api/employer/contact => [308] Permanent Redirect
+[POST] http://localhost:3000/api/employer/contact/ => [200] OK

@@ -1,2 +1,2 @@
-Total messages: 13 (Errors: 0, Warnings: 0)
-Returning 0 messages for level "warning"
+Total messages: 15 (Errors: 0, Warnings: 0)
+Returning 0 messages for level "error"

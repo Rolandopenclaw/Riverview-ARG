@@ -1,13 +1,6 @@
-Network Requests from Feature #4 Regression Test
-=================================================
+Network Requests:
+==================
+POST /api/employer/contact => [308] Permanent Redirect
+POST /api/employer/contact/ => [200] OK
 
-API Endpoint: POST /api/employer/contact
-
-Request Flow:
-1. POST http://localhost:3000/api/employer/contact => [308] Permanent Redirect
-2. POST http://localhost:3000/api/employer/contact/ => [200] OK
-
-Response Status: 200 OK
 API Endpoint Status: WORKING ✅
-
-Note: The 308 redirect is normal Next.js behavior for trailing slash normalization.

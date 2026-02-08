@@ -1,22 +1,9 @@
-Console Output from Feature #4 Regression Test
-================================================
+Console Output:
+=================
+- 0 Errors
+- 1 Warning (geolocation - unrelated)
 
-Total messages: 15 (Errors: 0, Warnings: 0)
-
-[LOG] [Performance] ✅ CLS: 0.00ms (good)
-[LOG] [Performance] ✅ CLS: 0.00ms (good)
-[LOG] [Performance] ✅ LCP: 904.00ms (good)
-[LOG] [Performance] ✅ LCP: 904.00ms (good)
-[INFO] Download the React DevTools for a better development experience
-[LOG] [Clarity] Clarity is disabled in development
-[LOG] [Performance] Core Web Vitals tracking initialized
-[LOG] [Clarity] Clarity is disabled in development
-[LOG] [Performance] Core Web Vitals tracking initialized
-[LOG] [Performance] ✅ FCP: 84.00ms (good)
-[LOG] [Performance] ✅ FCP: 84.00ms (good)
-[LOG] [Performance] ✅ TTFB: 46.50ms (good)
-[LOG] [Performance] ✅ TTFB: 46.50ms (good)
-[LOG] [Performance] ✅ LCP: 752.00ms (good)
-[LOG] [Performance] ✅ LCP: 752.00ms (good)
-
-Console Status: CLEAN ✅ (No errors or warnings)
+All performance metrics good:
+- FCP: 76.00ms (good)
+- TTFB: 21.20ms (good)
+- LCP: 532.00ms (good)

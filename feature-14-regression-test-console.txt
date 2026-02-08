@@ -89,8 +89,8 @@ Total messages: 14 (Errors: 1, Warnings: 4)
 [LOG] [Performance] Core Web Vitals tracking initialized @ webpack-internal:///(app-pages-browser)/./src/components/analytics/PerformanceTracker.tsx:33
 [LOG] [Clarity] Clarity is disabled in development @ webpack-internal:///(app-pages-browser)/./src/lib/clarity.ts:52
 [LOG] [Performance] Core Web Vitals tracking initialized @ webpack-internal:///(app-pages-browser)/./src/components/analytics/PerformanceTracker.tsx:33
-[LOG] [Performance] ✅ FCP: 104.00ms (good) @ webpack-internal:///(app-pages-browser)/./src/lib/performance.ts:142
-[LOG] [Performance] ✅ FCP: 104.00ms (good) @ webpack-internal:///(app-pages-browser)/./src/lib/performance.ts:142
-[LOG] [Performance] ✅ TTFB: 32.30ms (good) @ webpack-internal:///(app-pages-browser)/./src/lib/performance.ts:142
-[LOG] [Performance] ✅ TTFB: 32.30ms (good) @ webpack-internal:///(app-pages-browser)/./src/lib/performance.ts:142
+[LOG] [Performance] ✅ FCP: 100.00ms (good) @ webpack-internal:///(app-pages-browser)/./src/lib/performance.ts:142
+[LOG] [Performance] ✅ FCP: 100.00ms (good) @ webpack-internal:///(app-pages-browser)/./src/lib/performance.ts:142
+[LOG] [Performance] ✅ TTFB: 31.00ms (good) @ webpack-internal:///(app-pages-browser)/./src/lib/performance.ts:142
+[LOG] [Performance] ✅ TTFB: 31.00ms (good) @ webpack-internal:///(app-pages-browser)/./src/lib/performance.ts:142
 [ERROR] Geolocation error: GeolocationPositionError @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37

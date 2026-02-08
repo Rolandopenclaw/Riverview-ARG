@@ -2,98 +2,47 @@
 > florida.riverviewassetsrecovery@0.1.0 dev
 > next dev
 
- ⚠ Port 3000 is in use, trying 3001 instead.
- ⚠ Port 3001 is in use, trying 3002 instead.
- ⚠ Port 3002 is in use, trying 3003 instead.
- ⚠ Port 3003 is in use, trying 3004 instead.
- ⚠ Port 3004 is in use, trying 3005 instead.
- ⚠ Port 3005 is in use, trying 3006 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3006
+  - Local:        http://localhost:3000
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
 
  ✓ Starting...
-[@sentry/nextjs] It appears you've configured a `sentry.server.config.ts` file. Please ensure to put this file's content into the `register()` function of a Next.js instrumentation file instead. To ensure correct functionality of the SDK, `Sentry.init` must be called inside of an instrumentation file. Learn more about setting up an instrumentation file in Next.js: https://nextjs.org/docs/app/building-your-application/optimizing/instrumentation. You can safely delete the `sentry.server.config.ts` file afterward.
-[@sentry/nextjs] It seems like you don't have a global error handler set up. It is recommended that you add a 'global-error.js' file with Sentry instrumentation so that React rendering errors are reported to Sentry. Read more: https://docs.sentry.io/platforms/javascript/guides/nextjs/manual-setup/#react-render-errors-in-app-router (you can suppress this warning by setting SENTRY_SUPPRESS_GLOBAL_ERROR_HANDLER_FILE_WARNING=1 as environment variable)
-[@sentry/nextjs] It appears you've configured a `sentry.edge.config.ts` file. Please ensure to put this file's content into the `register()` function of a Next.js instrumentation file instead. To ensure correct functionality of the SDK, `Sentry.init` must be called inside of an instrumentation file. Learn more about setting up an instrumentation file in Next.js: https://nextjs.org/docs/app/building-your-application/optimizing/instrumentation. You can safely delete the `sentry.edge.config.ts` file afterward.
  ○ (pwa) PWA support is disabled.
-[@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about [?25h
-strumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
- ✓ Ready in 1230ms
- ✓ Compiled /src/middleware in 179ms (404 modules)
- ○ Compiling / ...
+[@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
+ ✓ Ready in 1318ms
+ ✓ Compiled /src/middleware in 379ms (404 modules)
+ ○ Compiling /faq ...
+ ✓ Compiled /faq in 3.1s (3385 modules)
+ ✓ Compiled in 461ms (1149 modules)
+ GET /faq/ 200 in 3575ms
+ ○ Compiling /favicon.ico ...
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
- ✓ Compiled / in 1846ms (2819 modules)
- ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET / 200 in 2260ms
- ✓ Compiled in 406ms (1220 modules)
- ✓ Compiled /favicon.ico in 200ms (1631 modules)
- GET /favicon.ico 200 in 234ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- G[?25h
-0 in 86ms
+ ✓ Compiled /favicon.ico in 3.2s (2259 modules)
+ GET /favicon.ico 200 in 3245ms
+ ✓ Compiled /contact in 400ms (3566 modules)
+ GET /contact/ 200 in 625ms
+ GET /favicon.ico 200 in 7ms
+ GET /faq/ 200 in 60ms
  GET /favicon.ico 200 in 6ms
- ✓ Compiled /contact in 431ms (2998 modules)
- ⚠ Unsupported metadata viewport is configured in metadata export in /contact/. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET /contact/ 200 in 514ms
- GET /favicon.ico 200 in 12ms
- ✓ Compiled /api/chat in 372ms (1771 modules)
-[Chat API] Created new chat session: session_1770355568963_gxb61a7gnt
-[Chat API] User message stored in database
-[Chat API] Sending request to N8N webhook: {
-  url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
-  sessionId: 'session_1770355568963_gxb61a7gnt',
-  messageLength: 46
-}
-[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
-    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:244:29)
-    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
-    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
-    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
-    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
-    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
-    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
-    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
-    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
-    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
-    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
-    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
-    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
-    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
-    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
-    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
-    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
-    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
-[Chat API] Bot response stored in database
-[Chat API] Chat message processed in 723ms {
-  sessionId: 'session_1770355568963_gxb61a7gnt',
-  messageLength: 46,
-  responseLength: 100
-}
- POST /api/chat/ 200 in 1151ms
- ✓ Compiled /api/employer/contact in 148ms (1773 modules)
-[Contact API] Submission #37 created in 98ms { company: 'Individual', email: 'test@feature11.com' }
- POST /api/employer/contact/ 200 in 263ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET / 200 in 85ms
+ GET /faq/ 200 in 45ms
+ GET /favicon.ico 200 in 6ms
+ ✓ Compiled /api/employer/contact in 372ms (2402 modules)
+[Contact API] Submission #143 created in 632ms { company: 'Individual', email: 'test@feature11.com' }
+ POST /api/employer/contact/ 200 in 1147ms
+ ○ Compiling / ...
+ ✓ Compiled / in 563ms (3786 modules)
+ GET / 200 in 767ms
  GET /favicon.ico 200 in 9ms
-[Chat API] Created new chat session: session_1770355570907_nbpj0ivrao
+ ✓ Compiled /api/chat in 256ms (2489 modules)
+[Chat API] Created new chat session: session_1770512263245_yx4yf9grl7e
 [Chat API] User message stored in database
 [Chat API] Sending request to N8N webhook: {
   url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
-  sessionId: 'session_1770355570907_nbpj0ivrao',
-  messageLength: 38
+  sessionId: 'session_1770512263245_yx4yf9grl7e',
+  messageLength: 36
 }
 [Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
     at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
@@ -119,475 +68,57 @@ Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
     at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
     at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
 [Chat API] Bot response stored in database
-[Chat API] Chat message processed in 693ms {
-  sessionId: 'session_1770355570907_nbpj0ivrao',
-  messageLength: 38,
+[Chat API] Chat message processed in 2507ms {
+  sessionId: 'session_1770512263245_yx4yf9grl7e',
+  messageLength: 36,
   responseLength: 100
 }
- POST /api/chat/ 200 in 698ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /contact/. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET /contact/ 200 in 32ms
- GET /favicon.ico 200 in 6ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET / 200 in 31ms
- GET /favicon.ico 200 in 6ms
- ○ Compiling /_not-found ...
- ✓ Compiled /_not-found in 819ms (2969 modules)
- ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET / 404 in 996ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/media/4473ecc91f70f139-s.p.woff. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/css/app/layout.css. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/main-app.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/app-pages-internals.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/app/not-found.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/app/layout.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET /_next/static/css/app/layout.css?v=1770357513810 404 in 35ms
- GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 45ms
- GET /_next/static/chunks/app/not-found.js 404 in 40ms
- GET /_next/static/chunks/app-pages-internals.js 404 in 40ms
- GET /_next/static/chunks/main-app.js?v=1770357513810 404 in 40ms
- GET /_next/static/chunks/app/layout.js 404 in 38ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/app/template.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET /_next/static/chunks/app/template.js 404 in 12ms
- ✓ Compiled /favicon.ico in 120ms (1718 modules)
- GET /favicon.ico 200 in 151ms
-[?25h
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ○ Compiling /_error ...
- ✓ Compiled /_error in 1156ms (3628 modules)
- POST /api/employer/contact/ 404 in 1412ms
-[Chat API] Created new chat session: test_session_1770355589629
-[Chat API] User message stored in database
-[Chat API] Sending request to N8N webhook: {
-  url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
-  sessionId: 'test_session_1770355589629',
-  messageLength: 29
-}
-[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
-    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:244:29)
-    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
-    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
-    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
-    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
-    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
-    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
-    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
-    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
-    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
-    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
-    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
-    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
-    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
-    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
-    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
-    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
-    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
-[Chat API] Bot response stored in database
-[Chat API] Chat message processed in 708ms {
-  sessionId: 'test_session_1770355589629',
-  messageLength: 29,
-  responseLength: 100
-}
- POST /api/chat/ 200 in 816ms
-[Chat API] Validation failed: { message: 'Message is required' }
- POST /api/chat/ 400 in 4ms
-[Chat API] Validation failed: { sessionId: 'Invalid session ID format' }
- POST /api/chat/ 400 in 4ms
-[Contact API] Submission #39 created in 102ms {
-  company: 'Test Company 1770355627817',
-  email: 'test_1770355627817@example.com'
-}
- POST /api/employer/contact/ 200 in 112ms
-[Contact API] Validation failed: { email: 'Invalid email address format' }
- POST /api/employer/contact/ 400 in 4ms
-[Contact API] Validation failed: { form: 'Invalid form submission format' }
- POST /api/employer/contact/ 400 in 4ms
-[Contact API] Submission #40 created in 33ms {
-  company: 'Individual',
-  email: 'individual_1770355627948@example.com'
-}
- POST /api/employer/contact/ 200 in 36ms
- GET /api/employer/contact/ 405 in 3ms
-[Chat API] Created new chat session: test_session_1770355627994
-[Chat API] User message stored in database
-[Chat API] Sending request to N8N webhook: {
-  url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
-  sessionId: 'test_session_1770355627994',
-  messageLength: 29
-}
-[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
-    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:244:29)
-    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
-    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
-    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
-    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
-    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
-    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
-    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
-    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
-    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
-    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
-    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
-    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
-    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
-    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
-    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
-    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
-    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
-[Chat API] Bot response stored in database
-[Chat API] Chat message processed in 651ms {
-  sessionId: 'test_session_1770355627994',
-  messageLength: 29,
-  responseLength: 100
-}
- POST /api/chat/ 200 in 655ms
-[Chat API] Validation failed: { message: 'Message is required' }
- POST /api/chat/ 400 in 5ms
-[Chat API] Validation failed: { sessionId: 'Invalid session ID format' }
- POST /api/chat/ 400 in 4ms
-[Contact API] Submission #52 created in 111ms {
-  company: 'Test Company 1770355679651',
-  email: 'test_1770355679651@example.com'
-}
- POST /api/employer/contact/ 200 in 117ms
-[Contact API] Validation failed: { email: 'Invalid email address format' }
- POST /api/employer/contact/ 400 in 4ms
-[Contact API] Validation failed: { form: 'Invalid form submission format' }
- POST /api/employer/contact/ 400 in 3ms
-[Contact API] Submission #53 created in 32ms {
-  company: 'Individual',
-  email: 'individual_1770355679790@example.com'
-}
- POST /api/employer/contact/ 200 in 37ms
- GET /api/employer/contact/ 405 in 4ms
-[Chat API] Created new chat session: test_session_1770355679837
-[Chat API] User message stored in database
-[Chat API] Sending request to N8N webhook: {
-  url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
-  sessionId: 'test_session_1770355679837',
-  messageLength: 29
-}
-[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
-    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:244:29)
-    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
-    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
-    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
-    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
-    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
-    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
-    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
-    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
-    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
-    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
-    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
-    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
-    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
-    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
-    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
-    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
-    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
-[Chat API] Bot response stored in database
-[Chat API] Chat message processed in 609ms {
-  sessionId: 'test_session_1770355679837',
-  messageLength: 29,
-  responseLength: 100
-}
- POST /api/chat/ 200 in 614ms
-[Chat API] Validation failed: { message: 'Message is required' }
- POST /api/chat/ 400 in 4ms
-[Chat API] Validation failed: { sessionId: 'Invalid session ID format' }
- POST /api/chat/ 400 in 5ms
-[Contact API] Submission #65 created in 96ms {
-  company: 'Test Company 1770355688788',
-  email: 'test_1770355688788@example.com'
-}
- POST /api/employer/contact/ 200 in 101ms
-[Contact API] Validation failed: { email: 'Invalid email address format' }
- POST /api/employer/contact/ 400 in 4ms
-[Contact API] Validation failed: { form: 'Invalid form submission format' }
- POST /api/employer/contact/ 400 in 4ms
-[Contact API] Submission #66 created in 35ms {
-  company: 'Individual',
-  email: 'individual_1770355688909@example.com'
-}
- POST /api/employer/contact/ 200 in 39ms
- GET /api/employer/contact/ 405 in 3ms
-[Chat API] Created new chat session: test_session_1770355688958
-[Chat API] User message stored in database
-[Chat API] Sending request to N8N webhook: {
-  url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
-  sessionId: 'test_session_1770355688958',
-  messageLength: 29
-}
-[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
-    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:244:29)
-    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
-    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
-    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
-    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
-    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
-    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
-    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
-    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
-    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
-    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
-    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
-    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
-    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
-    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
-    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
-    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
-    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
-[Chat API] Bot response stored in database
-[Chat API] Chat message processed in 638ms {
-  sessionId: 'test_session_1770355688958',
-  messageLength: 29,
-  responseLength: 100
-}
- POST /api/chat/ 200 in 642ms
-[Chat API] Validation failed: { message: 'Message is required' }
- POST /api/chat/ 400 in 4ms
-[Chat API] Validation failed: { sessionId: 'Invalid session ID format' }
- POST /api/chat/ 400 in 4ms
-[Contact API] Submission #78 created in 98ms {
-  company: 'Test Company 1770355701280',
-  email: 'test_1770355701280@example.com'
-}
- POST /api/employer/contact/ 200 in 102ms
-[Contact API] Validation failed: { email: 'Invalid email address format' }
- POST /api/employer/contact/ 400 in 4ms
-[Contact API] Validation failed: { form: 'Invalid form submission format' }
- POST /api/employer/contact/ 400 in 4ms
-[Contact API] Submission #79 created in 30ms {
-  company: 'Individual',
-  email: 'individual_1770355701401@example.com'
-}
- POST /api/employer/contact/ 200 in 34ms
- GET /api/employer/contact/ 405 in 4ms
-[Chat API] Created new chat session: test_session_1770355701445
-[Chat API] User message stored in database
-[Chat API] Sending request to N8N webhook: {
-  url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
-  sessionId: 'test_session_1770355701445',
-  messageLength: 29
-}
-[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
-    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:244:29)
-    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
-    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
-    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
-    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
-    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
-    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
-    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
-    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
-    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
-    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
-    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
-    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
-    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
-    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
-    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
-    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
-    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
-[Chat API] Bot response stored in database
-[Chat API] Chat message processed in 746ms {
-  sessionId: 'test_session_1770355701445',
-  messageLength: 29,
-  responseLength: 100
-}
- POST /api/chat/ 200 in 751ms
-[Chat API] Validation failed: { message: 'Message is required' }
- POST /api/chat/ 400 in 3ms
-[Chat API] Validation failed: { sessionId: 'Invalid session ID format' }
- POST /api/chat/ 400 in 3ms
-[Contact API] Submission #91 created in 102ms {
-  company: 'Test Company 1770355787020',
-  email: 'test_1770355787020@example.com'
-}
- POST /api/employer/contact/ 200 in 108ms
-[Contact API] Validation failed: { email: 'Invalid email address format' }
- POST /api/employer/contact/ 400 in 4ms
-[Contact API] Validation failed: { form: 'Invalid form submission format' }
- POST /api/employer/contact/ 400 in 4ms
-[Contact API] Submission #92 created in 53ms {
-  company: 'Individual',
-  email: 'individual_1770355787146@example.com'
-}
- POST /api/employer/contact/ 200 in 57ms
- GET /api/employer/contact/ 405 in 3ms
-[Chat API] Created new chat session: test_session_1770355787211
-[Chat API] User message stored in database
-[Chat API] Sending request to N8N webhook: {
-  url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
-  sessionId: 'test_session_1770355787211',
-  messageLength: 29
-}
-[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
-    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:244:29)
-    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
-    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
-    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
-    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
-    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
-    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
-    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
-    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
-    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
-    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
-    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
-    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
-    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
-    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
-    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
-    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
-    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
-[Chat API] Bot response stored in database
-[Chat API] Chat message processed in 779ms {
-  sessionId: 'test_session_1770355787211',
-  messageLength: 29,
-  responseLength: 100
-}
- POST /api/chat/ 200 in 783ms
-[Chat API] Validation failed: { message: 'Message is required' }
- POST /api/chat/ 400 in 4ms
-[Chat API] Validation failed: { sessionId: 'Invalid session ID format' }
- POST /api/chat/ 400 in 4ms
-[Contact API] Submission #104 created in 92ms {
-  company: 'Test Company 1770355804610',
-  email: 'test_1770355804610@example.com'
-}
- POST /api/employer/contact/ 200 in 96ms
-[Contact API] Validation failed: { email: 'Invalid email address format' }
- POST /api/employer/contact/ 400 in 5ms
-[Contact API] Validation failed: { form: 'Invalid form submission format' }
- POST /api/employer/contact/ 400 in 3ms
-[Contact API] Submission #105 created in 29ms {
-  company: 'Individual',
-  email: 'individual_1770355804725@example.com'
-}
- POST /api/employer/contact/ 200 in 32ms
- GET /api/employer/contact/ 405 in 5ms
-[Chat API] Created new chat session: test_session_1770355804768
-[Chat API] User message stored in database
-[Chat API] Sending request to N8N webhook: {
-  url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
-  sessionId: 'test_session_1770355804768',
-  messageLength: 29
-}
-[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
-    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:244:29)
-    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
-    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
-    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
-    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
-    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
-    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
-    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
-    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
-    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
-    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
-    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
-    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
-    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
-    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
-    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
-    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
-    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
-    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
-[Chat API] Bot response stored in database
-[Chat API] Chat message processed in 672ms {
-  sessionId: 'test_session_1770355804768',
-  messageLength: 29,
-  responseLength: 100
-}
- POST /api/chat/ 200 in 677ms
-[Chat API] Validation failed: { message: 'Message is required' }
- POST /api/chat/ 400 in 4ms
-[Chat API] Validation failed: { sessionId: 'Invalid session ID format' }
- POST /api/chat/ 400 in 4ms
- ○ Compiling /test-split-panel-form ...
- ✓ Compiled /test-split-panel-form in 1109ms (3573 modules)
- ⚠ Unsupported metadata viewport is configured in metadata export in /test-split-panel-form/. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET /test-split-panel-form/ 200 in 1310ms
- ✓ Compiled /favicon.ico in 153ms (1761 modules)
- GET /favicon.ico 200 in 183ms
- ✓ Compiled /api/employer/contact in 248ms (1815 modules)
-[Contact API] Submission #116 created in 184ms {
-  company: 'TEST_F6_Regression_12345',
-  email: 'test_f6_regression@example.com'
-}
- POST /api/employer/contact/ 200 in 476ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /test-split-panel-form/. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET /test-split-panel-form/ 200 in 91ms
- GET /favicon.ico 200 in 26ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET / 200 in 118ms
- ✓ Compiled /_not-found in 250ms (1731 modules)
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/media/4473ecc91f70f139-s.p.woff. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/css/app/layout.css. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/main-app.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/app-pages-internals.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/app/page.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/app/layout.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET /_next/static/css/app/layout.css?v=1770357526177 404 in 352ms
- GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 358ms
- GET /_next/static/chunks/app-pages-internals.js 404 in 356ms
- GET /_next/static/chunks/app/page.js 404 in 349ms
- GET /_next/static/chunks/main-app.js?v=1770357526177 404 in 356ms
- GET /_next/static/chunks/app/layout.js 404 in 347ms
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/app/template.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- ⚠ Unsupported metadata viewport is configured in metadata export in /_next/static/chunks/app/not-found.js. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
- GET /_next/static/chunks/app/template.js 404 in 15ms
+ POST /api/chat/ 200 in 2786ms
+ GET / 200 in 67ms
+ GET /favicon.ico 200 in 7ms
  ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
- GET /_next/static/chunks/app/not-found.js 404 in 23ms
- ✓ Compiled /favicon.ico in 123ms (1763 modules)
- GET /favicon.ico 200 in 149ms
-[?25h
+ GET /contact/?_rsc=1gsox 200 in 8ms
+ GET /favicon.ico 200 in 6ms
+ GET /contact/ 200 in 34ms
+ GET /favicon.ico 200 in 5ms
+ GET / 200 in 38ms
+ GET /favicon.ico 200 in 5ms
+[Contact API] Submission #155 created in 196ms { company: 'Individual', email: 'test@example.com' }
+ POST /api/employer/contact/ 200 in 204ms
+[Chat API] Created new chat session: session_1770512389082_90ijk9tj20c
+[Chat API] User message stored in database
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
+  sessionId: 'session_1770512389082_90ijk9tj20c',
+  messageLength: 54
+}
+[Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
+    at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:244:29)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
+    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
+    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
+    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
+    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
+[Chat API] Bot response stored in database
+[Chat API] Chat message processed in 2121ms {
+  sessionId: 'session_1770512389082_90ijk9tj20c',
+  messageLength: 54,
+  responseLength: 100
+}
+ POST /api/chat/ 200 in 2138ms

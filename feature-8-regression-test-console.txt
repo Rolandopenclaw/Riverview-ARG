@@ -1,2 +1,3 @@
-Total messages: 15 (Errors: 0, Warnings: 0)
-Returning 0 messages for level "error"
+Feature #8 Regression Test - Console Output
+Total console errors: 0
+Total console warnings: 0 (related to feature)

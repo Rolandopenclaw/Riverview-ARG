@@ -1,8 +1,4 @@
-Network Requests from Feature #1 Regression Test
-===============================================
-
-Contact Form Submission Test:
-- POST http://localhost:3000/api/employer/contact => 308 Permanent Redirect
-- POST http://localhost:3000/api/employer/contact/ => 200 OK
-
-Result: SUCCESS - Form submitted successfully to database
+[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
+[GET] http://localhost:3000/api/geolocation => [FAILED] net::ERR_ABORTED
+[POST] http://localhost:3000/api/employer/contact => [308] Permanent Redirect
+[POST] http://localhost:3000/api/employer/contact/ => [200] OK

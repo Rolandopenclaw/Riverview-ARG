@@ -1,0 +1,3 @@
+Feature #8 Regression Test - Network Requests
+POST /api/employer/contact => [308] Permanent Redirect
+POST /api/employer/contact/ => [200] OK

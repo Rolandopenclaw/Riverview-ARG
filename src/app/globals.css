@@ -713,6 +713,61 @@
       animation: none;
     }
   }
+
+  /*
+   * Feature #43: Accordion open/close animations
+   *
+   * Smooth animations for accordion content opening and closing.
+   * Uses height transition for natural expansion/collapse effect.
+   * Duration: 300ms with ease-in-out timing for polished feel.
+   */
+  .animate-accordion-down {
+    animation: accordion-down 300ms ease-out;
+  }
+
+  .animate-accordion-up {
+    animation: accordion-up 300ms ease-out;
+  }
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+      opacity: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+      opacity: 1;
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+      opacity: 1;
+    }
+    to {
+      height: 0;
+      opacity: 0;
+    }
+  }
+
+  /* Respect reduced motion preference - disable accordion animations */
+  @media (prefers-reduced-motion: reduce) {
+    .animate-accordion-down,
+    .animate-accordion-up {
+      animation: none;
+    }
+
+    .animate-accordion-down {
+      height: var(--radix-accordion-content-height);
+      opacity: 1;
+    }
+
+    .animate-accordion-up {
+      height: 0;
+      opacity: 0;
+    }
+  }
 }
 
 /*

@@ -508,6 +508,16 @@
 }
 
 @layer components {
+  /*
+   * Feature #47: Hide county sidebar on mobile devices
+   * County sidebar should be hidden on screens smaller than 1024px (lg breakpoint)
+   */
+  @media (max-width: 1023px) {
+    aside[role="complementary"][aria-label="County page sidebar"] {
+      display: none !important;
+    }
+  }
+
   .animate-scroll-banner {
     animation: scroll-banner 80s linear infinite;
   }

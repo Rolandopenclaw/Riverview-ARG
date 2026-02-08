@@ -11,7 +11,7 @@ interface CountySidebarProps {
 
 export function CountySidebar({ currentCountyId }: CountySidebarProps) {
   return (
-    <aside role="complementary" aria-label="County page sidebar" className="space-y-6">
+    <aside role="complementary" aria-label="County page sidebar" className="space-y-6 hidden lg:block">
       {/* Primary CTA */}
       <div className="sticky top-24">
         <div className="bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-lg p-6 shadow-lg">

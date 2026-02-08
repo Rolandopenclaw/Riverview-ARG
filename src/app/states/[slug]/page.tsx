@@ -1,7 +1,7 @@
 import { getStateBySlug, statesData, getNearbyStates } from "@/lib/states-data"
 import { notFound } from "next/navigation"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, MapPin, Users, Clock, FileText, CheckCircle2 } from "lucide-react"
+import { ArrowRight, MapPin, Users, Clock, FileText, CheckCircle2, Phone } from "lucide-react"
 import Link from "next/link"
 import { Breadcrumbs, generateStateBreadcrumbs } from "@/components/seo"
 import { NearbyStates } from "@/components/states/nearby-states"
@@ -59,7 +59,7 @@ export default function StatePage({ params }: StatePageProps) {
       <section className={`relative bg-gradient-to-br ${state.color} py-16 sm:py-24`}>
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <Link href="/" className="inline-block text-white/80 hover:text-white text-sm mb-6">
+            <Link href="/#select-state" className="inline-block text-white/80 hover:text-white text-sm mb-6">
               ← Back to all states
             </Link>
             <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -78,7 +78,7 @@ export default function StatePage({ params }: StatePageProps) {
               </Button>
               <Button size="lg" variant="phone" asChild>
                 <Link href="tel:+1-813-444-4241">
-                  <MapPin className="mr-2 h-4 w-4" />
+                  <Phone className="mr-2 h-4 w-4" />
                   Call (813) 444-4241
                 </Link>
               </Button>
@@ -144,20 +144,32 @@ export default function StatePage({ params }: StatePageProps) {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mb-8">
-              Top {state.name} {countiesTerm} We Serve
+              Some {state.name} {countiesTerm} We Serve
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {state.topCounties.map((county) => (
-                <div
-                  key={county}
-                  className="bg-white rounded-lg p-4 border border-gray-200 hover:border-blue-500 transition-colors"
-                >
-                  <div className="flex items-center gap-2">
-                    <MapPin className="h-5 w-5 text-blue-600 flex-shrink-0" />
-                    <span className="font-semibold text-gray-900">{county} {countyTerm}</span>
-                  </div>
-                </div>
-              ))}
+              {state.topCounties.map((county) => {
+                const countySlug = county.toLowerCase().replace(/\s+/g, '-')
+                return (
+                  <Link
+                    key={county}
+                    href={`/counties/${countySlug}`}
+                    className="bg-white rounded-lg p-4 border border-gray-200 hover:border-blue-500 transition-colors block"
+                  >
+                    <div className="flex items-center gap-2">
+                      <MapPin className="h-5 w-5 text-blue-600 flex-shrink-0" />
+                      <span className="font-semibold text-gray-900">{county} {countyTerm}</span>
+                    </div>
+                  </Link>
+                )
+              })}
+            </div>
+            <div className="mt-8 text-center">
+              <Button size="lg" variant="outline" asChild>
+                <Link href={`/counties?state=${state.slug}`}>
+                  Browse All {countiesTerm}
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Link>
+              </Button>
             </div>
           </div>
         </div>
@@ -241,23 +253,6 @@ export default function StatePage({ params }: StatePageProps) {
         </div>
       </section>
 
-      {/* More States CTA */}
-      <section className="py-16 bg-gray-50">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8 text-center">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Looking for a Different State?
-          </h2>
-          <p className="text-gray-600 mb-6">
-            We serve {statesData.length} states across the nation.
-          </p>
-          <Button variant="outline" asChild>
-            <Link href="/">
-              View All States
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
-          </Button>
-        </div>
-      </section>
     </div>
   )
 }

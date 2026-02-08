@@ -1,9 +1,0 @@
-Console Output:
-=================
-- 0 Errors
-- 1 Warning (geolocation - unrelated)
-
-All performance metrics good:
-- FCP: 76.00ms (good)
-- TTFB: 21.20ms (good)
-- LCP: 532.00ms (good)

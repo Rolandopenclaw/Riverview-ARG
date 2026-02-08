@@ -2,9 +2,8 @@
 > florida.riverviewassetsrecovery@0.1.0 dev
 > next dev
 
- ⚠ Port 3000 is in use, trying 3001 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3001
+  - Local:        http://localhost:3000
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
@@ -12,24 +11,16 @@
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
 [@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
- ✓ Ready in 2.5s
- ✓ Compiled /src/middleware in 399ms (404 modules)
- ○ Compiling / ...
- ✓ Compiled / in 3.5s (3531 modules)
- ✓ Compiled in 513ms (1223 modules)
- GET / 200 in 4031ms
- ○ Compiling /favicon.ico ...
-<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
-<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
- ✓ Compiled /favicon.ico in 3.5s (2331 modules)
- GET /favicon.ico 200 in 3514ms
- ✓ Compiled /api/chat in 359ms (2386 modules)
-[Chat API] Created new chat session: session_1770533623222_jxncqtc0tka
+ ✓ Ready in 1429ms
+ ✓ Compiled /src/middleware in 163ms (404 modules)
+ ○ Compiling /api/chat ...
+ ✓ Compiled /api/chat in 739ms (817 modules)
+[Chat API] Created new chat session: test_session_1770549329618
 [Chat API] User message stored in database
 [Chat API] Sending request to N8N webhook: {
-  url: 'https://n8n.lowcodedesigners.com/webhook/ed8b3506-0c9b-4097-9b6d-6c2aa61ebd6e/chat',
-  sessionId: 'session_1770533623222_jxncqtc0tka',
-  messageLength: 43
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  sessionId: 'test_session_1770549329618',
+  messageLength: 48
 }
 [Chat API] N8N webhook error: Error: N8N webhook returned 500: Internal Server Error
     at fetchN8NResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:108:19)
@@ -55,11 +46,21 @@
     at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
     at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13)
 [Chat API] Bot response stored in database
-[Chat API] Chat message processed in 1050ms {
-  sessionId: 'session_1770533623222_jxncqtc0tka',
-  messageLength: 43,
+[Chat API] Chat message processed in 2345ms {
+  sessionId: 'test_session_1770549329618',
+  messageLength: 48,
   responseLength: 100
 }
- POST /api/chat/ 200 in 1524ms
- GET / 200 in 199ms
- GET /favicon.ico 200 in 11ms
+ POST /api/chat/ 200 in 3286ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1969ms (3516 modules)
+ HEAD / 200 in 2327ms
+ ✓ Compiled in 461ms (1191 modules)
+ GET / 200 in 31ms
+ ✓ Compiled /favicon.ico in 210ms (2354 modules)
+ GET /favicon.ico 200 in 243ms
+ ✓ Compiled /contact in 483ms (3694 modules)
+ GET /contact/ 200 in 708ms
+ ✓ Compiled /api/employer/contact in 212ms (2442 modules)
+[Contact API] Submission #198 created in 268ms { company: 'Individual', email: 'test@riverview-test.com' }
+ POST /api/employer/contact/ 200 in 513ms

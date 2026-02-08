@@ -1,0 +1,409 @@
+<project_specification>
+  <project_name>Riverview Assets Recovery Website Updates</project_name>
+
+  <overview>
+    Existing Next.js website for Riverview Assets Recovery, a Florida-based nationwide surplus funds recovery service. The site needs critical bug fixes (broken chatbot), UI/UX improvements (hero contrast, sidebar width, FAQ accordions), data expansion (county pages for 12 target states), and homepage enhancements (historical recovery data, announcement banner rotation). All features will use the existing PostgreSQL database.
+  </overview>
+
+  <technology_stack>
+    <frontend>
+      <framework>Next.js 14.2.31</framework>
+      <styling>Tailwind CSS</styling>
+      <component_library>Radix UI (@radix-ui/react-accordion, @radix-ui/react-dialog, @radix-ui/react-select, @radix-ui/react-checkbox)</component_library>
+      <animations>Framer Motion 12.32.0</animations>
+      <language>TypeScript 5</language>
+    </frontend>
+    <backend>
+      <runtime>Node.js</runtime>
+      <framework>Next.js API Routes</framework>
+      <database>PostgreSQL (existing)</database>
+      <orm>Custom database queries (src/lib/db.ts)</orm>
+    </backend>
+    <communication>
+      <api>REST API (Next.js API Routes)</api>
+      <webhook>N8N webhook for chatbot (https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat)</webhook>
+    </communication>
+  </technology_stack>
+
+  <prerequisites>
+    <environment_setup>
+      - Existing Next.js project already set up
+      - PostgreSQL database already configured
+      - Dependencies already installed
+      - Environment variables for N8N webhook in .env.local
+      - Existing project directory: /Users/chrisnjonjo/Documents/riverview-assets-recovery
+    </environment_setup>
+  </prerequisites>
+
+  <feature_count>175</feature_count>
+
+  <security_and_access_control>
+    <user_roles>
+      <role name="public_visitor">
+        <permissions>
+          - View all public pages (home, states, counties)
+          - Use contact forms
+          - Use chatbot
+          - Cannot access admin areas
+        </permissions>
+        <protected_routes>
+          - None (site is publicly accessible)
+        </protected_routes>
+      </role>
+    </user_roles>
+    <authentication>
+      <method>None for public visitors (no authentication required)</method>
+      <session_timeout>none</session_timeout>
+      <password_requirements>N/A</password_requirements>
+    </authentication>
+    <sensitive_operations>
+      - Form submissions validated for spam
+      - Chatbot message rate limiting (if needed)
+      - N8N webhook authentication (if required by N8N)
+    </sensitive_operations>
+  </security_and_access_control>
+
+  <core_features>
+    <Priority_0_Critical_Chatbot_Fix>
+      - Test webhook connection directly with curl
+      - Debug /api/chat/route.ts error handling
+      - Verify request format matches N8N expectations
+      - Check browser console for error messages
+      - Verify environment variables are set correctly
+      - Check if N8N requires authentication
+      - Fix response parsing from N8N
+      - Fix typing effect animation
+      - Add comprehensive error logging
+      - Test end-to-end chatbot communication
+    </Priority_0_Critical_Chatbot_Fix>
+
+    <Priority_1_Critical_UI_Fixes>
+      - Add dark overlay to state page hero sections
+      - Implement text shadows for hero readability
+      - Test contrast ratio on all 12 state pages (WCAG AA compliance)
+      - Reduce county page sidebar width from 30% to 15%
+      - Make county page sidebar responsive (hide on mobile)
+      - Ensure main content has proper breathing room
+      - Implement Radix UI Accordion for FAQ sections
+      - Add smooth open/close animations for FAQ items
+      - Ensure keyboard navigation for FAQ accordions
+      - Test FAQ accessibility (ARIA attributes)
+      - Update county page layout for better content flow
+      - Test responsive behavior on mobile/tablet/desktop
+    </Priority_1_Critical_UI_Fixes>
+
+    <Priority_2_County_Pages_For_12_States>
+      - Create database table for counties (id, state_id, name, slug, courthouse, address, phone, deadlines)
+      - Create database table for historical recovery data (id, state, county, amount, type, date)
+      - Research and compile county data for Florida (67 counties)
+      - Research and compile county data for Texas (254 counties)
+      - Research and compile county data for Georgia (159 counties)
+      - Research and compile county data for Alabama (67 counties)
+      - Research and compile county data for North Carolina (100 counties)
+      - Research and compile county data for Tennessee (95 counties)
+      - Research and compile county data for California (58 counties)
+      - Research and compile county data for Colorado (64 counties)
+      - Research and compile county data for Louisiana (64 parishes)
+      - Research and compile county data for Virginia (133 counties)
+      - Research and compile county data for South Carolina (46 counties)
+      - Research and compile county data for Ohio (88 counties)
+      - Create counties-data.ts TypeScript file with all county information
+      - Generate static params for county pages using Next.js generateStaticParams
+      - Update /counties/[slug]/page.tsx to handle all 12 states
+      - Add state-specific surplus recovery law information to county pages
+      - Add courthouse information to each county page
+      - Add deadline information for each county
+      - Add historical recovery data to county pages
+      - Create SEO metadata for each county page
+      - Test county page routing for all 12 states
+      - Verify Louisiana pages use "parish" terminology
+    </Priority_2_County_Pages_For_12_States>
+
+    <Priority_3_Homepage_Enhancements>
+      - Create historical_recoveries database table with sample data (last 5 years)
+      - Populate historical recovery data for all 12 states (50-100 entries)
+      - Create HistoricalRecoveries component to display data
+      - Implement data rotation logic (random or recent entries)
+      - Format display: "$15,420 recovered in Miami-Dade County, FL"
+      - Add animation/transitions for recovery data updates
+      - Create announcement banner message rotation system
+      - Add "Serving all 50 states! Don't see your state? Contact us today!" message
+      - Add timing controls for announcement rotation
+    </Priority_3_Homepage_Enhancements>
+
+    <Priority_4_Content_Cleanup>
+      - Review all contact forms for employer references
+      - Remove any employer/hiring language from forms
+      - Update contact form fields if needed (remove "company" if not relevant)
+      - Update database schema to remove employer-specific fields
+      - Ensure all CTAs point to assets recovery services
+      - Verify all messaging focuses on surplus assets recovery
+    </Priority_4_Content_Cleanup>
+  </core_features>
+
+  <database_schema>
+    <tables>
+      <counties>
+        - id (serial primary key)
+        - state_id (varchar, references states-data)
+        - name (varchar, e.g., "Miami-Dade County")
+        - slug (varchar, e.g., "miami-dade")
+        - courthouse (varchar)
+        - address (text)
+        - phone (varchar)
+        - deadlines (varchar)
+        - state_surplus_laws (text)
+        - historical_recoveries (jsonb, array of recovery data)
+        - created_at (timestamp)
+        - updated_at (timestamp)
+      </counties>
+
+      <historical_recoveries>
+        - id (serial primary key)
+        - state (varchar)
+        - county (varchar)
+        - amount (decimal)
+        - type (varchar: 'received' or 'filing')
+        - date (date)
+        - anonymous (boolean, default true)
+        - created_at (timestamp)
+      </historical_recoveries>
+
+      <contact_submissions>
+        - Already exists, may need to remove employer-specific fields
+        - Keep: name, email, phone, message, submitted_at
+        - Remove if present: company, position, hiring-related fields
+      </contact_submissions>
+
+      <chat_sessions>
+        - Already exists, used for chat widget
+      </chat_sessions>
+
+      <chat_messages>
+        - Already exists, used for chat widget
+      </chat_messages>
+    </tables>
+  </database_schema>
+
+  <api_endpoints_summary>
+    <existing_endpoints>
+      - GET /api/chat - Chat widget messages (needs debugging)
+      - POST /api/chat - Send message to N8N webhook (needs fixing)
+    </existing_endpoints>
+    <new_endpoints>
+      - GET /api/counties - List all counties
+      - GET /api/counties/[slug] - Get single county data
+      - GET /api/historical-recoveries - Get historical recovery data
+      - POST /api/contact - Submit contact form (may need updates)
+    </new_endpoints>
+  </api_endpoints_summary>
+
+  <ui_layout>
+    <main_structure>
+      Existing layout maintained:
+      - Header with navigation (logo, nav links, CTA button, phone)
+      - Announcement banner (with message rotation)
+      - Hero sections (with improved contrast)
+      - Main content areas
+      - County pages: 85% main content, 15% sidebar (reduced from 70/30)
+      - Footer with "States We Serve" and nationwide messaging
+    </main_structure>
+    <county_page_layout>
+      - Hero section with county name and state
+      - Main content (85% width on desktop):
+        - Surplus recovery process
+        - State-specific laws
+        - Deadlines
+        - Historical recovery data
+        - FAQ (with accordion)
+      - Sidebar (15% width on desktop, hidden on mobile):
+        - Courthouse information
+        - Contact details
+        - Quick links
+        - "Browse All Counties" button
+      - Mobile: sidebar stacked below main content or collapsible
+    </county_page_layout>
+    <homepage_layout>
+      - Announcement banner (rotating messages)
+      - Hero with geo-detection
+      - Search bar for states/counties
+      - Historical recoveries section (replaces Activity Feed)
+      - Trust indicators
+      - States We Serve section
+      - CTA sections
+      - Footer
+    </homepage_layout>
+  </ui_layout>
+
+  <design_system>
+    <color_palette>
+      - Navy Primary: #001A33
+      - Electric Yellow Accent: #F8FF00
+      - White: #FFFFFF
+      - Text colors: Various grays for hierarchy
+      - State-specific gradient colors (maintained from states-data.ts)
+      - Hero overlays: Black/40 (#000000 at 40% opacity)
+    </color_palette>
+    <typography>
+      - Headings: Bold, legible font family
+      - Body: Clean, readable font
+      - Ensure minimum contrast ratio of 4.5:1 (WCAG AA)
+    </typography>
+  </design_system>
+
+  <implementation_steps>
+    <step number="1">
+      <title>Phase 0: Critical Chatbot Fix</title>
+      <tasks>
+        - Test N8N webhook connection directly with curl
+        - Add error logging to /api/chat/route.ts
+        - Add console logging to ChatWidget.tsx
+        - Check browser Network tab for request failures
+        - Verify N8N authentication requirements
+        - Fix request/response format matching
+        - Test typing effect independently
+        - Verify end-to-end communication
+      </tasks>
+    </step>
+
+    <step number="2">
+      <title>Phase 1: Critical UI Fixes</title>
+      <tasks>
+        - Add dark overlays to state page hero sections
+        - Implement text shadows for better readability
+        - Test contrast on all 12 state pages
+        - Reduce county page sidebar width (30% → 15%)
+        - Make county sidebar responsive (mobile hidden)
+        - Implement Radix UI Accordion for FAQ sections
+        - Add smooth animations to FAQ accordions
+        - Test keyboard navigation and accessibility
+        - Verify responsive behavior across devices
+      </tasks>
+    </step>
+
+    <step number="3">
+      <title>Phase 2: Database Setup for New Features</title>
+      <tasks>
+        - Create counties table with proper schema
+        - Create historical_recoveries table with proper schema
+        - Add indexes for performance (state, county, slug)
+        - Update contact_submissions table (remove employer fields)
+        - Verify database connection and persistence
+        - Create database migration scripts
+      </tasks>
+    </step>
+
+    <step number="4">
+      <title>Phase 3: County Data Compilation</title>
+      <tasks>
+        - Research Florida counties (67)
+        - Research Texas counties (254)
+        - Research Georgia counties (159)
+        - Research Alabama counties (67)
+        - Research North Carolina counties (100)
+        - Research Tennessee counties (95)
+        - Research California counties (58)
+        - Research Colorado counties (64)
+        - Research Louisiana parishes (64)
+        - Research Virginia counties (133)
+        - Research South Carolina counties (46)
+        - Research Ohio counties (88)
+        - Create counties-data.ts TypeScript file
+        - Populate database with county information
+      </tasks>
+    </step>
+
+    <step number="5">
+      <title>Phase 4: County Pages Implementation</title>
+      <tasks>
+        - Update /counties/[slug]/page.tsx template
+        - Add state-specific surplus law information
+        - Add courthouse information display
+        - Add deadline information
+        - Implement generateStaticParams for all counties
+        - Create county-specific SEO metadata
+        - Test routing for all 12 states' counties
+        - Ensure "parish" terminology for Louisiana
+      </tasks>
+    </step>
+
+    <step number="6">
+      <title>Phase 5: Homepage Enhancements</title>
+      <tasks>
+        - Create historical recovery data (50-100 entries)
+        - Populate historical_recoveries table
+        - Create HistoricalRecoveries component
+        - Implement data rotation logic
+        - Add recovery data to homepage
+        - Create announcement banner rotation system
+        - Add state CTA message to rotation
+        - Test announcement timing and transitions
+      </tasks>
+    </step>
+
+    <step number="7">
+      <title>Phase 6: Content Cleanup</title>
+      <tasks>
+        - Review all contact forms
+        - Remove employer/hiring references
+        - Update form fields if needed
+        - Update database schema
+        - Verify all messaging focuses on assets recovery
+        - Test all forms and CTAs
+      </tasks>
+    </step>
+
+    <step number="8">
+      <title>Phase 7: Testing & Quality Assurance</title>
+      <tasks>
+        - Test chatbot functionality end-to-end
+        - Test all UI changes across devices
+        - Test county page generation for all 12 states
+        - Test homepage new features
+        - Verify accessibility (WCAG AA compliance)
+        - Test database queries and performance
+        - Verify SEO metadata for all pages
+        - Cross-browser testing
+      </tasks>
+    </step>
+  </implementation_steps>
+
+  <success_criteria>
+    <functionality>
+      - Chatbot successfully communicates with N8N webhook without errors
+      - Typing effect works smoothly during chatbot responses
+      - All 12 state pages have proper contrast (WCAG AA compliant)
+      - County pages have improved layout (85/15 split, responsive sidebar)
+      - FAQ sections use accordion with smooth animations
+      - County pages exist for all counties in 12 target states
+      - Historical recovery data displays on homepage
+      - Announcement banner rotates between messages
+      - No employer/hiring references remain on site
+    </functionality>
+    <user_experience>
+      - Chatbot provides helpful responses without errors
+      - All text is readable with proper contrast
+      - County pages have spacious, easy-to-read layouts
+      - FAQ accordions improve content scannability
+      - Historical recoveries build trust with social proof
+      - Announcement banner provides helpful information
+      - Mobile experience is smooth and intuitive
+    </user_experience>
+    <technical_quality>
+      - Database queries are efficient and indexed
+      - No mock data patterns in codebase
+      - All data persists across server restarts
+      - Error handling is comprehensive with logging
+      - Code follows existing project patterns
+      - TypeScript types are properly defined
+      - Accessibility attributes (ARIA) are present
+    </technical_quality>
+    <design_polish>
+      - Consistent with existing brand colors (Navy #001A33, Yellow #F8FF00)
+      - Smooth animations and transitions
+      - Professional, trustworthy appearance
+      - Proper spacing and visual hierarchy
+      - Responsive design works on all devices
+    </design_polish>
+  </success_criteria>
+</project_specification>

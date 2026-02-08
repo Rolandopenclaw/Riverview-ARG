@@ -74,8 +74,8 @@ export function BackToTop() {
     <button
       onClick={scrollToTop}
       className={cn(
-        // Fixed positioning at bottom right
-        "fixed bottom-6 right-6 z-40",
+        // Fixed positioning at bottom right (moved up to avoid chat widget)
+        "fixed bottom-28 right-6 z-40",
         // Safe area insets for notched devices (Feature #33)
         "pb-[env(safe-area-inset-bottom,24px)]",
         "pr-[env(safe-area-inset-right,24px)]",

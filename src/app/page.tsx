@@ -1,26 +1,20 @@
 "use client"
 
-import { useState, useEffect, useRef, startTransition } from "react"
+import { useState, useEffect, useRef } from "react"
 import { StateCard } from "@/components/states/state-card"
 import { StateCardSkeleton } from "@/components/states/state-card-skeleton"
 import { StateSearch } from "@/components/states/state-search"
-import { StickyMobileSearch } from "@/components/states/sticky-mobile-search"
 import { GeoDetectionPrompt } from "@/components/states/geo-detection-prompt"
-import { FilterPanel } from "@/components/states/filter-panel"
 import { RegionSection } from "@/components/states/region-section"
 import { NoResults } from "@/components/states/no-results"
-import { statesData, getStatesBySearch, getStateById, getStatesByRegion, getStatesByRegionFiltered, getStatesByPopulationRange, getStatesByCountyCountRange, sortStates, SortOption, Region } from "@/lib/states-data"
+import { statesData, getStatesBySearch, getStateById, getStatesByRegionFiltered, sortStates, SortOption, Region } from "@/lib/states-data"
 import { AnnouncementBanner } from "@/components/sections/announcement-banner"
 import { HeroWithGeoDetection } from "@/components/sections/hero-with-geo-detection"
-import { TrustBar } from "@/components/sections/trust-bar"
-import { MediaLogos } from "@/components/sections/media-logos"
 import { PartnerLogos } from "@/components/sections/partner-logos"
-import { ReviewsWidget } from "@/components/sections/reviews-widget"
-import { ActivityFeed } from "@/components/sections/activity-feed"
 import { Testimonials } from "@/components/sections/testimonials"
 import { CaseStudies } from "@/components/sections/case-studies"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Shield, Users, DollarSign, MapPin } from "lucide-react"
+import { ArrowRight, Shield, Users, DollarSign } from "lucide-react"
 
 const benefits = [
   {
@@ -43,32 +37,26 @@ const benefits = [
 export default function Home() {
   const [filteredStates, setFilteredStates] = useState(statesData)
   const [isLoading, setIsLoading] = useState(true)
-  const [isFiltering, setIsFiltering] = useState(false)
-  const isFilteringRef = useRef(false) // Use ref for immediate access
-  const filterTimeoutRef = useRef<NodeJS.Timeout | null>(null)
+  const searchTimeoutRef = useRef<NodeJS.Timeout | null>(null)
   const [highlightedStateId, setHighlightedStateId] = useState<string | null>(null)
-  const [selectedRegion, setSelectedRegion] = useState<Region | 'All'>('All')
   const [collapsedRegions, setCollapsedRegions] = useState<Set<Region>>(new Set())
   const [searchQuery, setSearchQuery] = useState("")
-  const [populationRange, setPopulationRange] = useState<[number | null, number | null]>([null, null])
-  const [countyCountRange, setCountyCountRange] = useState<[number | null, number | null]>([null, null])
-  const [isFilterPanelOpen, setIsFilterPanelOpen] = useState(true)
   const [sortBy, setSortBy] = useState<SortOption>('name-asc')
 
   // Simulate initial page load to show skeleton
   useEffect(() => {
     const timer = setTimeout(() => {
       setIsLoading(false)
-    }, 800) // 800ms delay to demonstrate skeleton
+    }, 800)
 
     return () => clearTimeout(timer)
   }, [])
 
-  // Cleanup filter timeout on unmount
+  // Cleanup search timeout on unmount
   useEffect(() => {
     return () => {
-      if (filterTimeoutRef.current) {
-        clearTimeout(filterTimeoutRef.current)
+      if (searchTimeoutRef.current) {
+        clearTimeout(searchTimeoutRef.current)
       }
     }
   }, [])
@@ -83,97 +71,27 @@ export default function Home() {
   }, [])
 
   const handleSearch = (query: string) => {
-    // Clear any existing timeout to prevent stacking
-    if (filterTimeoutRef.current) {
-      clearTimeout(filterTimeoutRef.current)
+    // Clear any existing timeout
+    if (searchTimeoutRef.current) {
+      clearTimeout(searchTimeoutRef.current)
     }
 
-    // Store the search query for NoResults component
     setSearchQuery(query)
 
-    // Show shimmer during filtering
-    setIsFiltering(true)
-
-    // Small delay to demonstrate the shimmer effect (simulating filter operation)
-    filterTimeoutRef.current = setTimeout(() => {
-      applyAllFilters(query, selectedRegion, populationRange, countyCountRange, sortBy)
-      setIsFiltering(false)
-      setHighlightedStateId(null) // Clear highlight when searching
-    }, 300) // 300ms shimmer during filtering
-  }
-
-  const handleRegionChange = (region: Region | 'All') => {
-    setSelectedRegion(region)
-    applyAllFilters(searchQuery, region, populationRange, countyCountRange, sortBy)
-    setHighlightedStateId(null)
-  }
-
-  const handlePopulationChange = (range: [number | null, number | null]) => {
-    setPopulationRange(range)
-    applyAllFilters(searchQuery, selectedRegion, range, countyCountRange, sortBy)
-    setHighlightedStateId(null)
-  }
-
-  const handleCountyCountChange = (range: [number | null, number | null]) => {
-    setCountyCountRange(range)
-    applyAllFilters(searchQuery, selectedRegion, populationRange, range, sortBy)
-    setHighlightedStateId(null)
-  }
-
-  const applyAllFilters = (
-    query: string,
-    region: Region | 'All',
-    popRange: [number | null, number | null],
-    countyRange: [number | null, number | null],
-    sort: SortOption = sortBy
-  ) => {
-    let results: typeof statesData
-
-    // Start with search filter
-    if (!query.trim()) {
-      results = statesData
-    } else {
-      results = getStatesBySearch(query)
-    }
-
-    // Apply region filter
-    if (region !== 'All') {
-      results = results.filter(state => state.region === region)
-    }
-
-    // Apply population range filter
-    results = getStatesByPopulationRange(results, popRange[0], popRange[1])
-
-    // Apply county count filter
-    results = getStatesByCountyCountRange(results, countyRange[0], countyRange[1])
-
-    // Apply sorting
-    results = sortStates(results, sort)
-
-    setFilteredStates(results)
+    // Apply search filter with small delay
+    searchTimeoutRef.current = setTimeout(() => {
+      let results = query.trim() ? getStatesBySearch(query) : statesData
+      results = sortStates(results, sortBy)
+      setFilteredStates(results)
+      setHighlightedStateId(null)
+    }, 300)
   }
 
   const handleSortChange = (sort: SortOption) => {
     setSortBy(sort)
-    applyAllFilters(searchQuery, selectedRegion, populationRange, countyCountRange, sort)
-  }
-
-  const handleClearFilters = () => {
-    setSelectedRegion('All')
-    setPopulationRange([null, null])
-    setCountyCountRange([null, null])
-    setSearchQuery("")
-    setFilteredStates(sortStates(statesData, sortBy))
-    setHighlightedStateId(null)
-  }
-
-  const getActiveFilterCount = () => {
-    let count = 0
-    if (selectedRegion !== 'All') count++
-    if (populationRange[0] !== null || populationRange[1] !== null) count++
-    if (countyCountRange[0] !== null || countyCountRange[1] !== null) count++
-    if (searchQuery.trim()) count++
-    return count
+    let results = searchQuery.trim() ? getStatesBySearch(searchQuery) : statesData
+    results = sortStates(results, sort)
+    setFilteredStates(results)
   }
 
   const toggleRegionCollapse = (region: Region) => {
@@ -200,9 +118,6 @@ export default function Home() {
     setFilteredStates(sortStates(statesData, sortBy))
     setHighlightedStateId(null)
     setSearchQuery("")
-    setSelectedRegion('All')
-    setPopulationRange([null, null])
-    setCountyCountRange([null, null])
   }
 
   const handleResetSearch = () => {
@@ -226,31 +141,11 @@ export default function Home() {
       {/* Hero Section with IP-based Geo-Detection */}
       <HeroWithGeoDetection />
 
-      {/* Trust Bar */}
-      <TrustBar />
-
-      {/* Reviews Widget - Trustpilot/Google Reviews Integration */}
-      <ReviewsWidget />
-
-      {/* Activity Feed - Real-time Recovery Activities */}
-      <ActivityFeed />
-
-      {/* Media Logos Section */}
-      <MediaLogos />
-
       {/* Partner Logos Section */}
       <PartnerLogos />
 
       {/* State Selection Section */}
       <section id="select-state" aria-labelledby="state-selection-heading" className="py-16 sm:py-24 bg-white">
-        {/* Sticky Mobile Search - Only visible on mobile */}
-        <StickyMobileSearch
-          onSearch={handleSearch}
-          resultCount={filteredStates.length}
-          totalCount={statesData.length}
-          onStateSelect={handleStateSelect}
-        />
-
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           {/* Geo-Detection Prompt */}
           <GeoDetectionPrompt
@@ -264,7 +159,7 @@ export default function Home() {
               Select Your State
             </h2>
             <p className="mt-4 text-lg text-gray-600">
-              We currently serve {statesData.length} states. Find yours to learn more about surplus recovery in your area.
+              We currently serve {statesData.length} states nationwide. Find yours to learn more about surplus recovery in your area.
             </p>
           </div>
 
@@ -280,23 +175,9 @@ export default function Home() {
             />
           </div>
 
-          {/* Filter Panel */}
-          <FilterPanel
-            selectedRegion={selectedRegion}
-            onRegionChange={handleRegionChange}
-            populationRange={populationRange}
-            onPopulationChange={handlePopulationChange}
-            countyCountRange={countyCountRange}
-            onCountyCountChange={handleCountyCountChange}
-            onClearFilters={handleClearFilters}
-            activeFilterCount={getActiveFilterCount()}
-            isOpen={isFilterPanelOpen}
-            onToggle={() => setIsFilterPanelOpen(!isFilterPanelOpen)}
-          />
-
           {/* State Cards by Region - Grouped layout */}
           <div role="region" aria-live="polite" aria-atomic="true">
-            {isLoading || isFiltering ? (
+            {isLoading ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
                 {/* Show skeleton cards during initial load or filtering */}
                 {Array.from({ length: isLoading ? 8 : filteredStates.length || 4 }).map((_, i) => (
@@ -370,23 +251,6 @@ export default function Home() {
                 onBrowseAll={handleBrowseAll}
               />
             )}
-          </div>
-
-          {/* CTA for Other States */}
-          <div className="mt-16 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl p-8 text-center border border-blue-200">
-            <h3 className="text-2xl font-bold text-gray-900 mb-3">
-              Don&apos;t See Your State?
-            </h3>
-            <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
-              We&apos;re constantly expanding our services. Contact us to see if we can help with surplus recovery in your state,
-              even if it&apos;s not listed above.
-            </p>
-            <Button size="lg" variant="outline" asChild>
-              <a href="/contact">
-                Contact Us
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </a>
-            </Button>
           </div>
         </div>
       </section>

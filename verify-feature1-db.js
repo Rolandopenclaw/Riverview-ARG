@@ -3,6 +3,9 @@
  * Tests PostgreSQL database connection and schema
  */
 
+// Load environment variables from .env.local
+require('dotenv').config({ path: '.env.local' });
+
 const { sql } = require('@vercel/postgres');
 
 async function verifyFeature1() {
@@ -142,29 +145,48 @@ async function verifyFeature1() {
   }
   console.log();
 
-  // Step 6: Test database utility functions
+  // Step 6: Test database utility functions (file check only)
   console.log('Step 6: Testing database utility functions...');
   try {
-    // Check if db.ts functions are accessible
-    const db = require('./src/lib/db.ts');
-    if (db && db.sql && db.contactSubmissions && db.chatSessions && db.chatMessages) {
-      console.log('✅ PASS: Database utility functions are exported');
-      console.log('   Available functions:');
-      console.log('   - sql query executor');
-      console.log('   - contactSubmissions CRUD functions');
-      console.log('   - chatSessions CRUD functions');
-      console.log('   - chatMessages CRUD functions');
-      results.steps.push({ step: 6, status: 'PASS', message: 'All database utility functions are exported' });
-      results.passed++;
+    // Check if the db.ts file exists and can be read
+    const fs = require('fs');
+    const dbFilePath = './src/lib/db.ts';
+
+    if (fs.existsSync(dbFilePath)) {
+      const content = fs.readFileSync(dbFilePath, 'utf8');
+
+      // Check for key exports
+      const hasSql = content.includes('export { sql }');
+      const hasCheckConnection = content.includes('checkDatabaseConnection');
+      const hasContactSubmissions = content.includes('contactSubmissions:');
+      const hasChatSessions = content.includes('chatSessions:');
+      const hasChatMessages = content.includes('chatMessages:');
+
+      if (hasSql && hasCheckConnection && hasContactSubmissions && hasChatSessions && hasChatMessages) {
+        console.log('✅ PASS: Database utility functions are properly exported');
+        console.log('   Available exports:');
+        console.log('   - sql query executor');
+        console.log('   - checkDatabaseConnection()');
+        console.log('   - db.contactSubmissions CRUD functions');
+        console.log('   - db.chatSessions CRUD functions');
+        console.log('   - db.chatMessages CRUD functions');
+        results.steps.push({ step: 6, status: 'PASS', message: 'All database utility functions are exported' });
+        results.passed++;
+      } else {
+        console.log('❌ FAIL: Database utility functions not properly exported');
+        console.log(`   Missing exports: sql=${hasSql}, checkConnection=${hasCheckConnection}, contactSubmissions=${hasContactSubmissions}, chatSessions=${hasChatSessions}, chatMessages=${hasChatMessages}`);
+        results.steps.push({ step: 6, status: 'FAIL', message: 'Database utility functions not properly exported' });
+        results.failed++;
+      }
     } else {
-      console.log('❌ FAIL: Database utility functions not properly exported');
-      results.steps.push({ step: 6, status: 'FAIL', message: 'Database utility functions not properly exported' });
+      console.log('❌ FAIL: Database utility file not found');
+      results.steps.push({ step: 6, status: 'FAIL', message: 'db.ts file not found' });
       results.failed++;
     }
   } catch (error) {
-    console.log('⚠️  SKIP: Could not import db.ts (requires TypeScript runtime)');
-    console.log('   This is expected in Node.js environment');
-    results.steps.push({ step: 6, status: 'SKIP', message: 'TypeScript import requires runtime compilation' });
+    console.log('❌ FAIL: Error checking database utility functions:', error.message);
+    results.steps.push({ step: 6, status: 'FAIL', message: `Error: ${error.message}` });
+    results.failed++;
   }
   console.log();
 

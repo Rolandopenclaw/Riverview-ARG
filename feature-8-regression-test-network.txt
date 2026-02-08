@@ -1,8 +1,0 @@
-[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1494790108377-be9c29b29330%3Fw%3D150%26h%3D150%26fit%3Dcrop%26crop%3Dface&w=48&q=75 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1507003211169-0a1dd7228f2d%3Fw%3D150%26h%3D150%26fit%3Dcrop%26crop%3Dface&w=48&q=75 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1438761681033-6461ffad8d80%3Fw%3D150%26h%3D150%26fit%3Dcrop%26crop%3Dface&w=48&q=75 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1472099645785-5658abf4ff4e%3Fw%3D150%26h%3D150%26fit%3Dcrop%26crop%3Dface&w=48&q=75 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1438761681033-6461ffad8d80%3Fw%3D150%26h%3D150%26fit%3Dcrop%26crop%3Dface&w=48&q=75 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1507003211169-0a1dd7228f2d%3Fw%3D150%26h%3D150%26fit%3Dcrop%26crop%3Dface&w=48&q=75 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1472099645785-5658abf4ff4e%3Fw%3D150%26h%3D150%26fit%3Dcrop%26crop%3Dface&w=48&q=75 => [FAILED] net::ERR_ABORTED
-[GET] http://localhost:3000/_next/image/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1494790108377-be9c29b29330%3Fw%3D150%26h%3D150%26fit%3Dcrop%26crop%3Dface&w=48&q=75 => [FAILED] net::ERR_ABORTED

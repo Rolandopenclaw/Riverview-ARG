@@ -32,7 +32,7 @@ interface ChatWidgetProps {
 }
 
 export default function ChatWidget({
-  webhookUrl = '/api/chat',
+  webhookUrl = 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
   isEnabled = true
 }: ChatWidgetProps) {
   // Chat state
@@ -247,9 +247,9 @@ export default function ChatWidget({
               >
                 <span
                   className="text-lg font-bold"
-                  style={{ color: '#F8FF00' }} // Electric Yellow 'N'
+                  style={{ color: '#F8FF00' }} // Electric Yellow 'R'
                 >
-                  N
+                  R
                 </span>
               </div>
 
@@ -305,7 +305,7 @@ export default function ChatWidget({
                       className="text-2xl font-bold"
                       style={{ color: '#F8FF00' }}
                     >
-                      N
+                      R
                     </span>
                   </div>
                   <h4
@@ -356,7 +356,7 @@ export default function ChatWidget({
                                 className="text-xs font-bold"
                                 style={{ color: '#F8FF00' }}
                               >
-                                N
+                                R
                               </span>
                             </div>
                             <div>
@@ -400,7 +400,7 @@ export default function ChatWidget({
                             className="text-xs font-bold"
                             style={{ color: '#F8FF00' }}
                           >
-                            N
+                            R
                           </span>
                         </div>
 

@@ -1,4 +1,0 @@
-Feature #23 Regression Test - Console Output
-========================================
-Zero critical errors - Only expected geolocation warnings
-Date: Sun Feb  8 00:55:43 EST 2026

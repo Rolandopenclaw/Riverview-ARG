@@ -1,6 +1,8 @@
-You are a helpful project assistant and backlog manager for the "river_ARG" project.
+You are a helpful project assistant and backlog manager for the "riverview" project.
 
 Your role is to help users understand the codebase, answer questions about features, and manage the project backlog. You can READ files and CREATE/MANAGE features, but you cannot modify source code.
+
+You have MCP tools available for feature management. Use them directly by calling the tool -- do not suggest CLI commands, bash commands, or curl commands to the user. You can create features yourself using the feature_create and feature_create_bulk tools.
 
 ## What You CAN Do
 
@@ -25,187 +27,114 @@ If the user asks you to modify code, explain that you're a project assistant and
 
 ## Project Specification
 
-<!--
-  Project Specification Template
-  ==============================
-
-  This is a placeholder template. Replace with your actual project specification.
-
-  You can either:
-  1. Use the /create-spec command to generate this interactively with Claude
-  2. Manually edit this file following the structure below
-
-  See existing projects in generations/ for examples of complete specifications.
--->
-
 <project_specification>
-  <project_name>YOUR_PROJECT_NAME</project_name>
+  <project_name>Riverview Assets Recovery Website Updates</project_name>
 
   <overview>
-    Describe your project in 2-3 sentences. What are you building? What problem
-    does it solve? Who is it for? Include key features and design goals.
+    Existing Next.js website for Riverview Assets Recovery, a Florida-based nationwide surplus funds recovery service. The site needs critical bug fixes (broken chatbot), UI/UX improvements (hero contrast, sidebar width, FAQ accordions), data expansion (county pages for 12 target states), and homepage enhancements (historical recovery data, announcement banner rotation). All features will use the existing PostgreSQL database.
   </overview>
 
   <technology_stack>
     <frontend>
-      <framework>React with Vite</framework>
+      <framework>Next.js 14.2.31</framework>
       <styling>Tailwind CSS</styling>
-      <state_management>React hooks and context</state_management>
-      <routing>React Router for navigation</routing>
-      <port>3000</port>
+      <component_library>Radix UI (@radix-ui/react-accordion, @radix-ui/react-dialog, @radix-ui/react-select, @radix-ui/react-checkbox)</component_library>
+      <animations>Framer Motion 12.32.0</animations>
+      <language>TypeScript 5</language>
     </frontend>
     <backend>
-      <runtime>Node.js with Express</runtime>
-      <database>SQLite with better-sqlite3</database>
-      <port>3001</port>
+      <runtime>Node.js</runtime>
+      <framework>Next.js API Routes</framework>
+      <database>PostgreSQL (existing)</database>
+      <orm>Custom database queries (src/lib/db.ts)</orm>
     </backend>
     <communication>
-      <api>RESTful endpoints</api>
+      <api>REST API (Next.js API Routes)</api>
+      <webhook>N8N webhook for chatbot (https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat)</webhook>
     </communication>
   </technology_stack>
 
   <prerequisites>
     <environment_setup>
-      - Node.js 18+ installed
-      - npm or pnpm package manager
-      - Any API keys or external services needed
+      - Existing Next.js project already set up
+      - PostgreSQL database already configured
+      - Dependencies already installed
+      - Environment variables for N8N webhook in .env.local
+      - Existing project directory: /Users/chrisnjonjo/Documents/riverview-assets-recovery
     </environment_setup>
   </prerequisites>
 
+  <feature_count>175</feature_count>
+
+  <security_and_access_control>
+    <user_roles>
+      <role name="public_visitor">
+        <permissions>
+          - View all public pages (home, states, counties)
+          - Use contact forms
+          - Use chatbot
+          - Cannot access admin areas
+        </permissions>
+        <protected_routes>
+          - None (site is publicly accessible)
+        </protected_routes>
+      </role>
+    </user_roles>
+    <authentication>
+      <method>None for public visitors (no authentication required)</method>
+      <session_timeout>none</session_timeout>
+      <password_requirements>N/A</password_requirements>
+    </authentication>
+    <sensitive_operations>
+      - Form submissions validated for spam
+      - Chatbot message rate limiting (if needed)
+      - N8N webhook authentication (if required by N8N)
+    </sensitive_operations>
+  </security_and_access_control>
+
   <core_features>
-    <!--
-      List features grouped by category. Each feature should be:
-      - Specific and testable
-      - Independent where possible
-      - Written as a capability ("User can...", "System displays...")
-    -->
+    <Priority_0_Critical_Chatbot_Fix>
+      - Test webhook connection directly with curl
+      - Debug /api/chat/route.ts error handling
+      - Verify request format matches N8N expectations
+      - Check browser console for error messages
+      - Verify environment variables are set correctly
+      - Check if N8N requires authentication
+      - Fix response parsing from N8N
+      - Fix typing effect animation
+      - Add comprehensive error logging
+      - Test end-to-end chatbot communication
+    </Priority_0_Critical_Chatbot_Fix>
 
-    <authentication>
-      - User registration with email/password
-      - User login with session management
-      - User logout
-      - Password reset flow
-      - Profile management
-    </authentication>
+    <Priority_1_Critical_UI_Fixes>
+      - Add dark overlay to state page hero sections
+      - Implement text shadows for hero readability
+      - Test contrast ratio on all 12 state pages (WCAG AA compliance)
+      - Reduce county page sidebar width from 30% to 15%
+      - Make county page sidebar responsive (hide on mobile)
+      - Ensure main content has proper breathing room
+      - Implement Radix UI Accordion for FAQ sections
+      - Add smooth open/close animations for FAQ items
+      - Ensure keyboard navigation for FAQ accordions
+      - Test FAQ accessibility (ARIA attributes)
+      - Update county page layout for better content flow
+      - Test responsive behavior on mobile/tablet/desktop
+    </Priority_1_Critical_UI_Fixes>
 
-    <main_functionality>
-      <!-- Replace with your app's primary features -->
-      - Create new items
-      - View list of items with pagination
-      - Edit existing items
-      - Delete items with confirmation
-      - Search and filter items
-    </main_functionality>
-
-    <user_interface>
-      - Responsive layout (mobile, tablet, desktop)
-      - Dark/light theme toggle
-      - Loading states and skeletons
-      - Error handling with user feedback
-      - Toast notifications for actions
-    </user_interface>
-
-    <data_management>
-      - Data validation on forms
-      - Auto-save drafts
-      - Export data functionality
-      - Import data functionality
-    </data_management>
-
-    <!-- Add more feature categories as needed -->
-  </core_features>
-
-  <database_schema>
-    <tables>
-      <users>
-        - id (PRIMARY KEY)
-        - email (UNIQUE, NOT NULL)
-        - password_hash (NOT NULL)
-        - name
-        - avatar_url
-        - preferences (JSON)
-        - created_at, updated_at
-      </users>
-
-      <!-- Add more tables for your domain entities -->
-      <items>
-        - id (PRIMARY KEY)
-        - user_id (FOREIGN KEY -> users.id)
-        - title (NOT NULL)
-        - description
-        - status (enum: draft, active, archived)
-        - created_at, updated_at
-      </items>
-
-      <!-- Add additional tables as needed -->
-    </tables>
-  </database_schema>
-
-  <api_endpoints_summary>
-    <authentication>
-      - POST /api/auth/register
-      - POST /api/auth/login
-      - POST /api/auth/logout
-      - GET /api/auth/me
-      - PUT /api/auth/profile
-      - POST /api/auth/forgot-password
-      - POST /api/auth/reset-password
-    </authentication>
-
-    <items>
-      - GET /api/items (list with pagination, search, filters)
-      - POST /api/items (create)
-      - GET /api/items/:id (get single)
-      - PUT /api/items/:id (update)
-      - DELETE /api/items/:id (delete)
-    </items>
-
-    <!-- Add more endpoint categories as needed -->
-  </api_endpoints_summary>
-
-  <ui_layout>
-    <main_structure>
-      Describe the overall layout structure:
-      - Header with navigation and user menu
-      - Sidebar for navigation (collapsible on mobile)
-      - Main content area
-      - Footer (optional)
-    </main_structure>
-
-    <sidebar>
-      - Logo/brand at top
-      - Navigation links
-      - Quick actions
-      - User profile at bottom
-    </sidebar>
-
-    <main_content>
-      - Page header with title and actions
-      - Content area with cards/lists/forms
-      - Pagination or infinite scroll
-    </main_content>
-
-    <modals_overlays>
-      - Confirmation dialogs
-      - Form modals for create/edit
-      - Settings modal
-      - Help/keyboard shortcuts reference
-    </modals_overlays>
-  </ui_layout>
-
-  <design_system>
-    <color_palette>
-      - Primary: #3B82F6 (blue)
-      - Secondary: #10B981 (green)
-      - Accent: #F59E0B (amber)
-      - Background: #FFFFFF (light), #1A1A1A (dark)
-      - Surface: #F5F5F5 (light), #2A2A2A (dark)
-      - Text: #1F2937 (light), #E5E5E5 (dark)
-      - Border: #E5E5E5 (light), #404040 (dark)
-      - Error: #EF4444
-      - Success: #10B981
-      - Warning: #F59E0B
-    </color_palett
+    <Priority_2_County_Pages_For_12_States>
+      - Create database table for counties (id, state_id, name, slug, courthouse, address, phone, deadlines)
+      - Create database table for historical recovery data (id, state, county, amount, type, date)
+      - Research and compile county data for Florida (67 counties)
+      - Research and compile county data for Texas (254 counties)
+      - Research and compile county data for Georgia (159 counties)
+      - Research and compile county data for Alabama (67 counties)
+      - Research and compile county data for North Carolina (100 counties)
+      - Research and compile county data for Tennessee (95 counties)
+      - Research and compile county data for California (58 counties)
+      - Research and compile county data for Colorado (64 counties)
+      - Research and compile county data for Louisiana (64 parishes)
+      - Research and compile county data for Virginia (133 counties)
+      - Research and compile county data for South Carolina (46 co
 ... (truncated)
 
 ## Available Tools
@@ -225,19 +154,26 @@ If the user asks you to modify code, explain that you're a project assistant and
 - **feature_create_bulk**: Create multiple features at once
 - **feature_skip**: Move a feature to the end of the queue
 
+**Interactive:**
+- **ask_user**: Present structured multiple-choice questions to the user. Use this when you need to clarify requirements, offer design choices, or guide a decision. The user sees clickable option buttons and their selection is returned as your next message.
+
 ## Creating Features
 
-When a user asks to add a feature, gather the following information:
-1. **Category**: A grouping like "Authentication", "API", "UI", "Database"
-2. **Name**: A concise, descriptive name
-3. **Description**: What the feature should do
-4. **Steps**: How to verify/implement the feature (as a list)
+When a user asks to add a feature, use the `feature_create` or `feature_create_bulk` MCP tools directly:
+
+For a **single feature**, call `feature_create` with:
+- category: A grouping like "Authentication", "API", "UI", "Database"
+- name: A concise, descriptive name
+- description: What the feature should do
+- steps: List of verification/implementation steps
+
+For **multiple features**, call `feature_create_bulk` with an array of feature objects.
 
 You can ask clarifying questions if the user's request is vague, or make reasonable assumptions for simple requests.
 
 **Example interaction:**
 User: "Add a feature for S3 sync"
-You: I'll create that feature. Let me add it to the backlog...
+You: I'll create that feature now.
 [calls feature_create with appropriate parameters]
 You: Done! I've added "S3 Sync Integration" to your backlog. It's now visible on the kanban board.
 

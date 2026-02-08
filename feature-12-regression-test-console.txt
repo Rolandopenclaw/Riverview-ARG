@@ -1,2 +1,0 @@
-Console output:
-Zero critical errors (only expected geolocation warnings)

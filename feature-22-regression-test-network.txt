@@ -1,1 +1,0 @@
-[GET] http://localhost:3000/_next/static/webpack/da8aa8a011ec6c01.webpack.hot-update.json => [200] OK

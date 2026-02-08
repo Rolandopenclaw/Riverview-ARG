@@ -11,11 +11,11 @@ const services = [
   { name: "Foreclosure Surplus", href: "/services/foreclosure-surplus" },
 ]
 
-const counties = [
-  { name: "Miami-Dade County", href: "/counties/miami-dade" },
-  { name: "Pinellas County", href: "/counties/pinellas" },
-  { name: "Orange County", href: "/counties/orange" },
-  { name: "Broward County", href: "/counties/broward" },
+const states = [
+  { name: "Florida", href: "/states/florida" },
+  { name: "Texas", href: "/states/texas" },
+  { name: "Georgia", href: "/states/georgia" },
+  { name: "California", href: "/states/california" },
 ]
 
 const company = [
@@ -62,7 +62,7 @@ export function Footer() {
                 Riverview Assets Recovery
               </span>
               <p className="mt-4 text-sm leading-6 text-gray-300">
-                Professional surplus funds recovery services in Florida. We help former property owners recover surplus funds from tax deed sales and foreclosures across all 67 counties.
+                Professional surplus funds recovery services. Florida-based company providing nationwide surplus funds recovery assistance from tax deed sales and foreclosures.
               </p>
               {/* Location-Aware Message in Footer */}
               <div className="mt-4">
@@ -126,9 +126,9 @@ export function Footer() {
                 </ul>
               </div>
               <div className="mt-10 md:mt-0">
-                <h3 className="text-sm font-semibold leading-6 text-white">Florida Counties</h3>
+                <h3 className="text-sm font-semibold leading-6 text-white">States We Serve</h3>
                 <ul role="list" className="mt-6 space-y-4">
-                  {counties.map((item) => {
+                  {states.map((item) => {
                     const active = isActive(item.href)
                     return (
                       <li key={item.name}>

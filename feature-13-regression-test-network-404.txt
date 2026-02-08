@@ -1,9 +1,0 @@
-[GET] http://localhost:3000/faq/ => [404] Not Found
-[GET] http://localhost:3000/faq/ => [404] Not Found
-[GET] http://localhost:3000/faq/ => [404] Not Found
-[GET] http://localhost:3000/faq/ => [404] Not Found
-[GET] http://localhost:3000/faq/ => [404] Not Found
-[GET] http://localhost:3000/faq/ => [404] Not Found
-[GET] http://localhost:3000/faq/ => [404] Not Found
-[GET] http://localhost:3000/faq/ => [404] Not Found
-[GET] http://localhost:3000/faq/ => [404] Not Found

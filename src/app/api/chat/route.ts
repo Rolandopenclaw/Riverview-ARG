@@ -199,6 +199,7 @@ async function fetchN8NResponse(
       status: response.status,
       contentType: response.headers.get('content-type'),
       responseLength: responseText.length,
+      responseText: responseText.substring(0, 500), // Log first 500 chars
     });
 
     // Parse JSONL response (multiple JSON objects separated by newlines)
@@ -209,6 +210,12 @@ async function fetchN8NResponse(
       try {
         const parsed: N8NResponse = JSON.parse(line);
 
+        // Check for error in N8N response first
+        if (parsed.error) {
+          console.error('[Chat API] N8N returned error field:', parsed.error);
+          return 'I apologize, but I encountered an error processing your request. Please try again.';
+        }
+
         // Extract message from various possible fields
         const messageContent =
           parsed.message ||
@@ -217,14 +224,15 @@ async function fetchN8NResponse(
           parsed.response ||
           '';
 
-        if (messageContent) {
-          lastMessage = messageContent;
+        // Check if the message itself is an error
+        if (messageContent && messageContent.toLowerCase().includes('error in workflow')) {
+          console.error('[Chat API] N8N workflow error detected:', messageContent);
+          return 'I apologize, but the chat service is experiencing technical difficulties. Please try again later.';
         }
 
-        // Check for error in N8N response
-        if (parsed.error) {
-          console.error('[Chat API] N8N returned error:', parsed.error);
-          return 'I apologize, but I encountered an error processing your request. Please try again.';
+        if (messageContent) {
+          lastMessage = messageContent;
+          console.log('[Chat API] Extracted message content:', messageContent.substring(0, 100));
         }
       } catch (parseError) {
         console.warn('[Chat API] Failed to parse N8N response line:', line, parseError);

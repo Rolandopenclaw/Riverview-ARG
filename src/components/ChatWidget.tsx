@@ -27,12 +27,12 @@ interface Message {
 }
 
 interface ChatWidgetProps {
-  webhookUrl?: string;
+  apiUrl?: string;
   isEnabled?: boolean;
 }
 
 export default function ChatWidget({
-  webhookUrl = 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  apiUrl = '/api/chat',
   isEnabled = true
 }: ChatWidgetProps) {
   // Chat state
@@ -111,7 +111,7 @@ export default function ChatWidget({
     setIsLoading(true);
 
     try {
-      const response = await fetch(webhookUrl, {
+      const response = await fetch(apiUrl, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

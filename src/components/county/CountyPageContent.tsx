@@ -207,7 +207,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         </section>
 
         {/* County Quick Facts */}
-        <section className="py-16 bg-blue-50">
+        <section className="py-16 sm:py-20 bg-blue-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -259,7 +259,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         </section>
 
         {/* Critical Deadlines Warning - MOVED UP for better visibility */}
-        <section className="py-12 bg-gradient-to-r from-red-50 to-orange-50 border-y-2 border-red-200">
+        <section className="py-12 sm:py-16 bg-gradient-to-r from-red-50 to-orange-50 border-y-2 border-red-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
               <div className="bg-red-100 rounded-full p-3 w-16 h-16 mx-auto mb-6 flex items-center justify-center">
@@ -299,7 +299,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         </section>
 
         {/* Courthouse Visuals - Image & Map */}
-        <section className="py-16 bg-white border-b border-gray-200">
+        <section className="py-16 sm:py-20 bg-white border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -341,7 +341,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         </section>
 
         {/* County Boundary Map - MOVED next to Courthouse for context */}
-        <section className="py-12 sm:py-16 bg-gray-50 border-b border-gray-200">
+        <section className="py-12 sm:py-20 bg-gray-50 border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -362,7 +362,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         </section>
 
         {/* County Specifics - MOVED UP for better flow */}
-        <section className="py-16 sm:py-24 bg-white border-b border-gray-200">
+        <section className="py-16 sm:py-24 lg:py-28 bg-white border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -430,7 +430,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         </section>
 
         {/* Courthouse & Contact Information */}
-        <section className="py-16 bg-gray-50">
+        <section className="py-16 sm:py-20 bg-gray-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
               <div>
@@ -607,7 +607,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         </section>
 
         {/* FAQ Section - MOVED AFTER Services for better flow */}
-        <section className="py-16 sm:py-24 bg-white border-b border-gray-200">
+        <section className="py-16 sm:py-24 lg:py-28 bg-white border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -638,7 +638,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         </section>
 
         {/* Services Links */}
-        <section className="py-16 bg-blue-50 border-b border-gray-200">
+        <section className="py-16 sm:py-20 bg-blue-50 border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -712,7 +712,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
 
         {/* Related Counties - Neighboring Counties */}
         {county.geography.neighbors.length > 0 && (
-          <section className="py-16 bg-white border-b border-gray-200">
+          <section className="py-16 sm:py-20 bg-white border-b border-gray-200">
             <div className="mx-auto max-w-7xl px-6 lg:px-8">
               <NeighboringCounties
                 currentCounty={county.name}
@@ -724,7 +724,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         )}
 
         {/* Related Counties - Popular Counties */}
-        <section className="py-16 bg-gray-50">
+        <section className="py-16 sm:py-20 bg-gray-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <PopularCounties limit={6} />
           </div>

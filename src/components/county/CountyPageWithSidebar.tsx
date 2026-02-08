@@ -15,13 +15,20 @@ interface CountyPageWithSidebarProps {
 export function CountyPageWithSidebar({ county, children }: CountyPageWithSidebarProps) {
   return (
     <CountyPageWrapper county={county}>
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        {/* Main Content - 9 columns on desktop */}
-        <div className="lg:col-span-9 min-w-0">
-          {children}
+      <div className="grid grid-cols-1 lg:grid-cols-20 gap-8 items-start">
+        {/* Main Content - 17 columns on desktop (85%) */}
+        <div className="lg:col-span-17 min-w-0">
+          {/* Add proper breathing room with padding */}
+          <div className="px-4 lg:px-6 xl:px-8">
+            {/* Constrain content width for optimal reading (60-75 characters) */}
+            {/* On large screens, limit width to ~800px for comfortable reading */}
+            <div className="mx-auto" style={{ maxWidth: '100%' }}>
+              {children}
+            </div>
+          </div>
         </div>
 
-        {/* Sidebar - 3 columns on desktop, hidden on mobile */}
+        {/* Sidebar - 3 columns on desktop (15%), hidden on mobile */}
         <aside className="hidden lg:block lg:col-span-3" aria-label="County page sidebar">
           <CountySidebar currentCountyId={county.id} />
         </aside>

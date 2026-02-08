@@ -21,11 +21,15 @@ export default function RiverviewChatWidget({
     // Create the script dynamically to load the ES module
     const script = document.createElement('script');
     script.type = 'module';
+
+    // Escape the webhook URL to avoid template literal issues
+    const escapedWebhookUrl = webhookUrl.replace(/'/g, "\\'");
+
     script.innerHTML = `
       import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
 
       createChat({
-        webhookUrl: '${webhookUrl}',
+        webhookUrl: '${escapedWebhookUrl}',
         target: '#riverview-chat-widget',
         mode: 'window',
         loadPreviousSession: true,

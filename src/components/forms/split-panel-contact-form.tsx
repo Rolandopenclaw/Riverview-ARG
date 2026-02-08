@@ -150,7 +150,7 @@ export function SplitPanelContactForm() {
     setStatus("loading")
 
     try {
-      const response = await fetch("/api/employer/contact", {
+      const response = await fetch("/api/employer/contact/", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

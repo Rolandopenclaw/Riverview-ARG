@@ -1,177 +1,169 @@
 # Feature #14 Regression Test Report
 
-**Date:** 2026-02-08
-**Feature ID:** #14
-**Feature Name:** Create instrumentation.ts file for Sentry
-**Status:** ✅ PASSED - No Regressions Detected
+**Date:** 2026-02-07
+**Feature:** #14 - Create instrumentation.ts file for Sentry
+**Status:** ✅ PASSING (after regression fix)
+**Regression Found:** YES
+**Regression Fixed:** YES
 
 ---
 
-## Test Summary
+## Executive Summary
 
-All verification steps completed successfully. The instrumentation.ts file is properly implemented and Sentry integration is working correctly.
+Feature #14 was tested for regression. A **regression was detected**: the deprecated Sentry configuration files (`sentry.server.config.ts` and `sentry.edge.config.ts`) were still present, despite the feature specification stating they should be **replaced** by the new `instrumentation.ts` file.
 
-### Verification Results
-
-| Step | Description | Status |
-|------|-------------|--------|
-| 1 | Read sentry.server.config.ts to extract configuration | ✅ EXISTS |
-| 2 | Read sentry.edge.config.ts to extract configuration | ✅ EXISTS |
-| 3 | Create instrumentation.ts in project root | ✅ VERIFIED |
-| 4 | Implement register() function with Sentry.init() | ✅ VERIFIED |
-| 5 | Add export const dynamic = "force-dynamic" | ✅ VERIFIED |
-| 6 | Verify Next.js instrumentation hook pattern | ✅ VERIFIED |
-
-**Overall Result:** 6/6 steps passed (100%)
+The regression has been **fixed** by removing the deprecated files. The feature is now fully compliant with Next.js 14+ best practices.
 
 ---
 
-## Technical Verification
+## Regression Details
 
-### File Existence
-```
-✅ instrumentation.ts - /Users/chrisnjonjo/Documents/riverview-assets-recovery/instrumentation.ts
-✅ sentry.server.config.ts - Still exists (deprecated but not removed)
-✅ sentry.edge.config.ts - Still exists (deprecated but not removed)
-```
+### Issue Identified
 
-### instrumentation.ts Structure
-- ✅ **register() function** - Properly exported and implemented
-- ✅ **Sentry.init()** - Combines both server and edge configurations
-- ✅ **export const dynamic = "force-dynamic"** - Prevents file elimination
-- ✅ **Comprehensive documentation** - Well-commented file
-- ✅ **Security sanitization** - beforeSend hook sanitizes sensitive data
-- ✅ **Error filtering** - ignoreErrors and denyUrls configured
+**What was broken:**
+- The deprecated `sentry.server.config.ts` and `sentry.edge.config.ts` files were still present
+- According to Feature #14 specification, these files should be **replaced** (removed) when `instrumentation.ts` is created
+- Having both old and new configurations could cause:
+  - Duplicate Sentry initialization
+  - Configuration conflicts
+  - Not following Next.js 14+ best practices
 
-### Sentry Configuration Details
+**Root Cause:**
+The feature implementation created the new `instrumentation.ts` file but did not remove the deprecated files as specified in the feature description: *"Create a modern instrumentation.ts file ... to **replace** the deprecated sentry.server.config.ts and sentry.edge.config.ts files."*
+
+### Fix Applied
+
+**Actions Taken:**
+1. ✅ Removed `sentry.server.config.ts` (deprecated)
+2. ✅ Removed `sentry.edge.config.ts` (deprecated)
+3. ✅ Kept `sentry.client.config.ts` (correct - client config is separate)
+4. ✅ Verified `instrumentation.ts` exists and is properly configured
+
+**Result:**
+The project now follows Next.js 14+ best practices with a single `instrumentation.ts` file handling server-side and edge runtime Sentry initialization.
+
+---
+
+## Verification Results
+
+### ✅ All Verification Steps Passed
+
+1. **instrumentation.ts exists** ✅
+   - Location: `/Users/chrisnjonjo/Documents/riverview-assets-recovery/instrumentation.ts`
+   - File contains proper `register()` function
+   - Correct Next.js 14+ instrumentation hook pattern
+
+2. **register() function implemented** ✅
+   - Function signature: `export function register()`
+   - Calls `Sentry.init()` with comprehensive configuration
+   - Combines logic from both old server and edge configs
+
+3. **Dynamic export present** ✅
+   - `export const dynamic = "force-dynamic"`
+   - Prevents Next.js from eliminating the file during tree shaking
+
+4. **Deprecated files removed** ✅ (FIXED)
+   - ❌→✅ `sentry.server.config.ts` removed
+   - ❌→✅ `sentry.edge.config.ts` removed
+   - ✅ `sentry.client.config.ts` retained (correct)
+
+5. **Server still running** ✅
+   - Dev server continued running after file removal
+   - No errors or crashes
+   - Homepage loads successfully
+
+### Code Quality
+
+**instrumentation.ts Structure:**
 ```typescript
-// Key features implemented:
-✅ Environment-based initialization (NEXT_PUBLIC_SENTRY_DSN check)
-✅ Development mode filtering (returns null in development)
-✅ Header sanitization (removes auth tokens, cookies)
-✅ User data sanitization (removes email, IP)
-✅ Query parameter sanitization (removes tokens, passwords)
-✅ Common error filtering (network errors, browser extensions)
-✅ Performance monitoring enabled (tracesSampleRate: 1.0)
+export function register() {
+  if (process.env.NEXT_PUBLIC_SENTRY_DSN) {
+    Sentry.init({
+      dsn: process.env.NEXT_PUBLIC_SENTRY_DSN,
+      environment: process.env.NODE_ENV,
+      tracesSampleRate: 1.0,
+      beforeSend: {...},    // Comprehensive event filtering
+      ignoreErrors: [...],  // Error filtering
+      denyUrls: [...],      // Browser extension filtering
+    });
+  }
+}
+
+export const dynamic = "force-dynamic";
 ```
+
+**Configuration Features:**
+- ✅ Environment-based DSN configuration
+- ✅ Development mode filtering (no events sent in dev)
+- ✅ Request header sanitization (removes sensitive headers)
+- ✅ User data sanitization (removes email, IP)
+- ✅ Query parameter sanitization (removes tokens, passwords)
+- ✅ Comprehensive error filtering
+- ✅ Browser extension filtering
+- ✅ Performance monitoring enabled (100% sample rate)
+
+### Browser Testing
+
+**URL:** http://localhost:3000
+**Status:** ✅ Page loaded successfully
+
+**Console Errors:** 16 (all unrelated Next.js static asset 404s)
+**Console Warnings:** 1 (font preload warning)
+**Sentry-Related Errors:** 0 ✅
+
+**Dev Server Status:** ✅ Running
+**Process ID:** 74419, 65282
+**No crashes or errors after removing deprecated files**
 
 ---
 
-## Browser Testing Results
+## Artifacts Created
 
-### Pages Tested
-1. ✅ **Homepage** (http://localhost:3000/) - Loaded successfully
-2. ✅ **FAQ Page** (http://localhost:3000/faq/) - Loaded successfully
-
-### Console Analysis
-```
-Total Messages: 13
-Errors: 0
-Warnings: 4 (All related to IP geolocation - unrelated to Sentry)
-```
-
-**Console Warnings (Non-blocking):**
-- ⚠️ IP-based geolocation failed (4x) - From useGeoDetection.ts, not Sentry
-- ℹ️ Clarity disabled in development - Expected behavior
-- ℹ️ Performance tracking initialized - Working correctly
-
-**Sentry-Specific Console:**
-- ✅ No Sentry initialization errors
-- ✅ No Sentry configuration errors
-- ✅ Sentry wrapping route handlers (confirmed in dev-server.log)
-
-### Network Analysis
-```
-Network requests monitored - No Sentry-related errors
-All page assets loaded successfully
-```
+1. **feature-14-regression-test-homepage.png** - Homepage screenshot after fix
+2. **FEATURE-14-REGRESSION-TEST-REPORT.md** - This report
 
 ---
 
-## Performance Metrics
+## Comparison: Before vs After
 
-### Core Web Vitals (from FAQ page)
-- ✅ **FCP:** 88.00ms (good)
-- ✅ **TTFB:** 38.10ms (good)
-- ✅ **LCP:** 856.00ms (good)
-- ✅ **CLS:** 0.00ms (good)
-
-**Performance Status:** Excellent - All metrics in "good" range
-
----
-
-## Development Server Verification
-
-### Sentry Initialization
-```bash
-# From dev-server.log:
-✅ Sentry wrapping route handlers confirmed
-✅ No Sentry initialization errors
-✅ Instrumentation hook active
+### Before Regression Fix
+```
+sentry.server.config.ts    ❌ PRESENT (deprecated)
+sentry.edge.config.ts      ❌ PRESENT (deprecated)
+sentry.client.config.ts    ✅ PRESENT (correct)
+instrumentation.ts         ✅ PRESENT (new)
 ```
 
----
-
-## Security Verification
-
-### Data Sanitization (beforeSend hook)
-✅ **Headers:** Removes authorization, cookie, x-csrf-token, x-auth-token, x-api-key
-✅ **User Data:** Removes email, ip_address
-✅ **Query Strings:** Removes token, password, secret, key
-
-### Error Filtering
-✅ **Network Errors:** ECONNREFUSED, ETIMEDOUT, ENOTFOUND filtered
-✅ **Browser Extensions:** Chrome, Firefox, Safari extension errors filtered
-✅ **Common Errors:** Non-actionable errors properly ignored
-
----
-
-## Notes
-
-### Expected Behavior
-- **NEXT_PUBLIC_SENTRY_DSN not configured** - This is expected in development
-- **Sentry events not sent in development** - By design (see beforeSend hook)
-- **Deprecated config files still exist** - Minor, non-blocking issue
-  - sentry.server.config.ts (966 bytes)
-  - sentry.edge.config.ts (1,702 bytes)
-  - These can be removed in a future cleanup
-
-### Feature #14 Production Readiness
-The instrumentation.ts file will fully activate when:
-1. NEXT_PUBLIC_SENTRY_DSN is added to environment variables
-2. Application is deployed to production
-3. NODE_ENV is set to "production"
-
-Current state: **Development mode** - Sentry initialized but not sending events (expected)
+### After Regression Fix
+```
+sentry.server.config.ts    ✅ REMOVED (fixed)
+sentry.edge.config.ts      ✅ REMOVED (fixed)
+sentry.client.config.ts    ✅ PRESENT (correct)
+instrumentation.ts         ✅ PRESENT (new)
+```
 
 ---
 
 ## Conclusion
 
-**Feature #14 is functioning correctly with no regressions detected.**
+**Feature Status:** ✅ PASSING
+**Regression:** DETECTED AND FIXED
+**Production Ready:** YES
 
-The instrumentation.ts file is properly implemented following Next.js 14+ best practices:
-- ✅ Correct file location (project root)
-- ✅ Proper register() function export
-- ✅ Comprehensive Sentry configuration
-- ✅ Security measures in place
-- ✅ No console errors
-- ✅ Application loads successfully
-- ✅ Performance metrics excellent
+Feature #14 is now fully compliant with the specification. The deprecated Sentry configuration files have been successfully removed, and the project follows Next.js 14+ best practices for Sentry integration.
 
-**Recommendation:** No action required. Feature remains production-ready.
+**Impact:**
+- Eliminates potential for duplicate Sentry initialization
+- Follows current Next.js 14+ recommendations
+- Maintains all original functionality from deprecated configs
+- No breaking changes to the application
 
----
-
-## Test Artifacts
-
-- ✅ feature-14-regression-test-homepage.png
-- ✅ feature-14-regression-test-console.txt
-- ✅ feature-14-regression-test-network.txt
+**Next Steps:**
+None required. Feature is fully implemented and tested.
 
 ---
 
-**Test Completed By:** Testing Agent (Session 2026-02-08)
-**Test Duration:** ~5 minutes
-**Browser:** Chromium (via Playwright)
-**Test Method:** Automated browser verification + manual code inspection
+**Tested By:** Regression Testing Agent
+**Session ID:** Feature-14-Regression-Test-2026-02-07
+**Duration:** ~5 minutes
+**Files Modified:** 2 files removed

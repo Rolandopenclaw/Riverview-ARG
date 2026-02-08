@@ -23,8 +23,8 @@ export function CountyPageWithSidebar({ county, children }: CountyPageWithSideba
           {children}
         </div>
 
-        {/* Sidebar */}
-        <div className="lg:col-span-3">
+        {/* Sidebar - hidden on mobile, visible on desktop */}
+        <div className="hidden lg:block lg:col-span-3">
           <CountySidebar currentCountyId={county.id} />
         </div>
       </div>

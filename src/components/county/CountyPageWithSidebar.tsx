@@ -1,5 +1,3 @@
-"use client"
-
 import { CountyData } from "@/lib/counties-data"
 import { CountyPageWrapper } from "./CountyPageWrapper"
 import { CountySidebar } from "./CountySidebar"
@@ -11,24 +9,22 @@ interface CountyPageWithSidebarProps {
 }
 
 /**
- * Client-side wrapper that adds sidebar layout to county pages
- * and tracks recently viewed counties
+ * Server component wrapper that adds sidebar layout to county pages
+ * CountyPageWrapper handles client-side tracking
  */
 export function CountyPageWithSidebar({ county, children }: CountyPageWithSidebarProps) {
   return (
     <CountyPageWrapper county={county}>
-      <div className="grid grid-cols-1 lg:grid-cols-[repeat(20,minmax(0,1fr))] gap-8">
-        {/* Main Content - with proper breathing room */}
-        <div className="lg:col-span-17">
-          <div className="px-4 sm:px-6">
-            {children}
-          </div>
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        {/* Main Content - 9 columns on desktop */}
+        <div className="lg:col-span-9 min-w-0">
+          {children}
         </div>
 
-        {/* Sidebar - hidden on mobile, visible on desktop */}
-        <div className="hidden lg:block lg:col-span-3">
+        {/* Sidebar - 3 columns on desktop, hidden on mobile */}
+        <aside className="hidden lg:block lg:col-span-3" aria-label="County page sidebar">
           <CountySidebar currentCountyId={county.id} />
-        </div>
+        </aside>
       </div>
     </CountyPageWrapper>
   )

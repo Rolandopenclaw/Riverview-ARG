@@ -220,7 +220,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
 
             <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
               <div className="text-center">
-                <div className="bg-white rounded-lg p-6 shadow-sm">
+                <div className="bg-white rounded-lg p-6 shadow-sm border-2 border-blue-200">
                   <MapPin className="h-8 w-8 text-blue-600 mx-auto mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900">County Seat</h3>
                   <p className="text-gray-600">{county.courthouse.city}</p>
@@ -229,7 +229,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               </div>
 
               <div className="text-center">
-                <div className="bg-white rounded-lg p-6 shadow-sm">
+                <div className="bg-white rounded-lg p-6 shadow-sm border-2 border-blue-200">
                   <Building2 className="h-8 w-8 text-blue-600 mx-auto mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900">County Clerk</h3>
                   <p className="text-gray-600">{county.clerk.name || county.clerk.title}</p>
@@ -238,16 +238,16 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               </div>
 
               <div className="text-center">
-                <div className="bg-white rounded-lg p-6 shadow-sm">
-                  <Clock className="h-8 w-8 text-blue-600 mx-auto mb-3" />
+                <div className="bg-white rounded-lg p-6 shadow-sm border-2 border-orange-300">
+                  <Clock className="h-8 w-8 text-orange-600 mx-auto mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900">Tax Deed Deadline</h3>
-                  <p className="text-gray-600">{county.deadlines.taxDeedSurplus}</p>
+                  <p className="text-gray-600 font-semibold">{county.deadlines.taxDeedSurplus}</p>
                   <p className="text-sm text-gray-500">From sale date</p>
                 </div>
               </div>
 
               <div className="text-center">
-                <div className="bg-white rounded-lg p-6 shadow-sm">
+                <div className="bg-white rounded-lg p-6 shadow-sm border-2 border-blue-200">
                   <Scale className="h-8 w-8 text-blue-600 mx-auto mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900">Area</h3>
                   <p className="text-gray-600">{county.geography.area}</p>
@@ -258,8 +258,48 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
           </div>
         </section>
 
+        {/* Critical Deadlines Warning - MOVED UP for better visibility */}
+        <section className="py-12 bg-gradient-to-r from-red-50 to-orange-50 border-y-2 border-red-200">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-3xl text-center">
+              <div className="bg-red-100 rounded-full p-3 w-16 h-16 mx-auto mb-6 flex items-center justify-center">
+                <Calendar className="h-8 w-8 text-red-600" />
+              </div>
+              <h2 className="text-3xl font-bold text-red-900 mb-4">
+                ⚠️ Critical Deadline Warning
+              </h2>
+              <p className="text-lg text-red-800 mb-8">
+                {county.name} surplus fund deadlines are strictly enforced. Missing a deadline means
+                permanent loss of your money to the county. Don&apos;t lose your {county.majorCities[0]} surplus!
+              </p>
+
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 mb-8">
+                <div className="bg-white rounded-lg p-4 border-2 border-red-300 shadow-sm">
+                  <h3 className="font-semibold text-red-900 mb-2">Tax Deed Sales</h3>
+                  <p className="text-red-700 font-bold text-lg">{county.deadlines.taxDeedSurplus}</p>
+                </div>
+                <div className="bg-white rounded-lg p-4 border-2 border-red-300 shadow-sm">
+                  <h3 className="font-semibold text-red-900 mb-2">Foreclosure Sales</h3>
+                  <p className="text-red-700 font-bold text-lg">{county.deadlines.foreclosureSurplus}</p>
+                </div>
+                <div className="bg-white rounded-lg p-4 border-2 border-red-300 shadow-sm">
+                  <h3 className="font-semibold text-red-900 mb-2">Claim Window</h3>
+                  <p className="text-red-700 font-bold text-lg">{county.deadlines.claimWindow}</p>
+                </div>
+              </div>
+
+              <Button size="lg" variant="cta" asChild className="bg-red-600 hover:bg-red-700 shadow-lg">
+                <Link href={statePath ? `${statePath}/eligibility-checker` : "/eligibility-checker"}>
+                  Check Your Eligibility Today
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Link>
+              </Button>
+            </div>
+          </div>
+        </section>
+
         {/* Courthouse Visuals - Image & Map */}
-        <section className="py-16 bg-white">
+        <section className="py-16 bg-white border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -300,8 +340,8 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
           </div>
         </section>
 
-        {/* County Boundary Map */}
-        <section className="py-12 sm:py-16 bg-gray-50">
+        {/* County Boundary Map - MOVED next to Courthouse for context */}
+        <section className="py-12 sm:py-16 bg-gray-50 border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -321,8 +361,8 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
           </div>
         </section>
 
-        {/* County Specifics */}
-        <section className="py-16 sm:py-24">
+        {/* County Specifics - MOVED UP for better flow */}
+        <section className="py-16 sm:py-24 bg-white border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -489,48 +529,8 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
           </div>
         </section>
 
-        {/* Critical Deadlines Warning */}
-        <section className="py-16 bg-red-50">
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="mx-auto max-w-3xl text-center">
-              <div className="bg-red-100 rounded-full p-3 w-16 h-16 mx-auto mb-6 flex items-center justify-center">
-                <Calendar className="h-8 w-8 text-red-600" />
-              </div>
-              <h2 className="text-3xl font-bold text-red-900 mb-4">
-                Critical Deadline Warning
-              </h2>
-              <p className="text-lg text-red-800 mb-6">
-                {county.name} surplus fund deadlines are strictly enforced. Missing a deadline means
-                permanent loss of your money to the county. Don&apos;t lose your {county.majorCities[0]} surplus!
-              </p>
-
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mb-8">
-                <div className="bg-white rounded-lg p-4 border border-red-200">
-                  <h3 className="font-semibold text-red-900 mb-2">Tax Deed Sales</h3>
-                  <p className="text-red-700 text-sm">{county.deadlines.taxDeedSurplus}</p>
-                </div>
-                <div className="bg-white rounded-lg p-4 border border-red-200">
-                  <h3 className="font-semibold text-red-900 mb-2">Foreclosure Sales</h3>
-                  <p className="text-red-700 text-sm">{county.deadlines.foreclosureSurplus}</p>
-                </div>
-                <div className="bg-white rounded-lg p-4 border border-red-200">
-                  <h3 className="font-semibold text-red-900 mb-2">Claim Window</h3>
-                  <p className="text-red-700 text-sm">{county.deadlines.claimWindow}</p>
-                </div>
-              </div>
-
-              <Button size="lg" variant="cta" asChild className="bg-red-600 hover:bg-red-700">
-                <Link href={statePath ? `${statePath}/eligibility-checker` : "/eligibility-checker"}>
-                  Check Your Eligibility Today
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
-            </div>
-          </div>
-        </section>
-
         {/* State-Specific Law Section */}
-        <section className="py-16 sm:py-24 bg-white">
+        <section className="py-16 sm:py-24 bg-white border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -606,8 +606,8 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
           </div>
         </section>
 
-        {/* FAQ Section */}
-        <section className="py-16 sm:py-24">
+        {/* FAQ Section - MOVED AFTER Services for better flow */}
+        <section className="py-16 sm:py-24 bg-white border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -638,7 +638,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         </section>
 
         {/* Services Links */}
-        <section className="py-16 bg-blue-50">
+        <section className="py-16 bg-blue-50 border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -712,7 +712,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
 
         {/* Related Counties - Neighboring Counties */}
         {county.geography.neighbors.length > 0 && (
-          <section className="py-16 bg-white">
+          <section className="py-16 bg-white border-b border-gray-200">
             <div className="mx-auto max-w-7xl px-6 lg:px-8">
               <NeighboringCounties
                 currentCounty={county.name}

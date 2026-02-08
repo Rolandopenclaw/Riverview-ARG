@@ -159,9 +159,11 @@ export default function RootLayout({
         <Footer />
 
         {/* N8N Chat Widget - Custom Riverview Styled */}
+        {/* TEMPORARILY DISABLED: Syntax error in template literal breaking React hydration
         <ErrorProvider>
           <RiverviewChatWidget />
         </ErrorProvider>
+        */}
 
         {/* Feature #7: Custom Chat Widget with Typing Effect */}
         <ErrorProvider>

@@ -140,3 +140,6 @@ API Error - /api/recoveries/historical:  [NeonDbError: syntax error at or near "
  GET /api/recoveries/historical?limit=10 200 in 801ms
  GET /api/recoveries/historical?limit=10 200 in 797ms
  GET /api/recoveries/historical?limit=10 200 in 1107ms
+ ✓ Compiled in 204ms (1193 modules)
+ GET /?_rsc=r3yhw 200 in 110ms
+ ✓ Compiled in 183ms (1193 modules)

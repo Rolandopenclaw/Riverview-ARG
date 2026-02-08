@@ -171,6 +171,10 @@ async function fetchN8NResponse(
     url: N8N_WEBHOOK_URL,
     sessionId,
     messageLength: message.length,
+    hasUsername: !!N8N_USERNAME,
+    usernameLength: N8N_USERNAME?.length,
+    hasPassword: !!N8N_PASSWORD,
+    passwordLength: N8N_PASSWORD?.length,
   });
 
   try {
@@ -191,6 +195,12 @@ async function fetchN8NResponse(
 
     if (!response.ok) {
       console.error('[Chat API] N8N webhook HTTP error:', response.status, response.statusText);
+
+      // Handle authentication errors specifically
+      if (response.status === 401 || response.status === 403) {
+        return 'I apologize, but the chat service is currently experiencing authentication issues. Please contact us directly at (813) 444-4241 or email contact@riverviewassetsrecoverygroup.com for immediate assistance.';
+      }
+
       throw new Error(`N8N webhook returned ${response.status}: ${response.statusText}`);
     }
 

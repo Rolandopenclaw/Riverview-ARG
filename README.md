@@ -151,8 +151,8 @@ See [DATABASE_SCHEMA.md](./DATABASE_SCHEMA.md) for complete schema documentation
 ```bash
 # Using psql
 psql $DATABASE_URL -f migrations/001_create_tables.sql
-psql $DATABASE_URL -f migrations/002_create_chat_tables.sql
-psql $DATABASE_URL -f migrations/003_enhance_chat_tables.sql
+psql $DATABASE_URL -f migrations/004_create_historical_recoveries.sql
+psql $DATABASE_URL -f migrations/004_seed_historical_recoveries_simple.sql
 ```
 
 ## 🔌 API Endpoints

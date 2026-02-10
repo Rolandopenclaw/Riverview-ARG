@@ -1,0 +1,932 @@
+
+> florida.riverviewassetsrecovery@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.31
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+   Creating an optimized production build ...
+ ✓ (pwa) Compiling for server...
+ ✓ (pwa) Compiling for server...
+ ✓ (pwa) Compiling for client (static)...
+ ○ (pwa) Service worker: /Users/chrisnjonjo/Documents/riverview-assets-recovery/public/sw.js
+ ○ (pwa)   URL: /sw.js
+ ○ (pwa)   Scope: /
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ⚠ Compiled with warnings
+
+./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx
+
+./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx
+
+   Skipping validation of types
+   Skipping linting
+   Collecting page data ...
+ ⚠ Using edge runtime on a page currently disables static generation for that page
+   Generating static pages (0/189) ...
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+County not found in database: City of Alexandria
+County not found in database: Washington DC
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+County not found in database: City of Alexandria
+County not found in database: Washington DC
+County not found in database: Saluda
+County not found in database: Edgefield
+County not found in database: Barnwell
+County not found in database: Orangeburg
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+County not found in database: Saluda
+County not found in database: Edgefield
+County not found in database: Barnwell
+County not found in database: Orangeburg
+County not found in database: Matagorda
+County not found in database: Jackson
+County not found in database: Matagorda
+County not found in database: Jackson
+County not found in database: Jasper
+County not found in database: Colleton
+County not found in database: Chatham (GA)
+County not found in database: Jasper
+County not found in database: Colleton
+County not found in database: Chatham (GA)
+County not found in database: Orangeburg
+County not found in database: Clarendon
+County not found in database: Georgetown
+County not found in database: Orangeburg
+County not found in database: Clarendon
+County not found in database: Georgetown
+County not found in database: East Baton Rouge
+County not found in database: Livingston
+County not found in database: St. James
+County not found in database: Assumption
+County not found in database: Iberville
+County not found in database: East Baton Rouge
+County not found in database: Livingston
+County not found in database: St. James
+County not found in database: Assumption
+County not found in database: Iberville
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+County not found in database: Denver
+County not found in database: Adams
+County not found in database: Washington
+County not found in database: Lincoln
+County not found in database: Elbert
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+County not found in database: Denver
+County not found in database: Adams
+County not found in database: Washington
+County not found in database: Lincoln
+County not found in database: Elbert
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+County not found in database: Washington
+County not found in database: Escambia (FL)
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+County not found in database: Washington
+County not found in database: Escambia (FL)
+County not found in database: Pickens
+County not found in database: Abbeville
+County not found in database: Laurens
+County not found in database: Pickens
+County not found in database: Abbeville
+County not found in database: Laurens
+County not found in database: Comal
+County not found in database: Guadalupe
+County not found in database: Wilson
+County not found in database: Atascosa
+County not found in database: Medina
+County not found in database: Comal
+County not found in database: Guadalupe
+County not found in database: Wilson
+County not found in database: Atascosa
+County not found in database: Medina
+County not found in database: Bossier
+County not found in database: De Soto
+County not found in database: Red River
+County not found in database: Webster
+County not found in database: Miller (AR)
+County not found in database: Bossier
+County not found in database: De Soto
+County not found in database: Red River
+County not found in database: Webster
+County not found in database: Miller (AR)
+County not found in database: Osceola
+County not found in database: Indian River
+County not found in database: Osceola
+County not found in database: Indian River
+County not found in database: Colleton
+County not found in database: Georgetown
+County not found in database: Colleton
+County not found in database: Georgetown
+County not found in database: Warren
+County not found in database: Preble
+County not found in database: Franklin (IN)
+County not found in database: Union (IN)
+County not found in database: Warren
+County not found in database: Preble
+County not found in database: Franklin (IN)
+County not found in database: Union (IN)
+County not found in database: Virginia Beach (city)
+County not found in database: Norfolk (city)
+County not found in database: Portsmouth (city)
+County not found in database: Suffolk (city)
+County not found in database: Virginia Beach (city)
+County not found in database: Norfolk (city)
+County not found in database: Portsmouth (city)
+County not found in database: Suffolk (city)
+County not found in database: Paulding
+County not found in database: Paulding
+County not found in database: Richmond (city)
+County not found in database: Colonial Heights (city)
+County not found in database: Petersburg (city)
+County not found in database: Powhatan
+County not found in database: Richmond (city)
+County not found in database: Colonial Heights (city)
+County not found in database: Petersburg (city)
+County not found in database: Powhatan
+County not found in database: Beauregard
+County not found in database: Jefferson Davis
+County not found in database: Cameron
+County not found in database: Orange (TX)
+County not found in database: Beauregard
+County not found in database: Jefferson Davis
+County not found in database: Cameron
+County not found in database: Orange (TX)
+County not found in database: Champaign
+County not found in database: Greene
+County not found in database: Miami
+County not found in database: Champaign
+County not found in database: Greene
+County not found in database: Miami
+County not found in database: Medina
+County not found in database: Portage
+County not found in database: Geauga
+County not found in database: Medina
+County not found in database: Portage
+County not found in database: Geauga
+County not found in database: Grayson
+County not found in database: Fannin
+County not found in database: Hunt
+County not found in database: Rockwall
+County not found in database: Grayson
+County not found in database: Fannin
+County not found in database: Hunt
+County not found in database: Rockwall
+County not found in database: Rockwall
+County not found in database: Kaufman
+County not found in database: Rockwall
+County not found in database: Kaufman
+County not found in database: Wilson
+County not found in database: Rutherford
+County not found in database: Cheatham
+County not found in database: Wilson
+County not found in database: Rutherford
+County not found in database: Cheatham
+County not found in database: Marion
+County not found in database: Morrow
+County not found in database: Union
+County not found in database: Marion
+County not found in database: Morrow
+County not found in database: Union
+County not found in database: Rockdale
+County not found in database: Clayton
+County not found in database: Rockdale
+County not found in database: Clayton
+County not found in database: Colleton
+County not found in database: Bamberg
+County not found in database: Orangeburg
+County not found in database: Colleton
+County not found in database: Bamberg
+County not found in database: Orangeburg
+   Generating static pages (47/189) 
+County not found in database: Effingham
+County not found in database: Bryan
+County not found in database: Liberty
+County not found in database: Jasper
+County not found in database: Effingham
+County not found in database: Bryan
+County not found in database: Liberty
+County not found in database: Jasper
+County not found in database: Denver
+County not found in database: Elbert
+County not found in database: Teller
+County not found in database: Denver
+County not found in database: Elbert
+County not found in database: Teller
+County not found in database: Wise
+County not found in database: Cook
+County not found in database: Grayson
+County not found in database: Wise
+County not found in database: Cook
+County not found in database: Grayson
+County not found in database: Adams
+County not found in database: Adams
+County not found in database: St. Johns
+County not found in database: Clay
+County not found in database: Nassau
+County not found in database: St. Johns
+County not found in database: Clay
+County not found in database: Nassau
+County not found in database: Person
+County not found in database: Granville
+County not found in database: Person
+County not found in database: Granville
+County not found in database: Elbert
+County not found in database: Lincoln
+County not found in database: Pueblo
+County not found in database: Fremont
+County not found in database: Teller
+County not found in database: Elbert
+County not found in database: Lincoln
+County not found in database: Pueblo
+County not found in database: Fremont
+County not found in database: Teller
+County not found in database: Alexandria (city)
+County not found in database: Fairfax (city)
+County not found in database: Alexandria (city)
+County not found in database: Fairfax (city)
+County not found in database: West Baton Rouge
+County not found in database: Livingston
+County not found in database: Ascension
+County not found in database: Iberville
+County not found in database: Pointe Coupee
+County not found in database: West Baton Rouge
+County not found in database: Livingston
+County not found in database: Ascension
+County not found in database: Iberville
+County not found in database: Pointe Coupee
+County not found in database: Davie
+County not found in database: Yadkin
+County not found in database: Stokes
+County not found in database: Davie
+County not found in database: Yadkin
+County not found in database: Stokes
+County not found in database: Darlington
+County not found in database: Marion
+County not found in database: Dillon
+County not found in database: Marion
+County not found in database: Williamsburg
+County not found in database: Clarendon
+County not found in database: Lee
+County not found in database: Darlington
+County not found in database: Marion
+County not found in database: Dillon
+County not found in database: Marion
+County not found in database: Williamsburg
+County not found in database: Clarendon
+County not found in database: Lee
+County not found in database: Clayton
+County not found in database: Fayette
+County not found in database: Clayton
+County not found in database: Fayette
+County not found in database: Perry
+County not found in database: Hocking
+County not found in database: Pickaway
+County not found in database: Perry
+County not found in database: Hocking
+County not found in database: Pickaway
+County not found in database: Walton
+County not found in database: Barrow
+County not found in database: Jackson
+County not found in database: Walton
+County not found in database: Barrow
+County not found in database: Jackson
+County not found in database: Chambers
+County not found in database: Chambers
+County not found in database: Pickaway
+County not found in database: Pickaway
+County not found in database: Warren
+County not found in database: Clermont
+County not found in database: Boone (KY)
+County not found in database: Kenton (KY)
+County not found in database: Warren
+County not found in database: Clermont
+County not found in database: Boone (KY)
+County not found in database: Kenton (KY)
+County not found in database: Norfolk (city)
+County not found in database: Newport News (city)
+County not found in database: Poquoson (city)
+County not found in database: Norfolk (city)
+County not found in database: Newport News (city)
+County not found in database: Poquoson (city)
+County not found in database: Laurens
+County not found in database: Pickens
+County not found in database: Transylvania (NC)
+County not found in database: Laurens
+County not found in database: Pickens
+County not found in database: Transylvania (NC)
+County not found in database: Alamance
+County not found in database: Randolph
+County not found in database: Rockingham
+County not found in database: Alamance
+County not found in database: Randolph
+County not found in database: Rockingham
+County not found in database: Georgetown
+County not found in database: Marion
+County not found in database: Dillon
+County not found in database: Marion
+County not found in database: Brunswick (NC)
+County not found in database: Georgetown
+County not found in database: Marion
+County not found in database: Dillon
+County not found in database: Marion
+County not found in database: Brunswick (NC)
+County not found in database: Richmond (city)
+County not found in database: Hanover
+County not found in database: Goochland
+County not found in database: Charles City
+County not found in database: Richmond (city)
+County not found in database: Hanover
+County not found in database: Goochland
+County not found in database: Charles City
+County not found in database: Waller
+County not found in database: Austin
+County not found in database: Wharton
+County not found in database: Waller
+County not found in database: Austin
+County not found in database: Wharton
+County not found in database: Liberty
+County not found in database: Chambers
+County not found in database: Liberty
+County not found in database: Chambers
+County not found in database: Pasco
+County not found in database: Manatee
+County not found in database: Pasco
+County not found in database: Manatee
+County not found in database: Union
+County not found in database: Grainger
+County not found in database: Sevier
+County not found in database: Blount
+County not found in database: Union
+County not found in database: Grainger
+County not found in database: Sevier
+County not found in database: Blount
+County not found in database: Orleans
+County not found in database: St. Bernard
+County not found in database: Plaquemines
+County not found in database: St. Charles
+County not found in database: Lafourche
+County not found in database: Orleans
+County not found in database: St. Bernard
+County not found in database: Plaquemines
+County not found in database: St. Charles
+County not found in database: Lafourche
+County not found in database: Geauga
+County not found in database: Ashtabula
+County not found in database: Geauga
+County not found in database: Ashtabula
+County not found in database: St. Landry
+County not found in database: St. Martin
+County not found in database: Iberia
+County not found in database: Vermilion
+County not found in database: Acadia
+County not found in database: St. Landry
+County not found in database: St. Martin
+County not found in database: Iberia
+County not found in database: Vermilion
+County not found in database: Acadia
+County not found in database: Calhoun
+County not found in database: Orangeburg
+County not found in database: Saluda
+County not found in database: Calhoun
+County not found in database: Orangeburg
+County not found in database: Saluda
+County not found in database: Medina
+County not found in database: Ashland
+County not found in database: Huron
+County not found in database: Erie
+County not found in database: Medina
+County not found in database: Ashland
+County not found in database: Huron
+County not found in database: Erie
+County not found in database: Terrebonne
+County not found in database: Assumption
+County not found in database: St. Mary
+County not found in database: Terrebonne
+County not found in database: Assumption
+County not found in database: St. Mary
+County not found in database: East Baton Rouge
+County not found in database: St. Helena
+County not found in database: Tangipahoa
+County not found in database: St. Tammany
+County not found in database: Ascension
+County not found in database: East Baton Rouge
+County not found in database: St. Helena
+County not found in database: Tangipahoa
+County not found in database: St. Tammany
+County not found in database: Ascension
+County not found in database: Trumbull
+County not found in database: Mercer (PA)
+County not found in database: Lawrence (PA)
+County not found in database: Columbiana
+County not found in database: Trumbull
+County not found in database: Mercer (PA)
+County not found in database: Lawrence (PA)
+County not found in database: Columbiana
+County not found in database: Clarke
+County not found in database: Frederick
+County not found in database: Jefferson (WV)
+County not found in database: Clarke
+County not found in database: Frederick
+County not found in database: Jefferson (WV)
+County not found in database: Cameron
+County not found in database: Willacy
+County not found in database: Brooks
+County not found in database: Starr
+County not found in database: Cameron
+County not found in database: Willacy
+County not found in database: Brooks
+County not found in database: Starr
+County not found in database: Ottawa
+County not found in database: Wood
+County not found in database: Henry
+County not found in database: Monroe (MI)
+County not found in database: Ottawa
+County not found in database: Wood
+County not found in database: Henry
+County not found in database: Monroe (MI)
+County not found in database: Ashland
+County not found in database: Holmes
+County not found in database: Coshocton
+County not found in database: Muskingum
+County not found in database: Perry
+County not found in database: Ashland
+County not found in database: Holmes
+County not found in database: Coshocton
+County not found in database: Muskingum
+County not found in database: Perry
+County not found in database: Kern
+County not found in database: Ventura
+County not found in database: Kern
+County not found in database: Ventura
+County not found in database: Cabarrus
+County not found in database: Union
+County not found in database: Gaston
+County not found in database: Iredell
+County not found in database: Lincoln
+County not found in database: Cabarrus
+County not found in database: Union
+County not found in database: Gaston
+County not found in database: Iredell
+County not found in database: Lincoln
+County not found in database: Limestone
+County not found in database: Jackson
+County not found in database: Marshall
+County not found in database: Morgan
+County not found in database: Limestone
+County not found in database: Limestone
+County not found in database: Jackson
+County not found in database: Marshall
+County not found in database: Morgan
+County not found in database: Limestone
+County not found in database: Miami
+County not found in database: Greene
+County not found in database: Darke
+County not found in database: Preble
+County not found in database: Warren
+County not found in database: Miami
+County not found in database: Greene
+County not found in database: Darke
+County not found in database: Preble
+County not found in database: Warren
+County not found in database: Monroe
+County not found in database: Collier
+County not found in database: Monroe
+County not found in database: Collier
+   Generating static pages (94/189) 
+County not found in database: Washington
+County not found in database: George (MS)
+County not found in database: Washington
+County not found in database: George (MS)
+County not found in database: Pickens
+County not found in database: Abbeville
+County not found in database: Hart (GA)
+County not found in database: Stephens (GA)
+County not found in database: Franklin (GA)
+County not found in database: Pickens
+County not found in database: Abbeville
+County not found in database: Hart (GA)
+County not found in database: Stephens (GA)
+County not found in database: Franklin (GA)
+County not found in database: San Patricio
+County not found in database: Aransas
+County not found in database: Kleberg
+County not found in database: Jim Wells
+County not found in database: San Patricio
+County not found in database: Aransas
+County not found in database: Kleberg
+County not found in database: Jim Wells
+County not found in database: Hampton (city)
+County not found in database: Poquoson (city)
+County not found in database: Hampton (city)
+County not found in database: Poquoson (city)
+County not found in database: Virginia Beach (city)
+County not found in database: Chesapeake (city)
+County not found in database: Portsmouth (city)
+County not found in database: Virginia Beach (city)
+County not found in database: Chesapeake (city)
+County not found in database: Portsmouth (city)
+County not found in database: Kershaw
+County not found in database: Calhoun
+County not found in database: Kershaw
+County not found in database: Calhoun
+County not found in database: Osceola
+County not found in database: Highlands
+County not found in database: Osceola
+County not found in database: Highlands
+County not found in database: St. Bernard
+County not found in database: St. Tammany
+County not found in database: Plaquemines
+County not found in database: St. Bernard
+County not found in database: St. Tammany
+County not found in database: Plaquemines
+County not found in database: Martin
+County not found in database: Hendry
+County not found in database: Glades
+County not found in database: Martin
+County not found in database: Hendry
+County not found in database: Glades
+County not found in database: Union
+County not found in database: Lincoln
+County not found in database: Jackson
+County not found in database: Morehouse
+County not found in database: Union
+County not found in database: Lincoln
+County not found in database: Jackson
+County not found in database: Morehouse
+County not found in database: Pasco
+County not found in database: Pasco
+County not found in database: Grant
+County not found in database: La Salle
+County not found in database: Avoyelles
+County not found in database: Natchitoches
+County not found in database: Vernon
+County not found in database: Grant
+County not found in database: La Salle
+County not found in database: Avoyelles
+County not found in database: Natchitoches
+County not found in database: Vernon
+County not found in database: Fauquier
+County not found in database: Stafford
+County not found in database: Manassas (city)
+County not found in database: Fauquier
+County not found in database: Stafford
+County not found in database: Manassas (city)
+County not found in database: Roanoke County
+County not found in database: Salem (city)
+County not found in database: Roanoke County
+County not found in database: Salem (city)
+County not found in database: Imperial
+County not found in database: Imperial
+County not found in database: Imperial
+County not found in database: Baja California (MX)
+County not found in database: Imperial
+County not found in database: Baja California (MX)
+County not found in database: Cherokee
+County not found in database: Union
+County not found in database: Laurens
+County not found in database: Polk (NC)
+County not found in database: Cherokee
+County not found in database: Union
+County not found in database: Laurens
+County not found in database: Polk (NC)
+County not found in database: Chesapeake (city)
+County not found in database: Portsmouth (city)
+County not found in database: Isle of Wight
+County not found in database: Southampton
+County not found in database: Chesapeake (city)
+County not found in database: Portsmouth (city)
+County not found in database: Isle of Wight
+County not found in database: Southampton
+County not found in database: Portage
+County not found in database: Columbiana
+County not found in database: Carroll
+County not found in database: Tuscarawas
+County not found in database: Wayne
+County not found in database: Portage
+County not found in database: Columbiana
+County not found in database: Carroll
+County not found in database: Tuscarawas
+County not found in database: Wayne
+County not found in database: Tipton
+County not found in database: Fayette
+County not found in database: Marshall (MS)
+County not found in database: DeSoto (MS)
+County not found in database: Crittenden (AR)
+County not found in database: Tipton
+County not found in database: Fayette
+County not found in database: Marshall (MS)
+County not found in database: DeSoto (MS)
+County not found in database: Crittenden (AR)
+County not found in database: Washington
+County not found in database: Tangipahoa
+County not found in database: Orleans
+County not found in database: St. Charles
+County not found in database: Pearl River (MS)
+County not found in database: Washington
+County not found in database: Tangipahoa
+County not found in database: Orleans
+County not found in database: St. Charles
+County not found in database: Pearl River (MS)
+County not found in database: Robertson
+County not found in database: Macon
+County not found in database: Trousdale
+County not found in database: Wilson
+County not found in database: Robertson
+County not found in database: Macon
+County not found in database: Trousdale
+County not found in database: Wilson
+County not found in database: Parker
+County not found in database: Wise
+County not found in database: Johnson
+County not found in database: Ellis
+County not found in database: Parker
+County not found in database: Wise
+County not found in database: Johnson
+County not found in database: Ellis
+County not found in database: St. Tammany
+County not found in database: Washington
+County not found in database: St. Helena
+County not found in database: Livingston
+County not found in database: Ascension
+County not found in database: St. Tammany
+County not found in database: Washington
+County not found in database: St. Helena
+County not found in database: Livingston
+County not found in database: Ascension
+County not found in database: Medina
+County not found in database: Portage
+County not found in database: Wayne
+County not found in database: Medina
+County not found in database: Portage
+County not found in database: Wayne
+County not found in database: Johnston
+County not found in database: Granville
+County not found in database: Johnston
+County not found in database: Granville
+County not found in database: Lee
+County not found in database: Darlington
+County not found in database: Clarendon
+County not found in database: Calhoun
+County not found in database: Kershaw
+County not found in database: Lee
+County not found in database: Darlington
+County not found in database: Clarendon
+County not found in database: Calhoun
+County not found in database: Kershaw
+County not found in database: Lafourche
+County not found in database: Assumption
+County not found in database: St. Mary
+County not found in database: Lafourche
+County not found in database: Assumption
+County not found in database: St. Mary
+County not found in database: Norfolk (city)
+County not found in database: Chesapeake (city)
+County not found in database: Suffolk (city)
+County not found in database: Norfolk (city)
+County not found in database: Chesapeake (city)
+County not found in database: Suffolk (city)
+County not found in database: Flagler
+County not found in database: Putnam
+County not found in database: Seminole
+County not found in database: Flagler
+County not found in database: Putnam
+County not found in database: Seminole
+   Generating static pages (141/189) 
+County not found in database: Chester
+County not found in database: Lancaster
+County not found in database: Union (NC)
+County not found in database: Mecklenburg (NC)
+County not found in database: Chester
+County not found in database: Lancaster
+County not found in database: Union (NC)
+County not found in database: Mecklenburg (NC)
+County not found in database: Hays
+County not found in database: Blanco
+County not found in database: Burnet
+County not found in database: Hays
+County not found in database: Blanco
+County not found in database: Burnet
+County not found in database: Burnet
+County not found in database: Bell
+County not found in database: Milam
+County not found in database: Lee
+County not found in database: Bastrop
+County not found in database: Burnet
+County not found in database: Bell
+County not found in database: Milam
+County not found in database: Lee
+County not found in database: Bastrop
+County not found in database: Orleans
+County not found in database: Plaquemines
+County not found in database: Orleans
+County not found in database: Plaquemines
+ ✓ Generating static pages (189/189)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                     Size     First Load JS
+┌ ○ /                                           24.3 kB         268 kB
+├ ○ /_not-found                                 330 B           176 kB
+├ ○ /ab-testing                                 7.79 kB         203 kB
+├ ○ /about                                      451 B           179 kB
+├ ○ /analytics-test                             5.17 kB         190 kB
+├ ƒ /api/contact                                0 B                0 B
+├ ƒ /api/geolocation                            0 B                0 B
+├ ƒ /api/recoveries/historical                  0 B                0 B
+├ ○ /blog                                       451 B           179 kB
+├ ● /blog/[slug]                                2.29 kB         189 kB
+├   ├ /blog/blog-post-1-what-are-surplus-funds
+├   ├ /blog/blog-post-2-deadlines-urgency
+├   ├ /blog/blog-post-3-process-transparency
+├   └ [+3 more paths]
+├ ○ /button-test                                3.21 kB         188 kB
+├ ○ /contact                                    2.76 kB         243 kB
+├ ○ /contact-demo                               2.76 kB         243 kB
+├ ○ /counties                                   450 B           179 kB
+├ ○ /counties/aiken                             331 B           212 kB
+├ ○ /counties/alachua                           450 B           179 kB
+├ ○ /counties/alexandria                        330 B           212 kB
+├ ○ /counties/anderson                          332 B           212 kB
+├ ○ /counties/arapahoe                          331 B           212 kB
+├ ○ /counties/arlington                         330 B           212 kB
+├ ○ /counties/ascension                         331 B           212 kB
+├ ○ /counties/baldwin                           330 B           212 kB
+├ ○ /counties/beaufort                          330 B           212 kB
+├ ○ /counties/berkeley                          331 B           212 kB
+├ ○ /counties/bexar                             330 B           212 kB
+├ ○ /counties/brazoria                          331 B           212 kB
+├ ○ /counties/brevard                           331 B           212 kB
+├ ○ /counties/broward                           330 B           212 kB
+├ ○ /counties/butler                            332 B           212 kB
+├ ○ /counties/caddo                             331 B           212 kB
+├ ○ /counties/calcasieu                         331 B           212 kB
+├ ○ /counties/charleston                        331 B           212 kB
+├ ○ /counties/chatham                           332 B           212 kB
+├ ○ /counties/chesapeake                        331 B           212 kB
+├ ○ /counties/chesterfield                      331 B           212 kB
+├ ○ /counties/clark                             331 B           212 kB
+├ ○ /counties/clay                              450 B           179 kB
+├ ○ /counties/cobb                              331 B           212 kB
+├ ○ /counties/collier                           451 B           179 kB
+├ ○ /counties/collin                            330 B           212 kB
+├ ○ /counties/cuyahoga                          329 B           212 kB
+├ ○ /counties/dallas                            331 B           212 kB
+├ ○ /counties/davidson                          331 B           212 kB
+├ ○ /counties/dekalb                            331 B           212 kB
+├ ○ /counties/delaware                          331 B           212 kB
+├ ○ /counties/denton                            331 B           212 kB
+├ ○ /counties/denver                            331 B           212 kB
+├ ○ /counties/dorchester                        332 B           212 kB
+├ ○ /counties/douglas                           332 B           212 kB
+├ ○ /counties/durham                            331 B           212 kB
+├ ○ /counties/duval                             329 B           212 kB
+├ ○ /counties/east-baton-rouge                  331 B           212 kB
+├ ○ /counties/el-paso                           330 B           212 kB
+├ ○ /counties/escambia                          450 B           179 kB
+├ ○ /counties/fairfax                           331 B           212 kB
+├ ○ /counties/fairfield                         330 B           212 kB
+├ ○ /counties/flagler                           451 B           179 kB
+├ ○ /counties/florence                          330 B           212 kB
+├ ○ /counties/forsyth                           332 B           212 kB
+├ ○ /counties/fort-bend                         329 B           212 kB
+├ ○ /counties/franklin                          329 B           212 kB
+├ ○ /counties/fulton                            328 B           212 kB
+├ ○ /counties/galveston                         331 B           212 kB
+├ ○ /counties/gilchrist                         449 B           179 kB
+├ ○ /counties/greenville                        330 B           212 kB
+├ ○ /counties/guilford                          330 B           212 kB
+├ ○ /counties/gwinnett                          330 B           212 kB
+├ ○ /counties/hamilton                          331 B           212 kB
+├ ○ /counties/hampton                           331 B           212 kB
+├ ○ /counties/harris                            329 B           212 kB
+├ ○ /counties/hendry                            451 B           179 kB
+├ ○ /counties/henrico                           331 B           212 kB
+├ ○ /counties/hidalgo                           331 B           212 kB
+├ ○ /counties/highlands                         449 B           179 kB
+├ ○ /counties/hillsborough                      331 B           212 kB
+├ ○ /counties/horry                             332 B           212 kB
+├ ○ /counties/jackson                           450 B           179 kB
+├ ○ /counties/jefferson                         331 B           212 kB
+├ ○ /counties/knox                              331 B           212 kB
+├ ○ /counties/lafayette                         331 B           212 kB
+├ ○ /counties/lafourche                         331 B           212 kB
+├ ○ /counties/lake                              330 B           212 kB
+├ ○ /counties/lee                               451 B           179 kB
+├ ○ /counties/leon                              450 B           179 kB
+├ ○ /counties/lexington                         330 B           212 kB
+├ ○ /counties/licking                           330 B           212 kB
+├ ○ /counties/livingston                        330 B           212 kB
+├ ○ /counties/lorain                            331 B           212 kB
+├ ○ /counties/los-angeles                       331 B           212 kB
+├ ○ /counties/loudoun                           331 B           212 kB
+├ ○ /counties/lucas                             331 B           212 kB
+├ ○ /counties/madison                           331 B           212 kB
+├ ○ /counties/mahoning                          331 B           212 kB
+├ ○ /counties/manatee                           451 B           179 kB
+├ ○ /counties/marion                            450 B           179 kB
+├ ○ /counties/mecklenburg                       331 B           212 kB
+├ ○ /counties/miami-dade                        330 B           212 kB
+├ ○ /counties/mobile                            331 B           212 kB
+├ ○ /counties/monroe                            449 B           179 kB
+├ ○ /counties/montgomery                        330 B           212 kB
+├ ○ /counties/newport-news                      330 B           212 kB
+├ ○ /counties/norfolk                           331 B           212 kB
+├ ○ /counties/nueces                            331 B           212 kB
+├ ○ /counties/oconee                            331 B           212 kB
+├ ○ /counties/okaloosa                          450 B           179 kB
+├ ○ /counties/orange                            332 B           212 kB
+├ ○ /counties/orleans                           331 B           212 kB
+├ ○ /counties/osceola                           451 B           179 kB
+├ ○ /counties/ouachita                          331 B           212 kB
+├ ○ /counties/palm-beach                        331 B           212 kB
+├ ○ /counties/pasco                             451 B           179 kB
+├ ○ /counties/pinellas                          329 B           212 kB
+├ ○ /counties/polk                              330 B           212 kB
+├ ○ /counties/prince-william                    331 B           212 kB
+├ ○ /counties/rapides                           330 B           212 kB
+├ ○ /counties/richland                          331 B           212 kB
+├ ○ /counties/richmond-city                     331 B           212 kB
+├ ○ /counties/riverside                         331 B           212 kB
+├ ○ /counties/roanoke                           331 B           212 kB
+├ ○ /counties/san-bernardino                    330 B           212 kB
+├ ○ /counties/san-diego                         330 B           212 kB
+├ ○ /counties/santa-rosa                        451 B           179 kB
+├ ○ /counties/sarasota                          450 B           179 kB
+├ ○ /counties/seminole                          450 B           179 kB
+├ ○ /counties/shelby                            331 B           212 kB
+├ ○ /counties/spartanburg                       329 B           212 kB
+├ ○ /counties/st-bernard                        331 B           212 kB
+├ ○ /counties/st-johns                          450 B           179 kB
+├ ○ /counties/st-lucie                          449 B           179 kB
+├ ○ /counties/st-tammany                        331 B           212 kB
+├ ○ /counties/stark                             331 B           212 kB
+├ ○ /counties/suffolk                           331 B           212 kB
+├ ○ /counties/summit                            330 B           212 kB
+├ ○ /counties/sumner                            331 B           212 kB
+├ ○ /counties/sumter                            329 B           212 kB
+├ ○ /counties/tangipahoa                        328 B           212 kB
+├ ○ /counties/tarrant                           330 B           212 kB
+├ ○ /counties/terrebonne                        331 B           212 kB
+├ ○ /counties/travis                            331 B           212 kB
+├ ○ /counties/virginia-beach                    331 B           212 kB
+├ ○ /counties/volusia                           330 B           212 kB
+├ ○ /counties/wake                              330 B           212 kB
+├ ○ /counties/washington                        451 B           179 kB
+├ ○ /counties/williamson                        331 B           212 kB
+├ ○ /counties/york                              331 B           212 kB
+├ ○ /eligibility-checker                        326 B           244 kB
+├ ○ /eligibility-demo                           326 B           244 kB
+├ ○ /faq                                        1.25 kB         194 kB
+├ ○ /heat-map-test                              3.21 kB         179 kB
+├ ○ /how-it-works                               7.65 kB         195 kB
+├ ○ /offline                                    1.55 kB         177 kB
+├ ○ /privacy                                    451 B           179 kB
+├ ○ /robots.txt                                 0 B                0 B
+├ ○ /services                                   450 B           179 kB
+├ ○ /services/foreclosure-surplus               450 B           179 kB
+├ ○ /services/surplus-recovery                  450 B           179 kB
+├ ○ /services/tax-deed-surplus                  449 B           179 kB
+├ ○ /site-map                                   26.9 kB         212 kB
+├ ○ /sitemap.xml                                0 B                0 B
+├ ○ /state-comparisons                          3.67 kB         182 kB
+├ ○ /states                                     330 B           176 kB
+├ ● /states/[slug]                              3.67 kB         182 kB
+├   ├ /states/florida
+├   ├ /states/texas
+├   ├ /states/georgia
+├   └ [+9 more paths]
+├ ○ /terms                                      1.4 kB          188 kB
+├ ○ /test-callouts                              331 B           176 kB
+├ ○ /test-error-boundary                        6.09 kB         190 kB
+├ ○ /test-ga4                                   4.92 kB         189 kB
+├ ○ /test-location-aware-message                1.31 kB         190 kB
+├ ○ /test-performance                           9.03 kB         193 kB
+├ ○ /test-pullquotes                            330 B           176 kB
+├ ○ /test-read-more                             1.38 kB         186 kB
+├ ○ /test-reduced-motion                        5.85 kB         220 kB
+└ ○ /test-sentry                                2.21 kB         178 kB
++ First Load JS shared by all                   176 kB
+  ├ chunks/1897-455f7e6eac9b7c23.js             118 kB
+  ├ chunks/fd9d1056-da4c39b8fc691c8b.js         53.8 kB
+  └ other shared chunks (total)                 4.16 kB
+
+
+ƒ Middleware                                    410 kB
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses getStaticProps)
+ƒ  (Dynamic)  server-rendered on demand
+

@@ -90,8 +90,8 @@ Vercel is the recommended hosting platform for Next.js applications.
 2. **Run migrations:**
    ```bash
    vercel postgres psql < migrations/001_create_tables.sql
-   vercel postgres psql < migrations/002_create_chat_tables.sql
-   vercel postgres psql < migrations/003_enhance_chat_tables.sql
+   vercel postgres psql < migrations/004_create_historical_recoveries.sql
+   vercel postgres psql < migrations/004_seed_historical_recoveries_simple.sql
    ```
 
 3. **Connection details are auto-configured:**
@@ -349,8 +349,8 @@ GOOGLE_SITE_VERIFICATION=your-verification-code
 4. **Run migrations:**
    ```bash
    psql $DATABASE_URL_UNPOOLED -f migrations/001_create_tables.sql
-   psql $DATABASE_URL_UNPOOLED -f migrations/002_create_chat_tables.sql
-   psql $DATABASE_URL_UNPOOLED -f migrations/003_enhance_chat_tables.sql
+   psql $DATABASE_URL_UNPOOLED -f migrations/004_create_historical_recoveries.sql
+   psql $DATABASE_URL_UNPOOLED -f migrations/004_seed_historical_recoveries_simple.sql
    ```
 
 ### Vercel Postgres (Alternative)
@@ -363,8 +363,8 @@ GOOGLE_SITE_VERIFICATION=your-verification-code
 2. **Run migrations:**
    ```bash
    vercel postgres psql < migrations/001_create_tables.sql
-   vercel postgres psql < migrations/002_create_chat_tables.sql
-   vercel postgres psql < migrations/003_enhance_chat_tables.sql
+   vercel postgres psql < migrations/004_create_historical_recoveries.sql
+   vercel postgres psql < migrations/004_seed_historical_recoveries_simple.sql
    ```
 
 3. **Auto-configuration:**

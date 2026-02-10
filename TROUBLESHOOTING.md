@@ -68,8 +68,8 @@ This guide helps you diagnose and fix common issues with the Riverview Assets Re
 1. **Run migrations manually:**
    ```bash
    psql $DATABASE_URL -f migrations/001_create_tables.sql
-   psql $DATABASE_URL -f migrations/002_create_chat_tables.sql
-   psql $DATABASE_URL -f migrations/003_enhance_chat_tables.sql
+   psql $DATABASE_URL -f migrations/004_create_historical_recoveries.sql
+   psql $DATABASE_URL -f migrations/004_seed_historical_recoveries_simple.sql
    ```
 
 2. **Verify tables exist:**

@@ -1,0 +1,28 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1256ms
+ ✓ Compiled /src/middleware in 402ms (404 modules)
+ ○ Compiling / ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled / in 3.1s (3451 modules)
+ ✓ Compiled in 526ms (1184 modules)
+ GET / 200 in 3656ms
+(node:42290) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 551ms (2290 modules)
+ GET /favicon.ico 200 in 584ms
+ GET / 200 in 78ms
+ ✓ Compiled /contact in 393ms (3623 modules)
+ GET /contact 200 in 456ms

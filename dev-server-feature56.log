@@ -11,3 +11,39 @@
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
  ✓ Ready in 1267ms
+ ✓ Compiled /src/middleware in 388ms (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 3.4s (3451 modules)
+ ✓ Compiled in 503ms (1184 modules)
+ GET / 200 in 1628ms
+ GET / 200 in 3962ms
+(node:22552) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /favicon.ico ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled /api/recoveries/historical in 3.5s (2290 modules)
+ ✓ Compiled (2344 modules)
+ GET /favicon.ico 200 in 3704ms
+ GET /favicon.ico 200 in 3712ms
+ GET /api/recoveries/historical?limit=10 200 in 3305ms
+ GET /api/recoveries/historical?limit=10 200 in 3307ms
+ GET /api/recoveries/historical?limit=10 200 in 3287ms
+ GET /api/recoveries/historical?limit=10 200 in 3282ms
+ GET /api/recoveries/historical?limit=10 200 in 43ms
+ ✓ Compiled in 173ms (1184 modules)
+ GET /?_rsc=r3yhw 200 in 46ms
+ GET /?_rsc=r3yhw 200 in 60ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 462ms (3918 modules)
+ GET / 200 in 421ms
+ GET /api/recoveries/historical?limit=10 200 in 145ms
+ GET /api/recoveries/historical?limit=10 200 in 144ms
+ GET /api/recoveries/historical?limit=10 200 in 37ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 581ms (3517 modules)
+ GET /api/chat 404 in 625ms
+ GET /favicon.ico 200 in 10ms
+ GET / 200 in 39ms
+ GET /api/recoveries/historical?limit=10 200 in 151ms
+ GET /api/recoveries/historical?limit=10 200 in 141ms

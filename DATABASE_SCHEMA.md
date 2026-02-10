@@ -4,11 +4,11 @@ This document describes the PostgreSQL database schema for the Riverview Assets 
 
 ## Overview
 
-The database uses **PostgreSQL** with **Vercel Postgres** (@vercel/postgres) as the provider. The schema consists of three main tables:
+The database uses **PostgreSQL** with **Vercel Postgres** (@vercel/postgres) as the provider. The schema consists of one main table:
 
 1. **contact_submissions** - Employer contact form submissions
-2. **chat_sessions** - Chat widget session tracking
-3. **chat_messages** - Individual chat messages
+
+**Note:** Chat sessions and messages tables were removed in February 2026 when the chat system was migrated to direct N8N CDN integration (no database storage required).
 
 ## ER Diagram
 
@@ -25,19 +25,6 @@ The database uses **PostgreSQL** with **Vercel Postgres** (@vercel/postgres) as 
 │ status (enum)           │
 │ submitted_at            │
 │ created_at              │
-│ updated_at              │
-└─────────────────────────┘
-
-┌─────────────────────────┐       ┌─────────────────────────┐
-│    chat_sessions        │<──────│    chat_messages        │
-├─────────────────────────┤       ├─────────────────────────┤
-│ id (PK)                 │       │ id (PK)                 │
-│ session_id (UNIQUE)     │       │ session_id (FK)         │
-│ visitor_name            │       │ role (enum)             │
-│ visitor_email           │       │ content                 │
-│ status (enum)           │       │ metadata (JSONB)        │
-│ created_at              │       │ timestamp               │
-│ last_activity           │       └─────────────────────────┘
 │ updated_at              │
 └─────────────────────────┘
 ```
@@ -98,150 +85,33 @@ CREATE TRIGGER update_contact_submissions_updated_at
   EXECUTE FUNCTION update_updated_at_column();
 ```
 
-## Table: chat_sessions
+## Chat System Migration (February 2026)
 
-Stores chat widget session information for tracking visitor conversations.
+**IMPORTANT:** The chat_sessions and chat_messages tables were dropped in favor of direct N8N CDN integration.
 
-### Columns
+### Old Architecture (Removed):
+- **chat_sessions** table - Stored chat session data in PostgreSQL
+- **chat_messages** table - Stored individual messages in PostgreSQL
+- /api/chat endpoint - Server-side proxy to N8N
+- ChatWidget.tsx component - Custom React implementation
 
-| Column | Type | Constraints | Description |
-|--------|------|-------------|-------------|
-| `id` | SERIAL | PRIMARY KEY | Auto-incrementing unique identifier |
-| `session_id` | VARCHAR(255) | UNIQUE, NOT NULL | External session identifier (UUID) |
-| `visitor_name` | VARCHAR(255) | NULLABLE | Optional visitor name |
-| `visitor_email` | VARCHAR(255) | NULLABLE, CHECK constraint | Validated visitor email |
-| `status` | chat_session_status | DEFAULT 'active' | Session status (active, closed, archived) |
-| `created_at` | TIMESTAMP | DEFAULT NOW() | Session creation timestamp |
-| `last_activity` | TIMESTAMP | DEFAULT NOW() | Last message/activity timestamp |
-| `updated_at` | TIMESTAMP | DEFAULT NOW() | Last update timestamp |
+### New Architecture (Current):
+- **RiverviewChatWidget.tsx** - Direct N8N Chat CDN integration
+- **No database storage** - N8N CDN manages sessions via localStorage
+- **No server-side proxy** - Browser connects directly to N8N webhook
+- **Simpler, faster, more reliable** - Fewer moving parts
 
-### Enum: chat_session_status
+### Removed Schema Elements:
 
-```sql
-CREATE TYPE chat_session_status AS ENUM (
-  'active',      -- Session is currently active
-  'closed',      -- Visitor closed the chat
-  'archived'     -- Session archived for storage
-);
-```
+The following database objects were dropped:
+- Table: `chat_sessions` (with indexes and triggers)
+- Table: `chat_messages` (with indexes and foreign keys)
+- Type: `chat_session_status` enum
+- Type: `message_role` enum
+- Function: `update_session_last_activity()`
+- Trigger: `update_chat_session_activity`
 
-### Constraints
-
-```sql
--- Session ID cannot be empty
-CONSTRAINT session_id_not_empty CHECK (LENGTH(TRIM(session_id)) > 0)
-
--- Email format validation
-CONSTRAINT email_format CHECK (
-  visitor_email IS NULL OR
-  visitor_email ~* '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$'
-)
-```
-
-### Indexes
-
-```sql
--- Session lookup by external ID
-CREATE INDEX idx_chat_sessions_session_id
-  ON chat_sessions(session_id);
-
--- Query active sessions
-CREATE INDEX idx_chat_sessions_status
-  ON chat_sessions(status);
-
--- Recent activity queries
-CREATE INDEX idx_chat_sessions_last_activity
-  ON chat_sessions(last_activity DESC);
-
--- Composite index for active sessions ordered by activity
-CREATE INDEX idx_chat_sessions_status_last_activity
-  ON chat_sessions(status, last_activity DESC);
-```
-
-## Table: chat_messages
-
-Stores individual chat messages associated with a session.
-
-### Columns
-
-| Column | Type | Constraints | Description |
-|--------|------|-------------|-------------|
-| `id` | SERIAL | PRIMARY KEY | Auto-incrementing unique identifier |
-| `session_id` | INTEGER | FOREIGN KEY, NOT NULL | References chat_sessions(id) |
-| `role` | message_role | NOT NULL | Message sender (user, assistant, system) |
-| `content` | TEXT | NOT NULL, CHECK | Message text (max 10,000 chars) |
-| `metadata` | JSONB | DEFAULT '{}' | Optional metadata (sentiment, etc.) |
-| `timestamp` | TIMESTAMP | DEFAULT NOW() | Message creation timestamp |
-
-### Enum: message_role
-
-```sql
-CREATE TYPE message_role AS ENUM (
-  'user',        -- Message from visitor
-  'assistant',   -- Message from AI/chatbot
-  'system'       -- System notification
-);
-```
-
-### Constraints
-
-```sql
--- Content cannot be empty
-CONSTRAINT content_not_empty CHECK (LENGTH(TRIM(content)) > 0)
-
--- Maximum content length
-CONSTRAINT content_max_length CHECK (LENGTH(content) <= 10000)
-```
-
-### Indexes
-
-```sql
--- Fetch messages by session (most common query)
-CREATE INDEX idx_chat_messages_session_id
-  ON chat_messages(session_id, timestamp ASC);
-
--- Timestamp queries for analytics
-CREATE INDEX idx_chat_messages_timestamp
-  ON chat_messages(timestamp DESC);
-
--- Role-based queries
-CREATE INDEX idx_chat_messages_role
-  ON chat_messages(role);
-
--- JSONB metadata queries (GIN index for advanced filtering)
-CREATE INDEX idx_chat_messages_metadata
-  ON chat_messages USING GIN (metadata);
-```
-
-### Foreign Key Relationship
-
-```sql
--- Cascade delete: removing a session removes all its messages
-FOREIGN KEY (session_id) REFERENCES chat_sessions(id) ON DELETE CASCADE
-```
-
-## Triggers
-
-### Auto-Update Session Activity
-
-Updates `chat_sessions.last_activity` whenever a new message is added:
-
-```sql
-CREATE OR REPLACE FUNCTION update_session_last_activity()
-RETURNS TRIGGER AS $$
-BEGIN
-  UPDATE chat_sessions
-  SET last_activity = CURRENT_TIMESTAMP
-  WHERE id = NEW.session_id;
-  RETURN NEW;
-END;
-$$ LANGUAGE plpgsql;
-
-CREATE TRIGGER update_chat_session_activity
-  AFTER INSERT ON chat_messages
-  FOR EACH ROW
-  EXECUTE FUNCTION update_session_last_activity();
-```
+Reference: Features #58-#59 (Drop chat_sessions and chat_messages tables)
 
 ### Auto-Update Timestamps
 
@@ -259,7 +129,6 @@ $$ LANGUAGE plpgsql;
 
 Applied to:
 - `contact_submissions`
-- `chat_sessions`
 
 ## Database Functions
 
@@ -289,39 +158,23 @@ await db.contactSubmissions.insert({
   email: 'john@acme.com',
   requirements: 'Need help with surplus funds'
 });
-
-// Chat sessions
-await db.chatSessions.createSession('session-123', {
-  visitor_name: 'John Doe',
-  visitor_email: 'john@example.com'
-});
-
-// Chat messages
-await db.chatMessages.addMessage({
-  session_id: 1,
-  role: 'user',
-  content: 'Hello, I need help'
-});
 ```
 
 ## Migration Files
 
 Database schema changes are managed through migration files in `/migrations`:
 
-1. **001_create_tables.sql** - Initial schema (contact_submissions, basic chat tables)
-2. **002_create_chat_tables.sql** - Enhanced chat tables with visitor info
-3. **003_enhance_chat_tables.sql** - Additional indexes and metadata
+1. **001_create_tables.sql** - Initial schema (contact_submissions table)
+
+**Note:** Chat table migrations (002_create_chat_tables.sql, 003_enhance_chat_tables.sql) are obsolete and were removed when the chat system was migrated to N8N CDN integration.
 
 ### Running Migrations
 
 ```bash
 # Using psql
 psql $DATABASE_URL -f migrations/001_create_tables.sql
-psql $DATABASE_URL -f migrations/002_create_chat_tables.sql
-psql $DATABASE_URL -f migrations/003_enhance_chat_tables.sql
 
-# Or run all at once
-psql $DATABASE_URL -f migrations/*.sql
+# Note: Chat migrations (002, 003) are obsolete and should not be run
 ```
 
 ## Performance Considerations
@@ -343,8 +196,6 @@ DATABASE_URL_UNPOOLED="postgresql://user:pass@host.region.aws.neon.tech/db?sslmo
 - **Email lookups** - Indexed for fast contact searches
 - **Timestamp queries** - Descending indexes for chronological sorting
 - **Status filtering** - Indexed for workflow queries
-- **JSONB metadata** - GIN index for advanced filtering on chat messages
-- **Composite indexes** - Optimize common multi-column queries
 
 ### Query Optimization
 
@@ -353,10 +204,10 @@ DATABASE_URL_UNPOOLED="postgresql://user:pass@host.region.aws.neon.tech/db?sslmo
 SELECT * FROM contact_submissions
 WHERE email = 'user@example.com';
 
--- Good: Uses composite index
-SELECT * FROM chat_sessions
-WHERE status = 'active'
-ORDER BY last_activity DESC;
+-- Good: Uses status index
+SELECT * FROM contact_submissions
+WHERE status = 'pending'
+ORDER BY submitted_at DESC;
 
 -- Avoid: Sequential scan on large text
 SELECT * FROM contact_submissions
@@ -401,7 +252,6 @@ pg_dump $DATABASE_URL -t contact_submissions > contacts_backup.sql
 Potential schema improvements:
 
 - Add `contact_submissions.source` to track lead source
-- Add `chat_messages.sentiment` for AI sentiment analysis
-- Implement full-text search on `requirements` and `content`
+- Implement full-text search on `requirements`
 - Add `contact_submissions.assigned_to` for lead assignment
 - Create materialized views for analytics dashboards

@@ -35,3 +35,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 /saas-starter
+
+# conflicting app directory (use src/app instead)
+/app/

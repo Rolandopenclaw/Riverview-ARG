@@ -38,22 +38,27 @@ export function HistoricalRecoveries({
     async function fetchRecoveries() {
       try {
         setIsLoading(true)
+        setError(null)
+
         const response = await fetch(`/api/recoveries/historical?limit=${limit}`)
 
         if (!response.ok) {
-          throw new Error('Failed to fetch recoveries')
+          throw new Error(`API request failed: ${response.status} ${response.statusText}`)
         }
 
         const data = await response.json()
 
-        if (data.success && data.data) {
+        if (data.success && data.data && Array.isArray(data.data)) {
           setRecoveries(data.data)
         } else {
-          throw new Error('Invalid response format')
+          throw new Error('Invalid response format or empty data')
         }
       } catch (err) {
         console.error('Error fetching historical recoveries:', err)
-        setError(err instanceof Error ? err.message : 'Unknown error')
+        const errorMessage = err instanceof Error ? err.message : 'Unknown error'
+        setError(errorMessage)
+        // Set empty array to prevent crashes
+        setRecoveries([])
       } finally {
         setIsLoading(false)
       }
@@ -131,7 +136,7 @@ export function HistoricalRecoveries({
     )
   }
 
-  // Error state
+  // Error state - show minimal visible section
   if (error) {
     return (
       <section
@@ -142,17 +147,35 @@ export function HistoricalRecoveries({
         aria-labelledby="historical-recoveries-heading"
       >
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="flex items-center justify-center text-red-400">
-            Failed to load recoveries. Please try again later.
+          <div className="flex items-center justify-center text-yellow-100">
+            <span className="text-sm">
+              💰 Recent recovery data temporarily unavailable. Contact us to check your eligibility!
+            </span>
           </div>
         </div>
       </section>
     )
   }
 
-  // No data state
-  if (recoveries.length === 0) {
-    return null
+  // No data state - show minimal visible section instead of null
+  if (recoveries.length === 0 && !isLoading) {
+    return (
+      <section
+        className={cn(
+          "bg-gradient-to-r from-navy-900 to-navy-800 border-y border-yellow-400 py-6",
+          className
+        )}
+        aria-labelledby="historical-recoveries-heading"
+      >
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="flex items-center justify-center text-yellow-100">
+            <span className="text-sm">
+              💰 We've helped thousands recover surplus funds nationwide. Contact us to check your eligibility!
+            </span>
+          </div>
+        </div>
+      </section>
+    )
   }
 
   const currentRecovery = recoveries[currentIndex]

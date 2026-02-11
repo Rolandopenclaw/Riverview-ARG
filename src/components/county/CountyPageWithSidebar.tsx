@@ -62,8 +62,9 @@ export function CountyPageWithSidebar({ county, children }: CountyPageWithSideba
           {/* Add proper breathing room with padding */}
           <div className="px-4 lg:px-6 xl:px-8">
             {/* Constrain content width for optimal reading (60-75 characters) */}
-            {/* On large screens, limit width to ~800px for comfortable reading */}
-            <div className="mx-auto" style={{ maxWidth: '100%' }}>
+            {/* Max-width ensures text doesn't stretch too wide on ultra-wide screens */}
+            {/* Approximately 900-1200px provides optimal readability while using 85% of available space */}
+            <div className="mx-auto max-w-5xl xl:max-w-6xl">
               {children}
             </div>
           </div>

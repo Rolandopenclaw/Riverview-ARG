@@ -1,0 +1,45 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1133ms
+ ✓ Compiled /src/middleware in 64ms
+ ✓ Compiled (404 modules)
+ ○ Compiling /counties/miami-dade ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled /counties/miami-dade in 4.7s (3490 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 5152ms
+ ✓ Compiled in 502ms (1180 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 82ms
+(node:18750) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ✓ Compiled / in 400ms (3557 modules)
+ GET / 200 in 510ms
+ ✓ Compiled /_not-found in 238ms (3560 modules)
+ GET /counties/miami-dade 404 in 490ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 851ms (4156 modules)
+ GET /counties/miami-dade 404 in 907ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 96ms
+ GET /_next/static/css/app/layout.css?v=1770787630333 404 in 23ms
+ GET /_next/static/chunks/main-app.js?v=1770787630333 404 in 18ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 53ms
+ GET /_next/static/css/app/layout.css?v=1770787645814 404 in 17ms
+ GET /_next/static/chunks/main-app.js?v=1770787645814 404 in 17ms

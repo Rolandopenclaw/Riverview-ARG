@@ -46,3 +46,6 @@
  ✓ Compiled in 98ms (1182 modules)
  GET /api/chat?_rsc=1lvtn 404 in 7ms
  GET /api/chat 404 in 15ms
+ ✓ Compiled in 603ms (3531 modules)
+ GET /api/chat?_rsc=1lvtn 404 in 18ms
+ GET /api/chat 404 in 27ms

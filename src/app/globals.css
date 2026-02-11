@@ -3329,3 +3329,115 @@
     transform: none !important;
   }
 }
+
+/* ============================================================================
+ * FINAL CTA SECTION - Feature #173
+ * ============================================================================
+ *
+ * Dark-themed section (#0F172A) with centered content, 2 buttons (primary and success),
+ * and 3 trust indicators with checkmark icons.
+ */
+
+/* Trust indicators - flex-wrap at top */
+.cta-trust-indicators {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spacing-6); /* 24px gap between indicators */
+  margin-bottom: var(--spacing-8); /* 32px bottom margin */
+}
+
+/* Individual trust indicator */
+.cta-trust-indicator {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2); /* 8px gap between icon and text */
+  color: hsl(210 40% 90%); /* Light gray text */
+  font-size: 0.875rem; /* 14px */
+  font-weight: 500; /* Medium weight */
+}
+
+/* Checkmark icon */
+.cta-trust-indicator__icon {
+  width: 1.25rem; /* 20px */
+  height: 1.25rem; /* 20px */
+  color: hsl(var(--color-success)); /* Green checkmark */
+  flex-shrink: 0; /* Prevent icon from shrinking */
+}
+
+/* Main CTA content - centered with max-width */
+.cta-content {
+  text-align: center;
+  max-width: 800px; /* Max width for readability */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* CTA buttons - flex layout (column mobile, row desktop) */
+.cta-buttons {
+  display: flex;
+  flex-direction: column; /* Stack vertically on mobile */
+  gap: var(--spacing-4); /* 16px gap between buttons */
+  margin-top: var(--spacing-8); /* 32px top margin */
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .cta-buttons {
+    flex-direction: row; /* Side by side on desktop */
+    justify-content: center;
+  }
+}
+
+/* Primary button - blue background */
+.btn--primary {
+  background-color: hsl(var(--color-primary)); /* Blue-600 */
+  color: hsl(var(--color-primary-foreground)); /* White text */
+  border: none;
+}
+
+.btn--primary:hover {
+  background-color: hsl(var(--color-primary-hover)); /* Darker blue */
+}
+
+/* Success button - green background */
+.btn--success {
+  background-color: hsl(var(--color-success)); /* Green-600 */
+  color: hsl(var(--color-success-foreground)); /* White text */
+  border: none;
+}
+
+.btn--success:hover {
+  background-color: hsl(var(--color-success-hover)); /* Darker green */
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .cta-trust-indicators {
+    flex-direction: column; /* Stack on mobile */
+    align-items: center;
+    gap: var(--spacing-4); /* 16px gap on mobile */
+  }
+
+  .cta-trust-indicator {
+    font-size: 0.8125rem; /* 13px on mobile */
+  }
+
+  .cta-buttons {
+    width: 100%; /* Full width on mobile */
+  }
+
+  .cta-buttons button,
+  .cta-buttons a {
+    width: 100%; /* Full width buttons on mobile */
+  }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .cta-buttons button,
+  .cta-buttons a {
+    transition: none !important;
+  }
+}

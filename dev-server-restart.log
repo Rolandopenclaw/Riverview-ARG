@@ -203,3 +203,87 @@ County not found in database: Glades
  GET /favicon.ico 200 in 455ms
  GET /api/recoveries/historical?limit=10 200 in 188ms
  GET /api/recoveries/historical?limit=10 200 in 195ms
+ ✓ Compiled /api/chat in 208ms (2499 modules)
+[Chat API] Received message: { sessionId: 'session_1770852883148_brr1agezh', messageLength: 43 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true,
+  username: 'riverview_chat_bot',
+  passwordLength: 30,
+  authHeader: 'Basic cml2ZXJ2aWV3X2...'
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 637ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz_' -> '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'
+ ✓ Compiled in 314ms (2499 modules)
+ GET /?_rsc=r3yhw 200 in 28ms
+ ✓ Compiled in 475ms (4297 modules)
+ GET /?_rsc=r3yhw 200 in 30ms
+[Chat API] Received message: { sessionId: 'session_1770852883148_brr1agezh', messageLength: 31 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true,
+  username: 'riverview_chat_bot',
+  passwordLength: 30,
+  authHeader: 'Basic cml2ZXJ2aWV3X2...'
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 416ms
+ ✓ Compiled in 614ms (4297 modules)
+ GET /?_rsc=r3yhw 200 in 41ms
+ GET / 200 in 61ms
+ GET /favicon.ico 200 in 14ms
+ GET /api/recoveries/historical?limit=10 200 in 305ms
+ GET /api/recoveries/historical?limit=10 200 in 305ms
+ GET /api/recoveries/historical?limit=10 200 in 36ms
+[Chat API] Received message: { sessionId: 'session_1770852934180_remp7zerc', messageLength: 26 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true,
+  username: 'riverview_chat_bot',
+  passwordLength: 30,
+  authHeader: 'Basic cml2ZXJ2aWV3X2...'
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 440ms
+ ✓ Compiled in 841ms (4297 modules)
+ ✓ Compiled /_not-found in 204ms (2500 modules)
+ GET /?_rsc=r3yhw 404 in 236ms
+ ⨯ Error: Invariant: missing bootstrap script. This is a bug in Next.js
+    at rR (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:39:2277)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:39:25591
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/trace/tracer.js:191:62
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/trace/tracer.js:140:36
+    at NoopContextManager.with (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/context/NoopContextManager.js:25:19)
+    at ContextAPI.with (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/api/context.js:60:46)
+    at NoopTracer.startActiveSpan (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/trace/NoopTracer.js:65:31)
+    at ProxyTracer.startActiveSpan (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/trace/ProxyTracer.js:36:24)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/trace/tracer.js:122:103
+    at NoopContextManager.with (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/context/NoopContextManager.js:25:19)
+    at ContextAPI.with (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/api/context.js:60:46)
+    at NextTracerImpl.trace (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/trace/tracer.js:122:28)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/trace/tracer.js:191:31
+    at r3 (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:41:1678)
+    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1427:30)
+    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
+ ○ (pwa) PWA support is disabled.
+ ✓ Compiled /_error in 405ms (4286 modules)
+ GET / 500 in 1055ms
+ ✓ Compiled in 369ms (4300 modules)
+ ✓ Compiled in 418ms (4300 modules)
+ ✓ Compiled in 0ms (2501 modules)
+ ✓ Compiled in 0ms (2501 modules)
+ ✓ Compiled in 1ms (2501 modules)
+ GET / 404 in 737ms
+ GET /_next/static/css/app/layout.css?v=1770852952138 404 in 16ms
+ GET /_next/static/chunks/main-app.js?v=1770852952138 404 in 15ms
+ ✓ Compiled in 767ms (4300 modules)
+ ✓ Compiled in 771ms (4300 modules)
+ ✓ Compiled in 730ms (4300 modules)
+ ✓ Compiled in 514ms (4300 modules)
+ ✓ Compiled in 655ms (4300 modules)
+ ✓ Compiled in 861ms (4300 modules)
+ ✓ Compiled in 392ms (4300 modules)

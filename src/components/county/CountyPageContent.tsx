@@ -20,7 +20,7 @@ import {
   DollarSign,
   Calendar
 } from "lucide-react"
-import { CountyData, calculateRecoveryStats } from "@/lib/counties-data"
+import { CountyData, calculateRecoveryStats, getSafeFieldValue, getMissingCountyFields } from "@/lib/counties-data"
 
 interface CountyPageTemplateProps {
   county: CountyData
@@ -75,7 +75,7 @@ function generateCountyFAQs(county: CountyData): Array<{ question: string; answe
     },
     {
       question: `Where is the ${county.name} Courthouse located?`,
-      answer: `The ${county.name} Courthouse is located at ${county.courthouse.address}, ${county.courthouse.city}, ${county.stateCode} ${county.courthouse.zip}. The Clerk's office handles surplus fund claims and can be reached at ${county.courthouse.phone}.`
+      answer: `The ${county.name} Courthouse is located at ${getSafeFieldValue(county.courthouse?.address, "the courthouse", "courthouse.address")}, ${getSafeFieldValue(county.courthouse?.city, "N/A", "courthouse.city")}, ${county.stateCode} ${getSafeFieldValue(county.courthouse?.zip, "", "courthouse.zip")}. The Clerk's office handles surplus fund claims and can be reached at ${getSafeFieldValue(county.courthouse?.phone, "see clerk information", "courthouse.phone")}.`
     },
     {
       question: `What makes ${county.name} surplus recovery unique?`,
@@ -84,8 +84,8 @@ function generateCountyFAQs(county: CountyData): Array<{ question: string; answe
     {
       question: `How much are surplus funds typically worth in ${county.name}?`,
       answer: county.surplusStats
-        ? `Surplus funds in ${county.name} typically range ${county.surplusStats.avgRecovery}. The median home value is ${county.demographics.medianHomeValue}, which influences surplus amounts.`
-        : `Surplus funds in ${county.name} vary based on property value and sale type. With median home values of ${county.demographics.medianHomeValue}, claims can range from thousands to tens of thousands of dollars.`
+        ? `Surplus funds in ${county.name} typically range ${county.surplusStats.avgRecovery}. The median home value is ${getSafeFieldValue(county.demographics?.medianHomeValue, "N/A", "demographics.medianHomeValue")}, which influences surplus amounts.`
+        : `Surplus funds in ${county.name} vary based on property value and sale type. With median home values of ${getSafeFieldValue(county.demographics?.medianHomeValue, "N/A", "demographics.medianHomeValue")}, claims can range from thousands to tens of thousands of dollars.`
     },
     {
       question: `Can I claim surplus funds if I live outside ${county.name} or ${county.state}?`,
@@ -225,8 +225,8 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                 <div className="bg-white rounded-lg p-6 shadow-sm border-2 border-blue-200">
                   <MapPin className="h-8 w-8 text-blue-600 mx-auto mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900">County Seat</h3>
-                  <p className="text-gray-600">{county.courthouse.city}</p>
-                  <p className="text-sm text-gray-500">Population: {(county.population / 1000000).toFixed(1)}M</p>
+                  <p className="text-gray-600">{getSafeFieldValue(county.courthouse?.city, "N/A", "courthouse.city")}</p>
+                  <p className="text-sm text-gray-500">Population: {county.population ? `${(county.population / 1000000).toFixed(1)}M` : "N/A"}</p>
                 </div>
               </div>
 
@@ -235,17 +235,17 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                   <Users className="h-8 w-8 text-blue-700 mx-auto mb-3" aria-hidden="true" />
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">County Clerk</h3>
                   <p className="clerk-name text-gray-900 font-bold text-xl md:text-2xl mb-1">
-                    {county.clerk.name || county.clerk.title}
+                    {getSafeFieldValue(county.clerk?.name, "Clerk of Court", "clerk.name")}
                   </p>
                   <p className="clerk-detail text-gray-700 font-semibold text-base md:text-lg mb-3">
-                    {county.clerk.title}
+                    {getSafeFieldValue(county.clerk?.title, "Clerk Office", "clerk.title")}
                   </p>
                   <a
-                    href={`tel:${county.clerk.phone ? county.clerk.phone.replace(/\D/g, '') : county.courthouse.phone.replace(/\D/g, '')}`}
+                    href={`tel:${getSafeFieldValue(county.clerk?.phone || county.courthouse?.phone, "", "phone").replace(/\D/g, '')}`}
                     className="inline-flex items-center text-blue-700 hover:text-blue-900 font-semibold transition-colors duration-200"
                   >
                     <Phone className="h-4 w-4 mr-1.5" aria-hidden="true" />
-                    <span>{county.clerk.phone || county.courthouse.phone}</span>
+                    <span>{getSafeFieldValue(county.clerk?.phone || county.courthouse?.phone, "Contact for details", "phone")}</span>
                   </a>
                 </div>
               </div>
@@ -263,8 +263,8 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                 <div className="bg-white rounded-lg p-6 shadow-sm border-2 border-blue-200">
                   <Scale className="h-8 w-8 text-blue-600 mx-auto mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900">Area</h3>
-                  <p className="text-gray-600">{county.geography.area}</p>
-                  <p className="text-sm text-gray-500">{county.geography.neighbors.length} neighboring counties</p>
+                  <p className="text-gray-600">{getSafeFieldValue(county.geography?.area, "N/A", "geography.area")}</p>
+                  <p className="text-sm text-gray-500">{county.geography?.neighbors?.length || 0} neighboring counties</p>
                 </div>
               </div>
             </div>
@@ -329,7 +329,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">{county.name} Courthouse</h3>
                 <CourthouseImage
                   src={county.courthouse.imageUrl}
-                  alt={`${county.name} Courthouse building located at ${county.courthouse.address}, ${county.courthouse.city}, ${county.stateCode}`}
+                  alt={`${county.name} Courthouse building located at ${getSafeFieldValue(county.courthouse?.address, "", "courthouse.address")}, ${getSafeFieldValue(county.courthouse?.city, "N/A", "courthouse.city")}, ${county.stateCode}`}
                   countyName={county.name}
                   className="w-full h-80"
                   priority={true}
@@ -344,8 +344,8 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">Interactive Location Map</h3>
                 <GoogleMapsEmbed
                   countyName={county.name}
-                  courthouseAddress={`${county.courthouse.address}, ${county.courthouse.city}, ${county.stateCode} ${county.courthouse.zip}`}
-                  coordinates={county.geography.coordinates}
+                  courthouseAddress={`${getSafeFieldValue(county.courthouse?.address, "", "courthouse.address")}, ${getSafeFieldValue(county.courthouse?.city, "N/A", "courthouse.city")}, ${county.stateCode} ${getSafeFieldValue(county.courthouse?.zip, "", "courthouse.zip")}`}
+                  coordinates={county.geography?.coordinates || { lat: 0, lng: 0 }}
                   className="h-80"
                 />
               </div>
@@ -396,7 +396,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                     <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
                     <div className="ml-4">
                       <h4 className="font-semibold text-gray-900">High Property Values</h4>
-                      <p className="text-gray-600">Median home value of {county.demographics.medianHomeValue} leads to substantial surplus amounts.</p>
+                      <p className="text-gray-600">Median home value of {getSafeFieldValue(county.demographics?.medianHomeValue, "N/A", "demographics.medianHomeValue")} leads to substantial surplus amounts.</p>
                     </div>
                   </div>
 
@@ -497,7 +497,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                     <Building2 className="h-5 w-5 text-blue-600 mt-0.5 mr-3 flex-shrink-0" />
                     <div>
                       <h4 className="font-semibold text-gray-900">Address</h4>
-                      <p className="text-gray-600">{county.courthouse.address}, {county.courthouse.city}, {county.stateCode} {county.courthouse.zip}</p>
+                      <p className="text-gray-600">{getSafeFieldValue(county.courthouse?.address, "Contact for details", "courthouse.address")}, {getSafeFieldValue(county.courthouse?.city, "N/A", "courthouse.city")}, {county.stateCode} {getSafeFieldValue(county.courthouse?.zip, "", "courthouse.zip")}</p>
                     </div>
                   </div>
 

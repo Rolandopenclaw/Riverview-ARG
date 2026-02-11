@@ -7647,3 +7647,118 @@ export function getTopCountiesByState(stateCode: string, limit: number = 10): Co
     .sort((a, b) => b.population - a.population)
     .slice(0, limit)
 }
+
+/**
+ * Safely get a county field value with fallback
+ *
+ * @param value - The field value (may be null, undefined, or empty string)
+ * @param fallback - Fallback text to display if value is missing
+ * @param fieldName - Name of the field for logging purposes
+ * @returns The value if present, otherwise the fallback
+ *
+ * @example
+ * getSafeFieldValue(county.clerk.name, "Clerk of Court", "clerk.name")
+ * // Returns: "Harvey Ruvin" if present, "Clerk Office" if missing
+ */
+export function getSafeFieldValue(
+  value: string | null | undefined,
+  fallback: string,
+  fieldName: string = "field"
+): string {
+  const isMissing = !value || value.trim() === ""
+
+  if (isMissing) {
+    // Log warning in development for debugging
+    if (process.env.NODE_ENV === "development") {
+      console.warn(
+        `[County Data] Missing field: "${fieldName}" for county. ` +
+        `Using fallback: "${fallback}". ` +
+        `Please update county data with complete information.`
+      )
+    }
+
+    return fallback
+  }
+
+  return value || fallback
+}
+
+/**
+ * Check if a county object has missing critical data
+ *
+ * @param county - The county data object to check
+ * @returns Array of missing field names for logging
+ */
+export function getMissingCountyFields(county: CountyData): string[] {
+  const missing: string[] = []
+
+  // Check courthouse data
+  if (!county.courthouse?.address?.trim()) {
+    missing.push("courthouse.address")
+  }
+  if (!county.courthouse?.city?.trim()) {
+    missing.push("courthouse.city")
+  }
+  if (!county.courthouse?.zip?.trim()) {
+    missing.push("courthouse.zip")
+  }
+  if (!county.courthouse?.phone?.trim()) {
+    missing.push("courthouse.phone")
+  }
+  if (!county.courthouse?.hours?.trim()) {
+    missing.push("courthouse.hours")
+  }
+
+  // Check clerk data
+  if (!county.clerk?.name?.trim()) {
+    missing.push("clerk.name")
+  }
+  if (!county.clerk?.phone?.trim()) {
+    missing.push("clerk.phone")
+  }
+
+  // Check deadlines
+  if (!county.deadlines?.taxDeedSurplus?.trim()) {
+    missing.push("deadlines.taxDeedSurplus")
+  }
+  if (!county.deadlines?.foreclosureSurplus?.trim()) {
+    missing.push("deadlines.foreclosureSurplus")
+  }
+
+  // Check laws
+  if (!county.laws?.stateStatute?.trim()) {
+    missing.push("laws.stateStatute")
+  }
+
+  // Check demographics
+  if (!county.demographics?.medianIncome?.trim()) {
+    missing.push("demographics.medianIncome")
+  }
+  if (!county.demographics?.medianHomeValue?.trim()) {
+    missing.push("demographics.medianHomeValue")
+  }
+  if (!county.demographics?.povertyRate?.trim()) {
+    missing.push("demographics.povertyRate")
+  }
+
+  // Check surplus stats
+  if (!county.surplusStats?.avgRecovery?.trim()) {
+    missing.push("surplusStats.avgRecovery")
+  }
+  if (!county.surplusStats?.successRate?.trim()) {
+    missing.push("surplusStats.successRate")
+  }
+
+  // Check geography
+  if (!county.geography?.coordinates?.lat) {
+    missing.push("geography.coordinates.lat")
+  }
+  if (!county.geography?.coordinates?.lng) {
+    missing.push("geography.coordinates.lng")
+  }
+  if (!county.geography?.area?.trim()) {
+    missing.push("geography.area")
+  }
+
+  return missing
+}

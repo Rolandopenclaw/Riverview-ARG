@@ -196,3 +196,16 @@ Error: TEST: Global error boundary test - This error tests the global-error.tsx 
  ✓ Compiled /test-error-boundary in 774ms (2310 modules)
  GET /test-error-boundary 200 in 853ms
  ✓ Compiled in 931ms (4390 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/0.pack.gz_' -> '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/0.pack.gz'
+ ✓ Compiled in 215ms (1747 modules)
+ ✓ Compiled in 289ms (1747 modules)
+ ✓ Compiled in 331ms (1747 modules)
+ ✓ Compiled in 154ms (1747 modules)
+ ✓ Compiled in 175ms (1747 modules)
+ ✓ Compiled in 381ms (1747 modules)
+ ✓ Compiled in 220ms (1747 modules)
+ ✓ Compiled in 369ms (1747 modules)
+ ✓ Compiled in 226ms (1747 modules)
+ ✓ Compiled in 254ms (1747 modules)
+ ✓ Compiled in 490ms (1747 modules)
+ ✓ Compiled in 146ms (1747 modules)

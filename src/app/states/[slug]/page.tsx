@@ -243,7 +243,7 @@ export default async function StatePage({ params }: StatePageProps) {
               Don&apos;t let your money sit unclaimed. Our free eligibility check takes just 2 minutes
               and could reveal thousands of dollars you&apos;re owed in {state.name}.
             </p>
-            <div className="mt-10 flex items-center justify-center gap-x-6">
+            <div className="mt-10 flex items-center justify-center gap-x-6 flex-wrap">
               <Button size="lg" variant="cta" asChild>
                 <Link href="/eligibility-checker">
                   Start Free Eligibility Check

@@ -189,7 +189,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                 By Feb 2026, {calculateRecoveryStats(county).residentsCount.toLocaleString()} {county.name} residents reclaim about ${calculateRecoveryStats(county).recoveredAmount.toLocaleString()} in assets.
                 Expert surplus funds recovery services in {county.name}, {county.state}.
               </p>
-              <div className="mt-10 flex items-center justify-center gap-x-6">
+              <div className="mt-10 flex items-center justify-center gap-x-6 flex-wrap">
                 <Button size="lg" variant="cta" asChild>
                   <Link href={statePath ? `${statePath}/eligibility-checker` : "/eligibility-checker"}>
                     Check Your Eligibility

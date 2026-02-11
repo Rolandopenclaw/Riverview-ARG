@@ -12,14 +12,16 @@ Professional surplus funds recovery services. This website helps former property
 | **[COMPONENT_GUIDE.md](./COMPONENT_GUIDE.md)** | Component customization guide for colors, branding, and forms |
 | **[TROUBLESHOOTING.md](./TROUBLESHOOTING.md)** | Common issues and solutions for debugging |
 | **[DEPLOYMENT.md](./DEPLOYMENT.md)** | Production deployment guide for Vercel and manual hosting |
+| **[BROWSER_SUPPORT.md](./BROWSER_SUPPORT.md)** | Browser compatibility and testing guidelines |
 
 ## 🚀 Features
 
-- **AI-Powered Chat Widget** - N8N integration with typing animation
+- **AI-Powered Chat Widget** - N8N Chat CDN integration (direct browser-to-N8N connection)
 - **Multi-State Routing** - Automatic geolocation-based redirects
 - **Contact Forms** - Employer and individual form submission
 - **Eligibility Checker** - Multi-step wizard for surplus funds
-- **PostgreSQL Database** - Vercel Postgres integration
+- **County Pages** - 131 county pages across 12 states with dynamic content
+- **PostgreSQL Database** - Vercel Postgres integration for contact submissions
 - **Analytics Ready** - Google Analytics 4, Microsoft Clarity
 - **Error Tracking** - Sentry integration
 - **SEO-Optimized** - Built with Next.js 14 for maximum search visibility
@@ -51,7 +53,7 @@ Professional surplus funds recovery services. This website helps former property
 - **ORM**: Raw SQL with `@vercel/postgres`
 
 ### Integration
-- **Chat/AI**: N8N webhook integration
+- **Chat/AI**: N8N Chat CDN (direct browser-to-N8N connection, no database storage)
 - **Analytics**: Google Analytics 4, Microsoft Clarity
 - **Error Tracking**: Sentry
 - **Deployment**: Vercel
@@ -118,15 +120,15 @@ riverview-assets-recovery/
 ├── src/
 │   ├── app/                    # Next.js App Router pages
 │   │   ├── api/               # API routes
-│   │   │   ├── chat/          # Chat webhook endpoint
-│   │   │   ├── employer/      # Contact form endpoint
+│   │   │   ├── contact/       # Contact form endpoint
 │   │   │   └── geolocation/   # IP geolocation
 │   │   ├── (pages)/           # Main pages
 │   │   ├── layout.tsx         # Root layout
 │   │   └── globals.css        # Global styles
 │   ├── components/            # React components
-│   │   ├── ChatWidget.tsx     # Chat widget component
-│   │   └── forms/             # Form components
+│   │   ├── chat/              # Chat widget (N8N CDN integration)
+│   │   ├── forms/             # Form components
+│   │   └── ui/                # UI components (Radix UI)
 │   ├── lib/                   # Utility functions
 │   │   └── db.ts              # Database utilities
 │   └── styles/                # Additional styles
@@ -138,11 +140,10 @@ riverview-assets-recovery/
 
 ## 🗄️ Database
 
-The application uses PostgreSQL with three main tables:
+The application uses PostgreSQL with the following main tables:
 
-1. **contact_submissions** - Stores form submissions
-2. **chat_sessions** - Tracks chat widget sessions
-3. **chat_messages** - Stores individual chat messages
+1. **contact_submissions** - Stores employer and individual contact form submissions
+2. **historical_recoveries** - Historical surplus funds recovery data by county
 
 See [DATABASE_SCHEMA.md](./DATABASE_SCHEMA.md) for complete schema documentation.
 
@@ -160,18 +161,10 @@ psql $DATABASE_URL -f migrations/004_seed_historical_recoveries_simple.sql
 ### Contact Form
 
 ```
-POST /api/employer/contact
+POST /api/contact
 ```
 
 Submit employer or individual contact forms.
-
-### Chat
-
-```
-POST /api/chat
-```
-
-Send messages to AI chatbot via N8N webhook.
 
 ### Geolocation
 
@@ -179,7 +172,7 @@ Send messages to AI chatbot via N8N webhook.
 GET /api/geolocation
 ```
 
-Get user's location based on IP address.
+Get user's location based on IP address for state routing.
 
 See [API_DOCUMENTATION.md](./API_DOCUMENTATION.md) for complete API documentation.
 
@@ -201,13 +194,11 @@ To customize, see [COMPONENT_GUIDE.md](./COMPONENT_GUIDE.md).
 
 ### Component Customization
 
-All components can be customized via props:
+The chat widget is implemented via N8N Chat CDN and can be customized via environment variables:
 
-```tsx
-<ChatWidget
-  webhookUrl="/api/chat"
-  isEnabled={true}
-/>
+```bash
+NEXT_PUBLIC_N8N_WEBHOOK_URL=your-webhook-url
+NEXT_PUBLIC_ENABLE_N8N_CHAT=true
 ```
 
 See [COMPONENT_GUIDE.md](./COMPONENT_GUIDE.md) for detailed customization options.
@@ -240,10 +231,11 @@ npm run build
 - Check SSL mode: `?sslmode=require`
 - Ensure database allows connections from your IP
 
-**Chat widget not responding:**
-- Check N8N webhook URL
-- Test webhook manually with curl
-- Check browser console for errors
+**Chat widget not loading:**
+- Check `NEXT_PUBLIC_N8N_WEBHOOK_URL` is set correctly
+- Verify `NEXT_PUBLIC_ENABLE_N8N_CHAT=true`
+- Check browser console for CDN loading errors
+- Ensure N8N webhook URL is accessible from browser
 
 **Form submission fails:**
 - Validate all required fields

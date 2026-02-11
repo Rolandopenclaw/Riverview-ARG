@@ -1,0 +1,16 @@
+Total messages: 14 (Errors: 0, Warnings: 0)
+
+[INFO] Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:38559
+[LOG] [Clarity] Clarity is disabled in development @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] Core Web Vitals tracking initialized @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Clarity] Clarity is disabled in development @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] Core Web Vitals tracking initialized @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] ✅ FCP: 86.00ms (good) @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] ✅ FCP: 86.00ms (good) @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] ✅ TTFB: 58.00ms (good) @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] ✅ TTFB: 58.00ms (good) @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] Riverview Chat Widget script loaded successfully @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[INFO] [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “origin-when-cross-origin” for the cross-site request: https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js" {file: "https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js" line: 0}] @ https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js:0
+[LOG] [Fast Refresh] done in 287ms @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[INFO] [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “origin-when-cross-origin” for the cross-site request: https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat" {file: "https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat" line: 0}] @ https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat:0

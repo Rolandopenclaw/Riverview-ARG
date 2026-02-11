@@ -117,3 +117,365 @@ County not found in database: Collier
  GET / 200 in 39ms
  GET /_next/static/css/app/layout.css?v=1770773742363 404 in 15ms
  GET /_next/static/chunks/main-app.js?v=1770773742363 404 in 14ms
+ ○ Compiling /blog ...
+ ✓ Compiled /blog in 546ms (3629 modules)
+ GET /blog 200 in 648ms
+ ✓ Compiled /favicon.ico in 323ms (2445 modules)
+ GET /favicon.ico 200 in 354ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 877ms (4257 modules)
+ GET / 404 in 1105ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade?_rsc=49wem 200 in 533ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade?_rsc=49wem 200 in 15ms
+ GET /blog 200 in 53ms
+ ✓ Compiled /counties/broward in 357ms (4259 modules)
+ GET /counties/broward 200 in 440ms
+ ○ Compiling /api/chat ...
+ ✓ Compiled /api/chat in 781ms (2512 modules)
+ GET /api/chat 405 in 814ms
+[Chat API] Received request: {
+  timestamp: '2026-02-11T01:36:42.895Z',
+  messageCount: 0,
+  sessionId: 'none'
+}
+[Chat API] N8N Response status: 403
+[Chat API] N8N error response: {
+  status: 403,
+  statusText: 'Forbidden',
+  body: 'Authorization data is wrong!'
+}
+ POST /api/chat 403 in 402ms
+ ✓ Compiled /counties/harris in 276ms (4286 modules)
+County not found in database: Liberty
+County not found in database: Chambers
+ GET /counties/harris 200 in 372ms
+ ✓ Compiled in 1273ms (4297 modules)
+ ⨯ src/app/layout.tsx (158:12) @ RiverviewChatWidget
+ ⨯ ReferenceError: RiverviewChatWidget is not defined
+    at RootLayout (./src/app/layout.tsx:225:111)
+    at Object.apply (./src/app/layout.tsx:337:10)
+    at stringify (<anonymous>)
+digest: "3236347457"
+[0m [90m 156 |[39m         {[90m/* N8N Chat Widget - Custom Riverview Styled */[39m}[0m
+[0m [90m 157 |[39m         [33m<[39m[33mErrorProvider[39m[33m>[39m[0m
+[0m[31m[1m>[22m[39m[90m 158 |[39m           [33m<[39m[33mRiverviewChatWidget[39m [33m/[39m[33m>[39m[0m
+[0m [90m     |[39m            [31m[1m^[22m[39m[0m
+[0m [90m 159 |[39m         [33m<[39m[33m/[39m[33mErrorProvider[39m[33m>[39m[0m
+[0m [90m 160 |[39m[0m
+[0m [90m 161 |[39m         {[90m/* Feature #57: Back to top floating button */[39m}[0m
+County not found in database: Liberty
+County not found in database: Chambers
+ ⨯ src/app/layout.tsx (158:12) @ RiverviewChatWidget
+ ⨯ ReferenceError: RiverviewChatWidget is not defined
+    at RootLayout (./src/app/layout.tsx:225:111)
+    at Object.apply (./src/app/layout.tsx:337:10)
+    at stringify (<anonymous>)
+digest: "3236347457"
+[0m [90m 156 |[39m         {[90m/* N8N Chat Widget - Custom Riverview Styled */[39m}[0m
+[0m [90m 157 |[39m         [33m<[39m[33mErrorProvider[39m[33m>[39m[0m
+[0m[31m[1m>[22m[39m[90m 158 |[39m           [33m<[39m[33mRiverviewChatWidget[39m [33m/[39m[33m>[39m[0m
+[0m [90m     |[39m            [31m[1m^[22m[39m[0m
+[0m [90m 159 |[39m         [33m<[39m[33m/[39m[33mErrorProvider[39m[33m>[39m[0m
+[0m [90m 160 |[39m[0m
+[0m [90m 161 |[39m         {[90m/* Feature #57: Back to top floating button */[39m}[0m
+ GET /blog?_rsc=93z32 200 in 83ms
+ GET /counties/harris?_rsc=1yjii 200 in 90ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ✓ Compiled in 394ms (4297 modules)
+County not found in database: Liberty
+County not found in database: Chambers
+ GET /blog 200 in 523ms
+ GET /counties/harris 200 in 540ms
+ ✓ Compiled in 220ms (1785 modules)
+County not found in database: Liberty
+County not found in database: Chambers
+ GET /blog?_rsc=93z32 200 in 63ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/e73f6e281ac49855.webpack.hot-update.json 404 in 40ms
+ GET /counties/harris?_rsc=1yjii 200 in 64ms
+ GET /_next/static/webpack/e73f6e281ac49855.webpack.hot-update.json 404 in 45ms
+ GET /blog 200 in 21ms
+County not found in database: Liberty
+County not found in database: Chambers
+ GET /counties/harris 200 in 53ms
+ ✓ Compiled in 133ms (1785 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 959ms (4630 modules)
+County not found in database: Liberty
+County not found in database: Chambers
+County not found in database: Liberty
+County not found in database: Chambers
+County not found in database: Liberty
+County not found in database: Chambers
+ GET /blog?_rsc=93z32 200 in 72ms
+ GET /blog 200 in 74ms
+ GET /counties/harris?_rsc=1yjii 200 in 83ms
+ GET /counties/harris 200 in 96ms
+ GET /blog 200 in 36ms
+ GET /blog 404 in 7ms
+ GET /blog 404 in 5ms
+ GET /blog 404 in 11ms
+ GET /blog 404 in 10ms
+ GET /blog 404 in 4ms
+ GET /blog 404 in 12ms
+ GET /blog 404 in 6ms
+ GET /blog 404 in 12ms
+ GET /blog 404 in 6ms
+ GET /blog 404 in 5ms
+ GET /blog 404 in 15ms
+ GET /blog 404 in 10ms
+ GET /blog 404 in 3ms
+ GET /blog 404 in 11ms
+ GET /blog 404 in 10ms
+ GET /blog 404 in 9ms
+ GET /blog 404 in 6ms
+ GET /blog 404 in 11ms
+ GET /blog 404 in 5ms
+ GET /blog 404 in 5ms
+ GET /blog 404 in 11ms
+ GET /blog 404 in 11ms
+ GET /blog 404 in 10ms
+ GET /blog 404 in 11ms
+ GET /blog 404 in 11ms
+ GET /blog 404 in 25ms
+ GET /blog 404 in 6ms
+ GET /blog 404 in 6ms
+ GET /blog 404 in 5ms
+ GET /blog 404 in 6ms
+ GET /blog 404 in 5ms
+ GET /blog 404 in 4ms
+ GET /blog 404 in 5ms
+ GET /blog 404 in 5ms
+ GET /blog 404 in 6ms
+ GET /blog 200 in 44ms
+ GET /blog 200 in 31ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/esprima' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/esprima.js', but to 'Error: Can't resolve './vendor-chunks/esprima' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/esprima (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/esprima.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/counties/harris/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/counties/harris/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/extend-shallow' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/extend-shallow.js', but to 'Error: Can't resolve './vendor-chunks/extend-shallow' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/extend-shallow (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/extend-shallow.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/counties/harris/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/counties/harris/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/esprima' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/esprima.js', but to 'Error: Can't resolve './vendor-chunks/esprima' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/esprima (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/esprima.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/blog/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/blog/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/extend-shallow' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/extend-shallow.js', but to 'Error: Can't resolve './vendor-chunks/extend-shallow' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/extend-shallow (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/extend-shallow.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/blog/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/blog/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+ ⨯ Error: Cannot find module './9085.js'
+Require stack:
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/counties/harris/page.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1420:15)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:201:28)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:114:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:113:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:165:22)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js:1:5545
+    at Object.<anonymous> (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js:1:5602)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js:109:84)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js:103:84
+    at async loadComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:714:36)
+    at async DevServer.findPageComponents (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:2090:30)
+    at async pipe.req.req (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:2056:30)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:374:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/counties/harris/page.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ○ (pwa) PWA support is disabled.
+ GET /api/chat 500 in 652ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/esprima' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/esprima.js', but to 'Error: Can't resolve './vendor-chunks/esprima' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/esprima (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/esprima.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/blog/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/blog/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+ ⨯ Error: Cannot find module './9085.js'
+Require stack:
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/counties/harris/page.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1420:15)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:201:28)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:114:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:113:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:165:22)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js:1:5545
+    at Object.<anonymous> (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js:1:5602)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js:109:84)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js:103:84
+    at async loadComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:714:36)
+    at async DevServer.findPageComponents (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:2090:30)
+    at async pipe.req.req (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:2056:30)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:374:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/counties/harris/page.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET /api/chat 500 in 4ms

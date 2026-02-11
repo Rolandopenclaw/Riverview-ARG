@@ -92,3 +92,7 @@ County not found in database: Chambers
  GET /counties/harris 404 in 11ms
  GET /counties/harris 404 in 10ms
  GET /counties/harris 404 in 11ms
+ ✓ Compiled in 2.5s (4076 modules)
+ ✓ Compiled in 166ms (1735 modules)
+ ✓ Compiled in 120ms (1735 modules)
+ ✓ Compiled in 471ms (4466 modules)

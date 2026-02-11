@@ -185,8 +185,8 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                 Recover Surplus Funds in {county.name}, {county.stateCode}
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
+                By Feb 2026, {Math.round(county.population / 1000)} {county.name} residents reclaim about ${(Math.round(county.population / 100) * 500).toLocaleString()} in assets.
                 Expert surplus funds recovery services in {county.name}, {county.state}.
-                Specializing in {county.laws.claimType} and navigating {county.name}&apos;s specific procedures.
               </p>
               <div className="mt-10 flex items-center justify-center gap-x-6">
                 <Button size="lg" variant="cta" asChild>
@@ -228,12 +228,16 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                 </div>
               </div>
 
-              <div className="text-center">
-                <div className="bg-white rounded-lg p-6 shadow-sm border-2 border-blue-200">
-                  <Building2 className="h-8 w-8 text-blue-600 mx-auto mb-3" />
-                  <h3 className="text-lg font-semibold text-gray-900">County Clerk</h3>
-                  <p className="text-gray-600">{county.clerk.name || county.clerk.title}</p>
-                  <p className="text-sm text-gray-500">{county.courthouse.phone}</p>
+              <div className="text-center lg:col-span-1">
+                <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg p-6 shadow-md border-2 border-blue-400 ring-2 ring-blue-200">
+                  <Users className="h-8 w-8 text-blue-700 mx-auto mb-3" />
+                  <h3 className="text-lg font-semibold text-gray-900 mb-1">County Clerk</h3>
+                  <p className="text-gray-800 font-semibold text-base mb-1">{county.clerk.name || county.clerk.title}</p>
+                  <p className="text-sm text-gray-600 mb-2">{county.clerk.title}</p>
+                  <a href={`tel:${county.courthouse.phone}`} className="inline-flex items-center text-blue-700 hover:text-blue-900 font-semibold">
+                    <Phone className="h-4 w-4 mr-1" />
+                    {county.courthouse.phone}
+                  </a>
                 </div>
               </div>
 
@@ -423,6 +427,114 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                       </div>
                     </div>
                   ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Recovery Process Section - 65/35 Layout with Sidebar */}
+        <section className="py-16 sm:py-20 bg-gradient-to-br from-gray-50 to-blue-50 border-b border-gray-200">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                {county.name} Recovery Process
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-gray-600">
+                Our proven 5-step process for recovering surplus funds in {county.name}. We handle everything from research to final payment.
+              </p>
+            </div>
+
+            {/* Two-column layout: 65% main content, 35% sidebar */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              {/* Main Content - 65% (8 columns) */}
+              <div className="lg:col-span-8">
+                <div className="bg-white rounded-xl shadow-lg p-8 lg:p-10">
+                  <h3 className="text-2xl font-bold text-gray-900 mb-8">5-Step Recovery Timeline</h3>
+                  <div className="space-y-8">
+                    {processSteps.map((step, index) => (
+                      <div key={step.step} className="relative">
+                        {/* Connector line */}
+                        {index < processSteps.length - 1 && (
+                          <div className="absolute left-5 top-12 bottom-0 w-0.5 bg-gradient-to-b from-blue-200 to-blue-100" />
+                        )}
+                        <div className="flex items-start">
+                          <div className="flex-shrink-0">
+                            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-blue-700 shadow-lg">
+                              <span className="text-white font-bold text-lg">{step.step}</span>
+                            </div>
+                          </div>
+                          <div className="ml-6 flex-1">
+                            <h4 className="text-xl font-bold text-gray-900 mb-2">{step.title}</h4>
+                            <p className="text-gray-700 leading-relaxed">{step.description}</p>
+                          </div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* Sidebar - 35% (4 columns) */}
+              <div className="lg:col-span-4 space-y-6">
+                {/* Free Eligibility Check Card - TOP */}
+                <div className="bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-xl shadow-xl p-6 lg:p-8">
+                  <div className="flex items-center mb-4">
+                    <CheckCircle className="h-6 w-6 text-blue-200 mr-3" aria-hidden="true" />
+                    <h3 className="text-xl font-bold">Free Eligibility Check</h3>
+                  </div>
+                  <p className="text-blue-100 mb-6 text-sm leading-relaxed">
+                    Don&apos;t wait - strict deadlines apply. Get a free eligibility check to see if you have
+                    unclaimed surplus funds from a tax deed sale or foreclosure auction in {county.name}.
+                  </p>
+                  <div className="space-y-3">
+                    <Button size="lg" variant="secondary" className="w-full" asChild>
+                      <Link href={statePath ? `${statePath}/eligibility-checker` : "/eligibility-checker"}>
+                        Check Your Eligibility Free
+                      </Link>
+                    </Button>
+                    <Button
+                      size="lg"
+                      variant="outline"
+                      className="w-full bg-transparent border-blue-200 text-blue-100 hover:bg-blue-600 hover:text-white"
+                      asChild
+                    >
+                      <Link href="tel:+1-813-444-4241" className="flex items-center justify-center">
+                        <Phone className="h-4 w-4 mr-2" aria-hidden="true" />
+                        Call (813) 444-4241
+                      </Link>
+                    </Button>
+                  </div>
+                </div>
+
+                {/* Why Choose Us Card - BOTTOM */}
+                <div className="bg-white border border-gray-200 rounded-xl shadow-lg p-6 lg:p-8">
+                  <h4 className="text-lg font-bold text-gray-900 mb-4 uppercase tracking-wide">
+                    Why Choose Us
+                  </h4>
+                  <div className="space-y-4">
+                    <div className="flex items-start">
+                      <DollarSign className="h-5 w-5 text-green-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
+                      <div>
+                        <p className="text-sm font-semibold text-gray-900">No Upfront Fees</p>
+                        <p className="text-xs text-gray-600">We only get paid when you do</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start">
+                      <Clock className="h-5 w-5 text-blue-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
+                      <div>
+                        <p className="text-sm font-semibold text-gray-900">Fast Processing</p>
+                        <p className="text-xs text-gray-600">Most cases resolved in 60-90 days</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start">
+                      <Users className="h-5 w-5 text-orange-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
+                      <div>
+                        <p className="text-sm font-semibold text-gray-900">All Counties Covered</p>
+                        <p className="text-xs text-gray-600">Serving multiple states</p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>

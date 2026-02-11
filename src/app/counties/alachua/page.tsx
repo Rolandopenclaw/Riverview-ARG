@@ -2,17 +2,28 @@ import { Metadata } from "next"
 import { generateSEO } from "@/lib/seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { 
-  ArrowRight, 
-  MapPin, 
-  Phone, 
-  Clock, 
-  Building2, 
-  Scale, 
+import {
+  Accordion,
+  AccordionItem,
+  AccordionTrigger,
+  AccordionContent,
+} from "@/components/ui/accordion"
+import TwoColumnLayout from "@/components/layout/TwoColumnLayout"
+import {
+  ArrowRight,
+  MapPin,
+  Phone,
+  Clock,
+  Building2,
+  Scale,
   CheckCircle,
   Users,
   DollarSign,
-  Calendar
+  Calendar,
+  BookOpen,
+  Link as LinkIcon,
+  FileText,
+  Gavel
 } from "lucide-react"
 
 export const metadata: Metadata = generateSEO({
@@ -606,20 +617,108 @@ export default function AlachuaCountyPage() {
               </p>
             </div>
 
-            <div className="mx-auto max-w-4xl">
-              <div className="space-y-8">
-                {faqs.map((faq, index) => (
-                  <div key={index} className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-3">
-                      {faq.question}
-                    </h3>
-                    <p className="text-gray-600 leading-relaxed">
-                      {faq.answer}
-                    </p>
-                  </div>
-                ))}
+            {/* Two-Column Layout: Main Content (65%) + Sidebar (35%) */}
+            <TwoColumnLayout>
+              {/* Main Content: FAQ Accordion */}
+              <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+                <Accordion type="multiple" className="w-full">
+                  {faqs.map((faq, index) => (
+                    <AccordionItem key={index} value={`item-${index}`}>
+                      <AccordionTrigger className="px-6 text-lg font-semibold text-gray-900 hover:text-blue-700">
+                        {faq.question}
+                      </AccordionTrigger>
+                      <AccordionContent className="px-6 text-gray-600 leading-relaxed">
+                        {faq.answer}
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
               </div>
-            </div>
+
+              {/* Sidebar: Legal References & Related Resources */}
+              <div className="space-y-6">
+                {/* Legal Reference Card */}
+                <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+                  <div className="bg-gradient-to-r from-blue-900 to-blue-700 px-4 py-3 rounded-t-lg">
+                    <h3 className="text-lg font-semibold text-white flex items-center">
+                      <Gavel className="h-5 w-5 mr-2" />
+                      Legal Reference
+                    </h3>
+                  </div>
+                  <div className="p-4 space-y-4">
+                    <div className="border-l-4 border-orange-500 pl-3">
+                      <h4 className="font-semibold text-gray-900 text-sm mb-1">Florida Statute 197.582</h4>
+                      <p className="text-gray-600 text-xs leading-relaxed">
+                        Alachua County must return surplus funds from tax deed sales to entitled parties.
+                      </p>
+                    </div>
+                    <div className="border-l-4 border-orange-500 pl-3">
+                      <h4 className="font-semibold text-gray-900 text-sm mb-1">Florida Statute 45.031</h4>
+                      <p className="text-gray-600 text-xs leading-relaxed">
+                        Foreclosure surplus funds must be held by the clerk and distributed to proper parties.
+                      </p>
+                    </div>
+                    <div className="border-l-4 border-orange-500 pl-3">
+                      <h4 className="font-semibold text-gray-900 text-sm mb-1">Florida Rules of Civil Procedure 1.540</h4>
+                      <p className="text-gray-600 text-xs leading-relaxed">
+                        Time limits for claiming surplus funds are strictly enforced (3 years for tax deeds).
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Related Resources Card */}
+                <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+                  <div className="bg-gradient-to-r from-blue-900 to-blue-700 px-4 py-3 rounded-t-lg">
+                    <h3 className="text-lg font-semibold text-white flex items-center">
+                      <BookOpen className="h-5 w-5 mr-2" />
+                      Related Resources
+                    </h3>
+                  </div>
+                  <div className="p-4 space-y-3">
+                    <a
+                      href="https://alachuaclerk.org"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-start text-sm text-gray-700 hover:text-blue-700 transition-colors"
+                    >
+                      <LinkIcon className="h-4 w-4 mr-2 mt-0.5 flex-shrink-0" />
+                      <span>Alachua County Clerk of Courts</span>
+                    </a>
+                    <a
+                      href="https://www.floridaconservation.org/cleinstructions"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-start text-sm text-gray-700 hover:text-blue-700 transition-colors"
+                    >
+                      <LinkIcon className="h-4 w-4 mr-2 mt-0.5 flex-shrink-0" />
+                      <span>Florida Courts - Surplus Funds Guide</span>
+                    </a>
+                    <a
+                      href="/eligibility-checker"
+                      className="flex items-start text-sm text-gray-700 hover:text-blue-700 transition-colors"
+                    >
+                      <FileText className="h-4 w-4 mr-2 mt-0.5 flex-shrink-0" />
+                      <span>Check Your Eligibility</span>
+                    </a>
+                    <a
+                      href="/services/surplus-recovery"
+                      className="flex items-start text-sm text-gray-700 hover:text-blue-700 transition-colors"
+                    >
+                      <FileText className="h-4 w-4 mr-2 mt-0.5 flex-shrink-0" />
+                      <span>Surplus Recovery Services</span>
+                    </a>
+                    <a
+                      href="/contact"
+                      className="flex items-start text-sm text-gray-700 hover:text-blue-700 transition-colors"
+                    >
+                      <FileText className="h-4 w-4 mr-2 mt-0.5 flex-shrink-0" />
+                      <span>Contact Our Experts</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </TwoColumnLayout>
           </div>
         </section>
 

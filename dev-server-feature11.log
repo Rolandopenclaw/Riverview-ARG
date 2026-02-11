@@ -26,3 +26,41 @@
  GET / 200 in 78ms
  ✓ Compiled /contact in 393ms (3623 modules)
  GET /contact 200 in 456ms
+ GET /contact 200 in 29ms
+ ✓ Compiled /api/contact in 384ms (2430 modules)
+[Contact API] Submission #256 created in 170ms { company: 'Individual', email: 'john@testerson.com' }
+ POST /api/contact 200 in 606ms
+ GET /contact 200 in 56ms
+ GET / 200 in 44ms
+ ✓ Compiled /api/recoveries/historical in 286ms (2432 modules)
+ GET /api/recoveries/historical?limit=10 200 in 481ms
+ GET /api/recoveries/historical?limit=10 200 in 478ms
+ GET /api/recoveries/historical?limit=10 200 in 37ms
+ GET / 200 in 52ms
+ ○ Compiling /counties/broward ...
+ ✓ Compiled /counties/broward in 870ms (3703 modules)
+ GET /counties/broward 200 in 1136ms
+ ✓ Compiled /favicon.ico in 284ms (2448 modules)
+ GET /favicon.ico 200 in 319ms
+ GET /favicon.ico 200 in 3ms
+ GET /favicon.ico 200 in 3ms
+ ○ Compiling /how-it-works ...
+ ✓ Compiled /how-it-works in 757ms (3724 modules)
+ GET /how-it-works?_rsc=1xnvg 200 in 76ms
+ ✓ Compiled /services in 375ms (3732 modules)
+ GET /services?_rsc=1blu7 200 in 17ms
+ ✓ Compiled /faq in 399ms (3747 modules)
+ GET /faq?_rsc=16ga7 200 in 12ms
+ ✓ Compiled /blog in 470ms (3797 modules)
+ GET /blog?_rsc=sc6lx 200 in 21ms
+ ✓ Compiled /states/[slug] in 440ms (3812 modules)
+ GET /states/texas?_rsc=ipyj9 200 in 22ms
+ ✓ Compiled /counties/travis in 318ms (3814 modules)
+County not found in database: Hays
+County not found in database: Blanco
+County not found in database: Burnet
+ GET /counties/travis?_rsc=1glxq 200 in 21ms
+ ✓ Compiled /api/recoveries/historical in 396ms (2486 modules)
+ GET /api/recoveries/historical?limit=10 200 in 1167ms
+ GET /api/recoveries/historical?limit=10 200 in 43ms
+[?25h

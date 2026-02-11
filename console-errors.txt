@@ -1,4 +1,5 @@
-Total messages: 3 (Errors: 1, Warnings: 1)
-Returning 1 messages for level "error"
+Total messages: 22 (Errors: 2, Warnings: 4)
+Returning 2 messages for level "error"
 
-SyntaxError: "" literal not terminated before end of script
+[ERROR] HTTP error response: 403 Authorization data is wrong! @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37
+[ERROR] Chat API error: Error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37

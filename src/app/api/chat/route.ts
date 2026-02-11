@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 
 const N8N_WEBHOOK_URL = process.env.NEXT_PUBLIC_N8N_WEBHOOK_URL || '';
-const N8N_USERNAME = process.env.N8N_USERNAME || 'riverview_chat_bot';
-const N8N_PASSWORD = process.env.N8N_PASSWORD || 'testingcredentialssecurity2026';
+const N8N_USERNAME = process.env.NEXT_PUBLIC_N8N_USERNAME || 'riverview_chat_bot';
+const N8N_PASSWORD = process.env.NEXT_PUBLIC_N8N_PASSWORD || 'testingcredentialssecurity2026';
 
 export async function POST(request: NextRequest) {
   try {

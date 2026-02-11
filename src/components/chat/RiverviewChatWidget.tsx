@@ -32,7 +32,8 @@ export default function RiverviewChatWidget({
     // Get N8N credentials from environment variables
     const n8nUsername = process.env.NEXT_PUBLIC_N8N_USERNAME || 'riverview_chat_bot';
     const n8nPassword = process.env.NEXT_PUBLIC_N8N_PASSWORD || 'testingcredentialssecurity2026';
-    const authHeader = `Basic ${Buffer.from(`${n8nUsername}:${n8nPassword}`).toString('base64')}`;
+    // Use btoa() for browser-compatible base64 encoding (Buffer is Node.js only)
+    const authHeader = `Basic ${btoa(`${n8nUsername}:${n8nPassword}`)}`;
 
     script.innerHTML = `
       import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';

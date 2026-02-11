@@ -49,3 +49,11 @@
  ✓ Compiled in 603ms (3531 modules)
  GET /api/chat?_rsc=1lvtn 404 in 18ms
  GET /api/chat 404 in 27ms
+ ✓ Compiled in 101ms (1182 modules)
+ GET /api/chat?_rsc=1lvtn 404 in 6ms
+ GET /api/chat 404 in 12ms
+ ✓ Compiled in 300ms (3921 modules)
+ ○ Compiling /test-final-cta ...
+ ✓ Compiled /test-final-cta in 618ms (3522 modules)
+ GET /test-final-cta 200 in 668ms
+ GET /favicon.ico 200 in 9ms

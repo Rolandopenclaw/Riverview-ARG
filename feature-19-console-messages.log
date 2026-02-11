@@ -1,0 +1,19 @@
+Total messages: 17 (Errors: 0, Warnings: 2)
+
+[INFO] [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “origin-when-cross-origin” for the cross-site request: https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" {file: "https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" line: 0}] @ https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css:0
+[INFO] Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:38559
+[WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Clarity] Clarity is disabled in development @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] Core Web Vitals tracking initialized @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Clarity] Clarity is disabled in development @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] Core Web Vitals tracking initialized @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] ❌ FCP: 28914.00ms (poor) @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] ❌ FCP: 28914.00ms (poor) @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] ❌ TTFB: 28811.00ms (poor) @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] ❌ TTFB: 28811.00ms (poor) @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] Riverview Chat Widget script loaded successfully @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[INFO] [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “origin-when-cross-origin” for the cross-site request: https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js" {file: "https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js" line: 0}] @ https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js:0
+[INFO] [JavaScript Error: "Referrer Policy: Ignoring the less restricted referrer policy “origin-when-cross-origin” for the cross-site request: https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat" {file: "https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat" line: 0}] @ https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat:0
+[LOG] [Performance] ❌ LCP: 28914.00ms (poor) @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[LOG] [Performance] ❌ LCP: 28914.00ms (poor) @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[WARNING] [JavaScript Warning: "The resource at “http://localhost:3000/_next/static/media/4473ecc91f70f139-s.p.woff” preloaded with link preload was not used within a few seconds. Make sure all attributes of the preload tag are set correctly." {file: "http://localhost:3000/faq" line: 0}] @ http://localhost:3000/faq:0

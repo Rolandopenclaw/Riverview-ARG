@@ -1,0 +1,38 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1115ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /src/middleware in 4.1s (3722 modules)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /_next/static/webpack/e4932d9f60f58822.webpack.hot-update.json 404 in 4534ms
+ ○ Compiling /counties/dallas ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled /counties/dallas in 4s (3485 modules)
+ GET /counties/dallas 200 in 3558ms
+County not found in database: Rockwall
+County not found in database: Kaufman
+ HEAD /faq 200 in 3761ms
+County not found in database: Rockwall
+County not found in database: Kaufman
+(node:40894) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ GET /counties/dallas 200 in 43ms
+ GET /faq 200 in 21ms
+ ✓ Compiled /favicon.ico in 243ms (2346 modules)
+ GET /favicon.ico 200 in 281ms
+ GET /faq 200 in 79ms
+County not found in database: Rockwall
+County not found in database: Kaufman
+ GET /counties/dallas 200 in 55ms
+ GET /faq 200 in 29ms

@@ -1,0 +1,2 @@
+[     543ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[   10132ms] [WARNING] [JavaScript Warning: "The resource at “http://localhost:3000/_next/static/media/4473ecc91f70f139-s.p.woff” preloaded with link preload was not used within a few seconds. Make sure all attributes of the preload tag are set correctly." {file: "http://localhost:3000/faq" line: 0}] @ http://localhost:3000/faq:0

@@ -1196,3 +1196,99 @@
  * - Chrome DevTools: Rendering → Emulate CSS media feature → prefers-reduced-motion: reduce
  * - Firefox DevTools: Style Editor → @media simulation → prefers-reduced-motion: reduce
  */
+
+/*
+ * ============================================================================
+ * COUNTY CLERK STAT CARD STYLING - Feature #86
+ * ============================================================================
+ *
+ * Special styling for the County Clerk stat card in the hero section.
+ * Features enhanced typography and visual hierarchy to highlight clerk information.
+ *
+ * Style Classes:
+ * - .clerk-card: Main card container with enhanced styling
+ * - .clerk-name: Large, bold clerk name (1.5rem / 24px)
+ * - .clerk-detail: Clerk title/office (1.125rem / 18px)
+ */
+
+@layer components {
+  /*
+   * Clerk Card Container
+   * - Enhanced gradient background
+   * - Prominent border and shadow
+   * - Hover effect for interactivity
+   */
+  .clerk-card {
+    position: relative;
+    transition: all var(--duration-base) var(--easing-default);
+  }
+
+  .clerk-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.2),
+                0 8px 10px -6px rgba(59, 130, 246, 0.1);
+  }
+
+  /*
+   * Clerk Name
+   * - Larger font size (1.5rem / 24px on desktop, 1.25rem / 20px on mobile)
+   * - Extra bold weight for prominence
+   * - Proper line height for readability
+   * - Subtle text shadow for depth
+   */
+  .clerk-name {
+    font-size: 1.25rem; /* 20px - mobile */
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  }
+
+  @media (min-width: 768px) {
+    .clerk-name {
+      font-size: 1.5rem; /* 24px - desktop */
+    }
+  }
+
+  /*
+   * Clerk Detail (Title/Office)
+   * - Medium font size (1rem / 16px on mobile, 1.125rem / 18px on desktop)
+   * - Semi-bold weight for hierarchy
+   * - Slightly lighter color than name
+   * - Proper spacing from name
+   */
+  .clerk-detail {
+    font-size: 1rem; /* 16px - mobile */
+    line-height: 1.5;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+
+  @media (min-width: 768px) {
+    .clerk-detail {
+      font-size: 1.125rem; /* 18px - desktop */
+    }
+  }
+
+  /*
+   * Phone Link in Clerk Card
+   * - Inherits inline-flex from parent class
+   * - Enhanced hover state
+   * - Better touch target for mobile
+   */
+  .clerk-card a[href^="tel:"] {
+    position: relative;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-md);
+    transition: all var(--duration-fast) var(--easing-default);
+  }
+
+  .clerk-card a[href^="tel:"]:hover {
+    background-color: rgba(59, 130, 246, 0.1);
+    transform: scale(1.02);
+  }
+
+  .clerk-card a[href^="tel:"]:active {
+    transform: scale(0.98);
+  }
+}
+

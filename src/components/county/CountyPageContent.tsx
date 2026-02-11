@@ -230,14 +230,21 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               </div>
 
               <div className="text-center lg:col-span-1">
-                <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg p-6 shadow-md border-2 border-blue-400 ring-2 ring-blue-200">
-                  <Users className="h-8 w-8 text-blue-700 mx-auto mb-3" />
-                  <h3 className="text-lg font-semibold text-gray-900 mb-1">County Clerk</h3>
-                  <p className="text-gray-800 font-semibold text-base mb-1">{county.clerk.name || county.clerk.title}</p>
-                  <p className="text-sm text-gray-600 mb-2">{county.clerk.title}</p>
-                  <a href={`tel:${county.clerk.phone || county.courthouse.phone}`} className="inline-flex items-center text-blue-700 hover:text-blue-900 font-semibold">
-                    <Phone className="h-4 w-4 mr-1" />
-                    {county.clerk.phone || county.courthouse.phone}
+                <div className="clerk-card bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg p-6 shadow-md border-2 border-blue-400 ring-2 ring-blue-200">
+                  <Users className="h-8 w-8 text-blue-700 mx-auto mb-3" aria-hidden="true" />
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2">County Clerk</h3>
+                  <p className="clerk-name text-gray-900 font-bold text-xl md:text-2xl mb-1">
+                    {county.clerk.name || county.clerk.title}
+                  </p>
+                  <p className="clerk-detail text-gray-700 font-semibold text-base md:text-lg mb-3">
+                    {county.clerk.title}
+                  </p>
+                  <a
+                    href={`tel:${county.clerk.phone ? county.clerk.phone.replace(/\D/g, '') : county.courthouse.phone.replace(/\D/g, '')}`}
+                    className="inline-flex items-center text-blue-700 hover:text-blue-900 font-semibold transition-colors duration-200"
+                  >
+                    <Phone className="h-4 w-4 mr-1.5" aria-hidden="true" />
+                    <span>{county.clerk.phone || county.courthouse.phone}</span>
                   </a>
                 </div>
               </div>

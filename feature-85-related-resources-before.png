@@ -1,0 +1,414 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - navigation "Main navigation" [ref=e5]:
+      - generic [ref=e6]:
+        - link "Riverview Assets Recovery" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e9]:
+          - link "How It Works" [ref=e10] [cursor=pointer]:
+            - /url: /how-it-works
+          - link "Services" [ref=e11] [cursor=pointer]:
+            - /url: /services
+          - link "FAQ" [ref=e12] [cursor=pointer]:
+            - /url: /faq
+          - link "Blog" [ref=e13] [cursor=pointer]:
+            - /url: /blog
+        - generic [ref=e14]:
+          - link "Check Eligibility" [ref=e15] [cursor=pointer]:
+            - /url: /eligibility-checker
+          - link "Call Now" [ref=e16] [cursor=pointer]:
+            - /url: tel:+1-813-444-4241
+            - img [ref=e17]
+            - text: Call Now
+  - main [ref=e19]:
+    - generic [ref=e21]:
+      - generic [ref=e24]:
+        - heading "Recover Surplus Funds in Alachua County, FL" [level=1] [ref=e25]
+        - paragraph [ref=e26]: Expert surplus funds recovery services in Alachua County, Florida. Specializing in tax deed surplus, foreclosure surplus, and navigating Alachua County's specific procedures and deadlines.
+        - generic [ref=e27]:
+          - link "Check Your Eligibility" [ref=e28] [cursor=pointer]:
+            - /url: /eligibility-checker
+            - text: Check Your Eligibility
+            - img [ref=e29]
+          - link "Call (813) 444-4241" [ref=e32] [cursor=pointer]:
+            - /url: tel:+1-813-444-4241
+            - img [ref=e33]
+            - text: Call (813) 444-4241
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - heading "Alachua County Quick Facts" [level=2] [ref=e38]
+          - paragraph [ref=e39]: Essential information for surplus funds recovery in Alachua County, Florida.
+        - generic [ref=e40]:
+          - generic [ref=e42]:
+            - img [ref=e43]
+            - heading "County Seat" [level=3] [ref=e46]
+            - paragraph [ref=e47]: Gainesville
+            - paragraph [ref=e48]: "Population: 279,000"
+          - generic [ref=e50]:
+            - img [ref=e51]
+            - heading "County Clerk" [level=3] [ref=e59]
+            - paragraph [ref=e60]: J.K. 'Jess' Irby
+            - paragraph [ref=e61]: (352) 374-3636
+          - generic [ref=e63]:
+            - img [ref=e64]
+            - heading "Tax Deed Deadline" [level=3] [ref=e67]
+            - paragraph [ref=e68]: 3 years from date of tax deed sale
+            - paragraph [ref=e69]: From sale date
+          - generic [ref=e71]:
+            - img [ref=e72]
+            - heading "Established" [level=3] [ref=e78]
+            - paragraph [ref=e79]: "1824"
+            - paragraph [ref=e80]: 969 sq miles
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - heading "Why Alachua County Expertise Matters" [level=2] [ref=e84]
+          - paragraph [ref=e85]: Home to the University of Florida, Alachua County has unique property dynamics and surplus fund opportunities.
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - heading "University Town Dynamics" [level=3] [ref=e88]
+            - generic [ref=e89]:
+              - generic [ref=e90]:
+                - img [ref=e91]
+                - generic [ref=e94]:
+                  - heading "Student Housing Properties" [level=4] [ref=e95]
+                  - paragraph [ref=e96]: High turnover rental properties near UF campus often generate surplus funds from tax deed sales.
+              - generic [ref=e97]:
+                - img [ref=e98]
+                - generic [ref=e101]:
+                  - heading "Investment Property Market" [level=4] [ref=e102]
+                  - paragraph [ref=e103]: Active real estate investment market means more opportunities for surplus fund recovery.
+              - generic [ref=e104]:
+                - img [ref=e105]
+                - generic [ref=e108]:
+                  - heading "Commercial Properties" [level=4] [ref=e109]
+                  - paragraph [ref=e110]: Gainesville's commercial district properties often have significant surplus amounts when sold.
+          - generic [ref=e111]:
+            - heading "Local Recovery Process" [level=3] [ref=e112]
+            - generic [ref=e113]:
+              - generic [ref=e114]:
+                - generic [ref=e117]: "1"
+                - generic [ref=e118]:
+                  - heading "Property Research" [level=4] [ref=e119]
+                  - paragraph [ref=e120]: We search Alachua County records to identify surplus funds tied to your former property.
+              - generic [ref=e121]:
+                - generic [ref=e124]: "2"
+                - generic [ref=e125]:
+                  - heading "Documentation Preparation" [level=4] [ref=e126]
+                  - paragraph [ref=e127]: We prepare all required forms and gather necessary supporting documents for your claim.
+              - generic [ref=e128]:
+                - generic [ref=e131]: "3"
+                - generic [ref=e132]:
+                  - heading "Clerk Filing" [level=4] [ref=e133]
+                  - paragraph [ref=e134]: We file your claim with the Alachua County Clerk's office and track the processing status.
+              - generic [ref=e135]:
+                - generic [ref=e138]: "4"
+                - generic [ref=e139]:
+                  - heading "Fund Recovery" [level=4] [ref=e140]
+                  - paragraph [ref=e141]: Once approved, we ensure you receive your surplus funds promptly and securely.
+      - generic [ref=e144]:
+        - generic [ref=e145]:
+          - heading "Alachua County Courthouse Information" [level=3] [ref=e146]
+          - generic [ref=e147]:
+            - generic [ref=e148]:
+              - img [ref=e149]
+              - generic [ref=e157]:
+                - heading "Address" [level=4] [ref=e158]
+                - paragraph [ref=e159]: 201 E University Ave, Gainesville, FL 32601
+            - generic [ref=e160]:
+              - img [ref=e161]
+              - generic [ref=e163]:
+                - heading "Clerk's Office" [level=4] [ref=e164]
+                - paragraph [ref=e165]: (352) 374-3636
+            - generic [ref=e166]:
+              - img [ref=e167]
+              - generic [ref=e172]:
+                - heading "County Clerk" [level=4] [ref=e173]
+                - paragraph [ref=e174]: J.K. 'Jess' Irby
+            - generic [ref=e175]:
+              - img [ref=e176]
+              - generic [ref=e179]:
+                - heading "Office Hours" [level=4] [ref=e180]
+                - paragraph [ref=e181]: "Monday - Friday: 8:00 AM - 5:00 PM"
+        - generic [ref=e182]:
+          - heading "Major Cities in Alachua County" [level=3] [ref=e183]
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - generic [ref=e186]:
+                - img [ref=e187]
+                - generic [ref=e190]: Gainesville
+              - generic [ref=e191]:
+                - img [ref=e192]
+                - generic [ref=e195]: High Springs
+              - generic [ref=e196]:
+                - img [ref=e197]
+                - generic [ref=e200]: Newberry
+              - generic [ref=e201]:
+                - img [ref=e202]
+                - generic [ref=e205]: Archer
+              - generic [ref=e206]:
+                - img [ref=e207]
+                - generic [ref=e210]: Hawthorne
+            - generic [ref=e211]:
+              - heading "Neighboring Counties" [level=4] [ref=e212]
+              - generic [ref=e213]:
+                - generic [ref=e214]: Bradford
+                - generic [ref=e215]: Clay
+                - generic [ref=e216]: Putnam
+                - generic [ref=e217]: Marion
+                - generic [ref=e218]: Levy
+                - generic [ref=e219]: Gilchrist
+      - generic [ref=e222]:
+        - img [ref=e224]
+        - heading "Critical Deadline Warning" [level=2] [ref=e229]
+        - paragraph [ref=e230]: Alachua County surplus fund deadlines are strictly enforced. Missing a deadline means permanent loss of your money to the county.
+        - generic [ref=e231]:
+          - generic [ref=e232]:
+            - heading "Tax Deed Sales" [level=3] [ref=e233]
+            - paragraph [ref=e234]: 3 years from date of tax deed sale
+          - generic [ref=e235]:
+            - heading "Foreclosure Sales" [level=3] [ref=e236]
+            - paragraph [ref=e237]: Varies - typically 120 days to 2 years
+          - generic [ref=e238]:
+            - heading "Sheriff's Sales" [level=3] [ref=e239]
+            - paragraph [ref=e240]: Contact clerk within 10 days of discovery
+        - link "Check Your Eligibility Today" [ref=e241] [cursor=pointer]:
+          - /url: /eligibility-checker
+          - text: Check Your Eligibility Today
+          - img [ref=e242]
+      - generic [ref=e246]:
+        - generic [ref=e247]:
+          - heading "Alachua County Property Market Insights" [level=2] [ref=e248]
+          - paragraph [ref=e249]: Understanding the University of Florida's impact and local factors affecting property values and surplus fund opportunities.
+        - generic [ref=e250]:
+          - generic [ref=e251]:
+            - heading "Major Landmarks & University Areas" [level=3] [ref=e252]
+            - generic [ref=e253]:
+              - generic [ref=e254]:
+                - heading "University of Florida Campus" [level=4] [ref=e255]
+                - paragraph [ref=e256]: One of the largest universities in the US drives the local rental market and creates numerous investment property opportunities with surplus potential.
+              - generic [ref=e257]:
+                - heading "Ben Hill Griffin Stadium" [level=4] [ref=e258]
+                - paragraph [ref=e259]: The Swamp attracts visitors year-round, supporting nearby commercial properties and hospitality investments that may generate surplus funds.
+              - generic [ref=e260]:
+                - heading "Shands Hospital & Medical District" [level=4] [ref=e261]
+                - paragraph [ref=e262]: Major medical center creates stable employment and drives property values in surrounding neighborhoods, leading to larger surplus amounts.
+              - generic [ref=e263]:
+                - heading "Innovation Square" [level=4] [ref=e264]
+                - paragraph [ref=e265]: Research and technology hub attracts high-income professionals, supporting property values and commercial real estate investments.
+          - generic [ref=e266]:
+            - heading "County-Specific Legal Requirements" [level=3] [ref=e267]
+            - generic [ref=e268]:
+              - generic [ref=e269]:
+                - heading "Florida Statute 197.582" [level=4] [ref=e270]
+                - paragraph [ref=e271]: Alachua County must return surplus funds to rightful owners. University town dynamics create unique surplus opportunities from student housing properties.
+              - generic [ref=e272]:
+                - heading "Gainesville Filing Procedures" [level=4] [ref=e273]
+                - paragraph [ref=e274]: The county seat has specific procedures for surplus claims involving university-area properties and student housing investments.
+              - generic [ref=e275]:
+                - heading "Investment Property Documentation" [level=4] [ref=e276]
+                - paragraph [ref=e277]: Alachua County requires enhanced documentation for properties with rental history or student housing designations.
+              - generic [ref=e278]:
+                - heading "Academic Calendar Considerations" [level=4] [ref=e279]
+                - paragraph [ref=e280]: Property sales and surplus processing may be affected by UF academic schedules and student population cycles.
+      - generic [ref=e282]:
+        - generic [ref=e283]:
+          - heading "University Town Property Market Trends" [level=2] [ref=e284]
+          - paragraph [ref=e285]: How the University of Florida influences property sales and surplus fund availability.
+        - generic [ref=e286]:
+          - generic [ref=e287]:
+            - generic [ref=e288]: $20K - $85K
+            - paragraph [ref=e289]: Typical Surplus Range
+            - paragraph [ref=e290]: Student housing and commercial properties near UF campus
+          - generic [ref=e291]:
+            - generic [ref=e292]: 52,000
+            - paragraph [ref=e293]: UF Student Population
+            - paragraph [ref=e294]: Drives demand for rental properties
+          - generic [ref=e295]:
+            - generic [ref=e296]: 279K+
+            - paragraph [ref=e297]: County Population
+            - paragraph [ref=e298]: Growing university community
+          - generic [ref=e299]:
+            - generic [ref=e300]: "1824"
+            - paragraph [ref=e301]: County Established
+            - paragraph [ref=e302]: Historic community with diverse properties
+      - generic [ref=e304]:
+        - generic [ref=e305]:
+          - heading "Alachua County Communities We Serve" [level=2] [ref=e306]
+          - paragraph [ref=e307]: Each area in Alachua County has unique characteristics affecting surplus fund recovery potential.
+        - generic [ref=e308]:
+          - generic [ref=e309]:
+            - heading "Gainesville University Area" [level=3] [ref=e310]
+            - list [ref=e311]:
+              - listitem [ref=e312]: • High-density student housing properties
+              - listitem [ref=e313]: • Active rental and investment market
+              - listitem [ref=e314]: • Properties near UF campus premium values
+              - listitem [ref=e315]: • Midtown and downtown commercial districts
+              - listitem [ref=e316]: • Hospital and medical district properties
+          - generic [ref=e317]:
+            - heading "High Springs" [level=3] [ref=e318]
+            - list [ref=e319]:
+              - listitem [ref=e320]: • Historic downtown charm attracts tourists
+              - listitem [ref=e321]: • Natural springs and outdoor recreation
+              - listitem [ref=e322]: • Mix of residential and commercial properties
+              - listitem [ref=e323]: • Growing arts and cultural district
+              - listitem [ref=e324]: • Railroad heritage and antique districts
+          - generic [ref=e325]:
+            - heading "Newberry" [level=3] [ref=e326]
+            - list [ref=e327]:
+              - listitem [ref=e328]: • Small town with growing residential areas
+              - listitem [ref=e329]: • Rural properties with development potential
+              - listitem [ref=e330]: • Family-oriented suburban neighborhoods
+              - listitem [ref=e331]: • Agricultural and equestrian properties
+              - listitem [ref=e332]: • Expanding commercial along main corridors
+          - generic [ref=e333]:
+            - heading "Archer" [level=3] [ref=e334]
+            - list [ref=e335]:
+              - listitem [ref=e336]: • Rural community with historic character
+              - listitem [ref=e337]: • Agricultural and farm properties
+              - listitem [ref=e338]: • Growing residential developments
+              - listitem [ref=e339]: • Proximity to both Gainesville and Ocala
+              - listitem [ref=e340]: • Mixed rural and suburban property types
+          - generic [ref=e341]:
+            - heading "Hawthorne" [level=3] [ref=e342]
+            - list [ref=e343]:
+              - listitem [ref=e344]: • Small rural community atmosphere
+              - listitem [ref=e345]: • Lake properties with recreational potential
+              - listitem [ref=e346]: • Mobile home and manufactured housing
+              - listitem [ref=e347]: • Agricultural and undeveloped land
+              - listitem [ref=e348]: • Growing retirement community presence
+          - generic [ref=e349]:
+            - heading "Micanopy" [level=3] [ref=e350]
+            - list [ref=e351]:
+              - listitem [ref=e352]: • Historic district with preserved architecture
+              - listitem [ref=e353]: • Antique shops and tourism properties
+              - listitem [ref=e354]: • Rural residential and farm properties
+              - listitem [ref=e355]: • Paynes Prairie State Park proximity
+              - listitem [ref=e356]: • Unique historic property considerations
+      - generic [ref=e359]:
+        - heading "Alachua County Surplus Funds FAQ" [level=2] [ref=e360]
+        - paragraph [ref=e361]: Common questions about surplus fund recovery in Alachua County, Florida.
+      - generic [ref=e363]:
+        - generic [ref=e364]:
+          - heading "Our Alachua County Services" [level=2] [ref=e365]
+          - paragraph [ref=e366]: Specialized surplus recovery services for all types of property sales in Alachua County.
+        - generic [ref=e367]:
+          - generic [ref=e368]:
+            - img [ref=e369]
+            - heading "Tax Deed Surplus Recovery" [level=3] [ref=e372]
+            - paragraph [ref=e373]: Recover surplus funds from Alachua County tax deed sales. We handle all paperwork and county procedures.
+            - link "Learn More" [ref=e374] [cursor=pointer]:
+              - /url: /services/tax-deed-surplus
+          - generic [ref=e375]:
+            - img [ref=e376]
+            - heading "Foreclosure Surplus Recovery" [level=3] [ref=e382]
+            - paragraph [ref=e383]: Professional assistance with foreclosure surplus claims in Alachua County courts and clerk offices.
+            - link "Learn More" [ref=e384] [cursor=pointer]:
+              - /url: /services/foreclosure-surplus
+          - generic [ref=e385]:
+            - img [ref=e386]
+            - heading "Full Recovery Service" [level=3] [ref=e391]
+            - paragraph [ref=e392]: Complete surplus fund recovery service covering all types of sales and procedures in Alachua County.
+            - link "Learn More" [ref=e393] [cursor=pointer]:
+              - /url: /services/surplus-recovery
+      - generic [ref=e396]:
+        - heading "Don't Let Alachua County Keep Your Money" [level=2] [ref=e397]
+        - paragraph [ref=e398]: If you lost property to tax sale or foreclosure in Alachua County, you may be entitled to surplus funds. Our experts know the county's procedures and can help you recover what's rightfully yours.
+        - generic [ref=e399]:
+          - link "Free Eligibility Check" [ref=e400] [cursor=pointer]:
+            - /url: /eligibility-checker
+            - text: Free Eligibility Check
+            - img [ref=e401]
+          - link "Contact Our Experts" [ref=e404] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=e405]:
+          - paragraph [ref=e406]: ✓ No upfront fees - we only get paid when you do
+          - paragraph [ref=e407]: ✓ Alachua County procedure experts
+          - paragraph [ref=e408]: ✓ Free consultation and case evaluation
+  - contentinfo "Footer" [ref=e409]:
+    - heading "Footer" [level=2] [ref=e410]
+    - generic [ref=e411]:
+      - generic [ref=e412]:
+        - generic [ref=e413]:
+          - generic [ref=e414]:
+            - text: Riverview Assets Recovery
+            - paragraph [ref=e415]: Professional surplus funds recovery services. Florida-based company providing nationwide surplus funds recovery assistance from tax deed sales and foreclosures.
+            - status [ref=e417]:
+              - img [ref=e418]
+              - generic [ref=e421]: Trusted by residents nationwide
+          - generic [ref=e423]:
+            - img [ref=e424]
+            - link "(813) 444-4241" [ref=e426] [cursor=pointer]:
+              - /url: tel:+1-813-444-4241
+          - generic [ref=e428]:
+            - img [ref=e429]
+            - link "contact@riverviewassetsrecoverygroup.com" [ref=e432] [cursor=pointer]:
+              - /url: mailto:contact@riverviewassetsrecoverygroup.com
+          - generic [ref=e434]:
+            - img [ref=e435]
+            - generic [ref=e438]: Florida, United States
+        - generic [ref=e439]:
+          - generic [ref=e440]:
+            - generic [ref=e441]:
+              - heading "Services" [level=3] [ref=e442]
+              - list [ref=e443]:
+                - listitem [ref=e444]:
+                  - link "Surplus Recovery" [ref=e445] [cursor=pointer]:
+                    - /url: /services/surplus-recovery
+                - listitem [ref=e446]:
+                  - link "Tax Deed Surplus" [ref=e447] [cursor=pointer]:
+                    - /url: /services/tax-deed-surplus
+                - listitem [ref=e448]:
+                  - link "Foreclosure Surplus" [ref=e449] [cursor=pointer]:
+                    - /url: /services/foreclosure-surplus
+            - generic [ref=e450]:
+              - heading "States We Serve" [level=3] [ref=e451]
+              - list [ref=e452]:
+                - listitem [ref=e453]:
+                  - link "Florida" [ref=e454] [cursor=pointer]:
+                    - /url: /states/florida
+                - listitem [ref=e455]:
+                  - link "Texas" [ref=e456] [cursor=pointer]:
+                    - /url: /states/texas
+                - listitem [ref=e457]:
+                  - link "Georgia" [ref=e458] [cursor=pointer]:
+                    - /url: /states/georgia
+                - listitem [ref=e459]:
+                  - link "California" [ref=e460] [cursor=pointer]:
+                    - /url: /states/california
+          - generic [ref=e461]:
+            - generic [ref=e462]:
+              - heading "Company" [level=3] [ref=e463]
+              - list [ref=e464]:
+                - listitem [ref=e465]:
+                  - link "About Us" [ref=e466] [cursor=pointer]:
+                    - /url: /about
+                - listitem [ref=e467]:
+                  - link "How It Works" [ref=e468] [cursor=pointer]:
+                    - /url: /how-it-works
+                - listitem [ref=e469]:
+                  - link "FAQ" [ref=e470] [cursor=pointer]:
+                    - /url: /faq
+                - listitem [ref=e471]:
+                  - link "Contact" [ref=e472] [cursor=pointer]:
+                    - /url: /contact
+            - generic [ref=e473]:
+              - heading "Legal" [level=3] [ref=e474]
+              - list [ref=e475]:
+                - listitem [ref=e476]:
+                  - link "Privacy Policy" [ref=e477] [cursor=pointer]:
+                    - /url: /privacy
+                - listitem [ref=e478]:
+                  - link "Terms of Service" [ref=e479] [cursor=pointer]:
+                    - /url: /terms
+                - listitem [ref=e480]:
+                  - link "Sitemap" [ref=e481] [cursor=pointer]:
+                    - /url: /site-map
+      - generic [ref=e483]:
+        - paragraph [ref=e484]:
+          - strong [ref=e485]: "DISCLAIMER:"
+          - text: Riverview Assets Recovery is not a law firm and does not provide legal advice. We are a professional service company that assists with surplus funds recovery. Results are not guaranteed, and fees are contingency-based only upon successful recovery.
+        - paragraph [ref=e486]: © 2026 Riverview Assets Recovery. All rights reserved.

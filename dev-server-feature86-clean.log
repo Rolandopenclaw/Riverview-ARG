@@ -54,3 +54,58 @@ County not found in database: Collier
 County not found in database: Monroe
 County not found in database: Collier
  GET /counties/miami-dade 200 in 65ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1137ms (4211 modules)
+ GET / 404 in 1626ms
+ GET /favicon.ico 404 in 6ms
+ GET / 404 in 420ms
+ GET / 404 in 413ms
+ GET / 404 in 424ms
+ GET / 404 in 425ms
+ ✓ Compiled in 536ms (4223 modules)
+ GET / 404 in 11ms
+ GET / 404 in 11ms
+ ✓ Compiled in 341ms (4223 modules)
+ GET / 404 in 14ms
+ GET / 404 in 11ms
+ GET / 404 in 9ms
+ GET / 404 in 4ms
+ GET / 404 in 7ms
+ GET / 404 in 9ms
+ GET / 404 in 11ms
+ GET / 404 in 9ms
+ ✓ Compiled in 343ms (4223 modules)
+ GET / 404 in 223ms
+ GET / 404 in 18ms
+ GET / 404 in 32ms
+ GET / 404 in 32ms
+ GET / 404 in 32ms
+ GET / 404 in 31ms
+ GET / 404 in 30ms
+ GET / 404 in 28ms
+ GET / 404 in 34ms
+ GET / 404 in 17ms
+ GET / 404 in 42ms
+ GET / 404 in 29ms
+ GET / 404 in 30ms
+ GET / 404 in 22ms
+ GET / 404 in 14ms
+ GET / 404 in 29ms
+ GET / 404 in 33ms
+ GET / 404 in 27ms
+ GET / 404 in 26ms
+ GET / 404 in 21ms
+ GET / 404 in 26ms
+ GET / 404 in 28ms
+ GET / 404 in 17ms
+ GET /_next/static/css/app/layout.css?v=1770771319444 404 in 25ms
+ GET /_next/static/chunks/app/not-found.js 404 in 24ms
+ GET /_next/static/chunks/main-app.js?v=1770771319444 404 in 25ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 24ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 30ms
+ GET /_next/static/chunks/app/template.js 404 in 11ms
+ GET /_next/static/chunks/app/global-error.js 404 in 10ms
+ ✓ Compiled in 340ms (4191 modules)
+ ✓ Compiled in 479ms (4192 modules)
+ ✓ Compiled in 473ms (4192 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/2.pack.gz_' -> '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/2.pack.gz'

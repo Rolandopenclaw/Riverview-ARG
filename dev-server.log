@@ -37,3 +37,42 @@ County not found in database: Monroe
 County not found in database: Collier
  GET /counties/miami-dade 200 in 418ms
  GET /_next/static/chunks/main-app.js?v=1770852432120 404 in 17ms
+[Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/7.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/7.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/7.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/7.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/7.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/7.pack.gz'
+}
+[Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/9.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/9.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/9.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/9.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/9.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/9.pack.gz'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/2.pack.gz'
+ ✓ Compiled in 845ms (1200 modules)
+ ✓ Compiled in 137ms (1200 modules)

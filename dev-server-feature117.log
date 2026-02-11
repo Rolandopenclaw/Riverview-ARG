@@ -43,3 +43,78 @@ County not found in database: Collier
  GET /counties/miami-dade 200 in 53ms
  GET /_next/static/css/app/layout.css?v=1770787645814 404 in 17ms
  GET /_next/static/chunks/main-app.js?v=1770787645814 404 in 17ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/styled-jsx.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/styled-jsx' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/styled-jsx.js', but to 'Error: Can't resolve './vendor-chunks/styled-jsx' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/styled-jsx (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/styled-jsx.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/pages/_app.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/pages/_app.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/styled-jsx.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/styled-jsx' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/styled-jsx.js', but to 'Error: Can't resolve './vendor-chunks/styled-jsx' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/styled-jsx (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/styled-jsx.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+ GET /counties/miami-dade 404 in 5ms
+ GET /counties/miami-dade 404 in 4ms
+ GET /counties/miami-dade 404 in 6ms
+ GET /counties/miami-dade 404 in 6ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 813ms (2375 modules)
+ GET /favicon.ico 200 in 846ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 121ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 57ms
+ ✓ Compiled in 948ms (4156 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /counties/miami-dade?_rsc=49wem 200 in 75ms
+ GET /_next/static/webpack/bd8803693b21a373.webpack.hot-update.json 404 in 73ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 29ms
+ ✓ Compiled / in 194ms (2421 modules)
+ GET / 200 in 262ms
+ GET /_next/static/chunks/app/page.js 404 in 26ms
+ GET /favicon.ico 200 in 12ms
+ GET / 200 in 24ms
+ GET /_next/static/chunks/app/page.js 404 in 25ms
+ GET /favicon.ico 200 in 5ms
+ ✓ Compiled /contact in 284ms (4201 modules)
+ GET /contact 200 in 328ms
+ ✓ Compiled /states/[slug] in 373ms (4214 modules)
+ GET /states/florida 200 in 861ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 51ms
+ GET /_next/static/chunks/app/counties/miami-dade/page.js 404 in 18ms
+ ✓ Compiled /services/foreclosure-surplus in 281ms (4219 modules)
+ GET /services/foreclosure-surplus 200 in 329ms
+ ✓ Compiled /services in 411ms (4225 modules)
+ GET /services 200 in 467ms

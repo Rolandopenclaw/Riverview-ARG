@@ -7,7 +7,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Callout } from "@/components/ui/callout"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
-import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, EligibilityCard, WhyChooseUsCard, LegalReferenceCard, RelatedResourcesCard } from "@/components/county"
+import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, CountyPageWithSidebar, EligibilityCard, WhyChooseUsCard, LegalReferenceCard, RelatedResourcesCard } from "@/components/county"
 import { TwoColumnLayout } from "@/components/layout"
 import {
   ArrowRight,

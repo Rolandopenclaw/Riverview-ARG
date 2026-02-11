@@ -7,7 +7,8 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Callout } from "@/components/ui/callout"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
-import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, CountyPageWithSidebar } from "@/components/county"
+import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, CountyPageWithSidebar, EligibilityCard, WhyChooseUsCard, LegalReferenceCard, RelatedResourcesCard } from "@/components/county"
+import { TwoColumnLayout } from "@/components/layout"
 import {
   ArrowRight,
   MapPin,
@@ -234,9 +235,9 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                   <h3 className="text-lg font-semibold text-gray-900 mb-1">County Clerk</h3>
                   <p className="text-gray-800 font-semibold text-base mb-1">{county.clerk.name || county.clerk.title}</p>
                   <p className="text-sm text-gray-600 mb-2">{county.clerk.title}</p>
-                  <a href={`tel:${county.courthouse.phone}`} className="inline-flex items-center text-blue-700 hover:text-blue-900 font-semibold">
+                  <a href={`tel:${county.clerk.phone || county.courthouse.phone}`} className="inline-flex items-center text-blue-700 hover:text-blue-900 font-semibold">
                     <Phone className="h-4 w-4 mr-1" />
-                    {county.courthouse.phone}
+                    {county.clerk.phone || county.courthouse.phone}
                   </a>
                 </div>
               </div>
@@ -445,10 +446,9 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               </p>
             </div>
 
-            {/* Two-column layout: 65% main content, 35% sidebar */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-              {/* Main Content - 65% (8 columns) */}
-              <div className="lg:col-span-8">
+            {/* Two-column layout using reusable component */}
+            <TwoColumnLayout
+              mainContent={
                 <div className="bg-white rounded-xl shadow-lg p-8 lg:p-10">
                   <h3 className="text-2xl font-bold text-gray-900 mb-8">5-Step Recovery Timeline</h3>
                   <div className="space-y-8">
@@ -473,71 +473,17 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                     ))}
                   </div>
                 </div>
-              </div>
-
-              {/* Sidebar - 35% (4 columns) */}
-              <div className="lg:col-span-4 space-y-6">
-                {/* Free Eligibility Check Card - TOP */}
-                <div className="bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-xl shadow-xl p-6 lg:p-8">
-                  <div className="flex items-center mb-4">
-                    <CheckCircle className="h-6 w-6 text-blue-200 mr-3" aria-hidden="true" />
-                    <h3 className="text-xl font-bold">Free Eligibility Check</h3>
-                  </div>
-                  <p className="text-blue-100 mb-6 text-sm leading-relaxed">
-                    Don&apos;t wait - strict deadlines apply. Get a free eligibility check to see if you have
-                    unclaimed surplus funds from a tax deed sale or foreclosure auction in {county.name}.
-                  </p>
-                  <div className="space-y-3">
-                    <Button size="lg" variant="secondary" className="w-full" asChild>
-                      <Link href={statePath ? `${statePath}/eligibility-checker` : "/eligibility-checker"}>
-                        Check Your Eligibility Free
-                      </Link>
-                    </Button>
-                    <Button
-                      size="lg"
-                      variant="outline"
-                      className="w-full bg-transparent border-blue-200 text-blue-100 hover:bg-blue-600 hover:text-white"
-                      asChild
-                    >
-                      <Link href="tel:+1-813-444-4241" className="flex items-center justify-center">
-                        <Phone className="h-4 w-4 mr-2" aria-hidden="true" />
-                        Call (813) 444-4241
-                      </Link>
-                    </Button>
-                  </div>
+              }
+              sidebar={
+                <div className="space-y-6">
+                  <EligibilityCard
+                    countyName={county.name}
+                    eligibilityLink={statePath ? `${statePath}/eligibility-checker` : "/eligibility-checker"}
+                  />
+                  <WhyChooseUsCard />
                 </div>
-
-                {/* Why Choose Us Card - BOTTOM */}
-                <div className="bg-white border border-gray-200 rounded-xl shadow-lg p-6 lg:p-8">
-                  <h4 className="text-lg font-bold text-gray-900 mb-4 uppercase tracking-wide">
-                    Why Choose Us
-                  </h4>
-                  <div className="space-y-4">
-                    <div className="flex items-start">
-                      <DollarSign className="h-5 w-5 text-green-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
-                      <div>
-                        <p className="text-sm font-semibold text-gray-900">No Upfront Fees</p>
-                        <p className="text-xs text-gray-600">We only get paid when you do</p>
-                      </div>
-                    </div>
-                    <div className="flex items-start">
-                      <Clock className="h-5 w-5 text-blue-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
-                      <div>
-                        <p className="text-sm font-semibold text-gray-900">Fast Processing</p>
-                        <p className="text-xs text-gray-600">Most cases resolved in 60-90 days</p>
-                      </div>
-                    </div>
-                    <div className="flex items-start">
-                      <Users className="h-5 w-5 text-orange-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
-                      <div>
-                        <p className="text-sm font-semibold text-gray-900">All Counties Covered</p>
-                        <p className="text-xs text-gray-600">Serving multiple states</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+              }
+            />
           </div>
         </section>
 

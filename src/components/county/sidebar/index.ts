@@ -1,3 +1,5 @@
 export { default as SidebarCard } from './SidebarCard'
 export { default as EligibilityCard } from './EligibilityCard'
 export { default as WhyChooseUsCard } from './WhyChooseUsCard'
+export { default as LegalReferenceCard } from './LegalReferenceCard'
+export { default as RelatedResourcesCard } from './RelatedResourcesCard'

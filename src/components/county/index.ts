@@ -7,3 +7,10 @@ export { CountyPageWithSidebar } from './CountyPageWithSidebar'
 export { CountySidebar } from './CountySidebar'
 export { RecentlyViewedCounties } from './RecentlyViewedCounties'
 export { CountyPageWrapper } from './CountyPageWrapper'
+export {
+  SidebarCard,
+  EligibilityCard,
+  WhyChooseUsCard,
+  LegalReferenceCard,
+  RelatedResourcesCard
+} from './sidebar'

@@ -52,6 +52,11 @@ export interface CountyData {
     interestRate?: string
     maxClaim?: string
   }
+  legalStatutes?: {
+    citation: string
+    description: string
+    category: 'tax_deed' | 'foreclosure' | 'general'
+  }[]
   geography: {
     coordinates: {
       lat: number
@@ -99,7 +104,8 @@ export const floridaCounties: CountyData[] = [
     clerk: {
       name: "Harvey Ruvin",
       title: "Clerk of the Court",
-      office: "Miami-Dade County Clerk"
+      office: "Miami-Dade County Clerk",
+      phone: "(305) 275-1000",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -111,6 +117,28 @@ export const floridaCounties: CountyData[] = [
       claimType: "Tax Deed & Foreclosure Surplus",
       interestRate: "12% per annum on held funds"
     },
+    legalStatutes: [
+      {
+        citation: "FL Stat § 197.502",
+        description: "Tax deed sales - county must hold surplus funds for former owner or claimant",
+        category: "tax_deed"
+      },
+      {
+        citation: "FL Stat § 45.031",
+        description: "Foreclosure surplus funds must be held by clerk and distributed to proper parties",
+        category: "foreclosure"
+      },
+      {
+        citation: "FL Stat § 717.101",
+        description: "Unclaimed property law - disposition of unclaimed surplus funds",
+        category: "general"
+      },
+      {
+        citation: "FL Rules of Civil Procedure 1.540",
+        description: "Time limits for claiming surplus funds are strictly enforced",
+        category: "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 25.7617, lng: -80.1918 },
       area: "1,946 sq mi",
@@ -148,7 +176,8 @@ export const floridaCounties: CountyData[] = [
     clerk: {
       name: "Brenda D. Forman",
       title: "Clerk of the Court",
-      office: "Broward County Clerk"
+      office: "Broward County Clerk",
+      phone: "(954) 831-4000",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -159,6 +188,28 @@ export const floridaCounties: CountyData[] = [
       stateStatute: "FL Stat § 197.502",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "FL Stat § 197.502",
+        "description": "Tax deed sales - county must hold surplus funds for former owner or claimant",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "FL Stat § 45.031",
+        "description": "Foreclosure surplus funds must be held by clerk and distributed to proper parties",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "FL Stat § 717.101",
+        "description": "Unclaimed property law - disposition of unclaimed surplus funds",
+        "category": "general"
+      },
+      {
+        "citation": "FL Rules of Civil Procedure 1.540",
+        "description": "Time limits for claiming surplus funds are strictly enforced",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 26.1224, lng: -80.1373 },
       area: "1,210 sq mi",
@@ -190,7 +241,8 @@ export const floridaCounties: CountyData[] = [
     clerk: {
       name: "Joseph Abruzzo",
       title: "Clerk of the Circuit Court",
-      office: "Palm Beach County Clerk"
+      office: "Palm Beach County Clerk",
+      phone: "(561) 355-2996",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -201,6 +253,28 @@ export const floridaCounties: CountyData[] = [
       stateStatute: "FL Stat § 197.502",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "FL Stat § 197.502",
+        "description": "Tax deed sales - county must hold surplus funds for former owner or claimant",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "FL Stat § 45.031",
+        "description": "Foreclosure surplus funds must be held by clerk and distributed to proper parties",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "FL Stat § 717.101",
+        "description": "Unclaimed property law - disposition of unclaimed surplus funds",
+        "category": "general"
+      },
+      {
+        "citation": "FL Rules of Civil Procedure 1.540",
+        "description": "Time limits for claiming surplus funds are strictly enforced",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 26.7125, lng: -80.0535 },
       area: "2,034 sq mi",
@@ -233,7 +307,8 @@ export const floridaCounties: CountyData[] = [
     clerk: {
       name: "Cindy Stuart",
       title: "Clerk of the Court",
-      office: "Hillsborough County Clerk"
+      office: "Hillsborough County Clerk",
+      phone: "(813) 276-8100",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -244,6 +319,28 @@ export const floridaCounties: CountyData[] = [
       stateStatute: "FL Stat § 197.502",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "FL Stat § 197.502",
+        "description": "Tax deed sales - county must hold surplus funds for former owner or claimant",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "FL Stat § 45.031",
+        "description": "Foreclosure surplus funds must be held by clerk and distributed to proper parties",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "FL Stat § 717.101",
+        "description": "Unclaimed property law - disposition of unclaimed surplus funds",
+        "category": "general"
+      },
+      {
+        "citation": "FL Rules of Civil Procedure 1.540",
+        "description": "Time limits for claiming surplus funds are strictly enforced",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 27.9906, lng: -82.3018 },
       area: "1,020 sq mi",
@@ -280,7 +377,8 @@ export const floridaCounties: CountyData[] = [
     clerk: {
       name: "Tiffany Moore Russell",
       title: "Clerk of Courts",
-      office: "Orange County Clerk"
+      office: "Orange County Clerk",
+      phone: "(407) 836-2000",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -291,6 +389,28 @@ export const floridaCounties: CountyData[] = [
       stateStatute: "FL Stat § 197.502",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "FL Stat § 197.502",
+        "description": "Tax deed sales - county must hold surplus funds for former owner or claimant",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "FL Stat § 45.031",
+        "description": "Foreclosure surplus funds must be held by clerk and distributed to proper parties",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "FL Stat § 717.101",
+        "description": "Unclaimed property law - disposition of unclaimed surplus funds",
+        "category": "general"
+      },
+      {
+        "citation": "FL Rules of Civil Procedure 1.540",
+        "description": "Time limits for claiming surplus funds are strictly enforced",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 28.5383, lng: -81.3792 },
       area: "903 sq mi",
@@ -327,7 +447,8 @@ export const floridaCounties: CountyData[] = [
     clerk: {
       name: "Jody Phillips",
       title: "Clerk of the Court",
-      office: "Duval County Clerk"
+      office: "Duval County Clerk",
+      phone: "(904) 255-2000",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -338,6 +459,28 @@ export const floridaCounties: CountyData[] = [
       stateStatute: "FL Stat § 197.502",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "FL Stat § 197.502",
+        "description": "Tax deed sales - county must hold surplus funds for former owner or claimant",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "FL Stat § 45.031",
+        "description": "Foreclosure surplus funds must be held by clerk and distributed to proper parties",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "FL Stat § 717.101",
+        "description": "Unclaimed property law - disposition of unclaimed surplus funds",
+        "category": "general"
+      },
+      {
+        "citation": "FL Rules of Civil Procedure 1.540",
+        "description": "Time limits for claiming surplus funds are strictly enforced",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.3322, lng: -81.6557 },
       area: "774 sq mi",
@@ -369,7 +512,8 @@ export const floridaCounties: CountyData[] = [
     clerk: {
       name: "Ken Burke",
       title: "Clerk of the Circuit Court",
-      office: "Pinellas County Clerk"
+      office: "Pinellas County Clerk",
+      phone: "(727) 464-7000",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -380,6 +524,28 @@ export const floridaCounties: CountyData[] = [
       stateStatute: "FL Stat § 197.502",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "FL Stat § 197.502",
+        "description": "Tax deed sales - county must hold surplus funds for former owner or claimant",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "FL Stat § 45.031",
+        "description": "Foreclosure surplus funds must be held by clerk and distributed to proper parties",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "FL Stat § 717.101",
+        "description": "Unclaimed property law - disposition of unclaimed surplus funds",
+        "category": "general"
+      },
+      {
+        "citation": "FL Rules of Civil Procedure 1.540",
+        "description": "Time limits for claiming surplus funds are strictly enforced",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 27.7626, lng: -82.6426 },
       area: "280 sq mi",
@@ -411,7 +577,8 @@ export const floridaCounties: CountyData[] = [
     clerk: {
       name: "Stacy Butterfield",
       title: "Clerk of the Circuit Court",
-      office: "Polk County Clerk"
+      office: "Polk County Clerk",
+      phone: "(863) 534-4000",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -422,6 +589,28 @@ export const floridaCounties: CountyData[] = [
       stateStatute: "FL Stat § 197.502",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "FL Stat § 197.502",
+        "description": "Tax deed sales - county must hold surplus funds for former owner or claimant",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "FL Stat § 45.031",
+        "description": "Foreclosure surplus funds must be held by clerk and distributed to proper parties",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "FL Stat § 717.101",
+        "description": "Unclaimed property law - disposition of unclaimed surplus funds",
+        "category": "general"
+      },
+      {
+        "citation": "FL Rules of Civil Procedure 1.540",
+        "description": "Time limits for claiming surplus funds are strictly enforced",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 27.9665, lng: -81.6978 },
       area: "1,798 sq mi",
@@ -453,7 +642,8 @@ export const floridaCounties: CountyData[] = [
     clerk: {
       name: "Scott Ellis",
       title: "Clerk of the Court",
-      office: "Brevard County Clerk"
+      office: "Brevard County Clerk",
+      phone: "(321) 617-7000",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -464,6 +654,28 @@ export const floridaCounties: CountyData[] = [
       stateStatute: "FL Stat § 197.502",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "FL Stat § 197.502",
+        "description": "Tax deed sales - county must hold surplus funds for former owner or claimant",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "FL Stat § 45.031",
+        "description": "Foreclosure surplus funds must be held by clerk and distributed to proper parties",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "FL Stat § 717.101",
+        "description": "Unclaimed property law - disposition of unclaimed surplus funds",
+        "category": "general"
+      },
+      {
+        "citation": "FL Rules of Civil Procedure 1.540",
+        "description": "Time limits for claiming surplus funds are strictly enforced",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 28.1188, lng: -80.7275 },
       area: "1,018 sq mi",
@@ -495,7 +707,8 @@ export const floridaCounties: CountyData[] = [
     clerk: {
       name: "Laura O. Roth",
       title: "Clerk of Circuit Court",
-      office: "Volusia County Clerk"
+      office: "Volusia County Clerk",
+      phone: "(386) 736-5900",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -506,6 +719,28 @@ export const floridaCounties: CountyData[] = [
       stateStatute: "FL Stat § 197.502",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "FL Stat § 197.502",
+        "description": "Tax deed sales - county must hold surplus funds for former owner or claimant",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "FL Stat § 45.031",
+        "description": "Foreclosure surplus funds must be held by clerk and distributed to proper parties",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "FL Stat § 717.101",
+        "description": "Unclaimed property law - disposition of unclaimed surplus funds",
+        "category": "general"
+      },
+      {
+        "citation": "FL Rules of Civil Procedure 1.540",
+        "description": "Time limits for claiming surplus funds are strictly enforced",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.0236, lng: -81.1913 },
       area: "1,113 sq mi",
@@ -545,7 +780,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "Marilyn Burgess",
       title: "County Clerk",
-      office: "Harris County Clerk"
+      office: "Harris County Clerk",
+      phone: "(713) 274-8600",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -557,6 +793,23 @@ export const texasCounties: CountyData[] = [
       claimType: "Tax Foreclosure Surplus",
       interestRate: "5% per annum on held funds"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.7604, lng: -95.3698 },
       area: "1,703 sq mi",
@@ -594,7 +847,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "John Warren",
       title: "County Clerk",
-      office: "Dallas County Clerk"
+      office: "Dallas County Clerk",
+      phone: "(214) 653-7030",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -605,6 +859,23 @@ export const texasCounties: CountyData[] = [
       stateStatute: "TX Prop Code § 24.003",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 32.7767, lng: -96.7970 },
       area: "880 sq mi",
@@ -642,7 +913,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "Mary Louise Garcia",
       title: "District Clerk",
-      office: "Tarrant County District Clerk"
+      office: "Tarrant County District Clerk",
+      phone: "(817) 884-1190",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -653,6 +925,23 @@ export const texasCounties: CountyData[] = [
       stateStatute: "TX Prop Code § 24.003",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 32.7555, lng: -97.3308 },
       area: "864 sq mi",
@@ -685,7 +974,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "Geri C. Interiano",
       title: "District Clerk",
-      office: "Bexar County District Clerk"
+      office: "Bexar County District Clerk",
+      phone: "(210) 335-2213",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -696,6 +986,23 @@ export const texasCounties: CountyData[] = [
       stateStatute: "TX Prop Code § 24.003",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.4252, lng: -98.4946 },
       area: "1,240 sq mi",
@@ -728,7 +1035,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "Dana DeBeauvoir",
       title: "County Clerk",
-      office: "Travis County Clerk"
+      office: "Travis County Clerk",
+      phone: "(512) 854-9188",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -739,6 +1047,23 @@ export const texasCounties: CountyData[] = [
       stateStatute: "TX Prop Code § 24.003",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.2672, lng: -97.7431 },
       area: "989 sq mi",
@@ -776,7 +1101,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "Lynda R. G. (Acting)",
       title: "County Clerk",
-      office: "Collin County Clerk"
+      office: "Collin County Clerk",
+      phone: "(972) 548-4100",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -787,6 +1113,23 @@ export const texasCounties: CountyData[] = [
       stateStatute: "TX Prop Code § 24.003",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.1959, lng: -96.6397 },
       area: "848 sq mi",
@@ -819,7 +1162,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "Jenny R. Barton",
       title: "County Clerk",
-      office: "Denton County Clerk"
+      office: "Denton County Clerk",
+      phone: "(940) 349-2010",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -830,6 +1174,23 @@ export const texasCounties: CountyData[] = [
       stateStatute: "TX Prop Code § 24.003",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.2148, lng: -97.1330 },
       area: "888 sq mi",
@@ -861,7 +1222,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "L. 'Vic' Constant",
       title: "District Clerk",
-      office: "Fort Bend County District Clerk"
+      office: "Fort Bend County District Clerk",
+      phone: "(281) 341-8688",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -872,6 +1234,23 @@ export const texasCounties: CountyData[] = [
       stateStatute: "TX Prop Code § 24.003",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.5850, lng: -95.6101 },
       area: "865 sq mi",
@@ -903,7 +1282,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "Margie G. Sanchez",
       title: "District Clerk",
-      office: "El Paso County District Clerk"
+      office: "El Paso County District Clerk",
+      phone: "(915) 273-3500",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -914,6 +1294,23 @@ export const texasCounties: CountyData[] = [
       stateStatute: "TX Prop Code § 24.003",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 31.7619, lng: -106.4850 },
       area: "1,013 sq mi",
@@ -945,7 +1342,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "Homero Cantu",
       title: "County Clerk",
-      office: "Hidalgo County Clerk"
+      office: "Hidalgo County Clerk",
+      phone: "(956) 318-2200",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -956,6 +1354,23 @@ export const texasCounties: CountyData[] = [
       stateStatute: "TX Prop Code § 24.003",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 26.2638, lng: -98.1388 },
       area: "1,569 sq mi",
@@ -988,7 +1403,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "B. Steinmann",
       title: "County Clerk",
-      office: "Montgomery County Clerk"
+      office: "Montgomery County Clerk",
+      phone: "(936) 539-7885",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -1000,6 +1416,23 @@ export const texasCounties: CountyData[] = [
       claimType: "Tax Foreclosure Surplus",
       interestRate: "5% per annum on held funds"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.3000, lng: -95.5000 },
       area: "1,044 sq mi",
@@ -1037,7 +1470,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "Nancy E. Rister",
       title: "County Clerk",
-      office: "Williamson County Clerk"
+      office: "Williamson County Clerk",
+      phone: "(512) 943-1515",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -1049,6 +1483,23 @@ export const texasCounties: CountyData[] = [
       claimType: "Tax Foreclosure Surplus",
       interestRate: "5% per annum on held funds"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.6333, lng: -97.6775 },
       area: "1,134 sq mi",
@@ -1086,7 +1537,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "Kara Sands",
       title: "County Clerk",
-      office: "Nueces County Clerk"
+      office: "Nueces County Clerk",
+      phone: "(361) 888-0580",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -1098,6 +1550,23 @@ export const texasCounties: CountyData[] = [
       claimType: "Tax Foreclosure Surplus",
       interestRate: "5% per annum on held funds"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 27.7575, lng: -97.5111 },
       area: "836 sq mi",
@@ -1134,7 +1603,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "M. (Acting)",
       title: "County Clerk",
-      office: "Brazoria County Clerk"
+      office: "Brazoria County Clerk",
+      phone: "(979) 864-1355",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -1146,6 +1616,23 @@ export const texasCounties: CountyData[] = [
       claimType: "Tax Foreclosure Surplus",
       interestRate: "5% per annum on held funds"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.0958, lng: -95.5275 },
       area: "1,357 sq mi",
@@ -1182,7 +1669,8 @@ export const texasCounties: CountyData[] = [
     clerk: {
       name: "M. (Acting)",
       title: "County Clerk",
-      office: "Galveston County Clerk"
+      office: "Galveston County Clerk",
+      phone: "(409) 766-2200",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -1194,6 +1682,23 @@ export const texasCounties: CountyData[] = [
       claimType: "Tax Foreclosure Surplus",
       interestRate: "5% per annum on held funds"
     },
+    legalStatutes:     [
+      {
+        "citation": "TX Prop Code § 24.003",
+        "description": "Tax foreclosure surplus funds belong to former owner at time of foreclosure",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TX Prop Code § 24.007",
+        "description": "Procedure for distribution of surplus funds from tax foreclosure sales",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TX Gov Code § 311.012",
+        "description": "Construction of statutes - surplus fund claim procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.4450, lng: -95.0333 },
       area: "399 sq mi",
@@ -1238,7 +1743,8 @@ export const georgiaCounties: CountyData[] = [
     clerk: {
       name: "Cathelene 'Cathy' G. R. (Acting)",
       title: "Clerk of Superior Court",
-      office: "Fulton County Superior Court Clerk"
+      office: "Fulton County Superior Court Clerk",
+      phone: "(404) 612-4000",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -1250,6 +1756,23 @@ export const georgiaCounties: CountyData[] = [
       claimType: "Tax Sale Surplus",
       maxClaim: "Up to sale amount minus costs"
     },
+    legalStatutes:     [
+      {
+        "citation": "OCGA § 48-4-95",
+        "description": "Tax deed surplus - county must pay excess to former owner or lienholder",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OCGA § 9-13-60",
+        "description": "Foreclosure surplus distribution after satisfaction of debt",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OCGA § 44-12-190",
+        "description": "Unclaimed property - disposition of unclaimed surplus funds",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.7490, lng: -84.3880 },
       area: "529 sq mi",
@@ -1287,7 +1810,8 @@ export const georgiaCounties: CountyData[] = [
     clerk: {
       name: "Tiana P. G. (Acting)",
       title: "Clerk of Superior Court",
-      office: "Gwinnett County Clerk"
+      office: "Gwinnett County Clerk",
+      phone: "(770) 822-8000",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -1298,6 +1822,23 @@ export const georgiaCounties: CountyData[] = [
       stateStatute: "GA Code § 48-4-20",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OCGA § 48-4-95",
+        "description": "Tax deed surplus - county must pay excess to former owner or lienholder",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OCGA § 9-13-60",
+        "description": "Foreclosure surplus distribution after satisfaction of debt",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OCGA § 44-12-190",
+        "description": "Unclaimed property - disposition of unclaimed surplus funds",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.9574, lng: -83.9795 },
       area: "433 sq mi",
@@ -1330,7 +1871,8 @@ export const georgiaCounties: CountyData[] = [
     clerk: {
       name: "Jay C. (Acting)",
       title: "Clerk of Superior Court",
-      office: "Cobb County Clerk"
+      office: "Cobb County Clerk",
+      phone: "(770) 528-1300",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -1341,6 +1883,23 @@ export const georgiaCounties: CountyData[] = [
       stateStatute: "GA Code § 48-4-20",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OCGA § 48-4-95",
+        "description": "Tax deed surplus - county must pay excess to former owner or lienholder",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OCGA § 9-13-60",
+        "description": "Foreclosure surplus distribution after satisfaction of debt",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OCGA § 44-12-190",
+        "description": "Unclaimed property - disposition of unclaimed surplus funds",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.9526, lng: -84.5499 },
       area: "340 sq mi",
@@ -1372,7 +1931,8 @@ export const georgiaCounties: CountyData[] = [
     clerk: {
       name: "Debra DeBerry",
       title: "Clerk of Superior Court",
-      office: "DeKalb County Clerk"
+      office: "DeKalb County Clerk",
+      phone: "(404) 687-7000",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -1383,6 +1943,23 @@ export const georgiaCounties: CountyData[] = [
       stateStatute: "GA Code § 48-4-20",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OCGA § 48-4-95",
+        "description": "Tax deed surplus - county must pay excess to former owner or lienholder",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OCGA § 9-13-60",
+        "description": "Foreclosure surplus distribution after satisfaction of debt",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OCGA § 44-12-190",
+        "description": "Unclaimed property - disposition of unclaimed surplus funds",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.7748, lng: -84.2963 },
       area: "268 sq mi",
@@ -1414,7 +1991,8 @@ export const georgiaCounties: CountyData[] = [
     clerk: {
       name: "T. (Acting)",
       title: "Clerk of Superior Court",
-      office: "Chatham County Clerk"
+      office: "Chatham County Clerk",
+      phone: "(912) 652-7200",
     },
     deadlines: {
       taxDeedSurplus: "1 year from sale date",
@@ -1425,6 +2003,23 @@ export const georgiaCounties: CountyData[] = [
       stateStatute: "GA Code § 48-4-20",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OCGA § 48-4-95",
+        "description": "Tax deed surplus - county must pay excess to former owner or lienholder",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OCGA § 9-13-60",
+        "description": "Foreclosure surplus distribution after satisfaction of debt",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OCGA § 44-12-190",
+        "description": "Unclaimed property - disposition of unclaimed surplus funds",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 32.0026, lng: -81.1265 },
       area: "487 sq mi",
@@ -1463,7 +2058,8 @@ export const alabamaCounties: CountyData[] = [
     clerk: {
       name: "A. (Acting)",
       title: "Clerk of Circuit Court",
-      office: "Jefferson County Clerk"
+      office: "Jefferson County Clerk",
+      phone: "(205) 325-5300",
     },
     deadlines: {
       taxDeedSurplus: "6-12 months from sale",
@@ -1474,6 +2070,23 @@ export const alabamaCounties: CountyData[] = [
       stateStatute: "AL Code § 6-5-250",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "ALA CODE § 40-10-130",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "ALA CODE § 6-5-170",
+        "description": "Foreclosure sale surplus funds after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "ALA CODE § 35-12-70",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.5207, lng: -86.8025 },
       area: "1,112 sq mi",
@@ -1510,7 +2123,8 @@ export const alabamaCounties: CountyData[] = [
     clerk: {
       name: "B. (Acting)",
       title: "Circuit Court Clerk",
-      office: "Mobile County Clerk"
+      office: "Mobile County Clerk",
+      phone: "(251) 574-8500",
     },
     deadlines: {
       taxDeedSurplus: "6-12 months from sale",
@@ -1521,6 +2135,23 @@ export const alabamaCounties: CountyData[] = [
       stateStatute: "AL Code § 6-5-250",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "ALA CODE § 40-10-130",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "ALA CODE § 6-5-170",
+        "description": "Foreclosure sale surplus funds after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "ALA CODE § 35-12-70",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.6944, lng: -88.0431 },
       area: "1,229 sq mi",
@@ -1552,7 +2183,8 @@ export const alabamaCounties: CountyData[] = [
     clerk: {
       name: "C. (Acting)",
       title: "Clerk of Circuit Court",
-      office: "Madison County Clerk"
+      office: "Madison County Clerk",
+      phone: "(256) 532-3400",
     },
     deadlines: {
       taxDeedSurplus: "6-12 months from sale",
@@ -1563,6 +2195,23 @@ export const alabamaCounties: CountyData[] = [
       stateStatute: "AL Code § 6-5-250",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "ALA CODE § 40-10-130",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "ALA CODE § 6-5-170",
+        "description": "Foreclosure sale surplus funds after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "ALA CODE § 35-12-70",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 34.7304, lng: -86.5861 },
       area: "806 sq mi",
@@ -1599,7 +2248,8 @@ export const alabamaCounties: CountyData[] = [
     clerk: {
       name: "T. (Acting)",
       title: "Circuit Court Clerk",
-      office: "Baldwin County Clerk"
+      office: "Baldwin County Clerk",
+      phone: "(251) 937-0260",
     },
     deadlines: {
       taxDeedSurplus: "6-12 months from sale",
@@ -1610,6 +2260,23 @@ export const alabamaCounties: CountyData[] = [
       stateStatute: "AL Code § 6-5-250",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "ALA CODE § 40-10-130",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "ALA CODE § 6-5-170",
+        "description": "Foreclosure sale surplus funds after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "ALA CODE § 35-12-70",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.7404, lng: -87.7229 },
       area: "1,590 sq mi",
@@ -1641,7 +2308,8 @@ export const alabamaCounties: CountyData[] = [
     clerk: {
       name: "M. (Acting)",
       title: "Circuit Court Clerk",
-      office: "Shelby County Clerk"
+      office: "Shelby County Clerk",
+      phone: "(205) 669-3700",
     },
     deadlines: {
       taxDeedSurplus: "6-12 months from sale",
@@ -1652,6 +2320,23 @@ export const alabamaCounties: CountyData[] = [
       stateStatute: "AL Code § 6-5-250",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "ALA CODE § 40-10-130",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "ALA CODE § 6-5-170",
+        "description": "Foreclosure sale surplus funds after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "ALA CODE § 35-12-70",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.2425, lng: -86.5953 },
       area: "795 sq mi",
@@ -1695,7 +2380,8 @@ export const northCarolinaCounties: CountyData[] = [
     clerk: {
       name: "L. (Acting)",
       title: "Clerk of Superior Court",
-      office: "Wake County Clerk"
+      office: "Wake County Clerk",
+      phone: "(919) 792-4000",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -1706,6 +2392,23 @@ export const northCarolinaCounties: CountyData[] = [
       stateStatute: "NC Gen Stat § 105-375",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "NC Gen Stat § 105-375",
+        "description": "Tax foreclosure surplus - distribution to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "NC Gen Stat § 45-21.30",
+        "description": "Power of sale foreclosure - surplus fund distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "NC Gen Stat § 116B-90",
+        "description": "Unclaimed property - escheat to state",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 35.7973, lng: -78.6453 },
       area: "834 sq mi",
@@ -1742,7 +2445,8 @@ export const northCarolinaCounties: CountyData[] = [
     clerk: {
       name: "E. (Acting)",
       title: "Clerk of Superior Court",
-      office: "Mecklenburg County Clerk"
+      office: "Mecklenburg County Clerk",
+      phone: "(704) 686-0400",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -1753,6 +2457,23 @@ export const northCarolinaCounties: CountyData[] = [
       stateStatute: "NC Gen Stat § 105-375",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "NC Gen Stat § 105-375",
+        "description": "Tax foreclosure surplus - distribution to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "NC Gen Stat § 45-21.30",
+        "description": "Power of sale foreclosure - surplus fund distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "NC Gen Stat § 116B-90",
+        "description": "Unclaimed property - escheat to state",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 35.2271, lng: -80.8431 },
       area: "546 sq mi",
@@ -1786,7 +2507,7 @@ export const northCarolinaCounties: CountyData[] = [
       website: "https://www.guilfordcountync.gov",
       hours: "Mon-Fri: 8:30 AM - 5:00 PM"
     },
-    clerk: { title: "", office: "" },
+    clerk: { title: "", office: "", phone: "(336) 412-7100" },
     deadlines: {
       taxDeedSurplus: "Varies by case",
       foreclosureSurplus: "Varies by case",
@@ -1796,6 +2517,23 @@ export const northCarolinaCounties: CountyData[] = [
       stateStatute: "NC Gen Stat § 105-375",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "NC Gen Stat § 105-375",
+        "description": "Tax foreclosure surplus - distribution to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "NC Gen Stat § 45-21.30",
+        "description": "Power of sale foreclosure - surplus fund distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "NC Gen Stat § 116B-90",
+        "description": "Unclaimed property - escheat to state",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 36.0730, lng: -79.7920 },
       area: "649 sq mi",
@@ -1824,7 +2562,7 @@ export const northCarolinaCounties: CountyData[] = [
       website: "https://www.forsyth.cc",
       hours: "Mon-Fri: 8:30 AM - 5:00 PM"
     },
-    clerk: { title: "", office: "" },
+    clerk: { title: "", office: "", phone: "(336) 779-6300" },
     deadlines: {
       taxDeedSurplus: "Varies by case",
       foreclosureSurplus: "Varies by case",
@@ -1834,6 +2572,23 @@ export const northCarolinaCounties: CountyData[] = [
       stateStatute: "NC Gen Stat § 105-375",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "NC Gen Stat § 105-375",
+        "description": "Tax foreclosure surplus - distribution to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "NC Gen Stat § 45-21.30",
+        "description": "Power of sale foreclosure - surplus fund distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "NC Gen Stat § 116B-90",
+        "description": "Unclaimed property - escheat to state",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 36.0999, lng: -80.2442 },
       area: "413 sq mi",
@@ -1862,7 +2617,7 @@ export const northCarolinaCounties: CountyData[] = [
       website: "https://www.dconc.gov",
       hours: "Mon-Fri: 8:30 AM - 5:00 PM"
     },
-    clerk: { title: "", office: "" },
+    clerk: { title: "", office: "", phone: "(919) 808-3000" },
     deadlines: {
       taxDeedSurplus: "Varies by case",
       foreclosureSurplus: "Varies by case",
@@ -1872,6 +2627,23 @@ export const northCarolinaCounties: CountyData[] = [
       stateStatute: "NC Gen Stat § 105-375",
       claimType: "Tax Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "NC Gen Stat § 105-375",
+        "description": "Tax foreclosure surplus - distribution to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "NC Gen Stat § 45-21.30",
+        "description": "Power of sale foreclosure - surplus fund distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "NC Gen Stat § 116B-90",
+        "description": "Unclaimed property - escheat to state",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 35.9940, lng: -78.8986 },
       area: "298 sq mi",
@@ -1910,7 +2682,8 @@ export const tennesseeCounties: CountyData[] = [
     clerk: {
       name: "W. (Acting)",
       title: "Clerk of Court",
-      office: "Shelby County Clerk"
+      office: "Shelby County Clerk",
+      phone: "(901) 222-3500",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -1921,6 +2694,23 @@ export const tennesseeCounties: CountyData[] = [
       stateStatute: "TN Code § 67-5-2501",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TCA § 67-5-2502",
+        "description": "Tax sale surplus - refund to owner or parties with interest",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TCA § 35-5-118",
+        "description": "Foreclosure surplus - deficiency judgments and surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TCA § 66-29-102",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 35.1495, lng: -90.0490 },
       area: "755 sq mi",
@@ -1957,7 +2747,8 @@ export const tennesseeCounties: CountyData[] = [
     clerk: {
       name: "J. (Acting)",
       title: "Metropolitan Clerk",
-      office: "Davidson County Clerk"
+      office: "Davidson County Clerk",
+      phone: "(615) 862-5000",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -1968,6 +2759,23 @@ export const tennesseeCounties: CountyData[] = [
       stateStatute: "TN Code § 67-5-2501",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TCA § 67-5-2502",
+        "description": "Tax sale surplus - refund to owner or parties with interest",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TCA § 35-5-118",
+        "description": "Foreclosure surplus - deficiency judgments and surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TCA § 66-29-102",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 36.1627, lng: -86.7816 },
       area: "502 sq mi",
@@ -2004,7 +2812,8 @@ export const tennesseeCounties: CountyData[] = [
     clerk: {
       name: "R. (Acting)",
       title: "County Clerk",
-      office: "Knox County Clerk"
+      office: "Knox County Clerk",
+      phone: "(865) 215-2300",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -2015,6 +2824,23 @@ export const tennesseeCounties: CountyData[] = [
       stateStatute: "TN Code § 67-5-2501",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TCA § 67-5-2502",
+        "description": "Tax sale surplus - refund to owner or parties with interest",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TCA § 35-5-118",
+        "description": "Foreclosure surplus - deficiency judgments and surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TCA § 66-29-102",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 35.9606, lng: -83.9207 },
       area: "508 sq mi",
@@ -2046,7 +2872,8 @@ export const tennesseeCounties: CountyData[] = [
     clerk: {
       name: "B. (Acting)",
       title: "County Clerk",
-      office: "Hamilton County Clerk"
+      office: "Hamilton County Clerk",
+      phone: "(423) 209-7000",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -2057,6 +2884,23 @@ export const tennesseeCounties: CountyData[] = [
       stateStatute: "TN Code § 67-5-2501",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TCA § 67-5-2502",
+        "description": "Tax sale surplus - refund to owner or parties with interest",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TCA § 35-5-118",
+        "description": "Foreclosure surplus - deficiency judgments and surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TCA § 66-29-102",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 35.1383, lng: -85.2364 },
       area: "542 sq mi",
@@ -2088,7 +2932,8 @@ export const tennesseeCounties: CountyData[] = [
     clerk: {
       name: "S. (Acting)",
       title: "County Clerk",
-      office: "Sumner County Clerk"
+      office: "Sumner County Clerk",
+      phone: "(615) 452-4200",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -2099,6 +2944,23 @@ export const tennesseeCounties: CountyData[] = [
       stateStatute: "TN Code § 67-5-2501",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "TCA § 67-5-2502",
+        "description": "Tax sale surplus - refund to owner or parties with interest",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "TCA § 35-5-118",
+        "description": "Foreclosure surplus - deficiency judgments and surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "TCA § 66-29-102",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 36.3739, lng: -86.4767 },
       area: "529 sq mi",
@@ -2137,7 +2999,8 @@ export const californiaCounties: CountyData[] = [
     clerk: {
       name: "A. (Acting)",
       title: "Clerk of Superior Court",
-      office: "Los Angeles County Clerk"
+      office: "Los Angeles County Clerk",
+      phone: "(213) 830-0800",
     },
     deadlines: {
       taxDeedSurplus: "1-3 years from sale",
@@ -2149,6 +3012,23 @@ export const californiaCounties: CountyData[] = [
       claimType: "Trustee Sale Surplus",
       maxClaim: "Up to sale amount minus costs"
     },
+    legalStatutes:     [
+      {
+        "citation": "CA Rev & Tax Code § 3700",
+        "description": "Tax sale surplus - redemption rights and excess funds",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "CA Code Civ Procedure § 729.010",
+        "description": "Judgment enforcement and surplus from foreclosure sale",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "CA Gov Code § 1530",
+        "description": "Unclaimed property disposition",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 34.0522, lng: -118.2437 },
       area: "4,058 sq mi",
@@ -2185,7 +3065,8 @@ export const californiaCounties: CountyData[] = [
     clerk: {
       name: "M. (Acting)",
       title: "Clerk of Superior Court",
-      office: "San Diego County Clerk"
+      office: "San Diego County Clerk",
+      phone: "(619) 450-5000",
     },
     deadlines: {
       taxDeedSurplus: "1-3 years from sale",
@@ -2196,6 +3077,23 @@ export const californiaCounties: CountyData[] = [
       stateStatute: "CA CCP § 729.010",
       claimType: "Trustee Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "CA Rev & Tax Code § 3700",
+        "description": "Tax sale surplus - redemption rights and excess funds",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "CA Code Civ Procedure § 729.010",
+        "description": "Judgment enforcement and surplus from foreclosure sale",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "CA Gov Code § 1530",
+        "description": "Unclaimed property disposition",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 32.7157, lng: -117.1611 },
       area: "4,206 sq mi",
@@ -2232,7 +3130,8 @@ export const californiaCounties: CountyData[] = [
     clerk: {
       name: "R. (Acting)",
       title: "Clerk of Superior Court",
-      office: "Orange County Clerk"
+      office: "Orange County Clerk",
+      phone: "(657) 622-5400",
     },
     deadlines: {
       taxDeedSurplus: "1-3 years from sale",
@@ -2243,6 +3142,23 @@ export const californiaCounties: CountyData[] = [
       stateStatute: "CA CCP § 729.010",
       claimType: "Trustee Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "CA Rev & Tax Code § 3700",
+        "description": "Tax sale surplus - redemption rights and excess funds",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "CA Code Civ Procedure § 729.010",
+        "description": "Judgment enforcement and surplus from foreclosure sale",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "CA Gov Code § 1530",
+        "description": "Unclaimed property disposition",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.7175, lng: -117.8311 },
       area: "798 sq mi",
@@ -2279,7 +3195,8 @@ export const californiaCounties: CountyData[] = [
     clerk: {
       name: "J. (Acting)",
       title: "Clerk of Superior Court",
-      office: "Riverside County Clerk"
+      office: "Riverside County Clerk",
+      phone: "(951) 777-3000",
     },
     deadlines: {
       taxDeedSurplus: "1-3 years from sale",
@@ -2290,6 +3207,23 @@ export const californiaCounties: CountyData[] = [
       stateStatute: "CA CCP § 729.010",
       claimType: "Trustee Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "CA Rev & Tax Code § 3700",
+        "description": "Tax sale surplus - redemption rights and excess funds",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "CA Code Civ Procedure § 729.010",
+        "description": "Judgment enforcement and surplus from foreclosure sale",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "CA Gov Code § 1530",
+        "description": "Unclaimed property disposition",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.9533, lng: -117.3962 },
       area: "7,208 sq mi",
@@ -2321,7 +3255,8 @@ export const californiaCounties: CountyData[] = [
     clerk: {
       name: "S. (Acting)",
       title: "Clerk of Superior Court",
-      office: "San Bernardino County Clerk"
+      office: "San Bernardino County Clerk",
+      phone: "(909) 521-3000",
     },
     deadlines: {
       taxDeedSurplus: "1-3 years from sale",
@@ -2332,6 +3267,23 @@ export const californiaCounties: CountyData[] = [
       stateStatute: "CA CCP § 729.010",
       claimType: "Trustee Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "CA Rev & Tax Code § 3700",
+        "description": "Tax sale surplus - redemption rights and excess funds",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "CA Code Civ Procedure § 729.010",
+        "description": "Judgment enforcement and surplus from foreclosure sale",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "CA Gov Code § 1530",
+        "description": "Unclaimed property disposition",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 34.1083, lng: -117.2898 },
       area: "20,058 sq mi",
@@ -2370,7 +3322,8 @@ export const coloradoCounties: CountyData[] = [
     clerk: {
       name: "P. (Acting)",
       title: "Clerk of District Court",
-      office: "Denver County Clerk"
+      office: "Denver County Clerk",
+      phone: "(720) 337-0400",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -2381,6 +3334,23 @@ export const coloradoCounties: CountyData[] = [
       stateStatute: "CO Rev Stat § 39-11-120",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "CRS § 39-11-138",
+        "description": "Tax sale surplus - excess proceeds distribution",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "CRS § 38-38-110",
+        "description": "Foreclosure sale surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "CRS § 38-32-150",
+        "description": "Unclaimed property from foreclosure sales",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.7392, lng: -104.9903 },
       area: "154 sq mi",
@@ -2417,7 +3387,8 @@ export const coloradoCounties: CountyData[] = [
     clerk: {
       name: "B. (Acting)",
       title: "Clerk of District Court",
-      office: "El Paso County Clerk"
+      office: "El Paso County Clerk",
+      phone: "(719) 448-7400",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -2428,6 +3399,23 @@ export const coloradoCounties: CountyData[] = [
       stateStatute: "CO Rev Stat § 39-11-120",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "CRS § 39-11-138",
+        "description": "Tax sale surplus - excess proceeds distribution",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "CRS § 38-38-110",
+        "description": "Foreclosure sale surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "CRS § 38-32-150",
+        "description": "Unclaimed property from foreclosure sales",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 38.8339, lng: -104.8214 },
       area: "2,127 sq mi",
@@ -2464,7 +3452,8 @@ export const coloradoCounties: CountyData[] = [
     clerk: {
       name: "M. (Acting)",
       title: "Clerk of District Court",
-      office: "Arapahoe County Clerk"
+      office: "Arapahoe County Clerk",
+      phone: "(303) 795-4400",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -2475,6 +3464,23 @@ export const coloradoCounties: CountyData[] = [
       stateStatute: "CO Rev Stat § 39-11-120",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "CRS § 39-11-138",
+        "description": "Tax sale surplus - excess proceeds distribution",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "CRS § 38-38-110",
+        "description": "Foreclosure sale surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "CRS § 38-32-150",
+        "description": "Unclaimed property from foreclosure sales",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.6106, lng: -104.8193 },
       area: "804 sq mi",
@@ -2506,7 +3512,8 @@ export const coloradoCounties: CountyData[] = [
     clerk: {
       name: "G. (Acting)",
       title: "Clerk of District Court",
-      office: "Jefferson County Clerk"
+      office: "Jefferson County Clerk",
+      phone: "(303) 271-6400",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -2517,6 +3524,23 @@ export const coloradoCounties: CountyData[] = [
       stateStatute: "CO Rev Stat § 39-11-120",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "CRS § 39-11-138",
+        "description": "Tax sale surplus - excess proceeds distribution",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "CRS § 38-38-110",
+        "description": "Foreclosure sale surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "CRS § 38-32-150",
+        "description": "Unclaimed property from foreclosure sales",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.7292, lng: -105.1432 },
       area: "772 sq mi",
@@ -2553,7 +3577,8 @@ export const coloradoCounties: CountyData[] = [
     clerk: {
       name: "M. (Acting)",
       title: "Clerk of District Court",
-      office: "Douglas County Clerk"
+      office: "Douglas County Clerk",
+      phone: "(303) 660-6400",
     },
     deadlines: {
       taxDeedSurplus: "Varies by case",
@@ -2564,6 +3589,23 @@ export const coloradoCounties: CountyData[] = [
       stateStatute: "CO Rev Stat § 39-11-120",
       claimType: "Tax Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "CRS § 39-11-138",
+        "description": "Tax sale surplus - excess proceeds distribution",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "CRS § 38-38-110",
+        "description": "Foreclosure sale surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "CRS § 38-32-150",
+        "description": "Unclaimed property from foreclosure sales",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.3722, lng: -104.8561 },
       area: "840 sq mi",
@@ -2611,7 +3653,8 @@ export const louisianaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Court",
-      office: "19th Judicial District Court Clerk"
+      office: "19th Judicial District Court Clerk",
+      phone: "(225) 389-3950",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -2623,6 +3666,23 @@ export const louisianaCounties: CountyData[] = [
       claimType: "Tax Lien & Foreclosure Surplus",
       interestRate: "1% per month (12% annually) on held funds"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.4515, lng: -91.1871 },
       area: "455 sq mi",
@@ -2658,7 +3718,8 @@ export const louisianaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Court",
-      office: "24th Judicial District Court Clerk"
+      office: "24th Judicial District Court Clerk",
+      phone: "(504) 364-3740",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -2669,6 +3730,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.9384, lng: -90.0306 },
       area: "642 sq mi",
@@ -2705,7 +3783,8 @@ export const louisianaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Civil District Court",
-      office: "Orleans Parish Civil District Court Clerk"
+      office: "Orleans Parish Civil District Court Clerk",
+      phone: "(504) 407-0000",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -2716,6 +3795,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.9511, lng: -90.0715 },
       area: "180 sq mi",
@@ -2750,7 +3846,8 @@ export const louisianaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Court",
-      office: "22nd Judicial District Court Clerk"
+      office: "22nd Judicial District Court Clerk",
+      phone: "(985) 809-8700",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -2761,6 +3858,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.3835, lng: -89.9514 },
       area: "854 sq mi",
@@ -2795,7 +3909,8 @@ export const louisianaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Court",
-      office: "15th Judicial District Court Clerk"
+      office: "15th Judicial District Court Clerk",
+      phone: "(337) 291-6400",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -2806,6 +3921,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.2241, lng: -92.0198 },
       area: "269 sq mi",
@@ -2840,7 +3972,8 @@ export const louisianaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Court",
-      office: "14th Judicial District Court Clerk"
+      office: "14th Judicial District Court Clerk",
+      phone: "(337) 437-3550",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -2851,6 +3984,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.2266, lng: -93.2049 },
       area: "1,071 sq mi",
@@ -2885,7 +4035,8 @@ export const louisianaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Court",
-      office: "4th Judicial District Court Clerk"
+      office: "4th Judicial District Court Clerk",
+      phone: "(318) 327-1444",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -2896,6 +4047,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 32.5088, lng: -92.0886 },
       area: "632 sq mi",
@@ -2932,7 +4100,8 @@ export const louisianaCounties: CountyData[] = [
     clerk: {
       name: "Mike Spence",
       title: "Clerk of Court",
-      office: "Caddo Parish Clerk"
+      office: "Caddo Parish Clerk",
+      phone: "(318) 226-6780",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -2943,6 +4112,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 32.5250, lng: -93.7502 },
       area: "937 sq mi",
@@ -2978,7 +4164,8 @@ export const louisianaCounties: CountyData[] = [
     clerk: {
       name: "Bridget Hanna",
       title: "Clerk of Court",
-      office: "23rd Judicial District Court Clerk"
+      office: "23rd Judicial District Court Clerk",
+      phone: "(225) 621-8400",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -2989,6 +4176,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.1966, lng: -90.9155 },
       area: "292 sq mi",
@@ -3025,7 +4229,8 @@ export const louisianaCounties: CountyData[] = [
     clerk: {
       name: "Jason B. Harris",
       title: "Clerk of Court",
-      office: "21st Judicial District Court Clerk"
+      office: "21st Judicial District Court Clerk",
+      phone: "(225) 686-2216",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -3036,6 +4241,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.4427, lng: -90.7476 },
       area: "483 sq mi",
@@ -3072,7 +4294,8 @@ export const louisianaCounties: CountyData[] = [
     clerk: {
       name: "Gary Stanga",
       title: "Clerk of Court",
-      office: "21st Judicial District Court Clerk"
+      office: "21st Judicial District Court Clerk",
+      phone: "(985) 748-4146",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -3083,6 +4306,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 30.5385, lng: -90.4203 },
       area: "823 sq mi",
@@ -3117,7 +4357,8 @@ export const louisianaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Court",
-      office: "32nd Judicial District Court Clerk"
+      office: "32nd Judicial District Court Clerk",
+      phone: "(985) 868-5660",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -3128,6 +4369,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.5958, lng: -90.7196 },
       area: "1,255 sq mi",
@@ -3164,7 +4422,8 @@ export const louisianaCounties: CountyData[] = [
     clerk: {
       name: "Karan A. Corley",
       title: "Clerk of Court",
-      office: "9th Judicial District Court Clerk"
+      office: "9th Judicial District Court Clerk",
+      phone: "(318) 473-8153",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -3175,6 +4434,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 31.3113, lng: -92.4451 },
       area: "1,362 sq mi",
@@ -3211,7 +4487,8 @@ export const louisianaCounties: CountyData[] = [
     clerk: {
       name: "Randy Nunez",
       title: "Clerk of Court",
-      office: "34th Judicial District Court Clerk"
+      office: "34th Judicial District Court Clerk",
+      phone: "(504) 271-3434",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -3222,6 +4499,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.9485, lng: -89.9667 },
       area: "1,794 sq mi",
@@ -3256,7 +4550,8 @@ export const louisianaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Court",
-      office: "17th Judicial District Court Clerk"
+      office: "17th Judicial District Court Clerk",
+      phone: "(985) 447-4326",
     },
     deadlines: {
       taxDeedSurplus: "7 years from tax lien sale (post-2026 law)",
@@ -3267,6 +4562,23 @@ export const louisianaCounties: CountyData[] = [
       stateStatute: "LA Rev Stat § 47:2211, LA Civ Code Art. 2751",
       claimType: "Tax Lien & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "LA Stat Ann § 47:2250",
+        "description": "Tax sale surplus - redhibition and recovery (Civil Code)",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "LA CC Art 2712",
+        "description": "Parish foreclosure - surplus after debt satisfaction",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "LA Stat Ann § 13:5101",
+        "description": "Unclaimed property - Louisiana Civil Code provisions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 29.7954, lng: -90.4094 },
       area: "1,473 sq mi",
@@ -3315,7 +4627,8 @@ export const virginiaCounties: CountyData[] = [
     clerk: {
       name: "Christopher J. Falcon",
       title: "Clerk of Circuit Court",
-      office: "Fairfax County Circuit Court Clerk"
+      office: "Fairfax County Circuit Court Clerk",
+      phone: "(703) 691-7320",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date (unclaimed funds go to locality)",
@@ -3327,6 +4640,23 @@ export const virginiaCounties: CountyData[] = [
       claimType: "Tax Deed & Trustee Sale Surplus",
       interestRate: "Varies by court order"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 38.8463, lng: -77.3064 },
       area: "391 sq mi",
@@ -3361,7 +4691,8 @@ export const virginiaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Circuit Court",
-      office: "Virginia Beach Circuit Court Clerk"
+      office: "Virginia Beach Circuit Court Clerk",
+      phone: "(757) 385-4300",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3372,6 +4703,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3975, § 55.1-331",
       claimType: "Tax Sale & Trustee Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 36.8529, lng: -75.9780 },
       area: "249 sq mi",
@@ -3408,7 +4756,8 @@ export const virginiaCounties: CountyData[] = [
     clerk: {
       name: "Jacqueline Smith",
       title: "Clerk of Circuit Court",
-      office: "Prince William County Circuit Court Clerk"
+      office: "Prince William County Circuit Court Clerk",
+      phone: "(703) 792-6015",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3419,6 +4768,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3967, § 55.1-331",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 38.6860, lng: -77.6104 },
       area: "348 sq mi",
@@ -3454,7 +4820,8 @@ export const virginiaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Circuit Court",
-      office: "Loudoun County Circuit Court Clerk"
+      office: "Loudoun County Circuit Court Clerk",
+      phone: "(703) 777-0270",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3465,6 +4832,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3967",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.1153, lng: -77.5636 },
       area: "516 sq mi",
@@ -3501,7 +4885,8 @@ export const virginiaCounties: CountyData[] = [
     clerk: {
       name: "Wendy Hughes",
       title: "Clerk of Circuit Court",
-      office: "Chesterfield County Circuit Court Clerk"
+      office: "Chesterfield County Circuit Court Clerk",
+      phone: "(804) 748-1241",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3512,6 +4897,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3967, § 55.1-331",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 37.3761, lng: -77.5059 },
       area: "426 sq mi",
@@ -3547,7 +4949,8 @@ export const virginiaCounties: CountyData[] = [
     clerk: {
       name: "Linda S. Knight",
       title: "Clerk of Circuit Court",
-      office: "Henrico County Circuit Court Clerk"
+      office: "Henrico County Circuit Court Clerk",
+      phone: "(804) 501-5012",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3558,6 +4961,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3967",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 37.5059, lng: -77.3324 },
       area: "238 sq mi",
@@ -3592,7 +5012,8 @@ export const virginiaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Circuit Court",
-      office: "Norfolk Circuit Court Clerk"
+      office: "Norfolk Circuit Court Clerk",
+      phone: "(757) 389-8942",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3603,6 +5024,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3975, § 55.1-331",
       claimType: "Tax Sale & Trustee Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 36.8468, lng: -76.2852 },
       area: "54 sq mi",
@@ -3637,7 +5075,8 @@ export const virginiaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Circuit Court",
-      office: "Chesapeake Circuit Court Clerk"
+      office: "Chesapeake Circuit Court Clerk",
+      phone: "(757) 382-3100",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3648,6 +5087,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3975",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 36.8190, lng: -76.2452 },
       area: "341 sq mi",
@@ -3684,7 +5140,8 @@ export const virginiaCounties: CountyData[] = [
     clerk: {
       name: "Paul Ferguson",
       title: "Clerk of Circuit Court",
-      office: "Arlington County Circuit Court Clerk"
+      office: "Arlington County Circuit Court Clerk",
+      phone: "(703) 228-7010",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3695,6 +5152,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3967, § 55.1-331",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 38.8803, lng: -77.0987 },
       area: "26 sq mi",
@@ -3729,7 +5203,8 @@ export const virginiaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Circuit Court",
-      office: "Hampton Circuit Court Clerk"
+      office: "Hampton Circuit Court Clerk",
+      phone: "(757) 727-6105",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3740,6 +5215,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3975",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 37.0298, lng: -76.3453 },
       area: "52 sq mi",
@@ -3774,7 +5266,8 @@ export const virginiaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Circuit Court",
-      office: "Richmond City Circuit Court Clerk"
+      office: "Richmond City Circuit Court Clerk",
+      phone: "(804) 646-6505",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3785,6 +5278,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3967, § 55.1-331",
       claimType: "Tax Deed & Trustee Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 37.5407, lng: -77.4360 },
       area: "62 sq mi",
@@ -3820,7 +5330,8 @@ export const virginiaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Circuit Court",
-      office: "Newport News Circuit Court Clerk"
+      office: "Newport News Circuit Court Clerk",
+      phone: "(757) 926-8561",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3831,6 +5342,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3975",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 37.0871, lng: -76.4730 },
       area: "69 sq mi",
@@ -3867,7 +5395,8 @@ export const virginiaCounties: CountyData[] = [
     clerk: {
       name: "Greg Parks",
       title: "Clerk of Circuit Court",
-      office: "Alexandria Circuit Court Clerk"
+      office: "Alexandria Circuit Court Clerk",
+      phone: "(703) 746-4077",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3878,6 +5407,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3967, § 55.1-331",
       claimType: "Tax Deed & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 38.8048, lng: -77.0469 },
       area: "15 sq mi",
@@ -3912,7 +5458,8 @@ export const virginiaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Circuit Court",
-      office: "Suffolk Circuit Court Clerk"
+      office: "Suffolk Circuit Court Clerk",
+      phone: "(757) 514-7800",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3923,6 +5470,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3975",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 36.7282, lng: -76.5836 },
       area: "400 sq mi",
@@ -3957,7 +5521,8 @@ export const virginiaCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Circuit Court",
-      office: "Roanoke City Circuit Court Clerk"
+      office: "Roanoke City Circuit Court Clerk",
+      phone: "(540) 853-2951",
     },
     deadlines: {
       taxDeedSurplus: "2 years from sale date",
@@ -3968,6 +5533,23 @@ export const virginiaCounties: CountyData[] = [
       stateStatute: "VA Code § 58.1-3967, § 55.1-331",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "VA Code § 58.1-3975",
+        "description": "Tax sale surplus - distribution to former owner",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "VA Code § 8.01-472",
+        "description": "Foreclosure sale surplus fund procedures",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "VA Code § 55.1-2507",
+        "description": "Unclaimed property from real estate transactions",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 37.2709, lng: -79.9414 },
       area: "43 sq mi",
@@ -4015,7 +5597,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Greenville County Master in Equity Court"
+      office: "Greenville County Master in Equity Court",
+      phone: "(864) 467-8556",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4027,6 +5610,23 @@ export const southCarolinaCounties: CountyData[] = [
       claimType: "Tax Sale & Foreclosure Surplus",
       interestRate: "Set by court order"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 34.8526, lng: -82.3940 },
       area: "785 sq mi",
@@ -4062,7 +5662,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Richland County Master in Equity Court"
+      office: "Richland County Master in Equity Court",
+      phone: "(803) 576-1900",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4073,6 +5674,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 34.0685, lng: -80.8857 },
       area: "699 sq mi",
@@ -4108,7 +5726,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Charleston County Master in Equity Court"
+      office: "Charleston County Master in Equity Court",
+      phone: "(843) 958-5070",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4120,6 +5739,23 @@ export const southCarolinaCounties: CountyData[] = [
       claimType: "Tax Sale & Foreclosure Surplus",
       interestRate: "Set by court order"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 32.7876, lng: -79.9403 },
       area: "1,058 sq mi",
@@ -4154,7 +5790,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Spartanburg County Master in Equity Court"
+      office: "Spartanburg County Master in Equity Court",
+      phone: "(864) 562-4014",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4165,6 +5802,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 34.9496, lng: -81.9321 },
       area: "809 sq mi",
@@ -4199,7 +5853,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Lexington County Master in Equity Court"
+      office: "Lexington County Master in Equity Court",
+      phone: "(803) 785-8291",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4210,6 +5865,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.9812, lng: -81.2362 },
       area: "701 sq mi",
@@ -4244,7 +5916,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "York County Master in Equity Court"
+      office: "York County Master in Equity Court",
+      phone: "(803) 628-3930",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4255,6 +5928,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 35.0054, lng: -81.2371 },
       area: "682 sq mi",
@@ -4289,7 +5979,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Berkeley County Master in Equity Court"
+      office: "Berkeley County Master in Equity Court",
+      phone: "(843) 719-4084",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4300,6 +5991,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.1968, lng: -80.0092 },
       area: "1,099 sq mi",
@@ -4334,7 +6042,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Horry County Master in Equity Court"
+      office: "Horry County Master in Equity Court",
+      phone: "(843) 915-5310",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4345,6 +6054,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.8361, lng: -78.9431 },
       area: "1,134 sq mi",
@@ -4379,7 +6105,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Anderson County Master in Equity Court"
+      office: "Anderson County Master in Equity Court",
+      phone: "(864) 260-4046",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4390,6 +6117,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 34.5034, lng: -82.6704 },
       area: "718 sq mi",
@@ -4424,7 +6168,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Beaufort County Master in Equity Court"
+      office: "Beaufort County Master in Equity Court",
+      phone: "(843) 255-5849",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4435,6 +6180,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 32.4310, lng: -80.6710 },
       area: "873 sq mi",
@@ -4469,7 +6231,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Aiken County Master in Equity Court"
+      office: "Aiken County Master in Equity Court",
+      phone: "(803) 642-1739",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4480,6 +6243,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.5604, lng: -81.7187 },
       area: "1,073 sq mi",
@@ -4514,7 +6294,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Sumter County Master in Equity Court"
+      office: "Sumter County Master in Equity Court",
+      phone: "(803) 436-2222",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4525,6 +6306,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.9207, lng: -80.3623 },
       area: "665 sq mi",
@@ -4559,7 +6357,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Florence County Master in Equity Court"
+      office: "Florence County Master in Equity Court",
+      phone: "(843) 665-3161",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4570,6 +6369,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 34.0386, lng: -79.7484 },
       area: "798 sq mi",
@@ -4604,7 +6420,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Dorchester County Master in Equity Court"
+      office: "Dorchester County Master in Equity Court",
+      phone: "(843) 832-0142",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4615,6 +6432,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 33.1958, lng: -80.5552 },
       area: "574 sq mi",
@@ -4649,7 +6483,8 @@ export const southCarolinaCounties: CountyData[] = [
     },
     clerk: {
       title: "Master in Equity",
-      office: "Oconee County Master in Equity Court"
+      office: "Oconee County Master in Equity Court",
+      phone: "(864) 638-4248",
     },
     deadlines: {
       taxDeedSurplus: "45 days from tax sale to file claim",
@@ -4660,6 +6495,23 @@ export const southCarolinaCounties: CountyData[] = [
       stateStatute: "SC Code § 12-49-1220, § 29-3-680 et seq.",
       claimType: "Tax Sale & Foreclosure Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "SC Code § 12-51-70",
+        "description": "Tax sale surplus - distribution provisions",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "SC Code § 15-39-730",
+        "description": "Foreclosure sale - Master in Equity surplus distribution",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "SC Code § 27-21-10",
+        "description": "Unclaimed property procedures",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 34.7246, lng: -83.0673 },
       area: "625 sq mi",
@@ -4709,7 +6561,8 @@ export const ohioCounties: CountyData[] = [
     clerk: {
       name: "Maryellen O'Shaughnessy",
       title: "Clerk of Courts",
-      office: "Franklin County Clerk of Courts"
+      office: "Franklin County Clerk of Courts",
+      phone: "(614) 525-3600",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -4721,6 +6574,23 @@ export const ohioCounties: CountyData[] = [
       claimType: "Tax Foreclosure & Sheriff Sale Surplus",
       interestRate: "Set by court order"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.9612, lng: -82.9969 },
       area: "540 sq mi",
@@ -4755,7 +6625,8 @@ export const ohioCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Courts",
-      office: "Cuyahoga County Clerk of Courts"
+      office: "Cuyahoga County Clerk of Courts",
+      phone: "(216) 443-7950",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -4766,6 +6637,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 41.4993, lng: -81.6944 },
       area: "456 sq mi",
@@ -4801,7 +6689,8 @@ export const ohioCounties: CountyData[] = [
     clerk: {
       name: "Pavan V. Parikh",
       title: "Clerk of Courts",
-      office: "Hamilton County Clerk of Courts"
+      office: "Hamilton County Clerk of Courts",
+      phone: "(513) 946-5656",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -4812,6 +6701,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.1402, lng: -84.5125 },
       area: "407 sq mi",
@@ -4847,7 +6753,8 @@ export const ohioCounties: CountyData[] = [
     clerk: {
       name: "Tavia Galonski",
       title: "Clerk of Courts",
-      office: "Summit County Clerk of Courts"
+      office: "Summit County Clerk of Courts",
+      phone: "(330) 643-2211",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -4858,6 +6765,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 41.0814, lng: -81.5192 },
       area: "413 sq mi",
@@ -4892,7 +6816,8 @@ export const ohioCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Courts",
-      office: "Montgomery County Clerk of Courts"
+      office: "Montgomery County Clerk of Courts",
+      phone: "(937) 496-7627",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -4903,6 +6828,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.7589, lng: -84.1916 },
       area: "462 sq mi",
@@ -4938,7 +6880,8 @@ export const ohioCounties: CountyData[] = [
     clerk: {
       name: "Bernie Quilter",
       title: "Clerk of Courts",
-      office: "Lucas County Clerk of Courts"
+      office: "Lucas County Clerk of Courts",
+      phone: "(419) 213-4484",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -4949,6 +6892,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 41.6515, lng: -83.5379 },
       area: "340 sq mi",
@@ -4984,7 +6944,8 @@ export const ohioCounties: CountyData[] = [
     clerk: {
       name: "Lynn M. Todaro",
       title: "Clerk of Courts",
-      office: "Stark County Clerk of Courts"
+      office: "Stark County Clerk of Courts",
+      phone: "(330) 451-7801",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -4995,6 +6956,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 40.7989, lng: -81.3784 },
       area: "576 sq mi",
@@ -5030,7 +7008,8 @@ export const ohioCounties: CountyData[] = [
     clerk: {
       name: "Mary Swain",
       title: "Clerk of Courts",
-      office: "Butler County Clerk of Courts"
+      office: "Butler County Clerk of Courts",
+      phone: "(513) 887-3278",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -5041,6 +7020,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.3995, lng: -84.5613 },
       area: "467 sq mi",
@@ -5075,7 +7071,8 @@ export const ohioCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Courts",
-      office: "Lorain County Clerk of Courts"
+      office: "Lorain County Clerk of Courts",
+      phone: "(440) 329-5624",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -5086,6 +7083,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 41.3684, lng: -82.1076 },
       area: "493 sq mi",
@@ -5120,7 +7134,8 @@ export const ohioCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Courts",
-      office: "Lake County Clerk of Courts"
+      office: "Lake County Clerk of Courts",
+      phone: "(440) 350-2657",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -5131,6 +7146,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 41.7334, lng: -81.2543 },
       area: "228 sq mi",
@@ -5166,7 +7198,8 @@ export const ohioCounties: CountyData[] = [
     clerk: {
       name: "Michael P. Ciccone",
       title: "Clerk of Courts",
-      office: "Mahoning County Clerk of Courts"
+      office: "Mahoning County Clerk of Courts",
+      phone: "(330) 740-2104",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -5177,6 +7210,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 41.0998, lng: -80.6499 },
       area: "415 sq mi",
@@ -5212,7 +7262,8 @@ export const ohioCounties: CountyData[] = [
     clerk: {
       name: "Melissa Tuttle",
       title: "Clerk of Courts",
-      office: "Clark County Clerk of Courts"
+      office: "Clark County Clerk of Courts",
+      phone: "(937) 521-1680",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -5223,6 +7274,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.9253, lng: -83.8088 },
       area: "400 sq mi",
@@ -5257,7 +7325,8 @@ export const ohioCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Courts",
-      office: "Fairfield County Clerk of Courts"
+      office: "Fairfield County Clerk of Courts",
+      phone: "(740) 652-7360",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -5268,6 +7337,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 39.7137, lng: -82.5133 },
       area: "504 sq mi",
@@ -5302,7 +7388,8 @@ export const ohioCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Courts",
-      office: "Delaware County Clerk of Courts"
+      office: "Delaware County Clerk of Courts",
+      phone: "(740) 833-2530",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -5313,6 +7400,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 40.2987, lng: -83.0679 },
       area: "443 sq mi",
@@ -5347,7 +7451,8 @@ export const ohioCounties: CountyData[] = [
     },
     clerk: {
       title: "Clerk of Courts",
-      office: "Licking County Clerk of Courts"
+      office: "Licking County Clerk of Courts",
+      phone: "(740) 670-5791",
     },
     deadlines: {
       taxDeedSurplus: "Treasurer retains excess for proper owner upon demand",
@@ -5358,6 +7463,23 @@ export const ohioCounties: CountyData[] = [
       stateStatute: "OH Rev Code § 5721.20, § 5723.11",
       claimType: "Tax Foreclosure & Sheriff Sale Surplus"
     },
+    legalStatutes:     [
+      {
+        "citation": "OH Rev Code § 5721.23",
+        "description": "Tax foreclosure surplus - refund to interested parties",
+        "category": "tax_deed"
+      },
+      {
+        "citation": "OH Rev Code § 2329.27",
+        "description": "Foreclosure sale surplus distribution order",
+        "category": "foreclosure"
+      },
+      {
+        "citation": "OH Rev Code § 169.01",
+        "description": "Unclaimed property law",
+        "category": "general"
+      }
+    ],
     geography: {
       coordinates: { lat: 40.0582, lng: -82.4043 },
       area: "684 sq mi",

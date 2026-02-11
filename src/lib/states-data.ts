@@ -4,6 +4,13 @@ export type Region = 'South' | 'Midwest' | 'Northeast' | 'West'
 
 export type SortOption = 'name-asc' | 'name-desc' | 'population-desc' | 'population-asc' | 'counties-desc' | 'counties-asc'
 
+export interface LegalStatute {
+  citation: string
+  description: string
+  category: 'tax_deed' | 'foreclosure' | 'general'
+  url?: string // Optional link to full statute text
+}
+
 export interface StateData {
   id: string
   name: string
@@ -20,6 +27,7 @@ export interface StateData {
   color: string
   region: Region
   nearbyStates: string[] // Array of state IDs that are geographically adjacent
+  legalStatutes: LegalStatute[] // State-specific legal statutes for surplus recovery
 }
 
 export const statesData: StateData[] = [
@@ -38,7 +46,39 @@ export const statesData: StateData[] = [
     deadline: "Varies by county (1-4 years)",
     color: "from-blue-600 to-blue-800",
     region: "South",
-    nearbyStates: ["georgia", "alabama"]
+    nearbyStates: ["georgia", "alabama"],
+    legalStatutes: [
+      {
+        citation: "Fla. Stat. § 197.502",
+        description: "Tax deed sales - county must hold surplus funds for former owner or claimant. Surplus funds are any amount received from the sale in excess of the tax deed amount, costs, and fees.",
+        category: "tax_deed",
+        url: "http://www.leg.state.fl.us/statutes/index.cfm?App=Mode&Search_String=&URL=0100-0199/0197/Sections/0197.502.html"
+      },
+      {
+        citation: "Fla. Stat. § 197.403",
+        description: "Tax deed application process - establishes timeline for claiming excess funds. Claim must be made within specified timeframe after sale.",
+        category: "tax_deed",
+        url: "http://www.leg.state.fl.us/statutes/index.cfm?App=Mode&Search_String=&URL=0100-0199/0197/Sections/0197.403.html"
+      },
+      {
+        citation: "Fla. Stat. § 702.06",
+        description: "Foreclosure surplus - distribution of excess funds from mortgage foreclosure sales to former owner or lienholders.",
+        category: "foreclosure",
+        url: "http://www.leg.state.fl.us/statutes/index.cfm?App=Mode&Search_String=&URL=0600-0699/0702/Sections/0702.06.html"
+      },
+      {
+        citation: "Fla. Stat. § 45.031",
+        description: "Judicial sale surplus - court must distribute excess funds from judicial sales (including foreclosures) to proper parties.",
+        category: "foreclosure",
+        url: "http://www.leg.state.fl.us/statutes/index.cfm?App=Mode&Search_String=&URL=0030-0039/0045/Sections/0045.031.html"
+      },
+      {
+        citation: "Fla. Stat. § 717.101",
+        description: "Disposal of surplus funds from tax deed sales - county procedures for holding and distributing surplus to eligible claimants.",
+        category: "tax_deed",
+        url: "http://www.leg.state.fl.us/statutes/index.cfm?App=Mode&Search_String=&URL=0700-0799/0717/Sections/0717.101.html"
+      }
+    ]
   },
   {
     id: "texas",
@@ -55,7 +95,33 @@ export const statesData: StateData[] = [
     deadline: "Varies by county (1-2 years)",
     color: "from-red-600 to-red-800",
     region: "South",
-    nearbyStates: ["louisiana"]
+    nearbyStates: ["louisiana"],
+    legalStatutes: [
+      {
+        citation: "Tex. Prop Code § 24.003",
+        description: "Tax foreclosure surplus funds belong to former owner at time of foreclosure. County must distribute excess proceeds to entitled parties.",
+        category: "tax_deed",
+        url: "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.24.htm"
+      },
+      {
+        citation: "Tex. Prop Code § 24.007",
+        description: "Distribution of excess proceeds from tax foreclosure sales. Constable must pay surplus to former owner or lienholders.",
+        category: "tax_deed",
+        url: "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.24.htm"
+      },
+      {
+        citation: "Tex. Prop Code § 51.012",
+        description: "Sheriff's sale surplus - excess funds from foreclosure sales belong to former property owner.",
+        category: "foreclosure",
+        url: "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.51.htm"
+      },
+      {
+        citation: "Tex. Civ. Prac. & Rem. Code § 34.021",
+        description: "Judgment sale surplus - court must determine entitlement to excess funds from foreclosure sales.",
+        category: "foreclosure",
+        url: "https://statutes.capitol.texas.gov/Docs/CP/htm/CP.34.htm"
+      }
+    ]
   },
   {
     id: "georgia",
@@ -72,7 +138,27 @@ export const statesData: StateData[] = [
     deadline: "Varies by county",
     color: "from-green-600 to-green-800",
     region: "South",
-    nearbyStates: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"]
+    nearbyStates: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
+    legalStatutes: [
+      {
+        citation: "OCGA § 48-4-95",
+        description: "Tax deed surplus - county must pay excess to former owner or lienholder after tax sale. Tax commissioner must determine rightful claimant.",
+        category: "tax_deed",
+        url: "https://law.justia.com/codes/georgia/2022/title-48/chapter-4/section-48-4-95/"
+      },
+      {
+        citation: "OCGA § 9-13-60",
+        description: "Foreclosure sale surplus - distribution of excess funds from foreclosure sales to former owner or senior lienholders.",
+        category: "foreclosure",
+        url: "https://law.justia.com/codes/georgia/2022/title-9/chapter-13/section-9-13-60/"
+      },
+      {
+        citation: "OCGA § 48-4-20",
+        description: "Tax levy and sale procedures - establishes timeline for claiming surplus funds from tax executions.",
+        category: "tax_deed",
+        url: "https://law.justia.com/codes/georgia/2022/title-48/chapter-4/section-48-4-20/"
+      }
+    ]
   },
   {
     id: "alabama",
@@ -89,7 +175,21 @@ export const statesData: StateData[] = [
     deadline: "Varies by county (6-12 months)",
     color: "from-yellow-600 to-yellow-800",
     region: "South",
-    nearbyStates: ["florida", "georgia", "tennessee"]
+    nearbyStates: ["florida", "georgia", "tennessee"],
+    legalStatutes: [
+      {
+        citation: "ALA CODE § 40-10-130",
+        description: "Tax sale surplus - distribution to former owner. Probate judge must order distribution of excess funds after payment of all costs.",
+        category: "tax_deed",
+        url: "https://law.justia.com/codes/alabama/2022/title-40/chapter-10/section-40-10-130/"
+      },
+      {
+        citation: "ALA CODE § 6-5-247",
+        description: "Foreclosure sale surplus - mortgage foreclosure excess funds belong to former owner, not mortgagee.",
+        category: "foreclosure",
+        url: "https://law.justia.com/codes/alabama/2022/title-6/chapter-5/section-6-5-247/"
+      }
+    ]
   },
   {
     id: "north-carolina",
@@ -106,7 +206,21 @@ export const statesData: StateData[] = [
     deadline: "Varies by county",
     color: "from-blue-500 to-blue-700",
     region: "South",
-    nearbyStates: ["virginia", "tennessee", "georgia", "south-carolina"]
+    nearbyStates: ["virginia", "tennessee", "georgia", "south-carolina"],
+    legalStatutes: [
+      {
+        citation: "NC Gen Stat § 105-375",
+        description: "Tax foreclosure surplus - distribution to interested parties. Clerk of superior court must distribute excess funds after foreclosure sale.",
+        category: "tax_deed",
+        url: "https://www.ncleg.net/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-375.html"
+      },
+      {
+        citation: "NC Gen Stat § 105-374",
+        description: "Tax collection and foreclosure procedures - establishes process for claiming surplus from tax foreclosures.",
+        category: "tax_deed",
+        url: "https://www.ncleg.net/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-374.html"
+      }
+    ]
   },
   {
     id: "tennessee",
@@ -123,7 +237,21 @@ export const statesData: StateData[] = [
     deadline: "Varies by county",
     color: "from-indigo-600 to-indigo-800",
     region: "South",
-    nearbyStates: ["virginia", "north-carolina", "georgia", "alabama"]
+    nearbyStates: ["virginia", "north-carolina", "georgia", "alabama"],
+    legalStatutes: [
+      {
+        citation: "Tenn. Code Ann. § 67-5-2507",
+        description: "Tax sale surplus - excess funds belong to former owner. County trustee must distribute surplus to proper parties.",
+        category: "tax_deed",
+        url: "https://www.tn.gov/assets/entities/treasury/attachments/tn_code_67-5-2507.pdf"
+      },
+      {
+        citation: "Tenn. Code Ann. § 66-8-205",
+        description: "Trustee's sale surplus - distribution of excess proceeds from foreclosure sales to former owner or lienholders.",
+        category: "foreclosure",
+        url: "https://www.tncourts.gov/sites/default/files/articles/trustee_deed_sales.pdf"
+      }
+    ]
   },
   {
     id: "california",
@@ -140,7 +268,27 @@ export const statesData: StateData[] = [
     deadline: "Varies by county (1-3 years)",
     color: "from-yellow-500 to-orange-600",
     region: "West",
-    nearbyStates: ["colorado"]
+    nearbyStates: ["colorado"],
+    legalStatutes: [
+      {
+        citation: "Cal. Rev. & Tax. Code § 3701",
+        description: "Tax sale surplus - excess proceeds deposited with county treasurer. Must be distributed to former owner or entitled parties.",
+        category: "tax_deed",
+        url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=3701"
+      },
+      {
+        citation: "Cal. Rev. & Tax. Code § 3703",
+        description: "Claim procedures for tax sale surplus - establishes claim filing requirements and distribution timeline.",
+        category: "tax_deed",
+        url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=3703"
+      },
+      {
+        citation: "Cal. Code Civ. Proc. § 729.080",
+        description: "Foreclosure sale surplus - distribution of excess funds from trustee's sale to former owner or lienholders.",
+        category: "foreclosure",
+        url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=729.080"
+      }
+    ]
   },
   {
     id: "colorado",
@@ -157,7 +305,21 @@ export const statesData: StateData[] = [
     deadline: "Varies by county",
     color: "from-cyan-600 to-cyan-800",
     region: "West",
-    nearbyStates: ["texas"]
+    nearbyStates: ["texas"],
+    legalStatutes: [
+      {
+        citation: "Colo. Rev. Stat. § 39-11-138",
+        description: "Tax sale surplus - treasurer must hold and distribute excess funds to former owner or entitled parties.",
+        category: "tax_deed",
+        url: "https://codes.findlaw.com/co/title-39-taxation/co-rev-st-sect-39-11-138.html"
+      },
+      {
+        citation: "Colo. Rev. Stat. § 38-38-307",
+        description: "Foreclosure sale surplus - public trustee must distribute excess proceeds from foreclosure sales.",
+        category: "foreclosure",
+        url: "https://codes.findlaw.com/co/title-38-property-real-and-personal/co-rev-st-sect-38-38-307.html"
+      }
+    ]
   },
   {
     id: "louisiana",
@@ -174,7 +336,21 @@ export const statesData: StateData[] = [
     deadline: "Varies by parish (up to 7 years)",
     color: "from-blue-700 to-purple-700",
     region: "South",
-    nearbyStates: ["texas"]
+    nearbyStates: ["texas"],
+    legalStatutes: [
+      {
+        citation: "La. Stat. Ann. § 47:2250",
+        description: "Tax sale surplus - excess funds deposited with parish sheriff. Former owner may claim surplus within specified timeframe.",
+        category: "tax_deed",
+        url: "https://law.justia.com/codes/louisiana/2022/title-47/chapter-8/section-47-2250/"
+      },
+      {
+        citation: "La. Civ. Code Art. 2699",
+        description: "Foreclosure surplus - Louisiana Civil Code provisions for distribution of excess funds from judicial sales.",
+        category: "foreclosure",
+        url: "https://law.justia.com/codes/louisiana/2020/code-civil/iii-title-4/chapter-6/"
+      }
+    ]
   },
   {
     id: "virginia",
@@ -191,7 +367,21 @@ export const statesData: StateData[] = [
     deadline: "Varies by county (1-2 years)",
     color: "from-red-700 to-red-900",
     region: "South",
-    nearbyStates: ["north-carolina", "tennessee"]
+    nearbyStates: ["north-carolina", "tennessee"],
+    legalStatutes: [
+      {
+        citation: "Va. Code Ann. § 58.1-3965",
+        description: "Tax sale surplus - excess funds held by treasurer. Former owner may claim surplus within specified period.",
+        category: "tax_deed",
+        url: "https://law.lis.virginia.gov/vacodefull/title58.1/chapter32/section58.1-3965/"
+      },
+      {
+        citation: "Va. Code Ann. § 8.01-472",
+        description: "Foreclosure sale surplus - commissioner must account for and distribute excess proceeds from foreclosure sales.",
+        category: "foreclosure",
+        url: "https://law.lis.virginia.gov/vacodefull/title8.01/chapter5/section8.01-472/"
+      }
+    ]
   },
   {
     id: "south-carolina",
@@ -208,7 +398,21 @@ export const statesData: StateData[] = [
     deadline: "45 days from sale",
     color: "from-blue-800 to-blue-900",
     region: "South",
-    nearbyStates: ["north-carolina", "georgia"]
+    nearbyStates: ["north-carolina", "georgia"],
+    legalStatutes: [
+      {
+        citation: "S.C. Code Ann. § 12-51-50",
+        description: "Tax sale surplus - county must hold excess funds for former owner. Master in Equity handles foreclosure surplus claims.",
+        category: "tax_deed",
+        url: "https://www.scstatehouse.gov/code/t12c051.php"
+      },
+      {
+        citation: "S.C. Code Ann. § 29-15-30",
+        description: "Judicial sale surplus - Master in Equity must account for and distribute excess proceeds from foreclosure sales.",
+        category: "foreclosure",
+        url: "https://www.scstatehouse.gov/code/t29c015.php"
+      }
+    ]
   },
   {
     id: "ohio",

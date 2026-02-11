@@ -187,12 +187,26 @@ export function NeighboringCounties({
     .filter((link): link is CountyLink => link !== undefined)
 
   return (
-    <RelatedCounties
-      title={`Counties Bordering ${currentCounty}`}
-      counties={countyLinks}
-      variant="grid"
-      className={className}
-    />
+    <div className={`bg-gray-50 rounded-lg p-6 ${className}`}>
+      <h2 className="text-2xl font-bold text-gray-900 mb-6">
+        Counties Bordering {currentCounty}
+      </h2>
+
+      {/* Feature #157: Neighbor County Pills */}
+      <div className="flex flex-wrap gap-3">
+        {countyLinks.map((county) => (
+          <Link
+            key={county.slug}
+            href={`/counties/${county.slug}`}
+            className="neighbor-pill inline-flex items-center gap-2 bg-[hsl(var(--color-services-surface))] hover:bg-[hsl(var(--color-primary-hover))] text-[hsl(var(--color-services-text))] font-medium rounded-full px-4 py-2 transition-all duration-150 ease-out hover:-translate-y-0.5 hover:shadow-md"
+          >
+            <span className="text-sm sm:text-base">
+              {county.name}
+            </span>
+          </Link>
+        ))}
+      </div>
+    </div>
   )
 }
 

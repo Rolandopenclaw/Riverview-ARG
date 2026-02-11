@@ -115,6 +115,7 @@
     /* Services Theme Colors - Feature #148 */
     --color-services-surface: 217.2 91.2% 95%;     /* Light blue background (#eff6ff) */
     --color-services-icon: 221.2 83.2% 53.3%;     /* Blue icon color (#3b82f6) */
+    --color-services-text: 221.2 83.2% 23.1%;      /* Dark blue text for pills (#1e40af) */
 
     /* ==========================================================================
      * SPACING TOKENS (8px Base Unit System) - Feature #47

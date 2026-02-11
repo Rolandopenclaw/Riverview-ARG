@@ -1,5 +1,6 @@
 export { CourthouseImage } from './CourthouseImage'
 export { GoogleMapsEmbed } from './GoogleMapsEmbed'
+export { MapPlaceholder } from './MapPlaceholder'
 export { CountyBoundaryMap } from './CountyBoundaryMap'
 export { CountyPageTemplate, generateCountyMetadata } from './CountyPageTemplate'
 export { MobileFloatingCTA } from './MobileFloatingCTA'

@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils"
 import { useStatCardAnimation } from "@/hooks/use-stat-card-animation"
 
 const statCardVariants = cva(
-  "bg-card rounded-xl shadow-lg text-center p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-xl active:-translate-y-0.5 active:shadow-lg overflow-hidden relative",
+  "stat-card bg-card rounded-xl shadow-lg text-center p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-xl active:-translate-y-0.5 active:shadow-lg overflow-hidden relative",
   {
     variants: {
       variant: {
@@ -154,9 +154,6 @@ export function StatCard({
     <div
       className={cn(
         statCardVariants({ variant }),
-        // Initial state: hidden and translated down (Feature #150)
-        // When IntersectionObserver adds .animated class, CSS animation triggers
-        animated && "stat-card", // Apply stat-card class for IntersectionObserver
         isClerk && "clerk-card",
         className
       )}

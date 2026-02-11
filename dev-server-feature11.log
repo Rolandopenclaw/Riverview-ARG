@@ -136,3 +136,57 @@
  GET /_next/static/chunks/app/template.js 404 in 28ms
  GET /_next/static/chunks/app/global-error.js 404 in 27ms
  GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 34ms
+ ⚠ ./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx
+
+./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx
+ ○ Compiling /test-sentry ...
+ GET /test-sentry 200 in 549ms
+ ⚠ ./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx
+
+./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx
+ ⚠ ./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx
+
+./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx
+ ⚠ ./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx
+
+./src/app/test-sentry/page.tsx
+Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry').
+
+Import trace for requested module:
+./src/app/test-sentry/page.tsx
+ GET /counties/broward-county-florida 404 in 123ms
+ GET /_next/static/css/app/layout.css?v=1770852340764 404 in 35ms
+ GET /_next/static/chunks/main-app.js?v=1770852340764 404 in 35ms
+ GET /_next/static/chunks/app/not-found.js 404 in 35ms
+ GET /_next/static/chunks/app/template.js 404 in 35ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 36ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 41ms
+ GET /_next/static/chunks/app/global-error.js 404 in 14ms

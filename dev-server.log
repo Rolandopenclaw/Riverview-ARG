@@ -3,13 +3,37 @@
 > next dev
 
  ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3001
+  - Local:        http://localhost:3002
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
 
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
- ✓ Ready in 1362ms
-[?25h
+ ✓ Ready in 1294ms
+ ✓ Compiled /src/middleware in 235ms (404 modules)
+ ○ Compiling /test-map-placeholder ...
+ ✓ Compiled /test-map-placeholder in 2.3s (3519 modules)
+ ✓ Compiled in 627ms (1199 modules)
+ GET /test-map-placeholder 200 in 3010ms
+(node:30720) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ✓ Compiled /favicon.ico in 446ms (2352 modules)
+ GET /favicon.ico 200 in 485ms
+ ✓ Compiled in 394ms (3551 modules)
+ GET /test-map-placeholder?_rsc=13cjw 200 in 38ms
+ ✓ Compiled in 579ms (3551 modules)
+ ✓ Compiled /_not-found in 205ms (3540 modules)
+ GET /test-map-placeholder?_rsc=13cjw 404 in 232ms
+ GET /test-map-placeholder 200 in 152ms
+ GET /_next/static/chunks/main-app.js?v=1770852413060 404 in 16ms
+ ✓ Compiled /counties/broward in 229ms (3542 modules)
+ GET /counties/broward 200 in 373ms
+ GET /_next/static/chunks/main-app.js?v=1770852413619 404 in 15ms
+ ✓ Compiled /counties/miami-dade in 341ms (3544 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 418ms
+ GET /_next/static/chunks/main-app.js?v=1770852432120 404 in 17ms

@@ -1,5 +1,5 @@
 import React from 'react'
-import { FileText, Scale } from 'lucide-react'
+import { Scale } from 'lucide-react'
 
 interface LegalStatute {
   citation: string
@@ -62,12 +62,9 @@ export default function LegalReferenceCard({
       </div>
       <div className="space-y-4">
         {displayReferences.map((statute, index) => (
-          <div key={index} className="flex items-start">
-            <FileText className="h-4 w-4 text-gray-400 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
-            <div>
-              <p className="text-sm font-semibold text-gray-900">{statute.citation}</p>
-              <p className="text-xs text-gray-600 leading-relaxed">{statute.description}</p>
-            </div>
+          <div key={index} className="border-l-4 border-blue-600 pl-4 py-2">
+            <p className="text-sm font-semibold text-gray-900 italic" style={{ fontFamily: 'Georgia, serif' }}>{statute.citation}</p>
+            <p className="text-xs text-gray-600 leading-relaxed mt-1">{statute.description}</p>
           </div>
         ))}
       </div>

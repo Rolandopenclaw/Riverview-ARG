@@ -1,0 +1,95 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1873ms
+ ✓ Compiled /src/middleware in 143ms (404 modules)
+ ○ Compiling /states/[slug] ...
+ ✓ Compiled /states/[slug] in 3.2s (3359 modules)
+ ✓ Compiled in 306ms (1123 modules)
+ GET /states/florida 200 in 4017ms
+(node:39274) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /counties/miami-dade ...
+ ✓ Compiled /counties/miami-dade in 692ms (3493 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 820ms
+ ✓ Compiled in 500ms (3507 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade?_rsc=49wem 200 in 54ms
+ ✓ Compiled / in 435ms (3583 modules)
+ GET / 200 in 512ms
+ ✓ Compiled /favicon.ico in 222ms (2399 modules)
+ GET /favicon.ico 200 in 262ms
+ ✓ Compiled /api/recoveries/historical in 275ms (2453 modules)
+ GET /api/recoveries/historical?limit=10 200 in 460ms
+ GET /api/recoveries/historical?limit=10 200 in 450ms
+ GET /api/recoveries/historical?limit=10 200 in 41ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 93ms
+ ○ Compiling /test-error-boundary ...
+ ✓ Compiled /test-error-boundary in 1042ms (3683 modules)
+ GET /test-error-boundary 200 in 1309ms
+ ✓ Compiled /faq in 411ms (3698 modules)
+ GET /faq 200 in 556ms
+ GET / 200 in 59ms
+ GET /api/recoveries/historical?limit=10 200 in 163ms
+ GET /api/recoveries/historical?limit=10 200 in 165ms
+ GET /api/recoveries/historical?limit=10 200 in 37ms
+ ○ Compiling /eligibility-checker ...
+ ✓ Compiled /eligibility-checker in 626ms (3855 modules)
+ GET /eligibility-checker 200 in 768ms
+ GET /states/florida 200 in 59ms
+ GET / 200 in 98ms
+ GET /favicon.ico 200 in 20ms
+ GET /api/recoveries/historical?limit=10 200 in 142ms
+ GET /api/recoveries/historical?limit=10 200 in 132ms
+ GET /api/recoveries/historical?limit=10 200 in 39ms
+ ○ Compiling /api/chat ...
+ ✓ Compiled /api/chat in 714ms (2555 modules)
+[Chat API] Received message: { sessionId: 'session_1770789042588_r7caf2jxs', messageLength: 46 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 1449ms
+[Chat API] Received message: { sessionId: 'test123', messageLength: 4 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 440ms
+ ✓ Compiled in 4s (3730 modules)
+ GET /?_rsc=r3yhw 200 in 316ms
+ GET / 200 in 375ms
+ ○ Compiling /api/recoveries/historical ...
+ ✓ Compiled /api/recoveries/historical in 1033ms (2445 modules)
+ GET /api/recoveries/historical?limit=10 200 in 1238ms
+ GET /api/recoveries/historical?limit=10 200 in 1241ms
+ GET / 200 in 306ms
+ GET / 200 in 121ms
+ GET /api/recoveries/historical?limit=10 200 in 150ms
+ GET /api/recoveries/historical?limit=10 200 in 153ms
+[Chat API] Received message: { sessionId: 'session_1770789042588_r7caf2jxs', messageLength: 44 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 611ms

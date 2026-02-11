@@ -120,10 +120,20 @@ export async function POST(request: NextRequest) {
 
       if (!response.ok) {
         console.error('[Chat API] N8N webhook HTTP error:', response.status, response.statusText);
+
+        // Provide more helpful error messages
+        let errorMessage = `N8N returned ${response.status}: ${response.statusText}`;
+        if (response.status === 401 || response.status === 403) {
+          errorMessage = 'Authentication failed - Invalid N8N credentials';
+        } else if (response.status === 504) {
+          errorMessage = 'N8N webhook timeout';
+        }
+
         return NextResponse.json(
           {
             error: 'N8N webhook error',
-            message: `N8N returned ${response.status}: ${response.statusText}`,
+            message: errorMessage,
+            status: response.status,
           },
           { status: response.status }
         );

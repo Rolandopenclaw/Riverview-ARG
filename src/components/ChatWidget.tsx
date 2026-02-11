@@ -119,14 +119,28 @@ export default function ChatWidget() {
     } catch (error) {
       console.error('Chat error:', error);
 
+      // Determine error type and provide helpful message
+      let errorMessage = 'Sorry, I encountered an error. Please try again later.';
+
+      if (error instanceof Error) {
+        // Check for authentication errors
+        if (error.message.includes('403') || error.message.includes('401')) {
+          errorMessage = 'I\'m having trouble connecting right now. Please contact us directly at:\n\n📞 (813) 444-4241\n📧 contact@riverviewassetsrecoverygroup.com\n\nOr visit our contact page.';
+        } else if (error.message.includes('timeout') || error.message.includes('504')) {
+          errorMessage = 'I\'m taking longer than expected to respond. Please try again or contact us directly at (813) 444-4241.';
+        } else if (error.message.includes('500')) {
+          errorMessage = 'Something went wrong on my end. Please try again or contact us directly.';
+        }
+      }
+
       // Add error message
-      const errorMessage: Message = {
+      const errorMsg: Message = {
         role: 'assistant',
-        content: 'Sorry, I encountered an error. Please try again later.',
+        content: errorMessage,
         timestamp: new Date(),
       };
 
-      setMessages(prev => [...prev, errorMessage]);
+      setMessages(prev => [...prev, errorMsg]);
     } finally {
       setIsSending(false);
       setIsTyping(false);

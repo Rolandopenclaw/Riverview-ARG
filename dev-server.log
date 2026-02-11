@@ -4,41 +4,29 @@
 
  ⚠ Port 3000 is in use, trying 3001 instead.
  ⚠ Port 3001 is in use, trying 3002 instead.
+ ⚠ Port 3002 is in use, trying 3003 instead.
+ ⚠ Port 3003 is in use, trying 3004 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3002
+  - Local:        http://localhost:3004
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
 
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
- ✓ Ready in 1869ms
- ✓ Compiled /src/middleware in 174ms (404 modules)
- ○ Compiling / ...
- ✓ Compiled / in 3.4s (3453 modules)
- ✓ Compiled in 520ms (1185 modules)
- GET / 200 in 3935ms
-(node:28042) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+ ✓ Ready in 2.1s
+ ✓ Compiled /src/middleware in 412ms (404 modules)
+ ○ Compiling /counties/miami-dade ...
+ ✓ Compiled /counties/miami-dade in 3.6s (3501 modules)
+ ✓ Compiled /_not-found in 327ms (3481 modules)
+ GET /counties/miami-dade 404 in 4308ms
+ ✓ Compiled /favicon.ico in 182ms (2341 modules)
+ GET /favicon.ico 200 in 215ms
+(node:36319) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
- ○ Compiling /favicon.ico ...
- ✓ Compiled /api/recoveries/historical in 3.2s (2291 modules)
- ✓ Compiled (2345 modules)
- GET /favicon.ico 200 in 3441ms
- GET /api/recoveries/historical?limit=10 200 in 3025ms
- GET /api/recoveries/historical?limit=10 200 in 3039ms
- ✓ Compiled in 457ms (3530 modules)
- GET /?_rsc=r3yhw 200 in 46ms
- ✓ Compiled in 440ms (3530 modules)
- GET /?_rsc=r3yhw 200 in 93ms
- ✓ Compiled in 308ms (3530 modules)
- GET /?_rsc=r3yhw 200 in 31ms
- ✓ Compiled in 270ms (3530 modules)
- GET /?_rsc=r3yhw 200 in 34ms
- ✓ Compiled in 1200ms (3530 modules)
- GET /?_rsc=r3yhw 200 in 120ms
- GET / 200 in 179ms
- GET /api/recoveries/historical?limit=10 200 in 130ms
- GET /api/recoveries/historical?limit=10 200 in 156ms
- ✓ Compiled in 324ms (3501 modules)
- GET /?_rsc=r3yhw 200 in 56ms
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1549ms (4109 modules)
+ GET /counties/miami-dade 404 in 1825ms
 [?25h

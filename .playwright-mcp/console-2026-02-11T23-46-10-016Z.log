@@ -67,3 +67,17 @@ Require stack:
     at  (http://localhost:3000/_next/static/chunks/main.js:2405:53)
     at webpackJsonpCallback (http://localhost:3000/_next/static/chunks/webpack.js:1387:46)
     at  (http://localhost:3000/_next/static/chunks/main.js:9:61)
+[   24223ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   25230ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   26241ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   27585ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   29598ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main.js line 721 > eval" line: 81}] @ http://localhost:3000/_next/static/chunks/main.js line 721 > eval:81
+[   34621ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[   42526ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///./node_modules/@sentry/core/build/esm/instrument/console.js:43

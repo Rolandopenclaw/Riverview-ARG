@@ -1,6 +1,5 @@
 import React from 'react'
 import { Link as LinkIcon, FileText, CheckCircle, HelpCircle, Phone, FolderOpen } from 'lucide-react'
-import Link from 'next/link'
 
 interface Resource {
   title: string
@@ -73,57 +72,28 @@ export default function RelatedResourcesCard({
   const displayResources = resources || defaultResources
 
   return (
-    <div className={`bg-white border border-gray-200 rounded-xl shadow-lg p-6 lg:p-8 ${className}`}>
-      <div className="flex items-center mb-4">
-        <FolderOpen className="h-5 w-5 text-blue-600 mr-2" aria-hidden="true" />
-        <h4 className="text-lg font-bold text-gray-900 uppercase tracking-wide">
-          Related Resources
-        </h4>
+    <div className={`sidebar-card ${className}`}>
+      <div className="sidebar-card-header">
+        <FolderOpen className="sidebar-card-icon" aria-hidden="true" />
+        <h3 className="sidebar-card-title">Related Resources</h3>
       </div>
-      <div className="space-y-3">
+
+      <div className="related-resources-list">
         {displayResources.map((resource, index) => {
           const ResourceIcon = iconMap[resource.icon || 'link']
+          const isExternal = resource.href.startsWith('http')
+
           return (
-            <Link
+            <a
               key={index}
               href={resource.href}
-              className="block group hover:bg-blue-50 -mx-2 px-2 py-2 rounded-lg transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-1"
+              className="related-resource-link"
+              target={isExternal ? '_blank' : undefined}
+              rel={isExternal ? 'noopener noreferrer' : undefined}
             >
-              <div className="flex items-start">
-                <div className="flex-shrink-0 mr-3">
-                  <ResourceIcon
-                    className="h-5 w-5 text-blue-600 group-hover:text-blue-700 transition-colors"
-                    aria-hidden="true"
-                  />
-                </div>
-                <div className="flex-1 min-w-0">
-                  <p className="text-sm font-semibold text-blue-600 group-hover:text-blue-700 transition-colors">
-                    {resource.title}
-                  </p>
-                  {resource.description && (
-                    <p className="text-xs text-gray-600 mt-0.5">
-                      {resource.description}
-                    </p>
-                  )}
-                </div>
-                <div className="ml-2 flex-shrink-0 self-center">
-                  <svg
-                    className="h-4 w-4 text-gray-400 group-hover:text-gray-600 group-hover:translate-x-0.5 transition-all"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                    aria-hidden="true"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 5l7 7-7 7"
-                    />
-                  </svg>
-                </div>
-              </div>
-            </Link>
+              <ResourceIcon className="h-4 w-4" aria-hidden="true" />
+              <span>{resource.title}</span>
+            </a>
           )
         })}
       </div>

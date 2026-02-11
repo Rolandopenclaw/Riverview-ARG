@@ -4,10 +4,8 @@
  * POST /api/contact
  *
  * This endpoint receives contact form submissions from individuals
- * seeking surplus recovery services, validates the data, stores it
+ * seeking surplus recovery services, validates data, stores it
  * in the PostgreSQL database, and returns appropriate responses.
- *
- * Feature #4: Create Contact Form API Endpoint
  */
 
 import { NextRequest, NextResponse } from 'next/server';
@@ -25,39 +23,14 @@ const EMAIL_REGEX = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
 const PHONE_REGEX = /^(\+\d{1,2}\s?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}$/;
 
 /**
- * Type definition for employer contact form submission
- */
-interface EmployerContactSubmission {
-  company_name: string;
-  contact_name: string;
-  email: string;
-  phone?: string;
-  requirements: string;
-}
-
-/**
  * Type definition for individual contact form submission
  */
-interface IndividualContactSubmission {
+interface ContactSubmission {
   name: string;
   email: string;
   phone: string;
   estimatedAmount?: string | null;
   message: string;
-}
-
-/**
- * Type definition for API request body (supports both formats)
- */
-interface ContactSubmission {
-  company_name?: string;
-  contact_name?: string;
-  name?: string;
-  email: string;
-  phone?: string;
-  requirements?: string;
-  estimatedAmount?: string | null;
-  message?: string;
 }
 
 /**
@@ -77,8 +50,7 @@ interface SuccessResponse {
   message: string;
   data: {
     id: number;
-    company_name: string;
-    contact_name: string;
+    name: string;
     email: string;
     submitted_at: Date;
   };
@@ -110,118 +82,58 @@ function sanitizeInput(input: string): string {
 }
 
 /**
- * Validate contact form submission data (handles both employer and individual formats)
+ * Validate contact form submission data
  */
 function validateSubmission(data: Partial<ContactSubmission>): {
   valid: boolean;
   errors: Record<string, string>;
-  submissionType: 'employer' | 'individual';
 } {
   const errors: Record<string, string> = {};
 
-  // Determine submission type
-  const isEmployer = 'company_name' in data && 'contact_name' in data;
-  const isIndividual = 'name' in data && 'message' in data;
-
-  if (!isEmployer && !isIndividual) {
-    return {
-      valid: false,
-      errors: { form: 'Invalid form submission format' },
-      submissionType: 'employer'
-    };
+  // Validate name
+  if (!data.name || data.name.trim().length === 0) {
+    errors.name = 'Name is required';
+  } else if (data.name.trim().length < 2) {
+    errors.name = 'Name must be at least 2 characters';
+  } else if (data.name.trim().length > 255) {
+    errors.name = 'Name must be less than 255 characters';
   }
 
-  const submissionType = isEmployer ? 'employer' : 'individual';
-
-  // Validate employer submission
-  if (isEmployer) {
-    const employerData = data as ContactSubmission;
-
-    // Validate company_name
-    if (!employerData.company_name || employerData.company_name.trim().length === 0) {
-      errors.company_name = 'Company name is required';
-    } else if (employerData.company_name.trim().length > 255) {
-      errors.company_name = 'Company name must be less than 255 characters';
-    }
-
-    // Validate contact_name
-    if (!employerData.contact_name || employerData.contact_name.trim().length === 0) {
-      errors.contact_name = 'Contact name is required';
-    } else if (employerData.contact_name.trim().length > 255) {
-      errors.contact_name = 'Contact name must be less than 255 characters';
-    }
-
-    // Validate email
-    if (!employerData.email || employerData.email.trim().length === 0) {
-      errors.email = 'Email address is required';
-    } else if (!isValidEmail(employerData.email)) {
-      errors.email = 'Invalid email address format';
-    } else if (employerData.email.trim().length > 255) {
-      errors.email = 'Email address must be less than 255 characters';
-    }
-
-    // Validate phone (optional)
-    if (employerData.phone && employerData.phone.trim().length > 0) {
-      if (!isValidPhone(employerData.phone)) {
-        errors.phone = 'Invalid phone number format';
-      } else if (employerData.phone.trim().length > 50) {
-        errors.phone = 'Phone number must be less than 50 characters';
-      }
-    }
-
-    // Validate requirements
-    if (!employerData.requirements || employerData.requirements.trim().length === 0) {
-      errors.requirements = 'Requirements field is required';
-    } else if (employerData.requirements.trim().length < 10) {
-      errors.requirements = 'Please provide more details (at least 10 characters)';
-    } else if (employerData.requirements.trim().length > 5000) {
-      errors.requirements = 'Requirements must be less than 5000 characters';
-    }
+  // Validate email
+  if (!data.email || data.email.trim().length === 0) {
+    errors.email = 'Email address is required';
+  } else if (!isValidEmail(data.email)) {
+    errors.email = 'Invalid email address format';
+  } else if (data.email.trim().length > 255) {
+    errors.email = 'Email address must be less than 255 characters';
   }
 
-  // Validate individual submission
-  if (isIndividual) {
-    const individualData = data as ContactSubmission;
+  // Validate phone
+  if (!data.phone || data.phone.trim().length === 0) {
+    errors.phone = 'Phone number is required';
+  } else if (!isValidPhone(data.phone)) {
+    errors.phone = 'Invalid phone number format';
+  } else if (data.phone.trim().length > 50) {
+    errors.phone = 'Phone number must be less than 50 characters';
+  }
 
-    // Validate name
-    if (!individualData.name || individualData.name.trim().length === 0) {
-      errors.name = 'Name is required';
-    } else if (individualData.name.trim().length > 255) {
-      errors.name = 'Name must be less than 255 characters';
-    }
+  // Validate message
+  if (!data.message || data.message.trim().length === 0) {
+    errors.message = 'Message is required';
+  } else if (data.message.trim().length < 10) {
+    errors.message = 'Please provide more details (at least 10 characters)';
+  } else if (data.message.trim().length > 5000) {
+    errors.message = 'Message must be less than 5000 characters';
+  }
 
-    // Validate email
-    if (!individualData.email || individualData.email.trim().length === 0) {
-      errors.email = 'Email address is required';
-    } else if (!isValidEmail(individualData.email)) {
-      errors.email = 'Invalid email address format';
-    } else if (individualData.email.trim().length > 255) {
-      errors.email = 'Email address must be less than 255 characters';
-    }
-
-    // Validate phone (optional for individual)
-    if (individualData.phone && individualData.phone.trim().length > 0) {
-      if (!isValidPhone(individualData.phone)) {
-        errors.phone = 'Invalid phone number format';
-      } else if (individualData.phone.trim().length > 50) {
-        errors.phone = 'Phone number must be less than 50 characters';
-      }
-    }
-
-    // Validate message
-    if (!individualData.message || individualData.message.trim().length === 0) {
-      errors.message = 'Message is required';
-    } else if (individualData.message.trim().length < 10) {
-      errors.message = 'Please provide more details (at least 10 characters)';
-    } else if (individualData.message.trim().length > 5000) {
-      errors.message = 'Message must be less than 5000 characters';
-    }
+  // Validate estimatedAmount (optional)
+  if (data.estimatedAmount && data.estimatedAmount.trim().length > 50) {
+    errors.estimatedAmount = 'Estimated amount must be less than 50 characters';
   }
 
   return {
     valid: Object.keys(errors).length === 0,
     errors,
-    submissionType
   };
 }
 
@@ -230,11 +142,11 @@ function validateSubmission(data: Partial<ContactSubmission>): {
  *
  * Request body:
  * {
- *   "company_name": string,
- *   "contact_name": string,
+ *   "name": string,
  *   "email": string,
- *   "phone": string (optional),
- *   "requirements": string
+ *   "phone": string,
+ *   "estimatedAmount": string (optional),
+ *   "message": string
  * }
  */
 export async function POST(request: NextRequest): Promise<NextResponse<SuccessResponse | ErrorResponse>> {
@@ -271,33 +183,13 @@ export async function POST(request: NextRequest): Promise<NextResponse<SuccessRe
       );
     }
 
-    // Normalize individual submission to employer format for database
-    let company_name: string;
-    let contact_name: string;
-    let requirements: string;
-
-    if (validation.submissionType === 'individual') {
-      const individualData = requestBody as ContactSubmission;
-      // Map individual fields to employer schema
-      company_name = 'Individual'; // Placeholder for individual submissions
-      contact_name = sanitizeInput(individualData.name!);
-      requirements = sanitizeInput(
-        `Estimated Amount: ${individualData.estimatedAmount || 'Not specified'}\n\nMessage: ${individualData.message}`
-      );
-    } else {
-      const employerData = requestBody as ContactSubmission;
-      company_name = sanitizeInput(employerData.company_name!);
-      contact_name = sanitizeInput(employerData.contact_name!);
-      requirements = sanitizeInput(employerData.requirements!);
-    }
-
     // Sanitize inputs
     const sanitizedData = {
-      company_name,
-      contact_name,
+      name: sanitizeInput(requestBody.name!),
       email: sanitizeInput(requestBody.email!),
-      phone: requestBody.phone ? sanitizeInput(requestBody.phone) : null,
-      requirements,
+      phone: sanitizeInput(requestBody.phone!),
+      estimatedAmount: requestBody.estimatedAmount ? sanitizeInput(requestBody.estimatedAmount) : null,
+      message: sanitizeInput(requestBody.message!),
     };
 
     // Insert into database
@@ -305,22 +197,22 @@ export async function POST(request: NextRequest): Promise<NextResponse<SuccessRe
     try {
       result = await sql`
         INSERT INTO contact_submissions (
-          company_name,
-          contact_name,
+          name,
           email,
           phone,
-          requirements,
+          estimated_amount,
+          message,
           status,
           submitted_at
         ) VALUES (
-          ${sanitizedData.company_name},
-          ${sanitizedData.contact_name},
+          ${sanitizedData.name},
           ${sanitizedData.email},
-          ${sanitizedData.phone || null},
-          ${sanitizedData.requirements},
+          ${sanitizedData.phone},
+          ${sanitizedData.estimatedAmount},
+          ${sanitizedData.message},
           'pending',
           CURRENT_TIMESTAMP
-        ) RETURNING id, company_name, contact_name, email, submitted_at
+        ) RETURNING id, name, email, submitted_at
       `;
     } catch (dbError) {
       console.error('[Contact API] Database error:', dbError);
@@ -374,7 +266,7 @@ export async function POST(request: NextRequest): Promise<NextResponse<SuccessRe
 
     // Log successful submission
     console.log(`[Contact API] Submission #${insertedRecord.id} created in ${duration}ms`, {
-      company: insertedRecord.company_name,
+      name: insertedRecord.name,
       email: insertedRecord.email,
     });
 
@@ -385,8 +277,7 @@ export async function POST(request: NextRequest): Promise<NextResponse<SuccessRe
         message: 'Contact form submitted successfully',
         data: {
           id: insertedRecord.id,
-          company_name: insertedRecord.company_name,
-          contact_name: insertedRecord.contact_name,
+          name: insertedRecord.name,
           email: insertedRecord.email,
           submitted_at: insertedRecord.submitted_at,
         },

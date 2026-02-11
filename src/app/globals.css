@@ -2947,6 +2947,101 @@
   margin-top: var(--spacing-1); /* 4px spacing from title */
 }
 
+/* ============================================================================
+ * LEGAL STATUTES CARD - Feature #169
+ * ============================================================================
+ *
+ * Sidebar card showing 3 Florida statutes with citation and description.
+ * Each statute has citation (bold) and description.
+ * Used in FAQ sidebar.
+ */
+
+/* Container for legal statutes list inside sidebar-card */
+.legal-statutes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4); /* 16px gap between statutes */
+}
+
+/* Individual statute item with bottom spacing */
+.statute {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2); /* 8px gap between citation and description */
+}
+
+/* Statute citation - 600 font weight (bold) */
+.statute-citation {
+  font-weight: 600; /* Semibold/bold */
+  font-size: 0.875rem; /* 14px */
+  line-height: 1.4; /* Slightly tighter leading for citations */
+  color: hsl(var(--color-foreground)); /* Foreground color */
+  font-family: Georgia, 'Times New Roman', Times, serif; /* Serif font for legal citations */
+  font-style: italic; /* Italic for legal citation style */
+}
+
+/* Statute description - 0.875rem and text-light color */
+.statute-description {
+  font-size: 0.875rem; /* 14px */
+  line-height: 1.5; /* 21px leading for readability */
+  color: hsl(var(--color-muted-foreground)); /* Muted text color */
+}
+
+/* ============================================================================
+ * RELATED RESOURCES CARD - Feature #170
+ * ============================================================================
+ *
+ * Sidebar card with list of resource links.
+ * Each link has icon (16px), text, and hover effect.
+ * External links should open in new tab.
+ */
+
+/* Container for related resources list inside sidebar-card */
+.related-resources-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2); /* 8px gap between links */
+}
+
+/* Individual resource link with flex layout */
+.related-resource-link {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2); /* 8px gap between icon and text */
+  padding: var(--spacing-2) var(--spacing-3); /* 8px 12px padding */
+  border-radius: var(--radius-md); /* 6px rounded corners */
+  color: hsl(var(--color-primary)); /* Accent color */
+  text-decoration: none;
+  font-size: 0.875rem; /* 14px */
+  font-weight: 500; /* Medium weight */
+  transition: all var(--duration-fast) var(--ease-out); /* Smooth transitions */
+}
+
+/* Hover effect - darkening and background */
+.related-resource-link:hover {
+  color: hsl(var(--color-primary-hover)); /* Darker accent color */
+  background-color: hsl(var(--color-primary-light)); /* Light background */
+  transform: translateX(4px); /* Slide right slightly */
+}
+
+/* Icon styling - 16px */
+.related-resource-link svg {
+  width: 1rem; /* 16px */
+  height: 1rem; /* 16px */
+  flex-shrink: 0; /* Prevent icon from shrinking */
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .related-resource-link {
+    transition: none;
+  }
+
+  .related-resource-link:hover {
+    transform: none;
+  }
+}
+
 /* Responsive adjustments */
 @media (max-width: 640px) {
   .why-choose-item {

@@ -106,3 +106,28 @@ County not found in database: Collier
 County not found in database: Monroe
 County not found in database: Collier
  GET /counties/miami-dade 200 in 45ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 31ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 32ms
+ GET / 200 in 48ms
+ GET /favicon.ico 200 in 7ms
+ GET /api/recoveries/historical?limit=10 200 in 326ms
+ GET /api/recoveries/historical?limit=10 200 in 302ms
+ GET /api/recoveries/historical?limit=10 200 in 38ms
+ GET /states/florida?_rsc=2ojmc 200 in 8ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade?_rsc=ni3xi 200 in 14ms
+ ○ Compiling /contact ...
+ ✓ Compiled /contact in 986ms (3683 modules)
+ GET /contact 200 in 1297ms
+ ✓ Compiled /api/contact in 364ms (2465 modules)
+[Contact API] Submission #262 created in 178ms { company: 'Individual', email: 'test-feature129@example.com' }
+ POST /api/contact 200 in 578ms
+ GET /contact 200 in 35ms
+[Contact API] Submission #263 created in 95ms { company: 'Individual', email: 'mobile-test@example.com' }
+ POST /api/contact 200 in 98ms
+[?25h

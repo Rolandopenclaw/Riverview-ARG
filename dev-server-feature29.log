@@ -38,3 +38,4 @@
 [Chat API] N8N webhook HTTP error: 403 Forbidden
  POST /api/chat 403 in 581ms
  ✓ Compiled in 298ms (1185 modules)
+[?25h

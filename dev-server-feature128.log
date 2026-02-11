@@ -1,0 +1,49 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1151ms
+ ✓ Compiled /src/middleware in 415ms (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 3.3s (3453 modules)
+ ✓ Compiled in 478ms (1185 modules)
+ GET / 200 in 3777ms
+(node:53818) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /favicon.ico ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled /favicon.ico in 3.8s (2291 modules)
+ GET /favicon.ico 200 in 3824ms
+ GET / 200 in 254ms
+ ○ Compiling /states/[slug] ...
+ ✓ Compiled /states/[slug] in 685ms (3498 modules)
+ GET /favicon.ico 200 in 313ms
+ GET /states/florida 200 in 1178ms
+ ✓ Compiled /api/recoveries/historical in 244ms (2379 modules)
+ GET /api/recoveries/historical?limit=10 200 in 454ms
+ GET /api/recoveries/historical?limit=10 200 in 449ms
+ GET /api/recoveries/historical?limit=10 200 in 39ms
+ ○ Compiling /counties/miami-dade ...
+ ✓ Compiled /counties/miami-dade in 855ms (3669 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 974ms
+ ✓ Compiled /faq in 358ms (3684 modules)
+ GET /faq 200 in 440ms
+ ○ Compiling /contact ...
+ ✓ Compiled /contact in 562ms (3695 modules)
+ GET /contact 200 in 622ms
+ GET /faq 200 in 23ms
+ GET /states/florida 200 in 47ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade?_rsc=ni3xi 200 in 16ms

@@ -21,7 +21,7 @@ import {
   DollarSign,
   Calendar
 } from "lucide-react"
-import { CountyData } from "@/lib/counties-data"
+import { CountyData, calculateRecoveryStats } from "@/lib/counties-data"
 
 interface CountyPageTemplateProps {
   county: CountyData
@@ -186,7 +186,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                 Recover Surplus Funds in {county.name}, {county.stateCode}
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
-                By Feb 2026, {Math.round(county.population / 1000)} {county.name} residents reclaim about ${(Math.round(county.population / 100) * 500).toLocaleString()} in assets.
+                By Feb 2026, {calculateRecoveryStats(county).residentsCount.toLocaleString()} {county.name} residents reclaim about ${calculateRecoveryStats(county).recoveredAmount.toLocaleString()} in assets.
                 Expert surplus funds recovery services in {county.name}, {county.state}.
               </p>
               <div className="mt-10 flex items-center justify-center gap-x-6">

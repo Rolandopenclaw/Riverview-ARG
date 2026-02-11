@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link } from 'lucide-react'
+import { Link as LinkIcon } from 'lucide-react'
 import Link from 'next/link'
 
 interface Resource {
@@ -58,7 +58,7 @@ export default function RelatedResourcesCard({
   return (
     <div className={`bg-white border border-gray-200 rounded-xl shadow-lg p-6 lg:p-8 ${className}`}>
       <div className="flex items-center mb-4">
-        <Link className="h-5 w-5 text-blue-600 mr-2" aria-hidden="true" />
+        <LinkIcon className="h-5 w-5 text-blue-600 mr-2" aria-hidden="true" />
         <h4 className="text-lg font-bold text-gray-900 uppercase tracking-wide">
           Related Resources
         </h4>

@@ -429,7 +429,21 @@ export const statesData: StateData[] = [
     deadline: "Act immediately upon discovery",
     color: "from-red-600 to-slate-700",
     region: "Midwest",
-    nearbyStates: []
+    nearbyStates: [],
+    legalStatutes: [
+      {
+        citation: "Ohio Rev. Code § 5721.23",
+        description: "Tax foreclosure surplus - county auditor must hold excess funds for former owner. Claim must be filed within specified timeframe.",
+        category: "tax_deed",
+        url: "https://codes.ohio.gov/ohio-revised-code/section-5721.23"
+      },
+      {
+        citation: "Ohio Rev. Code § 2329.17",
+        description: "Sheriff's sale surplus - distribution of excess proceeds from foreclosure sales to former owner or lienholders.",
+        category: "foreclosure",
+        url: "https://codes.ohio.gov/ohio-revised-code/section-2329.17"
+      }
+    ]
   }
 ]
 

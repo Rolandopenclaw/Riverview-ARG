@@ -422,3 +422,26 @@ Import trace for requested module:
 [Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
 [Chat API] N8N webhook HTTP error: 403 Forbidden
  POST /api/chat 403 in 897ms
+ ✓ Compiled in 707ms (4158 modules)
+ GET /?_rsc=r3yhw 200 in 28ms
+ ✓ Compiled in 389ms (4158 modules)
+ GET /?_rsc=r3yhw 200 in 19ms
+ ✓ Compiled in 387ms (4158 modules)
+ GET /?_rsc=r3yhw 200 in 17ms
+ GET / 200 in 53ms
+ ✓ Compiled /_not-found in 186ms (2349 modules)
+ GET /_next/static/chunks/main-app.js?v=1770852005522 404 in 301ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 300ms
+ GET /_next/static/chunks/app/page.js 404 in 301ms
+ GET /_next/static/chunks/app/template.js 404 in 297ms
+ GET /_next/static/chunks/app/not-found.js 404 in 186ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 327ms
+ GET /?_rsc=r3yhw 200 in 22ms
+ GET /_next/static/chunks/app/global-error.js 404 in 21ms
+ ✓ Compiled /favicon.ico in 176ms (2378 modules)
+ GET /favicon.ico 200 in 200ms
+ ✓ Compiled /faq in 456ms (4163 modules)
+ GET /faq 200 in 516ms
+ GET /_next/static/chunks/main-app.js?v=1770852007179 404 in 20ms
+ ✓ Compiled in 266ms (4177 modules)
+[?25h

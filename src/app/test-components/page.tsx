@@ -2,6 +2,7 @@
 
 import { HeroBadge } from "@/components/ui/hero-badge"
 import { StatCard } from "@/components/ui/stat-card"
+import { DeadlineSection, DeadlineCard } from "@/components/ui/deadline-cards"
 import { MapPin, Users, DollarSign, Building, Check, TrendingUp } from "lucide-react"
 
 export default function TestComponentsPage() {
@@ -81,6 +82,38 @@ export default function TestComponentsPage() {
           />
         </div>
 
+        {/* Default stat cards with staggered animation */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+          <StatCard
+            value="$15M+"
+            label="Recovered"
+            description="Total surplus funds recovered across all states"
+            animated
+            animateIndex={0}
+          />
+          <StatCard
+            value="2,500+"
+            label="Cases"
+            description="Successfully processed surplus funds cases"
+            animated
+            animateIndex={1}
+          />
+          <StatCard
+            value="50"
+            label="States"
+            description="Serving all 50 states nationwide"
+            animated
+            animateIndex={2}
+          />
+          <StatCard
+            value="98%"
+            label="Success Rate"
+            description="Client satisfaction and recovery success"
+            animated
+            animateIndex={3}
+          />
+        </div>
+
         {/* Stat cards with icons */}
         <h3 className="text-2xl font-bold text-center mb-8">
           Stat Cards with Icons
@@ -115,24 +148,37 @@ export default function TestComponentsPage() {
           />
         </div>
 
-        {/* Clerk card variant */}
+        {/* Clerk card variant - Feature #148 */}
         <h3 className="text-2xl font-bold text-center mb-8">
-          Clerk Card Variant
+          Clerk Card Variant (Feature #148)
         </h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           <StatCard
-            value="John Smith"
-            label="Clerk of Court"
+            icon={<Building className="w-8 h-8" />}
+            clerkName="John Smith"
+            clerkNameDetail="Clerk of Court"
+            phoneNumber="(305) 555-0123"
             variant="clerk"
             animated
             animateIndex={0}
           />
           <StatCard
-            value="Jane Doe"
-            label="Deputy Clerk"
+            icon={<Building className="w-8 h-8" />}
+            clerkName="Jane Doe"
+            clerkNameDetail="Deputy Clerk"
+            phoneNumber="(305) 555-0456"
             variant="clerk"
             animated
             animateIndex={1}
+          />
+          <StatCard
+            icon={<Building className="w-8 h-8" />}
+            clerkName="Robert Johnson"
+            clerkNameDetail="Senior Clerk"
+            phoneNumber="(305) 555-0789"
+            variant="clerk"
+            animated
+            animateIndex={2}
           />
         </div>
 
@@ -161,6 +207,29 @@ export default function TestComponentsPage() {
           />
         </div>
       </section>
+
+      {/* Deadline Section - Feature #151 */}
+      <DeadlineSection
+        title="Important Deadlines"
+        subtitle="Don't miss these critical dates for your claim"
+      >
+        <DeadlineCard
+          date="March 15, 2026"
+          title="Initial Claim Deadline"
+          description="Submit your initial claim paperwork before this date to be eligible for surplus funds recovery."
+        />
+        <DeadlineCard
+          date="Tomorrow"
+          title="Document Submission"
+          description="Urgent: Submit all required documents immediately to avoid missing the deadline."
+          urgent
+        />
+        <DeadlineCard
+          date="April 30, 2026"
+          title="Final Appeal Deadline"
+          description="Last chance to appeal if your initial claim was denied. Contact us for assistance."
+        />
+      </DeadlineSection>
 
       {/* Feature verification checklist */}
       <section className="container py-16">
@@ -230,6 +299,76 @@ export default function TestComponentsPage() {
               <li className="flex items-start gap-2">
                 <span className="text-green-600 font-bold">✓</span>
                 <span>Supports clerk-card variant</span>
+              </li>
+            </ul>
+          </div>
+
+          {/* Feature #148 Checklist */}
+          <div className="bg-indigo-50 dark:bg-indigo-950 border border-indigo-200 dark:border-indigo-800 rounded-lg p-6">
+            <h3 className="text-xl font-bold mb-4 text-indigo-900 dark:text-indigo-100">
+              Feature #148: Clerk Card Special Variant
+            </h3>
+            <ul className="space-y-2 text-sm">
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>.clerk-card modifier class created</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>.stat-icon background uses --color-services-surface</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>Icon color uses --color-services-icon</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>.clerk-name with 1.5rem font size and bottom margin</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>.clerk-name-detail with 1.125rem size and primary color</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>.stat-trend in accent color with phone number</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>CSS variables for services theme defined</span>
+              </li>
+            </ul>
+          </div>
+
+          {/* Feature #151 Checklist */}
+          <div className="bg-red-50 dark:bg-red-950 border border-red-200 dark:border-red-800 rounded-lg p-6">
+            <h3 className="text-xl font-bold mb-4 text-red-900 dark:text-red-100">
+              Feature #151: Critical Deadline Warning Section
+            </h3>
+            <ul className="space-y-2 text-sm">
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>.county-section--critical with red background (#FEF2F2) and borders</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>.deadline-icon with 64px size, critical background, rounded-full</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>Calendar SVG icon in white (32px)</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>.deadline-cards-grid with 3-column layout at 640px</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>.deadline-card with white background and red border</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-green-600 font-bold">✓</span>
+                <span>.deadline-card--urgent variant with red background and white text</span>
               </li>
             </ul>
           </div>

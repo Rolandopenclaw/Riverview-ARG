@@ -10,57 +10,69 @@
 
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
- ✓ Ready in 1256ms
- ✓ Compiled /src/middleware in 402ms (404 modules)
- ○ Compiling / ...
+ ✓ Ready in 1301ms
+ ✓ Compiled /src/middleware in 154ms (404 modules)
+ ○ Compiling /contact ...
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
 <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
- ✓ Compiled / in 3.1s (3451 modules)
- ✓ Compiled in 526ms (1184 modules)
- GET / 200 in 3656ms
-(node:42290) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+ ✓ Compiled /contact in 1871ms (3325 modules)
+ ✓ Compiled in 690ms (1122 modules)
+ GET /contact 200 in 2587ms
+(node:22649) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
- ○ Compiling /favicon.ico ...
- ✓ Compiled /favicon.ico in 551ms (2290 modules)
- GET /favicon.ico 200 in 584ms
- GET / 200 in 78ms
- ✓ Compiled /contact in 393ms (3623 modules)
- GET /contact 200 in 456ms
- GET /contact 200 in 29ms
- ✓ Compiled /api/contact in 384ms (2430 modules)
-[Contact API] Submission #256 created in 170ms { company: 'Individual', email: 'john@testerson.com' }
- POST /api/contact 200 in 606ms
- GET /contact 200 in 56ms
- GET / 200 in 44ms
- ✓ Compiled /api/recoveries/historical in 286ms (2432 modules)
- GET /api/recoveries/historical?limit=10 200 in 481ms
- GET /api/recoveries/historical?limit=10 200 in 478ms
- GET /api/recoveries/historical?limit=10 200 in 37ms
- GET / 200 in 52ms
- ○ Compiling /counties/broward ...
- ✓ Compiled /counties/broward in 870ms (3703 modules)
- GET /counties/broward 200 in 1136ms
- ✓ Compiled /favicon.ico in 284ms (2448 modules)
- GET /favicon.ico 200 in 319ms
- GET /favicon.ico 200 in 3ms
- GET /favicon.ico 200 in 3ms
- ○ Compiling /how-it-works ...
- ✓ Compiled /how-it-works in 757ms (3724 modules)
- GET /how-it-works?_rsc=1xnvg 200 in 76ms
- ✓ Compiled /services in 375ms (3732 modules)
- GET /services?_rsc=1blu7 200 in 17ms
- ✓ Compiled /faq in 399ms (3747 modules)
- GET /faq?_rsc=16ga7 200 in 12ms
- ✓ Compiled /blog in 470ms (3797 modules)
- GET /blog?_rsc=sc6lx 200 in 21ms
- ✓ Compiled /states/[slug] in 440ms (3812 modules)
- GET /states/texas?_rsc=ipyj9 200 in 22ms
- ✓ Compiled /counties/travis in 318ms (3814 modules)
-County not found in database: Hays
-County not found in database: Blanco
-County not found in database: Burnet
- GET /counties/travis?_rsc=1glxq 200 in 21ms
- ✓ Compiled /api/recoveries/historical in 396ms (2486 modules)
- GET /api/recoveries/historical?limit=10 200 in 1167ms
- GET /api/recoveries/historical?limit=10 200 in 43ms
-[?25h
+ ✓ Compiled in 176ms (1122 modules)
+ GET /contact?_rsc=1rc55 200 in 15ms
+ ✓ Compiled /test-components in 486ms (3331 modules)
+ GET /test-components 200 in 726ms
+ ✓ Compiled /favicon.ico in 214ms (2246 modules)
+ GET /favicon.ico 200 in 244ms
+ ✓ Compiled /api/employer/contact in 302ms (2300 modules)
+[Employer Contact API] Submission #267 created in 192ms { company: 'Test Company Inc', email: 'test@example.com' }
+ POST /api/employer/contact 200 in 537ms
+ ✓ Compiled in 122ms (1131 modules)
+ GET /test-components?_rsc=17k7z 200 in 27ms
+ GET /contact?_rsc=1rc55 200 in 29ms
+ ✓ Compiled /faq in 451ms (3467 modules)
+ GET /faq 200 in 531ms
+ ✓ Compiled /api/chat in 231ms (2326 modules)
+[Chat API] Received message: { sessionId: 'session_1770852026448_5zj7cgz3s', messageLength: 76 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 721ms
+ ✓ Compiled in 99ms (1157 modules)
+ GET /test-components?_rsc=17k7z 200 in 34ms
+ GET /contact?_rsc=1rc55 200 in 35ms
+ GET /faq?_rsc=n82oa 200 in 36ms
+ ✓ Compiled in 544ms (3483 modules)
+ GET /test-components?_rsc=17k7z 200 in 44ms
+ GET /contact?_rsc=1rc55 200 in 44ms
+ GET /faq?_rsc=n82oa 200 in 44ms
+ ✓ Compiled in 288ms (3483 modules)
+ GET /test-components?_rsc=17k7z 200 in 33ms
+ GET /contact?_rsc=1rc55 200 in 33ms
+ ✓ Compiled in 312ms (3483 modules)
+ GET /test-components?_rsc=17k7z 200 in 28ms
+ GET /contact?_rsc=1rc55 200 in 29ms
+ ✓ Compiled in 652ms (3489 modules)
+ GET /test-components?_rsc=17k7z 200 in 32ms
+ GET /contact?_rsc=1rc55 200 in 32ms
+ ○ Compiling / ...
+ ✓ Compiled / in 556ms (3570 modules)
+ GET / 200 in 733ms
+ ✓ Compiled /api/recoveries/historical in 197ms (2365 modules)
+ GET /api/recoveries/historical?limit=10 200 in 568ms
+ GET /api/recoveries/historical?limit=10 200 in 572ms
+ ✓ Compiled in 386ms (3586 modules)
+ GET /?_rsc=r3yhw 200 in 92ms
+ GET /test-components?_rsc=17k7z 200 in 92ms
+ GET / 200 in 43ms
+ ✓ Compiled /favicon.ico in 198ms (2394 modules)
+ GET /favicon.ico 200 in 229ms
+ GET /api/recoveries/historical?limit=10 200 in 158ms
+ GET /api/recoveries/historical?limit=10 200 in 154ms
+ GET /api/recoveries/historical?limit=10 200 in 44ms
+ GET /test-components 200 in 62ms

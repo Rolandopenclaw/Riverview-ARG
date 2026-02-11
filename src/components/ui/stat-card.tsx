@@ -42,6 +42,21 @@ export interface StatCardProps
   icon?: React.ReactNode
 
   /**
+   * Clerk name (for clerk variant)
+   */
+  clerkName?: React.ReactNode
+
+  /**
+   * Clerk name detail (for clerk variant)
+   */
+  clerkNameDetail?: React.ReactNode
+
+  /**
+   * Phone number (for clerk variant)
+   */
+  phoneNumber?: React.ReactNode
+
+  /**
    * Enable staggered fade-in animation
    */
   animated?: boolean
@@ -110,6 +125,9 @@ export function StatCard({
   label,
   description,
   icon,
+  clerkName,
+  clerkNameDetail,
+  phoneNumber,
   variant,
   animated = false,
   animateIndex = 0,
@@ -123,40 +141,77 @@ export function StatCard({
   // Build animation delay style
   const animationDelay = animated ? `${animateIndex * 100}ms` : undefined;
 
+  const isClerk = variant === "clerk"
+
   return (
     <div
       className={cn(
         statCardVariants({ variant }),
         // Apply animated class and stagger delay
         animated && "opacity-0 translate-y-5 animate-in fade-in-up slide-in-from-bottom-5",
+        isClerk && "clerk-card",
         className
       )}
       data-animate={animateAttr}
       style={animationDelay ? { animationDelay } : undefined}
       {...props}
     >
-      {icon && (
+      {icon && !isClerk && (
         <div className="flex justify-center mb-3 text-primary">
           {icon}
         </div>
       )}
 
-      {value && (
-        <div className="text-4xl font-bold leading-tight text-foreground mb-2">
-          {value}
-        </div>
+      {/* Clerk variant with special styling */}
+      {isClerk && (
+        <>
+          {icon && (
+            <div className="stat-icon flex justify-center mb-4">
+              {icon}
+            </div>
+          )}
+
+          {clerkName && (
+            <div className="clerk-name text-2xl font-bold leading-tight text-foreground mb-2">
+              {clerkName}
+            </div>
+          )}
+
+          {clerkNameDetail && (
+            <div className="clerk-name-detail text-lg font-medium leading-tight text-primary mb-3">
+              {clerkNameDetail}
+            </div>
+          )}
+
+          {phoneNumber && (
+            <div className="stat-trend text-base font-semibold text-accent">
+              {phoneNumber}
+            </div>
+          )}
+        </>
       )}
 
-      {label && (
-        <div className="text-sm font-medium uppercase tracking-wider text-muted-foreground">
-          {label}
-        </div>
-      )}
+      {/* Default variant rendering */}
+      {!isClerk && (
+        <>
+          {value && (
+            <div className="text-4xl font-bold leading-tight text-foreground mb-2">
+              {value}
+            </div>
+          )}
 
-      {description && (
-        <div className="mt-4 text-base leading-relaxed text-muted-foreground">
-          {description}
-        </div>
+          {label && (
+            <div className="text-sm font-medium uppercase tracking-wider text-muted-foreground">
+              {label}
+            </div>
+          )}
+
+          {description && (
+            <div className="mt-4 text-base leading-relaxed text-muted-foreground">
+              {description}
+            </div>
+          )}
+        </>
       )}
 
       {children}

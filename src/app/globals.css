@@ -112,6 +112,10 @@
     --color-link: 221.2 83.2% 53.3%;              /* Link color (same as primary) */
     --color-link-hover: 221.2 83.2% 47.1%;        /* Link hover state */
 
+    /* Services Theme Colors - Feature #148 */
+    --color-services-surface: 217.2 91.2% 95%;     /* Light blue background (#eff6ff) */
+    --color-services-icon: 221.2 83.2% 53.3%;     /* Blue icon color (#3b82f6) */
+
     /* ==========================================================================
      * SPACING TOKENS (8px Base Unit System) - Feature #47
      * ==========================================================================
@@ -2038,3 +2042,109 @@
     transform: none; /* No hover lift */
   }
 }
+
+/* ============================================================================
+ * CLERK CARD VARIANT - Feature #148
+ * ============================================================================
+ *
+ * Special styling for county clerk stat cards with:
+ * - Different icon background color (services surface)
+ * - Larger typography for clerk name (1.5rem) and detail (1.125rem)
+ * - Phone number display with accent color
+ */
+
+.clerk-card .stat-icon {
+  background-color: hsl(var(--color-services-surface));
+  border-radius: 9999px; /* rounded-full */
+  padding: var(--spacing-3); /* 12px */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clerk-card .stat-icon svg {
+  color: hsl(var(--color-services-icon));
+  width: 2rem; /* 32px */
+  height: 2rem; /* 32px */
+}
+
+.clerk-card .clerk-name {
+  font-size: 1.5rem; /* 24px */
+  font-weight: 700; /* font-bold */
+  line-height: 1.2;
+  color: hsl(var(--color-foreground));
+  margin-bottom: var(--spacing-2); /* 8px */
+}
+
+.clerk-card .clerk-name-detail {
+  font-size: 1.125rem; /* 18px */
+  font-weight: 500; /* font-medium */
+  line-height: 1.3;
+  color: hsl(var(--color-primary));
+  margin-bottom: var(--spacing-3); /* 12px */
+}
+
+.clerk-card .stat-trend {
+  font-size: 1rem; /* 16px */
+  font-weight: 600; /* font-semibold */
+  color: hsl(var(--color-accent));
+}
+
+/* ============================================================================
+ * DEADLINE CARDS - Feature #151
+ * ============================================================================
+ *
+ * Critical deadline warning cards with urgent styling support.
+ * Features red-themed backgrounds, borders, and deadline icon.
+ */
+
+.deadline-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--spacing-6); /* 24px */
+}
+
+@media (min-width: 640px) {
+  .deadline-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.deadline-card {
+  background-color: hsl(var(--color-card));
+  border: 2px solid hsl(var(--color-destructive));
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-6); /* 24px */
+  transition: all 300ms ease-out;
+}
+
+.deadline-card:hover {
+  box-shadow: var(--elevation-lg);
+  transform: translateY(-2px);
+}
+
+.deadline-card--urgent {
+  background-color: hsl(var(--color-destructive));
+  border-color: hsl(var(--color-destructive));
+}
+
+.deadline-card--urgent:hover {
+  box-shadow: var(--elevation-xl);
+}
+
+.deadline-icon {
+  width: 4rem; /* 64px */
+  height: 4rem; /* 64px */
+  background-color: hsl(var(--color-destructive));
+  color: hsl(var(--color-destructive-foreground));
+  border-radius: 9999px; /* rounded-full */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deadline-icon svg {
+  width: 2rem; /* 32px */
+  height: 2rem; /* 32px */
+}
+

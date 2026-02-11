@@ -76,3 +76,8 @@
  GET /api/recoveries/historical?limit=10 200 in 154ms
  GET /api/recoveries/historical?limit=10 200 in 44ms
  GET /test-components 200 in 62ms
+ GET / 200 in 53ms
+ GET /favicon.ico 200 in 7ms
+ GET /api/recoveries/historical?limit=10 200 in 131ms
+ GET /api/recoveries/historical?limit=10 200 in 143ms
+ GET /faq 200 in 42ms

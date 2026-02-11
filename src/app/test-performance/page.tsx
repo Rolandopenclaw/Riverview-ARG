@@ -310,31 +310,31 @@ export default function PerformanceTestPage() {
               <div>
                 <strong className="text-green-600">LCP (Largest Contentful Paint):</strong>
                 <p className="text-slate-600 dark:text-slate-400">
-                  Measures loading performance. Good: ≤2.5s, Needs Improvement: ≤4s, Poor: >4s
+                  Measures loading performance. Good: ≤2.5s, Needs Improvement: ≤4s, Poor: {'>'}4s
                 </p>
               </div>
               <div>
                 <strong className="text-green-600">INP (Interaction to Next Paint):</strong>
                 <p className="text-slate-600 dark:text-slate-400">
-                  Measures interactivity. Good: ≤200ms, Needs Improvement: ≤500ms, Poor: >500ms
+                  Measures interactivity. Good: ≤200ms, Needs Improvement: ≤500ms, Poor: {'>'}500ms
                 </p>
               </div>
               <div>
                 <strong className="text-green-600">CLS (Cumulative Layout Shift):</strong>
                 <p className="text-slate-600 dark:text-slate-400">
-                  Measures visual stability. Good: ≤0.1, Needs Improvement: ≤0.25, Poor: >0.25
+                  Measures visual stability. Good: ≤0.1, Needs Improvement: ≤0.25, Poor: {'>'}0.25
                 </p>
               </div>
               <div>
                 <strong className="text-blue-600">FCP (First Contentful Paint):</strong>
                 <p className="text-slate-600 dark:text-slate-400">
-                  Measures initial render. Good: ≤1.8s, Needs Improvement: ≤3s, Poor: >3s
+                  Measures initial render. Good: ≤1.8s, Needs Improvement: ≤3s, Poor: {'>'}3s
                 </p>
               </div>
               <div>
                 <strong className="text-blue-600">TTFB (Time to First Byte):</strong>
                 <p className="text-slate-600 dark:text-slate-400">
-                  Measures server response time. Good: ≤800ms, Needs Improvement: ≤1.8s, Poor: >1.8s
+                  Measures server response time. Good: ≤800ms, Needs Improvement: ≤1.8s, Poor: {'>'}1.8s
                 </p>
               </div>
             </div>

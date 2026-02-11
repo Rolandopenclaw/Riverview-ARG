@@ -209,3 +209,43 @@ Error: TEST: Global error boundary test - This error tests the global-error.tsx 
  ✓ Compiled in 254ms (1747 modules)
  ✓ Compiled in 490ms (1747 modules)
  ✓ Compiled in 146ms (1747 modules)
+ ✓ Compiled in 232ms (1747 modules)
+ ○ Compiling /counties/broward ...
+ ✓ Compiled /counties/broward in 788ms (4150 modules)
+ GET /counties/broward 200 in 1087ms
+ ✓ Compiled /favicon.ico in 199ms (2392 modules)
+ GET /favicon.ico 200 in 234ms
+ ○ Compiling /counties/okaloosa ...
+ ✓ Compiled /counties/okaloosa in 592ms (4200 modules)
+ GET /counties/okaloosa 200 in 687ms
+ ✓ Compiled in 154ms (1805 modules)
+ ⨯ SyntaxError: Unexpected non-whitespace character after JSON at position 361 (line 19 column 2)
+    at JSON.parse (<anonymous>)
+    at loadManifest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-manifest.js:36:25)
+    at loadManifestWithRetries (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js:40:51)
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js:84:100)
+    at async DevServer.findPageComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:714:36)
+    at async DevServer.findPageComponents (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  page: '/counties/okaloosa'
+}
+ ✓ Compiled /_not-found in 450ms (4189 modules)
+ GET /counties/okaloosa 200 in 25ms
+ ✓ Compiled in 244ms (1806 modules)
+ GET /counties/okaloosa?_rsc=1ju84 200 in 17ms
+ ✓ Compiled in 166ms (1806 modules)
+ GET /counties/okaloosa?_rsc=1ju84 200 in 116ms
+ ✓ Compiled in 327ms (1806 modules)
+ GET /counties/okaloosa?_rsc=1ju84 200 in 18ms

@@ -630,28 +630,28 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
                   <div className="bg-blue-50 rounded-lg p-6">
                     <p className="text-3xl font-bold text-blue-600 mb-2">
-                      {county.demographics.medianIncome}
+                      {getSafeFieldValue(county.demographics?.medianIncome, "N/A", "demographics.medianIncome")}
                     </p>
                     <p className="text-gray-700 font-medium">Median Income</p>
                   </div>
 
                   <div className="bg-blue-50 rounded-lg p-6">
                     <p className="text-3xl font-bold text-blue-600 mb-2">
-                      {county.demographics.medianHomeValue}
+                      {getSafeFieldValue(county.demographics?.medianHomeValue, "N/A", "demographics.medianHomeValue")}
                     </p>
                     <p className="text-gray-700 font-medium">Median Home Value</p>
                   </div>
 
                   <div className="bg-blue-50 rounded-lg p-6">
                     <p className="text-3xl font-bold text-blue-600 mb-2">
-                      {county.population.toLocaleString()}
+                      {county.population?.toLocaleString() || "N/A"}
                     </p>
                     <p className="text-gray-700 font-medium">County Population</p>
                   </div>
 
                   <div className="bg-blue-50 rounded-lg p-6">
                     <p className="text-3xl font-bold text-blue-600 mb-2">
-                      {county.geography.area}
+                      {getSafeFieldValue(county.geography?.area, "N/A", "geography.area")}
                     </p>
                     <p className="text-gray-700 font-medium">County Area</p>
                   </div>

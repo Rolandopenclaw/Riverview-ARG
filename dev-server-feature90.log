@@ -30,3 +30,10 @@ County not found in database: Manatee
 County not found in database: Monroe
 County not found in database: Collier
  GET /counties/miami-dade 200 in 622ms
+ ✓ Compiled /counties/alachua in 308ms (3477 modules)
+ GET /counties/alachua 200 in 420ms
+ ✓ Compiled /counties/brevard in 268ms (3479 modules)
+County not found in database: Osceola
+County not found in database: Indian River
+ GET /counties/brevard 200 in 342ms
+[?25h

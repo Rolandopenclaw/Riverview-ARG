@@ -37,7 +37,7 @@ const journey = [
   {
     icon: TrendingUp,
     title: "Real Estate Transition",
-    period: "Career Evolution", 
+    period: "Professional Evolution", 
     description: "Inspired by Rich Dad Poor Dad by Robert Kiyosaki, transitioned into real estate investing with a focus on helping homeowners and families reclaim value through ethical, transparent, and impactful investing."
   },
   {

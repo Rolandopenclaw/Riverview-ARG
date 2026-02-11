@@ -19,16 +19,18 @@ interface CourthouseImageProps {
  * Displays courthouse images with Next.js Image optimization and lazy loading.
  * Falls back to a placeholder if no image is provided.
  *
- * Features:
+ * Performance optimizations:
  * - Progressive image loading with blur-up effect
  * - Next.js Image optimization (WebP/AVIF formats)
- * - Lazy loading for performance
- * - Responsive sizing
+ * - Lazy loading for performance (except priority images)
+ * - Aspect ratio preservation to prevent CLS
+ * - Responsive sizing for different viewports
  * - Placeholder fallback with county name
  * - Loading skeleton with blur-up animation
  * - Error handling with graceful fallback
  * - Accessibility compliance with descriptive alt text
  * - fetchpriority for above-fold images
+ * - Async decoding for non-blocking rendering
  */
 export function CourthouseImage({
   src,
@@ -67,8 +69,8 @@ export function CourthouseImage({
   }
 
   return (
-    <div className={`relative overflow-hidden rounded-lg ${className}`}>
-      {/* Blur-up placeholder */}
+    <div className={`relative overflow-hidden rounded-lg ${className}`} style={{ aspectRatio: '16/9' }}>
+      {/* Blur-up placeholder - maintains aspect ratio to prevent CLS */}
       {isLoading && (
         <div
           className={`absolute inset-0 bg-gradient-to-br from-blue-100 to-blue-200 ${blurUpAnimation.loading} ${blurUpAnimation.placeholder}`}
@@ -95,6 +97,8 @@ export function CourthouseImage({
         }}
         priority={priority}
         fetchPriority={priority ? 'high' : 'auto'}
+        loading={priority ? 'eager' : 'lazy'}
+        decoding="async"
         onLoad={() => {
           // Small delay for smooth transition
           setTimeout(() => setIsLoading(false), 100)

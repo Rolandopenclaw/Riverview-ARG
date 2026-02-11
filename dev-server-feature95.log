@@ -1,0 +1,32 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3001
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1195ms
+ ✓ Compiled /src/middleware in 394ms (404 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 3.9s (3318 modules)
+ ✓ Compiled in 474ms (1118 modules)
+ GET /counties/alachua-county-fl 404 in 4347ms
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+(node:77763) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 2.9s (2223 modules)
+ GET /favicon.ico 200 in 2908ms
+ ○ Compiling /counties/miami-dade ...
+ ✓ Compiled /counties/miami-dade in 541ms (3503 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 811ms
+[?25h

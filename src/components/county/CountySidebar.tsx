@@ -4,15 +4,97 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Phone, CheckCircle, MapPin, FileText, Clock, DollarSign } from "lucide-react"
 import { RecentlyViewedCounties } from "./RecentlyViewedCounties"
+import { memo } from "react"
 
 interface CountySidebarProps {
   currentCountyId?: string
 }
 
+/**
+ * WhyChooseUs component - memoized to prevent unnecessary re-renders
+ */
+const WhyChooseUs = memo(function WhyChooseUs() {
+  return (
+    <div className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
+      <h4 className="text-sm font-bold text-gray-900 mb-4 uppercase tracking-wide">
+        Why Choose Us
+      </h4>
+      <div className="space-y-4">
+        <div className="flex items-start">
+          <DollarSign className="h-5 w-5 text-green-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
+          <div>
+            <p className="text-sm font-medium text-gray-900">No Upfront Fees</p>
+            <p className="text-xs text-gray-600">We only get paid when you do</p>
+          </div>
+        </div>
+        <div className="flex items-start">
+          <Clock className="h-5 w-5 text-blue-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
+          <div>
+            <p className="text-sm font-medium text-gray-900">Fast Processing</p>
+            <p className="text-xs text-gray-600">Most cases resolved in 60-90 days</p>
+          </div>
+        </div>
+        <div className="flex items-start">
+          <MapPin className="h-5 w-5 text-orange-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
+          <div>
+            <p className="text-sm font-medium text-gray-900">All Counties Covered</p>
+            <p className="text-xs text-gray-600">Serving multiple states</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+})
+
+/**
+ * RelatedResources component - memoized to prevent unnecessary re-renders
+ */
+const RelatedResources = memo(function RelatedResources() {
+  return (
+    <div className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
+      <h4 className="text-sm font-bold text-gray-900 mb-4 uppercase tracking-wide">
+        Related Resources
+      </h4>
+      <div className="space-y-3">
+        <Link
+          href="/services/surplus-recovery"
+          className="flex items-center text-sm text-gray-600 hover:text-blue-600 transition-colors"
+        >
+          <FileText className="h-4 w-4 mr-3 flex-shrink-0" aria-hidden="true" />
+          Our Recovery Services
+        </Link>
+        <Link
+          href="/counties"
+          className="flex items-center text-sm text-gray-600 hover:text-blue-600 transition-colors"
+        >
+          <MapPin className="h-4 w-4 mr-3 flex-shrink-0" aria-hidden="true" />
+          Browse All Counties
+        </Link>
+        <Link
+          href="/blog"
+          className="flex items-center text-sm text-gray-600 hover:text-blue-600 transition-colors"
+        >
+          <FileText className="h-4 w-4 mr-3 flex-shrink-0" aria-hidden="true" />
+          All Blog Articles
+        </Link>
+      </div>
+    </div>
+  )
+})
+
+/**
+ * CountySidebar component - optimized for performance
+ *
+ * Performance optimizations:
+ * - Memoized sub-components to prevent unnecessary re-renders
+ * - Content delivery network (CDN) ready with proper caching
+ * - Minimal JavaScript bundle size
+ * - Proper semantic HTML for accessibility and SEO
+ */
 export function CountySidebar({ currentCountyId }: CountySidebarProps) {
   return (
     <aside role="complementary" aria-label="County page sidebar" className="space-y-6 hidden lg:block">
-      {/* Primary CTA */}
+      {/* Primary CTA - sticky positioning for visibility */}
       <div className="sticky top-24">
         <div className="bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-lg p-6 shadow-lg">
           <div className="flex items-center mb-4">
@@ -44,68 +126,12 @@ export function CountySidebar({ currentCountyId }: CountySidebarProps) {
         </div>
       </div>
 
-      {/* Recently Viewed Counties */}
+      {/* Recently Viewed Counties - client-side only component */}
       <RecentlyViewedCounties currentCountyId={currentCountyId} />
 
-      {/* Quick Stats */}
-      <div className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
-        <h4 className="text-sm font-bold text-gray-900 mb-4 uppercase tracking-wide">
-          Why Choose Us
-        </h4>
-        <div className="space-y-4">
-          <div className="flex items-start">
-            <DollarSign className="h-5 w-5 text-green-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
-            <div>
-              <p className="text-sm font-medium text-gray-900">No Upfront Fees</p>
-              <p className="text-xs text-gray-600">We only get paid when you do</p>
-            </div>
-          </div>
-          <div className="flex items-start">
-            <Clock className="h-5 w-5 text-blue-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
-            <div>
-              <p className="text-sm font-medium text-gray-900">Fast Processing</p>
-              <p className="text-xs text-gray-600">Most cases resolved in 60-90 days</p>
-            </div>
-          </div>
-          <div className="flex items-start">
-            <MapPin className="h-5 w-5 text-orange-600 mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
-            <div>
-              <p className="text-sm font-medium text-gray-900">All Counties Covered</p>
-              <p className="text-xs text-gray-600">Serving multiple states</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Related Resources */}
-      <div className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
-        <h4 className="text-sm font-bold text-gray-900 mb-4 uppercase tracking-wide">
-          Related Resources
-        </h4>
-        <div className="space-y-3">
-          <Link
-            href="/services/surplus-recovery"
-            className="flex items-center text-sm text-gray-600 hover:text-blue-600 transition-colors"
-          >
-            <FileText className="h-4 w-4 mr-3 flex-shrink-0" aria-hidden="true" />
-            Our Recovery Services
-          </Link>
-          <Link
-            href="/counties"
-            className="flex items-center text-sm text-gray-600 hover:text-blue-600 transition-colors"
-          >
-            <MapPin className="h-4 w-4 mr-3 flex-shrink-0" aria-hidden="true" />
-            Browse All Counties
-          </Link>
-          <Link
-            href="/blog"
-            className="flex items-center text-sm text-gray-600 hover:text-blue-600 transition-colors"
-          >
-            <FileText className="h-4 w-4 mr-3 flex-shrink-0" aria-hidden="true" />
-            All Blog Articles
-          </Link>
-        </div>
-      </div>
+      {/* Memoized static components */}
+      <WhyChooseUs />
+      <RelatedResources />
     </aside>
   )
 }

@@ -4,27 +4,24 @@ import { useState } from 'react';
 import { Mail, Phone, MapPin, Send, Check, Loader2 } from 'lucide-react';
 
 interface FormData {
-  company_name: string;
-  contact_name: string;
+  name: string;
   email: string;
   phone: string;
-  requirements: string;
+  message: string;
 }
 
 interface FormErrors {
-  company_name?: string;
-  contact_name?: string;
+  name?: string;
   email?: string;
-  requirements?: string;
+  message?: string;
 }
 
 export default function ContactForm() {
   const [formData, setFormData] = useState<FormData>({
-    company_name: '',
-    contact_name: '',
+    name: '',
     email: '',
     phone: '',
-    requirements: '',
+    message: '',
   });
 
   const [errors, setErrors] = useState<FormErrors>({});
@@ -34,12 +31,8 @@ export default function ContactForm() {
   const validateForm = (): boolean => {
     const newErrors: FormErrors = {};
 
-    if (!formData.company_name.trim()) {
-      newErrors.company_name = 'Company name is required';
-    }
-
-    if (!formData.contact_name.trim()) {
-      newErrors.contact_name = 'Contact name is required';
+    if (!formData.name.trim()) {
+      newErrors.name = 'Name is required';
     }
 
     if (!formData.email.trim()) {
@@ -48,8 +41,8 @@ export default function ContactForm() {
       newErrors.email = 'Please enter a valid email address';
     }
 
-    if (!formData.requirements.trim()) {
-      newErrors.requirements = 'Please describe your requirements';
+    if (!formData.message.trim()) {
+      newErrors.message = 'Please enter a message';
     }
 
     setErrors(newErrors);
@@ -87,11 +80,10 @@ export default function ContactForm() {
       if (response.ok) {
         setIsSuccess(true);
         setFormData({
-          company_name: '',
-          contact_name: '',
+          name: '',
           email: '',
           phone: '',
-          requirements: '',
+          message: '',
         });
 
         // Reset success message after 5 seconds
@@ -187,47 +179,25 @@ export default function ContactForm() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
-                {/* Company Name */}
+                {/* Name */}
                 <div>
-                  <label htmlFor="company_name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                    Company Name *
+                  <label htmlFor="name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                    Full Name *
                   </label>
                   <input
                     type="text"
-                    id="company_name"
-                    value={formData.company_name}
-                    onChange={handleInputChange('company_name')}
+                    id="name"
+                    value={formData.name}
+                    onChange={handleInputChange('name')}
                     className={`w-full px-4 py-3 rounded-2xl bg-secondary/50 dark:bg-gray-700 dark:text-white border-2 transition-all duration-200 focus:outline-none focus:ring-2 ${
-                      errors.company_name
-                        ? 'border-red-500 focus:border-red-500 focus:ring-red-200'
-                        : 'border-gray-200 dark:border-gray-600 focus:border-[#001A33] focus:ring-[#001A33]/20'
-                    }`}
-                    placeholder="Your company name"
-                  />
-                  {errors.company_name && (
-                    <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.company_name}</p>
-                  )}
-                </div>
-
-                {/* Contact Name */}
-                <div>
-                  <label htmlFor="contact_name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                    Contact Name *
-                  </label>
-                  <input
-                    type="text"
-                    id="contact_name"
-                    value={formData.contact_name}
-                    onChange={handleInputChange('contact_name')}
-                    className={`w-full px-4 py-3 rounded-2xl bg-secondary/50 dark:bg-gray-700 dark:text-white border-2 transition-all duration-200 focus:outline-none focus:ring-2 ${
-                      errors.contact_name
+                      errors.name
                         ? 'border-red-500 focus:border-red-500 focus:ring-red-200'
                         : 'border-gray-200 dark:border-gray-600 focus:border-[#001A33] focus:ring-[#001A33]/20'
                     }`}
                     placeholder="Your full name"
                   />
-                  {errors.contact_name && (
-                    <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.contact_name}</p>
+                  {errors.name && (
+                    <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.name}</p>
                   )}
                 </div>
 
@@ -268,25 +238,25 @@ export default function ContactForm() {
                   />
                 </div>
 
-                {/* Requirements */}
+                {/* Message */}
                 <div>
-                  <label htmlFor="requirements" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                    Requirements *
+                  <label htmlFor="message" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                    Message *
                   </label>
                   <textarea
-                    id="requirements"
-                    value={formData.requirements}
-                    onChange={handleInputChange('requirements')}
+                    id="message"
+                    value={formData.message}
+                    onChange={handleInputChange('message')}
                     rows={5}
                     className={`w-full px-4 py-3 rounded-2xl bg-secondary/50 dark:bg-gray-700 dark:text-white border-2 transition-all duration-200 focus:outline-none focus:ring-2 resize-none ${
-                      errors.requirements
+                      errors.message
                         ? 'border-red-500 focus:border-red-500 focus:ring-red-200'
                         : 'border-gray-200 dark:border-gray-600 focus:border-[#001A33] focus:ring-[#001A33]/20'
                     }`}
-                    placeholder="Tell us about your requirements..."
+                    placeholder="Tell us about your surplus funds case..."
                   />
-                  {errors.requirements && (
-                    <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.requirements}</p>
+                  {errors.message && (
+                    <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.message}</p>
                   )}
                 </div>
 

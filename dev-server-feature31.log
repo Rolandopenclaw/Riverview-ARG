@@ -127,3 +127,19 @@ County not found in database: Chambers
 <w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
 <w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
 <w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+ GET / 404 in 8ms
+ GET / 404 in 5ms
+ GET /favicon.ico 404 in 5ms
+ GET / 404 in 13ms
+ GET / 404 in 10ms
+ GET / 404 in 12ms
+ GET / 404 in 13ms
+ GET / 404 in 12ms
+ GET / 404 in 9ms
+ GET / 404 in 4ms
+ GET / 404 in 8ms
+ GET / 404 in 12ms
+ GET / 404 in 14ms
+ GET / 404 in 13ms
+ GET / 404 in 13ms
+ GET / 404 in 14ms

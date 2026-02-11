@@ -1,0 +1,60 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1933ms
+ ✓ Compiled /src/middleware in 154ms (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 3.9s (3451 modules)
+ ✓ Compiled in 476ms (1184 modules)
+ GET / 200 in 4384ms
+(node:79765) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /api/recoveries/historical ...
+ ✓ Compiled /api/recoveries/historical in 2.5s (2290 modules)
+ ✓ Compiled (2344 modules)
+ GET /favicon.ico 200 in 2791ms
+ GET /api/recoveries/historical?limit=10 200 in 2417ms
+ GET /api/recoveries/historical?limit=10 200 in 2414ms
+ GET /api/recoveries/historical?limit=10 200 in 38ms
+ ✓ Compiled /contact in 231ms (3531 modules)
+ GET /contact 200 in 294ms
+ ✓ Compiled in 366ms (3545 modules)
+ GET /contact?_rsc=1rc55 200 in 42ms
+ ✓ Compiled in 297ms (3545 modules)
+ GET /contact?_rsc=1rc55 200 in 23ms
+ ✓ Compiled in 387ms (3545 modules)
+ GET /contact?_rsc=1rc55 200 in 25ms
+ ✓ Compiled in 277ms (3545 modules)
+ GET /contact?_rsc=1rc55 200 in 29ms
+ ✓ Compiled in 275ms (3545 modules)
+ GET /contact?_rsc=1rc55 200 in 27ms
+ ○ Compiling /counties/miami-dade ...
+ ✓ Compiled /counties/miami-dade in 853ms (3657 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 1045ms
+ ✓ Compiled in 370ms (3671 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /contact?_rsc=1rc55 200 in 34ms
+ GET /counties/miami-dade?_rsc=49wem 200 in 39ms
+ ✓ Compiled in 91ms (1228 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /contact?_rsc=1rc55 200 in 19ms
+ GET /counties/miami-dade?_rsc=49wem 200 in 24ms
+ ✓ Compiled in 137ms (1228 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /contact?_rsc=1rc55 200 in 22ms
+ GET /counties/miami-dade?_rsc=49wem 200 in 26ms
+ GET /contact 200 in 34ms

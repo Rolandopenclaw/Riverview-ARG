@@ -1,11 +1,11 @@
 /**
  * Contact Form API Endpoint
  *
- * POST /api/employer/contact
+ * POST /api/contact
  *
- * This endpoint receives employer contact form submissions,
- * validates the data, stores it in the PostgreSQL database,
- * and returns appropriate responses.
+ * This endpoint receives contact form submissions from individuals
+ * seeking surplus recovery services, validates the data, stores it
+ * in the PostgreSQL database, and returns appropriate responses.
  *
  * Feature #4: Create Contact Form API Endpoint
  */

@@ -37,3 +37,4 @@
 [Chat API] N8N webhook response: { status: 401, statusText: 'Unauthorized' }
 [Chat API] N8N webhook HTTP error: 401 Unauthorized
  POST /api/chat 401 in 1156ms
+[?25h

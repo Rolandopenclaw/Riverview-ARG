@@ -2,88 +2,174 @@
 > florida.riverviewassetsrecovery@0.1.0 dev
 > next dev
 
+ ⚠ Port 3000 is in use, trying 3001 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3000
+  - Local:        http://localhost:3001
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
 
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
-[@sentry/nextjs] DEPRECATION WARNING: It is recommended renaming your `sentry.client.config.ts` file, or moving its content to `instrumentation-client.ts`. When using Turbopack `sentry.client.config.ts` will no longer work. Read more about the `instrumentation-client.ts` file: https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client
- ✓ Ready in 1364ms
- ✓ Compiled /src/middleware in 379ms (404 modules)
+ ✓ Ready in 1160ms
+ ✓ Compiled /src/middleware in 160ms (404 modules)
  ○ Compiling / ...
- ✓ Compiled / in 3.4s (3463 modules)
-(node:32859) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+ ✓ Compiled / in 2.2s (3444 modules)
+ ✓ Compiled in 810ms (1185 modules)
+ GET / 200 in 2998ms
+(node:30753) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
- ✓ Compiled in 495ms (1190 modules)
- GET / 200 in 3948ms
- ○ Compiling /api/recoveries/historical ...
-<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
-<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
- ✓ Compiled /api/recoveries/historical in 3.2s (2321 modules)
- GET /api/recoveries/historical?limit=10 200 in 4729ms
- GET /api/recoveries/historical?limit=10 200 in 4671ms
- GET /api/recoveries/historical?limit=10 200 in 103ms
- GET / 200 in 169ms
- GET /api/recoveries/historical?limit=10 200 in 5064ms
- GET /api/recoveries/historical?limit=10 200 in 6831ms
- ✓ Compiled in 189ms (1190 modules)
- GET /?_rsc=r3yhw 200 in 19ms
- GET /?_rsc=r3yhw 200 in 19ms
- ✓ Compiled in 100ms (1190 modules)
- GET /?_rsc=r3yhw 200 in 13ms
- GET /?_rsc=r3yhw 200 in 14ms
- GET /?_rsc=r3yhw 200 in 78ms
- GET /?_rsc=r3yhw 200 in 79ms
- ✓ Compiled in 564ms (3844 modules)
- GET /?_rsc=r3yhw 200 in 583ms
- GET /?_rsc=r3yhw 200 in 583ms
- GET /?_rsc=r3yhw 200 in 10ms
- GET /?_rsc=r3yhw 200 in 10ms
- ✓ Compiled in 91ms (1190 modules)
- GET /?_rsc=r3yhw 200 in 12ms
- GET /?_rsc=r3yhw 200 in 12ms
- ✓ Compiled in 107ms (1190 modules)
- GET /?_rsc=r3yhw 200 in 14ms
- GET /?_rsc=r3yhw 200 in 15ms
- GET /?_rsc=r3yhw 200 in 33ms
- GET /?_rsc=r3yhw 200 in 82ms
- ✓ Compiled in 360ms (3844 modules)
- GET /?_rsc=r3yhw 200 in 24ms
- GET /?_rsc=r3yhw 200 in 24ms
- ○ Compiling /contact ...
- ✓ Compiled /contact in 1060ms (3603 modules)
- GET /contact 200 in 1313ms
- GET / 200 in 60ms
- ✓ Compiled /favicon.ico in 394ms (2382 modules)
- GET /favicon.ico 200 in 429ms
- ✓ Compiled /api/recoveries/historical in 193ms (2436 modules)
- GET /api/recoveries/historical?limit=10 200 in 833ms
- GET /api/recoveries/historical?limit=10 200 in 842ms
- ✓ Compiled /eligibility-checker in 363ms (3702 modules)
- GET /eligibility-checker 200 in 442ms
- ✓ Compiled /states/[slug] in 343ms (3734 modules)
- GET /states/north-carolina 200 in 854ms
- ✓ Compiled /faq in 498ms (3782 modules)
- GET /faq 200 in 562ms
- ✓ Compiled /api/contact in 273ms (2501 modules)
-[Contact API] Submission #253 created in 301ms { company: 'Individual', email: 'test@example.com' }
- POST /api/contact 200 in 598ms
- ✓ Compiled in 76ms (1283 modules)
- GET / 200 in 61ms
- GET /api/recoveries/historical?limit=10 200 in 412ms
- GET /api/recoveries/historical?limit=10 200 in 406ms
- GET /api/recoveries/historical?limit=10 200 in 73ms
- GET /eligibility-checker 200 in 28ms
- GET / 200 in 27ms
- GET /api/recoveries/historical?limit=10 200 in 2466ms
- GET /api/recoveries/historical?limit=10 200 in 2463ms
- GET / 200 in 25ms
- GET /favicon.ico 200 in 12ms
- GET /api/recoveries/historical?limit=10 200 in 194ms
- GET /api/recoveries/historical?limit=10 200 in 192ms
- GET /api/recoveries/historical?limit=10 200 in 210ms
- ⨯ Module not found: Error: Can't resolve './sentry.client.config.ts' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery'
-[?25h
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 1174ms (2291 modules)
+ GET /favicon.ico 200 in 1212ms
+ ⨯ ./src/components/analytics/PerformanceTracker.tsx
+Error: 
+  [31mx[0m the name `React` is defined multiple times
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/analytics/PerformanceTracker.tsx[0m:14:1]
+ [2m14[0m | 'use client';
+ [2m15[0m | 
+ [2m16[0m | import { useEffect } from 'react';
+ [2m17[0m | import React from 'react';
+    : [31;1m       ^^|^^[0m
+    :          [31;1m`-- [31;1mprevious definition of `React` here[0m[0m
+ [2m18[0m | import { initPerformanceTracking } from '@/lib/performance';
+ [2m19[0m | 
+ [2m20[0m | export function PerformanceTracker() {
+ [2m21[0m |   useEffect(() => {
+ [2m22[0m |     // Only track in client-side
+ [2m23[0m |     if (typeof window !== 'undefined') {
+ [2m24[0m |       // Initialize Core Web Vitals tracking
+ [2m25[0m |       initPerformanceTracking();
+ [2m26[0m | 
+ [2m27[0m |       // Log initialization in development
+ [2m28[0m |       if (process.env.NODE_ENV === 'development') {
+ [2m29[0m |         console.log('[Performance] Core Web Vitals tracking initialized');
+ [2m30[0m |       }
+ [2m31[0m |     }
+ [2m32[0m |   }, []);
+ [2m33[0m | 
+ [2m34[0m |   // This component doesn't render anything
+ [2m35[0m |   return null;
+ [2m36[0m | }
+ [2m37[0m | 
+ [2m38[0m | /**
+ [2m39[0m |  * Hook to access performance data
+ [2m40[0m |  *
+ [2m41[0m |  * Usage:
+ [2m42[0m |  * ```tsx
+ [2m43[0m |  * const { metrics, report, budgets } = usePerformanceData();
+ [2m44[0m |  * ```
+ [2m45[0m |  */
+ [2m46[0m | export function usePerformanceData() {
+ [2m47[0m |   const [data, setData] = React.useState({
+ [2m48[0m |     metrics: [] as any[],
+ [2m49[0m |     report: null as any,
+ [2m50[0m |     budgets: null as any,
+ [2m51[0m |   });
+ [2m52[0m | 
+ [2m53[0m |   useEffect(() => {
+ [2m54[0m |     // Import dynamically to avoid SSR issues
+ [2m55[0m |     import('@/lib/performance').then(({ getPerformanceData }) => {
+ [2m56[0m |       setData(getPerformanceData());
+ [2m57[0m |     });
+ [2m58[0m |   }, []);
+ [2m59[0m | 
+ [2m60[0m |   return data;
+ [2m61[0m | }
+ [2m62[0m | 
+ [2m63[0m | // Import React for the hook
+ [2m64[0m | import React from 'react';
+    : [33;1m       ^^|^^[0m
+    :          [33;1m`-- [33;1m`React` redefined here[0m[0m
+    `----
+
+Import trace for requested module:
+./src/components/analytics/PerformanceTracker.tsx
+ ✓ Compiled in 202ms (1185 modules)
+ ✓ Compiled / in 453ms (2259 modules)
+ ⨯ Error: Invariant: missing bootstrap script. This is a bug in Next.js
+    at rR (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:39:2277)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:39:25591
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/trace/tracer.js:191:62
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/trace/tracer.js:140:36
+    at NoopContextManager.with (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/context/NoopContextManager.js:25:19)
+    at ContextAPI.with (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/api/context.js:60:46)
+    at NoopTracer.startActiveSpan (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/trace/NoopTracer.js:65:31)
+    at ProxyTracer.startActiveSpan (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/trace/ProxyTracer.js:36:24)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/trace/tracer.js:122:103
+    at NoopContextManager.with (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/context/NoopContextManager.js:25:19)
+    at ContextAPI.with (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/@opentelemetry/api/build/src/api/context.js:60:46)
+    at NextTracerImpl.trace (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/trace/tracer.js:122:28)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/trace/tracer.js:191:31
+    at r3 (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:41:1678)
+    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1427:30)
+    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28) {
+  page: '/'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1105ms (4026 modules)
+ GET / 500 in 2209ms
+[Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'
+}
+[Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/4.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/4.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/4.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/4.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/4.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/4.pack.gz'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/1.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/pages'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/pages/_error' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/pages/_error.js', but to 'Error: Can't resolve '../../../../.next/server/pages/_error' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/pages/_error (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/pages/_error.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/pages/_app' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/pages/_app.js', but to 'Error: Can't resolve '../../../../.next/server/pages/_app' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/pages/_app (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/pages/_app.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+ ✓ Compiled in 1727ms (1741 modules)
+ ✓ Compiled in 1484ms (1790 modules)
+ ✓ Compiled in 626ms (1741 modules)
+ ✓ Compiled in 470ms (1741 modules)

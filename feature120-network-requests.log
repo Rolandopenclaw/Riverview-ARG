@@ -1,0 +1,5 @@
+[POST] http://localhost:3002/monitoring?o=0&p=0 => [401] Unauthorized
+[GET] http://localhost:3002/api/recoveries/historical?limit=10 => [200] OK
+[GET] http://localhost:3002/api/recoveries/historical?limit=10 => [200] OK
+[GET] http://localhost:3002/api/recoveries/historical?limit=10 => [200] OK
+[POST] http://localhost:3002/monitoring?o=0&p=0 => [401] Unauthorized

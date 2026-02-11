@@ -1,0 +1,6 @@
+[    5386ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[    5387ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[    5387ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[   14590ms] [WARNING] [JavaScript Warning: "The resource at “http://localhost:3003/_next/static/media/4473ecc91f70f139-s.p.woff” preloaded with link preload was not used within a few seconds. Make sure all attributes of the preload tag are set correctly." {file: "http://localhost:3003/" line: 0}] @ http://localhost:3003/:0
+[   20560ms] [ERROR] Chat error: Error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37
+[   92290ms] [WARNING] [JavaScript Warning: "The resource at “http://localhost:3003/_next/static/media/4473ecc91f70f139-s.p.woff” preloaded with link preload was not used within a few seconds. Make sure all attributes of the preload tag are set correctly." {file: "http://localhost:3003/" line: 0}] @ http://localhost:3003/:0

@@ -1,0 +1,13 @@
+[GET] http://localhost:3000/faq => [200] OK
+[GET] http://localhost:3000/_next/static/media/4473ecc91f70f139-s.p.woff => [200] OK
+[GET] http://localhost:3000/_next/static/css/app/layout.css?v=1770788524613 => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/webpack.js?v=1770788524613 => [200] OK
+[GET] http://localhost:3000/_next/static/chunks/main-app.js?v=1770788524613 => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/app-pages-internals.js => [200] OK
+[GET] http://localhost:3000/_next/static/chunks/app/faq/page.js => [200] OK
+[GET] http://localhost:3000/_next/static/chunks/app/layout.js => [200] OK
+[GET] http://localhost:3000/_next/static/chunks/app/template.js => [200] OK
+[GET] http://localhost:3000/_next/static/chunks/app/not-found.js => [200] OK
+[GET] http://localhost:3000/_next/static/chunks/app/global-error.js => [200] OK
+[GET] http://localhost:3000/_next/static/css/app/layout.css?v=1770788524613 => [404] Not Found
+[GET] http://localhost:3000/_next/static/chunks/main-app.js?v=1770788524613 => [404] Not Found

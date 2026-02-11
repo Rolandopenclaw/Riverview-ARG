@@ -1,4 +1,5 @@
-Total messages: 6 (Errors: 1, Warnings: 2)
-Returning 1 messages for level "error"
+Total messages: 5 (Errors: 2, Warnings: 1)
+Returning 2 messages for level "error"
 
-[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/faq/page.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/faq" line: 0}] @ http://localhost:3000/faq:0
+[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/css/app/layout.css?v=1770788524613” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/faq" line: 0}] @ http://localhost:3000/faq:0
+[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/main-app.js?v=1770788524613” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/faq" line: 0}] @ http://localhost:3000/faq:0

@@ -1,0 +1,198 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3001
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1204ms
+ ✓ Compiled /src/middleware in 422ms (404 modules)
+ ○ Compiling /test-error-boundary ...
+ ✓ Compiled /test-error-boundary in 3.5s (3333 modules)
+ ✓ Compiled in 503ms (1125 modules)
+ GET /test-error-boundary 200 in 4008ms
+(node:37729) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /favicon.ico ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled /favicon.ico in 3.7s (2231 modules)
+ GET /favicon.ico 200 in 3713ms
+ ✓ Compiled in 1310ms (1125 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 594ms (3436 modules)
+ GET / 200 in 863ms
+ ✓ Compiled in 182ms (1191 modules)
+ ✓ Compiled in 631ms (3840 modules)
+ ✓ Compiled /test-global-error in 322ms (3440 modules)
+ ⨯ src/app/test-global-error/page.tsx (11:7) @ eval
+ ⨯ Error: TEST: Global error boundary test - This error tests the global-error.tsx file.
+    at eval (./src/app/test-global-error/page.tsx:26:7)
+    at (rsc)/./src/app/test-global-error/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/test-global-error/page.js:537:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at async Promise.all (index 0)
+    at async Promise.all (index 0)
+digest: "4006838376"
+[0m [90m  9 |[39m[0m
+[0m [90m 10 |[39m [90m// This will throw an error during server-side rendering[39m[0m
+[0m[31m[1m>[22m[39m[90m 11 |[39m [36mthrow[39m [36mnew[39m [33mError[39m([32m"TEST: Global error boundary test - This error tests the global-error.tsx file."[39m)[0m
+[0m [90m    |[39m       [31m[1m^[22m[39m[0m
+[0m [90m 12 |[39m[0m
+[0m [90m 13 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mTestGlobalErrorPage[39m() {[0m
+[0m [90m 14 |[39m   [36mreturn[39m ([0m
+ ⨯ src/app/test-global-error/page.tsx (11:7) @ eval
+ ⨯ Error: TEST: Global error boundary test - This error tests the global-error.tsx file.
+    at eval (./src/app/test-global-error/page.tsx:26:7)
+    at (rsc)/./src/app/test-global-error/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/test-global-error/page.js:537:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at async Promise.all (index 0)
+    at async Promise.all (index 0)
+digest: "4006838376"
+[0m [90m  9 |[39m[0m
+[0m [90m 10 |[39m [90m// This will throw an error during server-side rendering[39m[0m
+[0m[31m[1m>[22m[39m[90m 11 |[39m [36mthrow[39m [36mnew[39m [33mError[39m([32m"TEST: Global error boundary test - This error tests the global-error.tsx file."[39m)[0m
+[0m [90m    |[39m       [31m[1m^[22m[39m[0m
+[0m [90m 12 |[39m[0m
+[0m [90m 13 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mTestGlobalErrorPage[39m() {[0m
+[0m [90m 14 |[39m   [36mreturn[39m ([0m
+ ⨯ src/app/test-global-error/page.tsx (11:7) @ eval
+ ⨯ Error: TEST: Global error boundary test - This error tests the global-error.tsx file.
+    at eval (./src/app/test-global-error/page.tsx:26:7)
+    at (rsc)/./src/app/test-global-error/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/test-global-error/page.js:537:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+digest: "3457023274"
+[0m [90m  9 |[39m[0m
+[0m [90m 10 |[39m [90m// This will throw an error during server-side rendering[39m[0m
+[0m[31m[1m>[22m[39m[90m 11 |[39m [36mthrow[39m [36mnew[39m [33mError[39m([32m"TEST: Global error boundary test - This error tests the global-error.tsx file."[39m)[0m
+[0m [90m    |[39m       [31m[1m^[22m[39m[0m
+[0m [90m 12 |[39m[0m
+[0m [90m 13 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mTestGlobalErrorPage[39m() {[0m
+[0m [90m 14 |[39m   [36mreturn[39m ([0m
+Error: TEST: Global error boundary test - This error tests the global-error.tsx file.
+    at eval (webpack-internal:///(rsc)/./src/app/test-global-error/page.tsx:26:7)
+    at (rsc)/./src/app/test-global-error/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/test-global-error/page.js:537:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at async e7 (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:396972)
+    at async tS (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:400486)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401047)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401178)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401178)
+    at async tO (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:36:2320)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:36:2989 {
+  digest: '3457023274'
+}
+ ⨯ src/app/test-global-error/page.tsx (11:7) @ eval
+ ⨯ Error: TEST: Global error boundary test - This error tests the global-error.tsx file.
+    at eval (webpack-internal:///(rsc)/./src/app/test-global-error/page.tsx:26:7)
+    at (rsc)/./src/app/test-global-error/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/test-global-error/page.js:537:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at async e7 (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:396972)
+    at async tS (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:400486)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401047)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401178)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401178)
+    at async tO (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:36:2320)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:36:2989 {
+  digest: '3457023274',
+  page: '/test-global-error'
+}
+[0m [90m  9 |[39m[0m
+[0m [90m 10 |[39m [90m// This will throw an error during server-side rendering[39m[0m
+[0m[31m[1m>[22m[39m[90m 11 |[39m [36mthrow[39m [36mnew[39m [33mError[39m([32m"TEST: Global error boundary test - This error tests the global-error.tsx file."[39m)[0m
+[0m [90m    |[39m       [31m[1m^[22m[39m[0m
+[0m [90m 12 |[39m[0m
+[0m [90m 13 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mTestGlobalErrorPage[39m() {[0m
+[0m [90m 14 |[39m   [36mreturn[39m ([0m
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 816ms (4036 modules)
+ GET /test-global-error 500 in 1303ms
+ ✓ Compiled in 306ms (1748 modules)
+ ⨯ src/app/test-global-error/page.tsx (11:7) @ eval
+ ⨯ Error: TEST: Global error boundary test - This error tests the global-error.tsx file.
+    at eval (./src/app/test-global-error/page.tsx:26:7)
+    at (rsc)/./src/app/test-global-error/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/test-global-error/page.js:537:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at async Promise.all (index 0)
+    at async Promise.all (index 0)
+digest: "4006838376"
+[0m [90m  9 |[39m[0m
+[0m [90m 10 |[39m [90m// This will throw an error during server-side rendering[39m[0m
+[0m[31m[1m>[22m[39m[90m 11 |[39m [36mthrow[39m [36mnew[39m [33mError[39m([32m"TEST: Global error boundary test - This error tests the global-error.tsx file."[39m)[0m
+[0m [90m    |[39m       [31m[1m^[22m[39m[0m
+[0m [90m 12 |[39m[0m
+[0m [90m 13 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mTestGlobalErrorPage[39m() {[0m
+[0m [90m 14 |[39m   [36mreturn[39m ([0m
+ ⨯ src/app/test-global-error/page.tsx (11:7) @ eval
+ ⨯ Error: TEST: Global error boundary test - This error tests the global-error.tsx file.
+    at eval (./src/app/test-global-error/page.tsx:26:7)
+    at (rsc)/./src/app/test-global-error/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/test-global-error/page.js:537:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at async Promise.all (index 0)
+    at async Promise.all (index 0)
+digest: "4006838376"
+[0m [90m  9 |[39m[0m
+[0m [90m 10 |[39m [90m// This will throw an error during server-side rendering[39m[0m
+[0m[31m[1m>[22m[39m[90m 11 |[39m [36mthrow[39m [36mnew[39m [33mError[39m([32m"TEST: Global error boundary test - This error tests the global-error.tsx file."[39m)[0m
+[0m [90m    |[39m       [31m[1m^[22m[39m[0m
+[0m [90m 12 |[39m[0m
+[0m [90m 13 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mTestGlobalErrorPage[39m() {[0m
+[0m [90m 14 |[39m   [36mreturn[39m ([0m
+ ⨯ src/app/test-global-error/page.tsx (11:7) @ eval
+ ⨯ Error: TEST: Global error boundary test - This error tests the global-error.tsx file.
+    at eval (./src/app/test-global-error/page.tsx:26:7)
+    at (rsc)/./src/app/test-global-error/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/test-global-error/page.js:537:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+digest: "3457023274"
+[0m [90m  9 |[39m[0m
+[0m [90m 10 |[39m [90m// This will throw an error during server-side rendering[39m[0m
+[0m[31m[1m>[22m[39m[90m 11 |[39m [36mthrow[39m [36mnew[39m [33mError[39m([32m"TEST: Global error boundary test - This error tests the global-error.tsx file."[39m)[0m
+[0m [90m    |[39m       [31m[1m^[22m[39m[0m
+[0m [90m 12 |[39m[0m
+[0m [90m 13 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mTestGlobalErrorPage[39m() {[0m
+[0m [90m 14 |[39m   [36mreturn[39m ([0m
+Error: TEST: Global error boundary test - This error tests the global-error.tsx file.
+    at eval (webpack-internal:///(rsc)/./src/app/test-global-error/page.tsx:26:7)
+    at (rsc)/./src/app/test-global-error/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/test-global-error/page.js:537:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at async e7 (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:396972)
+    at async tS (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:400486)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401047)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401178)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401178)
+    at async tO (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:36:2320)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:36:2989 {
+  digest: '3457023274'
+}
+ ⨯ src/app/test-global-error/page.tsx (11:7) @ eval
+ ⨯ Error: TEST: Global error boundary test - This error tests the global-error.tsx file.
+    at eval (webpack-internal:///(rsc)/./src/app/test-global-error/page.tsx:26:7)
+    at (rsc)/./src/app/test-global-error/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/test-global-error/page.js:537:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at async e7 (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:396972)
+    at async tS (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:400486)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401047)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401178)
+    at async tw (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:35:401178)
+    at async tO (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:36:2320)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:36:2989 {
+  digest: '3457023274',
+  page: '/test-global-error'
+}
+[0m [90m  9 |[39m[0m
+[0m [90m 10 |[39m [90m// This will throw an error during server-side rendering[39m[0m
+[0m[31m[1m>[22m[39m[90m 11 |[39m [36mthrow[39m [36mnew[39m [33mError[39m([32m"TEST: Global error boundary test - This error tests the global-error.tsx file."[39m)[0m
+[0m [90m    |[39m       [31m[1m^[22m[39m[0m
+[0m [90m 12 |[39m[0m
+[0m [90m 13 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mTestGlobalErrorPage[39m() {[0m
+[0m [90m 14 |[39m   [36mreturn[39m ([0m
+ GET /test-global-error 500 in 116ms
+ ○ Compiling /test-error-boundary ...
+ ✓ Compiled /test-error-boundary in 774ms (2310 modules)
+ GET /test-error-boundary 200 in 853ms
+ ✓ Compiled in 931ms (4390 modules)

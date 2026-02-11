@@ -51,3 +51,155 @@ County not found in database: Martin
 County not found in database: Hendry
 County not found in database: Glades
  GET /counties/palm-beach?_rsc=te0f5 200 in 13ms
+ ✓ Compiled in 154ms (1242 modules)
+ ✓ Compiled in 1204ms (4031 modules)
+ ✓ Compiled /test-components-155-156 in 260ms (3635 modules)
+ GET /test-components-155-156 200 in 334ms
+ GET /test-components-155-156 200 in 18ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'call')
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at eval (webpack-internal:///(rsc)/./node_modules/next/dist/build/webpack/loaders/next-app-loader.js?name=app%2Ffavicon.ico%2Froute&page=%2Ffavicon.ico%2Froute&appPaths=&pagePath=private-next-app-dir%2Ffavicon.ico&appDir=%2FUsers%2Fchrisnjonjo%2FDocuments%2Friverview-assets-recovery%2Fsrc%2Fapp&pageExtensions=tsx&pageExtensions=ts&pageExtensions=jsx&pageExtensions=js&rootDir=%2FUsers%2Fchrisnjonjo%2FDocuments%2Friverview-assets-recovery&isDev=true&tsconfigPath=tsconfig.json&basePath=&assetPrefix=&nextConfigOutput=&preferredRegion=&middlewareConfig=e30%3D!:10:121)
+    at (rsc)/./node_modules/next/dist/build/webpack/loaders/next-app-loader.js?name=app%2Ffavicon.ico%2Froute&page=%2Ffavicon.ico%2Froute&appPaths=&pagePath=private-next-app-dir%2Ffavicon.ico&appDir=%2FUsers%2Fchrisnjonjo%2FDocuments%2Friverview-assets-recovery%2Fsrc%2Fapp&pageExtensions=tsx&pageExtensions=ts&pageExtensions=jsx&pageExtensions=js&rootDir=%2FUsers%2Fchrisnjonjo%2FDocuments%2Friverview-assets-recovery&isDev=true&tsconfigPath=tsconfig.json&basePath=&assetPrefix=&nextConfigOutput=&preferredRegion=&middlewareConfig=e30%3D! (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/favicon.ico/route.js:42:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at __webpack_exec__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/favicon.ico/route.js:62:39)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/favicon.ico/route.js:63:114
+    at __webpack_require__.X (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:171:21)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/favicon.ico/route.js:63:47
+    at Object.<anonymous> (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/favicon.ico/route.js:66:3)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js:109:84)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js:103:84
+    at async loadComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:714:36)
+    at async DevServer.findPageComponents (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  page: '/favicon.ico'
+}
+ GET /favicon.ico 500 in 21ms
+ ✓ Compiled /_not-found in 411ms (3636 modules)
+ GET /states/florida/counties/broward 404 in 456ms
+ GET /_next/static/css/app/layout.css?v=1770852630608 404 in 23ms
+ GET /_next/static/chunks/main-app.js?v=1770852630608 404 in 23ms
+ GET /test-components-155-156 404 in 24ms
+ GET /_next/static/css/app/layout.css?v=1770852635975 404 in 14ms
+ GET /_next/static/chunks/main-app.js?v=1770852635975 404 in 13ms
+ GET /test-components-155-156 404 in 22ms
+ GET /_next/static/css/app/layout.css?v=1770852637834 404 in 15ms
+ GET /_next/static/chunks/main-app.js?v=1770852637834 404 in 14ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1154ms (4232 modules)
+ GET /test-components-155-156 404 in 1215ms
+ GET /test-components-155-156 404 in 59ms
+ GET /test-components-155-156 404 in 21ms
+ GET /test-components-155-156?refresh=1 404 in 19ms
+ GET /favicon.ico 404 in 7ms
+ GET /test-components-155-156 404 in 36ms
+ GET /test-components-155-156 404 in 29ms
+ GET /test-components-155-156 404 in 25ms
+ GET /test-components-155-156 404 in 18ms
+ GET /test-components-155-156 404 in 31ms
+ GET /test-components-155-156 404 in 31ms
+ GET /test-components-155-156 404 in 21ms
+ GET /test-components-155-156 404 in 27ms
+ GET /test-components-155-156 404 in 30ms
+ GET /test-components-155-156 404 in 30ms
+ GET /test-components-155-156 404 in 32ms
+ GET /test-components-155-156 404 in 17ms
+ GET /test-components-155-156 404 in 30ms
+ GET /test-components-155-156 404 in 19ms
+ GET /test-components-155-156 404 in 34ms
+ GET /test-components-155-156 404 in 22ms
+ GET /test-components-155-156 404 in 16ms
+ GET /test-components-155-156 404 in 17ms
+ GET /test-components-155-156 404 in 31ms
+ GET /test-components-155-156 404 in 105ms
+ GET /test-components-155-156 404 in 17ms
+ GET /test-components-155-156 404 in 25ms
+ GET /test-components-155-156 404 in 28ms
+ GET /test-components-155-156 404 in 16ms
+ GET /test-components-155-156 404 in 30ms
+ GET /test-components-155-156 404 in 28ms
+ GET /test-components-155-156 404 in 27ms
+ GET /test-components-155-156 404 in 34ms
+ GET /test-components-155-156 404 in 27ms
+ GET /test-components-155-156 404 in 29ms
+ GET /test-components-155-156 404 in 18ms
+ GET /test-components-155-156 404 in 19ms
+ GET /test-components-155-156 404 in 30ms
+ GET /test-components-155-156 404 in 16ms
+ GET /test-components-155-156 404 in 31ms
+ GET /test-components-155-156 404 in 29ms
+ GET /test-components-155-156 404 in 18ms
+ GET / 200 in 42ms
+ GET /favicon.ico 200 in 14ms
+ ○ Compiling /api/recoveries/historical ...
+ ✓ Compiled /api/recoveries/historical in 843ms (2501 modules)
+ GET /test-components-155-156 200 in 991ms
+ GET /test-components-155-156 200 in 17ms
+ GET /api/recoveries/historical?limit=10 200 in 1388ms
+ GET /api/recoveries/historical?limit=10 200 in 1385ms
+ ✓ Compiled in 1252ms (4298 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/6341ed57f685aa39.webpack.hot-update.json 404 in 63ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/6341ed57f685aa39.webpack.hot-update.json 404 in 78ms
+ GET / 200 in 43ms
+ GET /test-components-155-156 200 in 46ms
+ GET /api/recoveries/historical?limit=10 200 in 131ms
+ GET /api/recoveries/historical?limit=10 200 in 145ms
+ GET /test-components-155-156 200 in 20ms
+ ✓ Compiled /api/chat in 311ms (2501 modules)
+[Chat API] Received message: { sessionId: 'session_1770852724924_i4zfasgia', messageLength: 43 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 989ms
+ ✓ Compiled in 1336ms (4688 modules)
+ GET /?_rsc=r3yhw 200 in 771ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/88f0e75f076af7f7.webpack.hot-update.json 404 in 756ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/88f0e75f076af7f7.webpack.hot-update.json 404 in 755ms
+ GET /test-components-155-156?_rsc=1hf9w 200 in 782ms
+ GET / 200 in 66ms
+ GET /test-components-155-156?_rsc=1hf9w 200 in 65ms
+ GET /test-components-155-156 200 in 77ms
+ ✓ Compiled /_error in 267ms (4286 modules)
+ GET /api/recoveries/historical?limit=10 404 in 289ms
+ GET /api/recoveries/historical?limit=10 404 in 289ms
+ ✓ Compiled in 979ms (4271 modules)
+ GET /?_rsc=r3yhw 200 in 54ms
+ POST /api/chat 404 in 17ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 1246ms (4630 modules)
+ GET / 200 in 63ms
+ ✓ Compiled /api/recoveries/historical in 196ms (2472 modules)
+ GET /api/recoveries/historical?limit=10 200 in 370ms
+ GET /api/recoveries/historical?limit=10 200 in 377ms
+ GET / 200 in 81ms
+ ✓ Compiled /favicon.ico in 418ms (2497 modules)
+ GET /favicon.ico 200 in 455ms
+ GET /api/recoveries/historical?limit=10 200 in 188ms
+ GET /api/recoveries/historical?limit=10 200 in 195ms

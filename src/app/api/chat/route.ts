@@ -97,6 +97,9 @@ export async function POST(request: NextRequest) {
     console.log('[Chat API] Sending request to N8N webhook:', {
       url: N8N_WEBHOOK_URL,
       hasAuth: !!headers.Authorization,
+      username: N8N_USERNAME || 'NOT_SET',
+      passwordLength: N8N_PASSWORD?.length || 0,
+      authHeader: headers.Authorization?.substring(0, 20) + '...',
     });
 
     // Forward request to N8N webhook with timeout

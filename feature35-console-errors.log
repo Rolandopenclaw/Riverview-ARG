@@ -1,0 +1,7 @@
+Total messages: 27 (Errors: 4, Warnings: 4)
+Returning 4 messages for level "error"
+
+[ERROR] HTTP error response: 403 Authorization data is wrong! @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37
+[ERROR] Chat API error: Error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37
+[ERROR] HTTP error response: 403 Authorization data is wrong! @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37
+[ERROR] Chat API error: Error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37

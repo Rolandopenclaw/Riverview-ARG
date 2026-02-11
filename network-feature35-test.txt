@@ -1,0 +1,4 @@
+[GET] http://localhost:3000/ => [404] Not Found
+[POST] http://localhost:3000/monitoring?o=0&p=0 => [401] Unauthorized
+[POST] http://localhost:3000/monitoring?o=0&p=0 => [401] Unauthorized
+[POST] http://localhost:3000/api/chat => [404] Not Found

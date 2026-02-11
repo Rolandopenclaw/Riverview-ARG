@@ -1,4 +1,0 @@
-Total messages: 24 (Errors: 1, Warnings: 4)
-Returning 1 messages for level "error"
-
-[ERROR] Chat error: Error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37

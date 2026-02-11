@@ -1,0 +1,182 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1225ms
+ ✓ Compiled /src/middleware in 412ms (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 3.5s (3453 modules)
+ ✓ Compiled in 493ms (1185 modules)
+(node:46683) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ GET / 200 in 4070ms
+ ○ Compiling /api/recoveries/historical ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/0.pack.gz_' -> '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/0.pack.gz'
+ ✓ Compiled /api/recoveries/historical in 3.2s (2316 modules)
+ GET /api/recoveries/historical?limit=10 200 in 3342ms
+ GET /api/recoveries/historical?limit=10 200 in 3347ms
+ ✓ Compiled /api/chat in 282ms (2318 modules)
+[Chat API] Received message: { sessionId: 'session_1770853038828_ioizzcdsq', messageLength: 26 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true,
+  username: 'riverview_chat_bot',
+  passwordLength: 30,
+  authHeader: 'Basic cml2ZXJ2aWV3X2...'
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 816ms
+ ✓ Compiled /_not-found in 369ms (3492 modules)
+ POST /api/chat 404 in 564ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/52af7087a7efeda9.webpack.hot-update.json 404 in 170ms
+ ✓ Compiled in 1586ms (3506 modules)
+ GET / 200 in 1747ms
+ GET /_next/static/chunks/main-app.js?v=1770853110690 404 in 50ms
+ ✓ Compiled in 1358ms (3506 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 913ms (4088 modules)
+ GET / 404 in 969ms
+ ✓ Compiled in 1196ms (4461 modules)
+ ○ Compiling /test-layout-features ...
+ ✓ Compiled /test-layout-features in 1079ms (4061 modules)
+ GET /test-layout-features 200 in 1351ms
+ GET /lib/faq-accordion.js 404 in 30ms
+ ✓ Compiled /favicon.ico in 254ms (2361 modules)
+ GET /favicon.ico 200 in 287ms
+ GET /lib/faq-accordion.js 404 in 57ms
+ GET /test-layout-features 404 in 37ms
+ GET /test-layout-features 404 in 24ms
+ GET / 200 in 61ms
+ GET /favicon.ico 200 in 8ms
+ ✓ Compiled /api/recoveries/historical in 260ms (2390 modules)
+ GET /api/recoveries/historical?limit=10 200 in 428ms
+ GET /api/recoveries/historical?limit=10 200 in 439ms
+ ✓ Compiled /states/[slug] in 497ms (4155 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/0891850c21c0b86d.webpack.hot-update.json 404 in 90ms
+ GET /test-layout-features 200 in 27ms
+ GET /states/florida 200 in 1019ms
+ ✓ Compiled in 176ms (1744 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 526ms (4155 modules)
+ GET /test-layout-features 404 in 15ms
+ GET /states/florida 404 in 14ms
+ GET /test-layout-features 404 in 12ms
+ GET /states/florida 404 in 10ms
+ GET /test-layout-features 404 in 14ms
+ GET /states/florida 404 in 10ms
+ GET /test-layout-features 404 in 21ms
+ GET /states/florida 404 in 17ms
+ GET /test-layout-features 404 in 19ms
+ GET /states/florida 404 in 17ms
+ GET /test-layout-features 404 in 19ms
+ GET /states/florida 404 in 17ms
+ GET /test-layout-features 404 in 19ms
+ GET /states/florida 404 in 14ms
+ ○ Compiling /counties/miami-dade ...
+ ✓ Compiled /counties/miami-dade in 714ms (4297 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /test-layout-features 200 in 716ms
+ GET /counties/miami-dade 200 in 1033ms
+ GET /states/florida 200 in 710ms
+ GET /test-layout-features 200 in 30ms
+ GET /states/florida 200 in 30ms
+ ⨯ Failed to generate static paths for /states/[slug]:
+Error: Cannot find module './vendor-chunks/@opentelemetry.js'
+Require stack:
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/page.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/static-paths-worker.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/jest-worker/processChild.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1420:15)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16) {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/page.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/static-paths-worker.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/jest-worker/processChild.js'
+  ]
+}
+ ⨯ Failed to generate static paths for /states/[slug]:
+Error: Cannot find module './vendor-chunks/@opentelemetry.js'
+Require stack:
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/page.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/static-paths-worker.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/jest-worker/processChild.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1420:15)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16) {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/page.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/static-paths-worker.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/jest-worker/processChild.js'
+  ]
+}
+ GET /_next/static/css/app/layout.css?v=1770853207482 404 in 35ms
+ GET /_next/static/chunks/main-app.js?v=1770853207482 404 in 34ms
+ GET /_next/static/css/app/layout.css?v=1770853207485 404 in 28ms
+ GET /_next/static/chunks/main-app.js?v=1770853207485 404 in 18ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 28ms
+ GET /_next/static/css/app/layout.css?v=1770853208660 404 in 12ms
+ GET /_next/static/chunks/main-app.js?v=1770853208660 404 in 12ms
+ GET /test-layout-features 200 in 16ms
+ GET /_next/static/chunks/main-app.js?v=1770853210779 404 in 22ms
+ GET /_next/static/css/app/layout.css?v=1770853210779 404 in 25ms
+ ✓ Compiled in 658ms (4311 modules)
+ ✓ Compiled in 189ms (1801 modules)
+ ✓ Compiled in 707ms (4701 modules)
+ GET /states/texas 404 in 7ms
+ GET /states/texas 404 in 7ms
+ GET /states/california 404 in 4ms
+ GET /states/california 404 in 6ms
+ GET /states/california 404 in 13ms
+ GET /states/california 404 in 12ms
+ GET /states/california 404 in 6ms

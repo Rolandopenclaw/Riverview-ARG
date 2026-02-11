@@ -1,7 +1,0 @@
-[GET] http://localhost:3000/api/geolocation => [FAILED] NS_BINDING_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] NS_BINDING_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] NS_BINDING_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] NS_BINDING_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] NS_BINDING_ABORTED
-[GET] http://localhost:3000/api/geolocation => [FAILED] NS_BINDING_ABORTED
-[POST] http://localhost:3000/api/chat => [200] OK

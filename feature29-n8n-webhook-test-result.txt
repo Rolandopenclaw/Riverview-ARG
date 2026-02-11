@@ -1,5 +1,0 @@
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   103    0    28  100    75     59    159 --:--:-- --:--:-- --:--:--   220
-Authorization data is wrong!
-HTTP Status: 403

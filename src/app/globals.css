@@ -2155,3 +2155,355 @@
   height: 2rem; /* 32px */
 }
 
+/* ==========================================================================
+ * TWO COLUMN LAYOUT (65/35) - Feature #158
+ * ==========================================================================
+ *
+ * CSS grid layout with 65fr/35fr split for timeline and FAQ sections.
+ * Main content gets 65%, sidebar gets 35% on desktop.
+ * Responsive: stacks on mobile.
+ *
+ * Usage:
+ * <div class="two-column-layout">
+ *   <div class="two-column-layout__main">Main content (65%)</div>
+ *   <div class="two-column-layout__sidebar">Sidebar (35%)</div>
+ * </div>
+ */
+
+.two-column-layout {
+  display: grid;
+  grid-template-columns: 1fr; /* Single column on mobile */
+  gap: var(--spacing-8); /* 32px gap between columns */
+  align-items: start; /* Align items to top */
+}
+
+/* Desktop breakpoint: 65fr/35fr split at 1024px */
+@media (min-width: 1024px) {
+  .two-column-layout {
+    grid-template-columns: 65fr 35fr; /* 65% main, 35% sidebar */
+  }
+}
+
+/* Prevent overflow in child columns */
+.two-column-layout__main,
+.two-column-layout__sidebar {
+  min-width: 0; /* Allows grid items to shrink below content size */
+  overflow-wrap: break-word; /* Break long words to prevent overflow */
+}
+
+/* Main content area */
+.two-column-layout__main {
+  /* Inherits styling from parent */
+}
+
+/* Sidebar area */
+.two-column-layout__sidebar {
+  /* Inherits styling from parent */
+}
+
+/* Responsive adjustments */
+@media (max-width: 1023px) {
+  /* On mobile/tablet, maintain gap but stack vertically */
+  .two-column-layout {
+    gap: var(--spacing-6); /* 24px gap on smaller screens */
+  }
+}
+
+/* ==========================================================================
+ * FAQ ACCORDION - Feature #167
+ * ==========================================================================
+ *
+ * Interactive FAQ accordion with vanilla JavaScript.
+ * Features click and keyboard event handlers, close-all-others behavior,
+ * aria-expanded updates, and smooth animations.
+ *
+ * Usage:
+ * <div class="faq-item">
+ *   <button class="faq-question" aria-expanded="false">Question</button>
+ *   <div class="faq-answer">Answer</div>
+ * </div>
+ *
+ * JavaScript: src/lib/faq-accordion.js must be included
+ */
+
+/* Base FAQ item container */
+.faq-item {
+  border: 1px solid hsl(var(--color-border));
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--spacing-4); /* 16px spacing between items */
+  overflow: hidden;
+  background-color: hsl(var(--color-card));
+  transition: box-shadow var(--duration-fast) var(--ease-out);
+}
+
+/* Hover effect on FAQ item */
+.faq-item:hover {
+  box-shadow: var(--elevation-md);
+}
+
+/* FAQ question button */
+.faq-question {
+  width: 100%;
+  padding: var(--spacing-4) var(--spacing-6); /* 16px 24px */
+  background-color: hsl(var(--color-card));
+  border: none;
+  text-align: left;
+  font-size: var(--font-size-lg); /* 18px */
+  font-weight: var(--font-weight-semibold); /* 600 */
+  color: hsl(var(--color-foreground));
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-4); /* 16px gap between text and icon */
+  transition: all var(--duration-fast) var(--ease-out);
+  min-height: 44px; /* Minimum touch target size */
+  position: relative;
+}
+
+/* Hover state for FAQ button */
+.faq-question:hover {
+  background-color: hsl(var(--color-muted));
+  color: hsl(var(--color-primary));
+}
+
+/* Focus state for accessibility */
+.faq-question:focus-visible {
+  outline: 3px solid hsl(var(--color-primary));
+  outline-offset: 2px;
+  border-radius: var(--radius-md);
+}
+
+/* FAQ button icon (chevron) */
+.faq-question::after {
+  content: '+';
+  font-size: var(--font-size-2xl); /* 24px */
+  font-weight: 300;
+  color: hsl(var(--color-primary));
+  transition: transform var(--duration-base) var(--ease-out);
+  flex-shrink: 0;
+}
+
+/* Active state: rotate icon to 'x' */
+.faq-item.active .faq-question::after {
+  transform: rotate(45deg);
+}
+
+/* FAQ answer container - hidden by default */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  padding: 0 var(--spacing-6); /* 0 24px */
+  background-color: hsl(var(--color-muted));
+  transition: all var(--duration-base) var(--ease-out);
+  color: hsl(var(--color-foreground));
+  line-height: var(--line-height-relaxed); /* 1.625 */
+}
+
+/* Active state: show FAQ answer */
+.faq-item.active .faq-answer {
+  max-height: 1000px; /* Arbitrary large height for animation */
+  opacity: 1;
+  padding: var(--spacing-4) var(--spacing-6); /* 16px 24px */
+  border-top: 1px solid hsl(var(--color-border));
+}
+
+/* Optional: Add indicator icon on active FAQ */
+.faq-item.active .faq-question {
+  background-color: hsl(var(--color-primary-light));
+  color: hsl(var(--color-primary));
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .faq-question,
+  .faq-answer,
+  .faq-question::after {
+    transition: none !important;
+  }
+
+  .faq-item.active .faq-answer {
+    max-height: none;
+    padding: var(--spacing-4) var(--spacing-6);
+  }
+}
+
+/* ==========================================================================
+ * TIMELINE COMPONENT - Feature #159
+ * ==========================================================================
+ *
+ * Vertical timeline with left border line, circular markers (16px), and content area.
+ * Used for displaying sequential steps (e.g., 5-step recovery process).
+ *
+ * Marker states:
+ * - completed: Filled background with primary color
+ * - active: Green color with shadow effect (current step)
+ * - default: White background with border
+ *
+ * Usage:
+ * <div class="timeline">
+ *   <div class="timeline-item">
+ *     <div class="timeline-marker"></div>
+ *     <div class="timeline-content">
+ *       <!-- Content here -->
+ *     </div>
+ *   </div>
+ * </div>
+ */
+
+/* Base timeline container with relative positioning */
+.timeline {
+  position: relative;
+  padding-left: var(--spacing-8); /* 32px padding for marker space */
+}
+
+/* Vertical line created with ::before pseudo-element */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px; /* Positioned to align with marker center */
+  top: 0;
+  bottom: 0;
+  width: 2px; /* 2px border line */
+  background-color: hsl(var(--color-border)); /* Border color */
+}
+
+/* Timeline item container */
+.timeline-item {
+  position: relative;
+  padding-bottom: var(--spacing-6); /* Bottom padding for spacing */
+}
+
+/* ============================================================================
+ * TIMELINE MARKER - Feature #159
+ * ============================================================================
+ *
+ * Circular markers (16px) positioned at left: -7px.
+ * Three states: completed, active, and default.
+ */
+
+/* Base marker styling */
+.timeline-marker {
+  position: absolute;
+  left: -7px; /* Positioned at -7px for alignment with line */
+  top: 4px; /* Top alignment */
+  width: 16px; /* 16px circle */
+  height: 16px; /* 16px circle */
+  border-radius: var(--radius-full); /* rounded-full */
+  border: 3px solid hsl(var(--color-border)); /* 3px border */
+  background-color: hsl(var(--color-background)); /* White background */
+  flex-shrink: 0;
+  z-index: 1; /* Above timeline line */
+  transition: all var(--duration-fast) var(--ease-out);
+}
+
+/* ============================================================================
+ * MARKER STATE: COMPLETED
+ * ============================================================================
+ *
+ * Filled background with primary color to indicate completed step.
+ */
+
+.timeline-marker[data-status="completed"] {
+  background-color: hsl(var(--color-primary)); /* Filled primary color */
+  border-color: hsl(var(--color-primary));
+}
+
+/* ============================================================================
+ * MARKER STATE: ACTIVE (Current Step)
+ * ============================================================================
+ *
+ * Green color with shadow effect to highlight current step.
+ */
+
+.timeline-marker[data-status="active"] {
+  background-color: hsl(var(--color-success)); /* Green (#10b981) */
+  border-color: hsl(var(--color-success));
+  box-shadow: 0 0 0 8px rgba(16, 185, 129, 0.3); /* Green shadow */
+}
+
+/* ============================================================================
+ * MARKER STATE: DEFAULT (Pending)
+ * ============================================================================
+ *
+ * White background with border (default state).
+ */
+
+.timeline-marker[data-status="default"] {
+  background-color: hsl(var(--color-background)); /* White */
+  border-color: hsl(var(--color-border)); /* Border color */
+}
+
+/* ============================================================================
+ * TIMELINE CONTENT - Feature #160
+ * ============================================================================
+ *
+ * Content area with padding-left for spacing from line.
+ * Contains step label, title, and description.
+ */
+
+/* Timeline content container */
+.timeline-content {
+  padding-left: var(--spacing-4); /* 16px padding from marker */
+  position: relative;
+}
+
+/* ============================================================================
+ * TIMELINE STEP LABEL - Feature #160
+ * ============================================================================
+ *
+ * Uppercase label with letter spacing for step indicators.
+ * Font size: 0.75rem (12px).
+ */
+
+.timeline-step {
+  font-size: 0.75rem; /* 12px */
+  font-weight: var(--font-weight-semibold); /* 600 */
+  text-transform: uppercase;
+  letter-spacing: 0.1em; /* Wide letter spacing */
+  color: hsl(var(--color-primary)); /* Primary color */
+  margin-bottom: var(--spacing-1); /* 4px spacing */
+  display: block;
+}
+
+/* ============================================================================
+ * TIMELINE TITLE - Feature #160
+ * ============================================================================
+ *
+ * Title with 1.125rem (18px) and 600 font-weight.
+ */
+
+.timeline-title {
+  font-size: 1.125rem; /* 18px */
+  font-weight: var(--font-weight-semibold); /* 600 */
+  line-height: var(--line-height-snug); /* 1.375 */
+  color: hsl(var(--color-foreground));
+  margin-bottom: var(--spacing-2); /* 8px spacing */
+}
+
+/* ============================================================================
+ * TIMELINE DESCRIPTION - Feature #160
+ * ============================================================================
+ *
+ * Description text with 0.9375rem (15px) and muted color.
+ */
+
+.timeline-description {
+  font-size: 0.9375rem; /* 15px */
+  line-height: var(--line-height-relaxed); /* 1.625 */
+  color: hsl(var(--color-muted-foreground)); /* Muted text color */
+  margin: 0;
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .timeline-marker {
+    transition: none !important;
+  }
+
+  .timeline-marker[data-status="active"] {
+    box-shadow: none; /* Remove shadow for reduced motion */
+  }
+}
+

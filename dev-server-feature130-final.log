@@ -59,3 +59,7 @@ County not found in database: Collier
  ✓ Compiled /_not-found in 383ms (3625 modules)
  GET / 404 in 623ms
  GET / 404 in 26ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1214ms (4085 modules)
+ GET / 404 in 1286ms
+[?25h

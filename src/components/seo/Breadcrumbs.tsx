@@ -48,7 +48,7 @@ export function Breadcrumbs({ items, className = "" }: BreadcrumbsProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
-      <nav aria-label="Breadcrumb" className={`py-4 ${className}`}>
+      <nav aria-label="Breadcrumb" className={`py-5 sm:py-6 ${className}`}>
         <ol className="flex items-center space-x-2 text-sm">
           {items.map((item, index) => (
             <li key={index} className="flex items-center">

@@ -167,8 +167,10 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
 
       <div className="min-h-screen bg-white">
         {/* Breadcrumbs Navigation */}
+        {/* Align breadcrumbs with main content by removing max-width and padding constraints */}
+        {/* The CountyPageWithSidebar wrapper provides the proper max-width and padding */}
         <div className="bg-white border-b border-gray-200">
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="mx-auto px-4 lg:px-6 xl:px-8">
             <Breadcrumbs items={[
               { name: "Home", href: "/" },
               { name: "Counties", href: "/counties" },

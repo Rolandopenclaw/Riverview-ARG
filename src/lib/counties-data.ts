@@ -39,6 +39,7 @@ export interface CountyData {
     name?: string
     title: string
     office: string
+    phone?: string // Direct clerk office phone (may differ from main courthouse phone)
   }
   deadlines: {
     taxDeedSurplus: string

@@ -29,6 +29,11 @@ export default function RiverviewChatWidget({
       .replace(/`/g, '\\`')    // Escape backticks
       .replace(/\$/g, '\\$');   // Escape dollar signs (template literal interpolation)
 
+    // Get N8N credentials from environment variables
+    const n8nUsername = process.env.NEXT_PUBLIC_N8N_USERNAME || 'riverview_chat_bot';
+    const n8nPassword = process.env.NEXT_PUBLIC_N8N_PASSWORD || 'testingcredentialssecurity2026';
+    const authHeader = `Basic ${Buffer.from(`${n8nUsername}:${n8nPassword}`).toString('base64')}`;
+
     script.innerHTML = `
       import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
 
@@ -67,6 +72,7 @@ export default function RiverviewChatWidget({
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
+            'Authorization': '${authHeader}',
             'X-Source': 'riverview-website'
           }
         },

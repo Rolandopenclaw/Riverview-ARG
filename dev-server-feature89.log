@@ -1,0 +1,104 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3001
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1308ms
+ ✓ Compiled /src/middleware in 382ms (404 modules)
+ ○ Compiling /counties/fulton ...
+ ✓ Compiled /counties/fulton in 3.4s (3491 modules)
+County not found in database: Clayton
+County not found in database: Fayette
+ GET /counties/fulton 200 in 3789ms
+ ✓ Compiled in 497ms (1180 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+County not found in database: Clayton
+County not found in database: Fayette
+ GET /counties/fulton 200 in 36ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 846ms (3471 modules)
+ GET /counties/fulton 404 in 1077ms
+ ✓ Compiled /counties/mobile in 225ms (3473 modules)
+County not found in database: Washington
+County not found in database: George (MS)
+ GET /counties/mobile 200 in 297ms
+County not found in database: Washington
+County not found in database: George (MS)
+ GET /counties/mobile 200 in 21ms
+ ✓ Compiled /counties/wake in 220ms (3475 modules)
+County not found in database: Johnston
+County not found in database: Granville
+ GET /counties/wake 200 in 279ms
+County not found in database: Johnston
+County not found in database: Granville
+ GET /counties/wake 200 in 20ms
+ ✓ Compiled /counties/davidson in 215ms (3477 modules)
+County not found in database: Wilson
+County not found in database: Rutherford
+County not found in database: Cheatham
+ GET /counties/davidson 200 in 275ms
+County not found in database: Wilson
+County not found in database: Rutherford
+County not found in database: Cheatham
+ GET /counties/davidson 200 in 24ms
+ ✓ Compiled /counties/los-angeles in 281ms (3479 modules)
+County not found in database: Kern
+County not found in database: Ventura
+ GET /counties/los-angeles 200 in 344ms
+County not found in database: Kern
+County not found in database: Ventura
+ GET /counties/los-angeles 200 in 19ms
+ ✓ Compiled /counties/denver in 235ms (3481 modules)
+County not found in database: Adams
+ GET /counties/denver 200 in 301ms
+County not found in database: Adams
+ GET /counties/denver 200 in 20ms
+ ✓ Compiled /counties/orleans in 229ms (3483 modules)
+County not found in database: St. Bernard
+County not found in database: St. Tammany
+County not found in database: Plaquemines
+ GET /counties/orleans 200 in 288ms
+County not found in database: St. Bernard
+County not found in database: St. Tammany
+County not found in database: Plaquemines
+ GET /counties/orleans 200 in 23ms
+ ✓ Compiled /counties/fairfax in 239ms (3485 modules)
+County not found in database: Alexandria (city)
+County not found in database: Fairfax (city)
+ GET /counties/fairfax 200 in 296ms
+County not found in database: Alexandria (city)
+County not found in database: Fairfax (city)
+ GET /counties/fairfax 200 in 19ms
+ ✓ Compiled /counties/richland in 251ms (3487 modules)
+County not found in database: Kershaw
+County not found in database: Calhoun
+ GET /counties/richland 200 in 312ms
+County not found in database: Kershaw
+County not found in database: Calhoun
+ GET /counties/richland 200 in 19ms
+ ✓ Compiled /counties/franklin in 263ms (3489 modules)
+County not found in database: Pickaway
+ GET /counties/franklin 200 in 325ms
+County not found in database: Pickaway
+ GET /counties/franklin 200 in 20ms
+County not found in database: Clayton
+County not found in database: Fayette
+ GET /counties/fulton 200 in 34ms
+ ✓ Compiled in 2.1s (1571 modules)
+   Reload env: .env.local
+ ✓ Compiled in 170ms (1571 modules)
+ ✓ Compiled in 390ms (1181 modules)
+ ✓ Compiled in 1186ms (1182 modules)
+   Reload env: .env.local
+ ✓ Compiled in 2.1s (1595 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)

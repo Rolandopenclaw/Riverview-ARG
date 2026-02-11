@@ -4,24 +4,27 @@ import { useState } from 'react';
 import { Mail, Phone, MapPin, Send, Check, Loader2 } from 'lucide-react';
 
 interface FormData {
-  name: string;
+  company_name: string;
+  contact_name: string;
   email: string;
   phone: string;
-  message: string;
+  requirements: string;
 }
 
 interface FormErrors {
-  name?: string;
+  company_name?: string;
+  contact_name?: string;
   email?: string;
-  message?: string;
+  requirements?: string;
 }
 
 export default function ContactForm() {
   const [formData, setFormData] = useState<FormData>({
-    name: '',
+    company_name: '',
+    contact_name: '',
     email: '',
     phone: '',
-    message: '',
+    requirements: '',
   });
 
   const [errors, setErrors] = useState<FormErrors>({});
@@ -31,8 +34,12 @@ export default function ContactForm() {
   const validateForm = (): boolean => {
     const newErrors: FormErrors = {};
 
-    if (!formData.name.trim()) {
-      newErrors.name = 'Name is required';
+    if (!formData.company_name.trim()) {
+      newErrors.company_name = 'Company name is required';
+    }
+
+    if (!formData.contact_name.trim()) {
+      newErrors.contact_name = 'Contact name is required';
     }
 
     if (!formData.email.trim()) {
@@ -41,8 +48,10 @@ export default function ContactForm() {
       newErrors.email = 'Please enter a valid email address';
     }
 
-    if (!formData.message.trim()) {
-      newErrors.message = 'Please enter a message';
+    if (!formData.requirements.trim()) {
+      newErrors.requirements = 'Please describe your requirements';
+    } else if (formData.requirements.trim().length < 10) {
+      newErrors.requirements = 'Please provide more details (at least 10 characters)';
     }
 
     setErrors(newErrors);
@@ -69,7 +78,7 @@ export default function ContactForm() {
     setIsSubmitting(true);
 
     try {
-      const response = await fetch('/api/contact', {
+      const response = await fetch('/api/employer/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -78,22 +87,25 @@ export default function ContactForm() {
       });
 
       if (response.ok) {
+        const result = await response.json();
         setIsSuccess(true);
         setFormData({
-          name: '',
+          company_name: '',
+          contact_name: '',
           email: '',
           phone: '',
-          message: '',
+          requirements: '',
         });
 
         // Reset success message after 5 seconds
         setTimeout(() => setIsSuccess(false), 5000);
       } else {
-        throw new Error('Failed to submit form');
+        const errorData = await response.json();
+        throw new Error(errorData.error || 'Failed to submit form');
       }
     } catch (error) {
       console.error('Form submission error:', error);
-      alert('Failed to submit form. Please try again.');
+      alert(error instanceof Error ? error.message : 'Failed to submit form. Please try again.');
     } finally {
       setIsSubmitting(false);
     }
@@ -108,9 +120,9 @@ export default function ContactForm() {
             className="md:col-span-2 p-8 lg:p-12 text-white"
             style={{ backgroundColor: '#001A33' }}
           >
-            <h2 className="text-3xl font-bold mb-6">Contact Us</h2>
+            <h2 className="text-3xl font-bold mb-6">Employer Contact</h2>
             <p className="text-gray-300 mb-8">
-              We'd love to hear from you. Get in touch with our team to learn how we can help.
+              Looking to partner with us or hire surplus funds recovery specialists? Get in touch with our team.
             </p>
 
             <div className="space-y-6">
@@ -159,7 +171,7 @@ export default function ContactForm() {
           {/* Right Panel - Form Area */}
           <div className="md:col-span-3 p-8 lg:p-12 bg-white dark:bg-gray-800">
             <h3 className="text-2xl font-bold mb-6 text-gray-900 dark:text-white">
-              Send us a message
+              Employer Contact Form
             </h3>
 
             {isSuccess ? (
@@ -171,33 +183,55 @@ export default function ContactForm() {
                   <Check className="w-10 h-10 text-[#001A33]" />
                 </div>
                 <h4 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">
-                  Message Sent!
+                  Submission Received!
                 </h4>
                 <p className="text-gray-600 dark:text-gray-400 text-center">
-                  Thank you for contacting us. We'll get back to you shortly.
+                  Thank you for contacting us. We'll review your requirements and get back to you shortly.
                 </p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
-                {/* Name */}
+                {/* Company Name */}
                 <div>
-                  <label htmlFor="name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                    Full Name *
+                  <label htmlFor="company_name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                    Company Name *
                   </label>
                   <input
                     type="text"
-                    id="name"
-                    value={formData.name}
-                    onChange={handleInputChange('name')}
-                    className={`w-full px-4 py-3 rounded-2xl bg-secondary/50 dark:bg-gray-700 dark:text-white border-2 transition-all duration-200 focus:outline-none focus:ring-2 ${
-                      errors.name
+                    id="company_name"
+                    value={formData.company_name}
+                    onChange={handleInputChange('company_name')}
+                    className={`w-full px-4 py-3 rounded-2xl bg-gray-50 dark:bg-gray-700 dark:text-white border-2 transition-all duration-200 focus:outline-none focus:ring-2 ${
+                      errors.company_name
+                        ? 'border-red-500 focus:border-red-500 focus:ring-red-200'
+                        : 'border-gray-200 dark:border-gray-600 focus:border-[#001A33] focus:ring-[#001A33]/20'
+                    }`}
+                    placeholder="Your company name"
+                  />
+                  {errors.company_name && (
+                    <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.company_name}</p>
+                  )}
+                </div>
+
+                {/* Contact Name */}
+                <div>
+                  <label htmlFor="contact_name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                    Contact Name *
+                  </label>
+                  <input
+                    type="text"
+                    id="contact_name"
+                    value={formData.contact_name}
+                    onChange={handleInputChange('contact_name')}
+                    className={`w-full px-4 py-3 rounded-2xl bg-gray-50 dark:bg-gray-700 dark:text-white border-2 transition-all duration-200 focus:outline-none focus:ring-2 ${
+                      errors.contact_name
                         ? 'border-red-500 focus:border-red-500 focus:ring-red-200'
                         : 'border-gray-200 dark:border-gray-600 focus:border-[#001A33] focus:ring-[#001A33]/20'
                     }`}
                     placeholder="Your full name"
                   />
-                  {errors.name && (
-                    <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.name}</p>
+                  {errors.contact_name && (
+                    <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.contact_name}</p>
                   )}
                 </div>
 
@@ -211,7 +245,7 @@ export default function ContactForm() {
                     id="email"
                     value={formData.email}
                     onChange={handleInputChange('email')}
-                    className={`w-full px-4 py-3 rounded-2xl bg-secondary/50 dark:bg-gray-700 dark:text-white border-2 transition-all duration-200 focus:outline-none focus:ring-2 ${
+                    className={`w-full px-4 py-3 rounded-2xl bg-gray-50 dark:bg-gray-700 dark:text-white border-2 transition-all duration-200 focus:outline-none focus:ring-2 ${
                       errors.email
                         ? 'border-red-500 focus:border-red-500 focus:ring-red-200'
                         : 'border-gray-200 dark:border-gray-600 focus:border-[#001A33] focus:ring-[#001A33]/20'
@@ -233,30 +267,30 @@ export default function ContactForm() {
                     id="phone"
                     value={formData.phone}
                     onChange={handleInputChange('phone')}
-                    className="w-full px-4 py-3 rounded-2xl bg-secondary/50 dark:bg-gray-700 dark:text-white border-2 border-gray-200 dark:border-gray-600 transition-all duration-200 focus:outline-none focus:ring-2 focus:border-[#001A33] focus:ring-[#001A33]/20"
+                    className="w-full px-4 py-3 rounded-2xl bg-gray-50 dark:bg-gray-700 dark:text-white border-2 border-gray-200 dark:border-gray-600 transition-all duration-200 focus:outline-none focus:ring-2 focus:border-[#001A33] focus:ring-[#001A33]/20"
                     placeholder="(555) 123-4567"
                   />
                 </div>
 
-                {/* Message */}
+                {/* Requirements */}
                 <div>
-                  <label htmlFor="message" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                    Message *
+                  <label htmlFor="requirements" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                    Requirements / Project Details *
                   </label>
                   <textarea
-                    id="message"
-                    value={formData.message}
-                    onChange={handleInputChange('message')}
+                    id="requirements"
+                    value={formData.requirements}
+                    onChange={handleInputChange('requirements')}
                     rows={5}
-                    className={`w-full px-4 py-3 rounded-2xl bg-secondary/50 dark:bg-gray-700 dark:text-white border-2 transition-all duration-200 focus:outline-none focus:ring-2 resize-none ${
-                      errors.message
+                    className={`w-full px-4 py-3 rounded-2xl bg-gray-50 dark:bg-gray-700 dark:text-white border-2 transition-all duration-200 focus:outline-none focus:ring-2 resize-none ${
+                      errors.requirements
                         ? 'border-red-500 focus:border-red-500 focus:ring-red-200'
                         : 'border-gray-200 dark:border-gray-600 focus:border-[#001A33] focus:ring-[#001A33]/20'
                     }`}
-                    placeholder="Tell us about your surplus funds case..."
+                    placeholder="Describe your project requirements and what you're looking for..."
                   />
-                  {errors.message && (
-                    <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.message}</p>
+                  {errors.requirements && (
+                    <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.requirements}</p>
                   )}
                 </div>
 
@@ -270,12 +304,12 @@ export default function ContactForm() {
                   {isSubmitting ? (
                     <>
                       <Loader2 className="w-5 h-5 animate-spin" />
-                      <span>Sending...</span>
+                      <span>Submitting...</span>
                     </>
                   ) : (
                     <>
                       <Send className="w-5 h-5" />
-                      <span>Send Message</span>
+                      <span>Submit Inquiry</span>
                     </>
                   )}
                 </button>

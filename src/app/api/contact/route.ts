@@ -199,13 +199,13 @@ function validateSubmission(data: Partial<ContactSubmission>): {
       errors.email = 'Email address must be less than 255 characters';
     }
 
-    // Validate phone
-    if (!individualData.phone || individualData.phone.trim().length === 0) {
-      errors.phone = 'Phone number is required';
-    } else if (!isValidPhone(individualData.phone)) {
-      errors.phone = 'Invalid phone number format';
-    } else if (individualData.phone.trim().length > 50) {
-      errors.phone = 'Phone number must be less than 50 characters';
+    // Validate phone (optional for individual)
+    if (individualData.phone && individualData.phone.trim().length > 0) {
+      if (!isValidPhone(individualData.phone)) {
+        errors.phone = 'Invalid phone number format';
+      } else if (individualData.phone.trim().length > 50) {
+        errors.phone = 'Phone number must be less than 50 characters';
+      }
     }
 
     // Validate message

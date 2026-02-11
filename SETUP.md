@@ -76,16 +76,6 @@ POSTGRES_HOST="your-host-pooler.region.aws.neon.tech"
 POSTGRES_DATABASE="your-database"
 ```
 
-### N8N Chat Widget Configuration
-
-```bash
-# N8N webhook URL for chat functionality
-NEXT_PUBLIC_N8N_WEBHOOK_URL=https://n8n.lowcodedesigners.com/webhook/your-webhook-id/chat
-
-# Enable/disable chat widget
-NEXT_PUBLIC_ENABLE_N8N_CHAT=true
-```
-
 ### Analytics & Monitoring
 
 ```bash

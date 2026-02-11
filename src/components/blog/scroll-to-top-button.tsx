@@ -50,7 +50,7 @@ export function ScrollToTopButton() {
       className={cn(
         // Base styling matching website design system
         'fixed bottom-24 right-8 z-[60]',
-        'h-[58px] w-[58px] rounded-full', // Feature #53: Match chat button size (58px)
+        'h-[58px] w-[58px] rounded-full',
         'bg-gradient-to-r from-blue-600 to-blue-700',
         'text-white shadow-lg hover:shadow-xl',
         'transition-all duration-300',

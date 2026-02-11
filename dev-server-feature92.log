@@ -612,3 +612,4 @@ Require stack:
  GET / 404 in 210ms
  GET /contact 404 in 9ms
  GET / 404 in 223ms
+ ✓ Compiled in 4.8s (4240 modules)

@@ -140,7 +140,7 @@ export default function Home() {
       <AnnouncementBanner />
 
       {/* Historical Recoveries - Recent Activity */}
-      <HistoricalRecoveries limit={10} autoRotate={true} rotationInterval={4} />
+      <HistoricalRecoveries limit={10} autoRotate={true} rotationInterval={4} testError={false} />
 
       {/* Hero Section with IP-based Geo-Detection */}
       <HeroWithGeoDetection />

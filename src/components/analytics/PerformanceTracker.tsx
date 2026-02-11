@@ -14,6 +14,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import React from 'react';
 import { initPerformanceTracking } from '@/lib/performance';
 
 export function PerformanceTracker() {
@@ -58,6 +59,3 @@ export function usePerformanceData() {
 
   return data;
 }
-
-// Import React for the hook
-import React from 'react';

@@ -112,7 +112,7 @@ export function ServicesSection({
             >
               <div className="bg-white rounded-lg shadow-md p-6 h-full flex flex-col transition-all duration-200 ease-out hover:shadow-xl hover:-translate-y-1">
                 {/* Icon container */}
-                <div className="service-card__icon flex-shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 mb-4">
+                <div className="service-card__icon flex-shrink-0 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 mb-4">
                   <div className="w-8 h-8 flex items-center justify-center">
                     {service.icon}
                   </div>

@@ -2274,19 +2274,23 @@
   border-radius: var(--radius-md);
 }
 
-/* FAQ button icon (chevron) */
+/* FAQ button icon (chevron) using SVG background */
 .faq-question::after {
-  content: '+';
-  font-size: var(--font-size-2xl); /* 24px */
-  font-weight: 300;
-  color: hsl(var(--color-primary));
-  transition: transform var(--duration-base) var(--ease-out);
+  content: '';
+  width: 20px;
+  height: 20px;
   flex-shrink: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563EB' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  transition: transform var(--duration-base) var(--ease-out);
+  color: hsl(var(--color-primary));
 }
 
-/* Active state: rotate icon to 'x' */
+/* Active state: rotate chevron 180deg */
 .faq-item.active .faq-question::after {
-  transform: rotate(45deg);
+  transform: rotate(180deg);
 }
 
 /* FAQ answer container - hidden by default */
@@ -3021,10 +3025,10 @@
   transform: translateY(-4px); /* Lift effect */
 }
 
-/* Icon container - 48px (w-12 h-12) */
+/* Icon container - 56px as specified in Feature #165 */
 .service-card__icon {
-  width: 3rem; /* 48px */
-  height: 3rem; /* 48px */
+  width: 3.5rem; /* 56px */
+  height: 3.5rem; /* 56px */
   flex-shrink: 0;
   border-radius: 9999px; /* Fully rounded (circle) */
   background-color: #DBEAFE; /* Blue-100 */
@@ -3042,6 +3046,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+/* Service card icon SVG sizing */
+.service-card__icon svg {
+  width: 2rem; /* 32px */
+  height: 2rem; /* 32px */
 }
 
 /* Card title - 1.25rem (20px), semibold */

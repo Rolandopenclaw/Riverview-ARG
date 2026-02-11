@@ -3441,3 +3441,42 @@
     transition: none !important;
   }
 }
+
+/* ============================================================================
+ * TRUST INDICATORS - Feature #174
+ * ============================================================================
+ *
+ * Reusable trust indicator component with checkmark icons.
+ * Used in Final CTA section and other areas.
+ */
+
+/* Trust indicators container */
+.trust-indicators {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spacing-4); /* 16px gap between indicators */
+  border-top: 1px solid hsl(var(--border)); /* Top border */
+  padding-top: var(--spacing-6); /* 24px top padding */
+}
+
+/* Individual trust indicator */
+.trust-indicator {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2); /* 8px gap between icon and text */
+}
+
+/* Checkmark icon - 18px in green */
+.trust-indicator__icon {
+  width: 1.125rem; /* 18px */
+  height: 1.125rem; /* 18px */
+  color: hsl(var(--color-success)); /* Green checkmark */
+  flex-shrink: 0; /* Prevent icon from shrinking */
+}
+
+/* Trust indicator text */
+.trust-indicator__text {
+  font-size: 0.875rem; /* 14px */
+  color: white; /* White text for dark backgrounds */
+}

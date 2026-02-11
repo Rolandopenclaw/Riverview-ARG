@@ -55,7 +55,7 @@ export async function executeQuery<T = any>(
 }
 
 /**
- * Type-safe query builder for contact_submissions and historical_recoveries tables
+ * Type-safe query builder for counties, contact_submissions and historical_recoveries tables
  */
 export const db = {
   /**
@@ -149,6 +149,61 @@ export const db = {
   /**
    * Historical recoveries table queries
    */
+  /**
+   * Counties table queries
+   */
+  counties: {
+    /**
+     * Get all counties
+     */
+    getAll: () => sql`
+      SELECT * FROM counties
+      ORDER BY state, name
+    `,
+
+    /**
+     * Get county by slug
+     */
+    getBySlug: (slug: string) => sql`
+      SELECT * FROM counties WHERE slug = ${slug}
+    `,
+
+    /**
+     * Get counties by state
+     */
+    getByState: (state: string) => sql`
+      SELECT * FROM counties
+      WHERE state = ${state}
+      ORDER BY name
+    `,
+
+    /**
+     * Get counties by state code
+     */
+    getByStateCode: (stateCode: string) => sql`
+      SELECT * FROM counties
+      WHERE state_code = ${stateCode}
+      ORDER BY name
+    `,
+
+    /**
+     * Get county by ID
+     */
+    getById: (id: number) => sql`
+      SELECT * FROM counties WHERE id = ${id}
+    `,
+
+    /**
+     * Search counties by name
+     */
+    searchByName: (searchTerm: string) => sql`
+      SELECT * FROM counties
+      WHERE name ILIKE ${'%' + searchTerm + '%'}
+      ORDER BY state, name
+      LIMIT 20
+    `,
+  },
+
   historicalRecoveries: {
     /**
      * Get all recoveries with optional filters

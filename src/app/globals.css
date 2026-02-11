@@ -159,6 +159,10 @@
     --container-padding: var(--spacing-6);
     --section-spacing: var(--spacing-20);
 
+    /* Semantic space tokens for responsive containers - Feature #139 */
+    --space-lg: var(--spacing-6);   /* 24px - mobile container padding */
+    --space-xl: var(--spacing-8);   /* 32px - desktop container padding */
+
     /* ==========================================================================
      * TYPOGRAPHY TOKENS
      * ==========================================================================
@@ -1290,5 +1294,164 @@
   .clerk-card a[href^="tel:"]:active {
     transform: scale(0.98);
   }
+}
+
+/* ==========================================================================
+ * RESPONSIVE CONTAINER SYSTEM - Feature #139
+ * ==========================================================================
+ *
+ * Standardized container utility class for all content sections.
+ * Provides consistent max-width and responsive horizontal padding.
+ *
+ * Usage: <div className="container">...</div>
+ *
+ * Features:
+ * - 100% width with max-width constraint (1280px)
+ * - Horizontal centering with margin: auto
+ * - Mobile padding: 24px (--space-lg)
+ * - Desktop padding (768px+): 32px (--space-xl)
+ */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max-width); /* 1280px */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-lg); /* 24px on mobile */
+  padding-right: var(--space-lg); /* 24px on mobile */
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--space-xl); /* 32px on desktop */
+    padding-right: var(--space-xl); /* 32px on desktop */
+  }
+}
+
+/* ==========================================================================
+ * COUNTY SECTION COMPONENT - Feature #140
+ * ==========================================================================
+ *
+ * Reusable section component for county pages with configurable surface colors,
+ * padding, header alignment, and content width constraints.
+ *
+ * Usage:
+ * <section class="county-section">
+ *   <div class="county-section__container">
+ *     <header class="county-section__header">
+ *       <h2 class="county-section__title">Section Title</h2>
+ *       <p class="county-section__subtitle">Optional subtitle</p>
+ *     </header>
+ *     <div class="county-section__content">
+ *       <!-- Content here -->
+ *     </div>
+ *     <footer class="county-section__footer">
+ *       <!-- CTAs here -->
+ *     </footer>
+ *   </div>
+ * </section>
+ *
+ * Section Variants:
+ * - .county-section--critical: Critical/important sections
+ * - .county-section--services: Services listing
+ * - .county-section--cta: Call-to-action sections
+ * - .county-section--grid-layout: Grid-based content
+ * - .county-section--split: Split layout
+ */
+
+/* Base section with configurable surface color and vertical padding */
+.county-section {
+  --county-section-surface: var(--color-background); /* Default: light background */
+  background-color: hsl(var(--county-section-surface));
+  padding-top: var(--spacing-16); /* 64px vertical spacing */
+  padding-bottom: var(--spacing-16); /* 64px vertical spacing */
+}
+
+/* Section variants with different surface colors */
+.county-section--critical {
+  --county-section-surface: var(--color-warning); /* Warning yellow background */
+}
+
+.county-section--services {
+  --county-section-surface: var(--color-muted); /* Light gray background */
+}
+
+.county-section--cta {
+  --county-section-surface: var(--color-primary); /* Primary blue background */
+}
+
+.county-section--grid-layout {
+  --county-section-surface: var(--color-background); /* Default background */
+}
+
+.county-section--split {
+  --county-section-surface: var(--color-card); /* Card background */
+}
+
+/* Container with max-width and horizontal padding */
+.county-section__container {
+  width: 100%;
+  max-width: var(--container-max-width); /* 1280px */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-lg); /* 24px mobile */
+  padding-right: var(--space-lg); /* 24px mobile */
+}
+
+@media (min-width: 768px) {
+  .county-section__container {
+    padding-left: var(--space-xl); /* 32px desktop */
+    padding-right: var(--space-xl); /* 32px desktop */
+  }
+}
+
+/* Header with centered text and max-width */
+.county-section__header {
+  text-align: center;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: var(--spacing-12); /* 48px spacing below header */
+}
+
+/* Title with responsive font size */
+.county-section__title {
+  font-size: var(--font-size-2xl); /* 1.5rem = 24px on mobile */
+  font-weight: var(--font-weight-bold); /* 700 */
+  line-height: var(--line-height-tight); /* 1.25 */
+  color: hsl(var(--color-foreground));
+  margin: 0 0 var(--spacing-4) 0; /* 0 0 16px 0 */
+}
+
+@media (min-width: 768px) {
+  .county-section__title {
+    font-size: 2.5rem; /* 40px on desktop */
+  }
+}
+
+/* Subtitle with muted color and relaxed line-height */
+.county-section__subtitle {
+  font-size: var(--font-size-lg); /* 1.125rem = 18px */
+  font-weight: var(--font-weight-normal); /* 400 */
+  line-height: 1.6; /* Relaxed readability */
+  color: hsl(var(--color-muted-foreground)); /* Medium gray */
+  margin: 0;
+}
+
+/* Content area with max-width and auto margins */
+.county-section__content {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Footer for centered CTAs with top margin */
+.county-section__footer {
+  margin-top: var(--spacing-12); /* 48px spacing above footer */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-4); /* 16px gap between CTAs */
 }
 

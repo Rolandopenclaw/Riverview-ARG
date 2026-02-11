@@ -36,3 +36,25 @@
  GET /_next/static/css/app/layout.css?v=1770823029172 404 in 912ms
  GET /_next/static/chunks/main-app.js?v=1770823029172 404 in 908ms
  GET /counties/broward 200 in 95ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/styled-jsx.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/styled-jsx' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/styled-jsx.js', but to 'Error: Can't resolve './vendor-chunks/styled-jsx' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/styled-jsx (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/styled-jsx.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/counties/broward/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/counties/broward/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+ ✓ Compiled in 1276ms (4096 modules)
+ GET / 200 in 280ms
+ ✓ Compiled in 519ms (4096 modules)
+ ✓ Compiled in 316ms (4096 modules)
+ GET / 200 in 100ms
+[?25h

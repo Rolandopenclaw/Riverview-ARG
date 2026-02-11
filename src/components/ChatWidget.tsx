@@ -22,18 +22,21 @@ export default function ChatWidget() {
   const [inputValue, setInputValue] = useState('');
   const [isTyping, setIsTyping] = useState(false);
   const [isSending, setIsSending] = useState(false);
-  const [sessionId] = useState(() => {
-    // Generate session ID or load from localStorage
-    if (typeof window !== 'undefined') {
-      let stored = localStorage.getItem('chat_session_id');
-      if (!stored) {
-        stored = `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
-        localStorage.setItem('chat_session_id', stored);
-      }
-      return stored;
+  const [sessionId, setSessionId] = useState<string>('');
+  const [mounted, setMounted] = useState(false);
+
+  // Initialize session ID on client side only to avoid hydration mismatch
+  useEffect(() => {
+    const stored = localStorage.getItem('chat_session_id');
+    if (stored) {
+      setSessionId(stored);
+    } else {
+      const newId = `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
+      localStorage.setItem('chat_session_id', newId);
+      setSessionId(newId);
     }
-    return `session_${Date.now()}`;
-  });
+    setMounted(true);
+  }, []);
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);

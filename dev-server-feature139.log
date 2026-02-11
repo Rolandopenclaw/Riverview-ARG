@@ -1,0 +1,28 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3001
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1471ms
+ ✓ Compiled /src/middleware in 156ms (404 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.8s (3311 modules)
+ ✓ Compiled in 466ms (1119 modules)
+ GET /florida/alachua-county 404 in 3286ms
+(node:3310) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 1968ms (2224 modules)
+ GET /favicon.ico 200 in 2018ms
+ ✓ Compiled / in 466ms (3465 modules)
+ GET / 200 in 729ms
+ ✓ Compiled in 735ms (3479 modules)
+ GET / 200 in 73ms

@@ -12,3 +12,32 @@
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
  ✓ Ready in 2.2s
+ ✓ Compiled /src/middleware in 428ms (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 3.5s (3453 modules)
+ ✓ Compiled in 511ms (1185 modules)
+ GET / 200 in 4022ms
+(node:85864) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /favicon.ico ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled /api/recoveries/historical in 3.6s (2291 modules)
+ ✓ Compiled (2345 modules)
+ GET /favicon.ico 200 in 3895ms
+ GET /api/recoveries/historical?limit=10 200 in 4208ms
+ GET /api/recoveries/historical?limit=10 200 in 4216ms
+ ✓ Compiled /api/chat in 195ms (2347 modules)
+[Chat API] Received message: { sessionId: 'session_1770823054710_yw6yae080', messageLength: 43 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 921ms
+ ✓ Compiled in 927ms (3532 modules)
+ GET /?_rsc=r3yhw 200 in 50ms
+ ✓ Compiled in 780ms (3472 modules)
+ ✓ Compiled in 368ms (3444 modules)
+[?25h

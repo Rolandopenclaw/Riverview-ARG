@@ -94,3 +94,28 @@ County not found in database: Glades
 County not found in database: Monroe
 County not found in database: Collier
  GET /counties/miami-dade?_rsc=ni3xi 200 in 21ms
+ ○ Compiling /services/foreclosure-surplus ...
+ ✓ Compiled /services/foreclosure-surplus in 750ms (3608 modules)
+ GET /services/foreclosure-surplus 200 in 1031ms
+ ✓ Compiled /_not-found in 318ms (3611 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 844ms (4207 modules)
+ GET /_next/static/css/app/layout.css?v=1770790267214 404 in 1620ms
+ GET /_next/static/chunks/main-app.js?v=1770790267214 404 in 1618ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade?_rsc=49wem 200 in 725ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade?_rsc=49wem 200 in 18ms
+ GET /_next/static/css/app/layout.css?v=1770790269161 404 in 52ms
+ GET /_next/static/css/app/layout.css?v=1770790269161 404 in 15ms
+ ✓ Compiled /services/surplus-recovery in 305ms (4211 modules)
+ GET /services/surplus-recovery 200 in 363ms
+ GET /_next/static/css/app/layout.css?v=1770790269656 404 in 24ms
+ GET /_next/static/chunks/main-app.js?v=1770790269656 404 in 23ms
+ ✓ Compiled /services/tax-deed-surplus in 300ms (4215 modules)
+ GET /services/tax-deed-surplus 200 in 348ms
+ GET /_next/static/css/app/layout.css?v=1770790270273 404 in 27ms
+ GET /_next/static/chunks/main-app.js?v=1770790270273 404 in 27ms
+ GET / 200 in 37ms

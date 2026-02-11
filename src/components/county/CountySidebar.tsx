@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Phone, CheckCircle, MapPin, FileText, Clock, DollarSign } from "lucide-react"
+import { Phone, CheckCircle, MapPin, FileText, Clock, DollarSign, FolderOpen, ArrowRight } from "lucide-react"
 import { RecentlyViewedCounties } from "./RecentlyViewedCounties"
 import { memo } from "react"
 
@@ -48,34 +48,53 @@ const WhyChooseUs = memo(function WhyChooseUs() {
 
 /**
  * RelatedResources component - memoized to prevent unnecessary re-renders
+ *
+ * Features:
+ * - Card header with folder icon and title
+ * - Styled link list with proper text color and hover effects
+ * - Icons for each resource type (document, location, blog)
+ * - Links properly underlined on hover for UX clarity
+ * - Focus states for keyboard navigation accessibility
+ * - Arrow indicators for visual navigation
  */
 const RelatedResources = memo(function RelatedResources() {
   return (
-    <div className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
-      <h4 className="text-sm font-bold text-gray-900 mb-4 uppercase tracking-wide">
-        Related Resources
-      </h4>
-      <div className="space-y-3">
+    <div className="bg-white border border-gray-200 rounded-xl shadow-lg p-6">
+      {/* Card header with folder icon */}
+      <div className="flex items-center mb-4">
+        <FolderOpen className="h-5 w-5 text-blue-600 mr-2" aria-hidden="true" />
+        <h4 className="text-sm font-bold text-gray-900 uppercase tracking-wide">
+          Related Resources
+        </h4>
+      </div>
+
+      {/* Link list with enhanced styling */}
+      <div className="space-y-2">
         <Link
           href="/services/surplus-recovery"
-          className="flex items-center text-sm text-gray-600 hover:text-blue-600 transition-colors"
+          className="group flex items-center text-sm text-gray-700 hover:text-blue-600 transition-all duration-200 hover:bg-blue-50 -mx-2 px-2 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-1"
         >
-          <FileText className="h-4 w-4 mr-3 flex-shrink-0" aria-hidden="true" />
-          Our Recovery Services
+          <FileText className="h-4 w-4 mr-3 flex-shrink-0 text-blue-600 group-hover:text-blue-700 transition-colors" aria-hidden="true" />
+          <span className="flex-1 font-medium">Our Recovery Services</span>
+          <ArrowRight className="h-3 w-3 text-gray-400 group-hover:text-blue-600 group-hover:translate-x-0.5 transition-all" aria-hidden="true" />
         </Link>
+
         <Link
           href="/counties"
-          className="flex items-center text-sm text-gray-600 hover:text-blue-600 transition-colors"
+          className="group flex items-center text-sm text-gray-700 hover:text-blue-600 transition-all duration-200 hover:bg-blue-50 -mx-2 px-2 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-1"
         >
-          <MapPin className="h-4 w-4 mr-3 flex-shrink-0" aria-hidden="true" />
-          Browse All Counties
+          <MapPin className="h-4 w-4 mr-3 flex-shrink-0 text-blue-600 group-hover:text-blue-700 transition-colors" aria-hidden="true" />
+          <span className="flex-1 font-medium">Browse All Counties</span>
+          <ArrowRight className="h-3 w-3 text-gray-400 group-hover:text-blue-600 group-hover:translate-x-0.5 transition-all" aria-hidden="true" />
         </Link>
+
         <Link
           href="/blog"
-          className="flex items-center text-sm text-gray-600 hover:text-blue-600 transition-colors"
+          className="group flex items-center text-sm text-gray-700 hover:text-blue-600 transition-all duration-200 hover:bg-blue-50 -mx-2 px-2 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-1"
         >
-          <FileText className="h-4 w-4 mr-3 flex-shrink-0" aria-hidden="true" />
-          All Blog Articles
+          <FileText className="h-4 w-4 mr-3 flex-shrink-0 text-blue-600 group-hover:text-blue-700 transition-colors" aria-hidden="true" />
+          <span className="flex-1 font-medium">All Blog Articles</span>
+          <ArrowRight className="h-3 w-3 text-gray-400 group-hover:text-blue-600 group-hover:translate-x-0.5 transition-all" aria-hidden="true" />
         </Link>
       </div>
     </div>

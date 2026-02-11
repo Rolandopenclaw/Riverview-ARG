@@ -62,7 +62,10 @@ export default function LegalReferenceCard({
       </div>
       <div className="space-y-4">
         {displayReferences.map((statute, index) => (
-          <div key={index} className="border-l-4 border-blue-600 pl-4 py-2">
+          <div
+            key={index}
+            className="border-l-4 border-blue-600 pl-4 py-2 transition-all duration-200 hover:bg-blue-50 hover:border-blue-700 hover:shadow-md cursor-default"
+          >
             <p className="text-sm font-semibold text-gray-900 italic" style={{ fontFamily: 'Georgia, serif' }}>{statute.citation}</p>
             <p className="text-xs text-gray-600 leading-relaxed mt-1">{statute.description}</p>
           </div>

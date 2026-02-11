@@ -1,0 +1,13 @@
+[POST] http://localhost:3000/monitoring?o=0&p=0 => [401] Unauthorized
+[GET] http://localhost:3000/api/recoveries/historical?limit=10 => [200] OK
+[GET] http://localhost:3000/api/recoveries/historical?limit=10 => [200] OK
+[POST] http://localhost:3000/monitoring?o=0&p=0 => [401] Unauthorized
+[GET] http://localhost:3000/_next/static/webpack/6f331b748886bae0.webpack.hot-update.json => [404] Not Found
+[GET] http://localhost:3000/_next/static/webpack/6f331b748886bae0.webpack.hot-update.json => [404] Not Found
+[POST] http://localhost:3000/monitoring?o=0&p=0 => [401] Unauthorized
+[POST] http://localhost:3000/monitoring?o=0&p=0 => [401] Unauthorized
+[GET] http://localhost:3000/api/recoveries/historical?limit=10 => [200] OK
+[GET] http://localhost:3000/api/recoveries/historical?limit=10 => [200] OK
+[GET] http://localhost:3000/api/recoveries/historical?limit=10 => [200] OK
+[POST] http://localhost:3000/monitoring?o=0&p=0 => [401] Unauthorized
+[POST] http://localhost:3000/api/chat => [403] Forbidden

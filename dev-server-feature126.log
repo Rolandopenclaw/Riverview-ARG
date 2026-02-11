@@ -41,3 +41,63 @@
  GET /favicon.ico 200 in 14ms
  GET /api/recoveries/historical?limit=10 200 in 151ms
  GET /api/recoveries/historical?limit=10 200 in 156ms
+[Chat API] Received message: { sessionId: 'session_1770789521505_kkzv1ytps', messageLength: 43 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 416ms
+ GET / 200 in 27ms
+ GET /favicon.ico 200 in 6ms
+ GET /api/recoveries/historical?limit=10 200 in 134ms
+ GET /api/recoveries/historical?limit=10 200 in 139ms
+ ○ Compiling /counties/miami-dade ...
+ ✓ Compiled /counties/miami-dade in 1168ms (3654 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 1581ms
+ ✓ Compiled /_not-found in 276ms (3657 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/6f331b748886bae0.webpack.hot-update.json 404 in 506ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/6f331b748886bae0.webpack.hot-update.json 404 in 503ms
+ GET / 200 in 67ms
+ GET /favicon.ico 200 in 35ms
+ GET / 200 in 90ms
+ GET /api/recoveries/historical?limit=10 200 in 163ms
+ GET /api/recoveries/historical?limit=10 200 in 180ms
+ GET /api/recoveries/historical?limit=10 200 in 191ms
+ GET /api/recoveries/historical?limit=10 200 in 199ms
+ ✓ Compiled /api/chat in 228ms (2443 modules)
+[Chat API] Received message: { sessionId: 'session_1770789622072_xgwz18vn4', messageLength: 43 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 867ms
+ ✓ Compiled in 449ms (3673 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /?_rsc=r3yhw 200 in 46ms
+ GET /?_rsc=r3yhw 200 in 47ms
+ GET /counties/miami-dade?_rsc=49wem 200 in 52ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 76ms
+ ✓ Compiled /states/[slug] in 321ms (3674 modules)
+ ✓ Compiled /counties/broward in 272ms (3676 modules)
+ GET /counties/broward 200 in 386ms
+ GET /states/florida 200 in 860ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 53ms
+ GET /states/texas 200 in 31ms
+ GET /florida 404 in 26ms
+ GET /favicon.ico 200 in 13ms
+ GET /states/florida 200 in 24ms
+ GET /states/texas 200 in 28ms
+ GET /states/georgia 200 in 27ms

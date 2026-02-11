@@ -37,3 +37,4 @@
 [Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
 [Chat API] N8N webhook HTTP error: 403 Forbidden
  POST /api/chat 403 in 581ms
+ ✓ Compiled in 298ms (1185 modules)

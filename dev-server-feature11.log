@@ -81,3 +81,58 @@
  GET /api/recoveries/historical?limit=10 200 in 131ms
  GET /api/recoveries/historical?limit=10 200 in 143ms
  GET /faq 200 in 42ms
+ GET / 200 in 24ms
+ GET /favicon.ico 200 in 6ms
+ GET /api/recoveries/historical?limit=10 200 in 135ms
+ GET /api/recoveries/historical?limit=10 200 in 133ms
+ GET /api/recoveries/historical?limit=10 200 in 38ms
+ ○ Compiling /eligibility-checker ...
+ ✓ Compiled /eligibility-checker in 1106ms (3756 modules)
+ GET /eligibility-checker 200 in 1319ms
+ ○ Compiling /states/[slug] ...
+ ✓ Compiled /states/[slug] in 511ms (3788 modules)
+ GET /states/north-carolina 200 in 1045ms
+ ✓ Compiled in 474ms (3802 modules)
+ GET /states/north-carolina?_rsc=1kbqx 200 in 23ms
+ GET /faq 200 in 47ms
+ ✓ Compiled in 419ms (3802 modules)
+ GET /faq?_rsc=n82oa 200 in 18ms
+ ✓ Compiled in 296ms (3804 modules)
+ GET /faq?_rsc=n82oa 200 in 17ms
+ GET / 200 in 64ms
+ GET /api/recoveries/historical?limit=10 200 in 153ms
+ GET /api/recoveries/historical?limit=10 200 in 158ms
+ ✓ Compiled in 514ms (3804 modules)
+ GET /?_rsc=r3yhw 200 in 24ms
+ ✓ Compiled /_not-found in 469ms (3793 modules)
+ GET / 404 in 705ms
+ ✓ Compiled in 116ms (1301 modules)
+ ✓ Compiled in 500ms (4197 modules)
+ GET /test-components 404 in 48ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 20ms
+ GET /_next/static/chunks/app/not-found.js 404 in 20ms
+ GET /_next/static/chunks/app/template.js 404 in 30ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 39ms
+ GET /_next/static/chunks/app/global-error.js 404 in 19ms
+ GET /favicon.ico 404 in 5ms
+ GET / 404 in 22ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 27ms
+ GET /_next/static/chunks/app/not-found.js 404 in 28ms
+ GET /_next/static/chunks/app/template.js 404 in 27ms
+ GET /_next/static/chunks/app/global-error.js 404 in 27ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 34ms
+ ○ Compiling /test-section-variants ...
+ ✓ Compiled /test-section-variants in 512ms (3803 modules)
+ GET /test-section-variants 200 in 629ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 21ms
+ GET /_next/static/chunks/app/template.js 404 in 22ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 34ms
+ GET /_next/static/chunks/app/not-found.js 404 in 27ms
+ GET /_next/static/chunks/app/global-error.js 404 in 24ms
+ GET /favicon.ico 404 in 4ms
+ GET /counties/broward-county-florida 404 in 14ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 28ms
+ GET /_next/static/chunks/app/not-found.js 404 in 28ms
+ GET /_next/static/chunks/app/template.js 404 in 28ms
+ GET /_next/static/chunks/app/global-error.js 404 in 27ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 34ms

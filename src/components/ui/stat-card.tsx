@@ -1,6 +1,7 @@
 import * as React from "react"
 import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "@/lib/utils"
+import { useStatCardAnimation } from "@/hooks/use-stat-card-animation"
 
 const statCardVariants = cva(
   "bg-card rounded-xl shadow-lg text-center p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-xl active:-translate-y-0.5 active:shadow-lg overflow-hidden relative",
@@ -73,7 +74,7 @@ export interface StatCardProps
 }
 
 /**
- * Stat Card Component - Feature #147
+ * Stat Card Component - Feature #147 & #150
  *
  * White card with rounded corners, shadow-lg, centered text.
  * Features hover lift animation (-4px translate) and staggered fade-in.
@@ -85,14 +86,16 @@ export interface StatCardProps
  * - Shadow-lg
  * - Centered text
  * - Hover lift animation (translateY(-4px))
- * - Staggered fade-in animation with data-animate attribute
+ * - Staggered fade-in animation with IntersectionObserver (Feature #150)
  * - Clerk-card variant for enhanced styling
  *
- * Animation:
+ * Animation (Feature #150):
+ * - IntersectionObserver triggers animation when scrolled into view
  * - Initial state: opacity 0, translateY(20px)
  * - Animated class: fadeInUp keyframe
- * - Staggered delays via data-animate (0-5)
+ * - Staggered delays via data-animate (0-5) with 100ms increments
  * - Respects prefers-reduced-motion
+ * - Unobserves after animation triggers
  *
  * Usage:
  * ```tsx
@@ -135,10 +138,14 @@ export function StatCard({
   children,
   ...props
 }: StatCardProps) {
+  // Initialize stat card animation hook (Feature #150)
+  // This sets up IntersectionObserver for all animated stat cards
+  useStatCardAnimation(true)
+
   // Build data-animate attribute for staggered animations
   const animateAttr = animated ? Math.min(animateIndex, 5).toString() : undefined
 
-  // Build animation delay style
+  // Build animation delay style (used by CSS when .animated class is added)
   const animationDelay = animated ? `${animateIndex * 100}ms` : undefined;
 
   const isClerk = variant === "clerk"
@@ -147,8 +154,9 @@ export function StatCard({
     <div
       className={cn(
         statCardVariants({ variant }),
-        // Apply animated class and stagger delay
-        animated && "opacity-0 translate-y-5 animate-in fade-in-up slide-in-from-bottom-5",
+        // Initial state: hidden and translated down (Feature #150)
+        // When IntersectionObserver adds .animated class, CSS animation triggers
+        animated && "stat-card", // Apply stat-card class for IntersectionObserver
         isClerk && "clerk-card",
         className
       )}

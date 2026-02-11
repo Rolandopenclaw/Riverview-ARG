@@ -1,0 +1,279 @@
+[    1891ms] [ERROR] ./src/app/test-counties-grid/page.tsx
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ]
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+Caused by:
+    Syntax Error @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    1905ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ]
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+
+Caused by:
+    Syntax Error
+    at getServerError (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/nodeStackFrames.js:40:15)
+    at _hydrate/_hydrate</</< (webpack-internal:///./node_modules/next/dist/client/index.js:797:43)
+    at sentryWrapped (webpack-internal:///./node_modules/@sentry/browser/build/npm/esm/dev/helpers.js:102:17)
+    at setTimeout handler*_wrapTimeFunction/< (webpack-internal:///./node_modules/@sentry/browser/build/npm/esm/dev/integrations/browserapierrors.js:101:21)
+    at _hydrate/_hydrate</< (webpack-internal:///./node_modules/next/dist/client/index.js:785:43)
+    at step (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:182:21)
+    at verb/< (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:163:51)
+    at asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:8:28)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at promise callback*asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:15:33)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at _async_to_generator/</< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:32:18)
+    at _async_to_generator/< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:21:16)
+    at _hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:871:21)
+    at hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:684:21)
+    at pageBootrap (webpack-internal:///./node_modules/next/dist/client/page-bootstrap.js:27:26)
+    at  (webpack-internal:///./node_modules/next/dist/client/next-dev.js:25:43)
+    at promise callback* (webpack-internal:///./node_modules/next/dist/client/next-dev.js:23:4)
+    at ./node_modules/next/dist/client/next-dev.js (http://localhost:3000/_next/static/chunks/fallback/main.js:820:1)
+    at options.factory (http://localhost:3000/_next/static/chunks/fallback/webpack.js:647:31)
+    at __webpack_require__ (http://localhost:3000/_next/static/chunks/fallback/webpack.js:37:33)
+    at __webpack_exec__ (http://localhost:3000/_next/static/chunks/fallback/main.js:2316:61)
+    at  (http://localhost:3000/_next/static/chunks/fallback/main.js:2317:53)
+    at webpackJsonpCallback (http://localhost:3000/_next/static/chunks/fallback/webpack.js:1195:46)
+    at  (http://localhost:3000/_next/static/chunks/fallback/main.js:9:61)
+[    2467ms] [ERROR] ./src/app/test-counties-grid/page.tsx
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ]
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/test-counties-grid/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    2616ms] [ERROR] ./src/app/test-counties-grid/page.tsx
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ]
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/test-counties-grid/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    2627ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[    2792ms] [ERROR] ./src/app/test-counties-grid/page.tsx
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ]
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+Caused by:
+    Syntax Error @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    2793ms] [ERROR] ./src/app/test-counties-grid/page.tsx
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ]
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+Caused by:
+    Syntax Error @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    2800ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ]
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+
+Caused by:
+    Syntax Error
+    at getServerError (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/nodeStackFrames.js:40:15)
+    at _hydrate/_hydrate</</< (webpack-internal:///./node_modules/next/dist/client/index.js:797:43)
+    at sentryWrapped (webpack-internal:///./node_modules/@sentry/browser/build/npm/esm/dev/helpers.js:102:17)
+    at setTimeout handler*_wrapTimeFunction/< (webpack-internal:///./node_modules/@sentry/browser/build/npm/esm/dev/integrations/browserapierrors.js:101:21)
+    at _hydrate/_hydrate</< (webpack-internal:///./node_modules/next/dist/client/index.js:785:43)
+    at step (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:182:21)
+    at verb/< (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:163:51)
+    at asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:8:28)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at promise callback*asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:15:33)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at _async_to_generator/</< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:32:18)
+    at _async_to_generator/< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:21:16)
+    at _hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:871:21)
+    at hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:684:21)
+    at pageBootrap (webpack-internal:///./node_modules/next/dist/client/page-bootstrap.js:27:26)
+    at  (webpack-internal:///./node_modules/next/dist/client/next-dev.js:25:43)
+    at promise callback* (webpack-internal:///./node_modules/next/dist/client/next-dev.js:23:4)
+    at ./node_modules/next/dist/client/next-dev.js (http://localhost:3000/_next/static/chunks/fallback/main.js:820:1)
+    at options.factory (http://localhost:3000/_next/static/chunks/fallback/webpack.js:647:31)
+    at __webpack_require__ (http://localhost:3000/_next/static/chunks/fallback/webpack.js:37:33)
+    at __webpack_exec__ (http://localhost:3000/_next/static/chunks/fallback/main.js:2316:61)
+    at  (http://localhost:3000/_next/static/chunks/fallback/main.js:2317:53)
+    at webpackJsonpCallback (http://localhost:3000/_next/static/chunks/fallback/webpack.js:1195:46)
+    at  (http://localhost:3000/_next/static/chunks/fallback/main.js:9:61)
+[    9384ms] [ERROR] ./src/app/test-counties-grid/page.tsx
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ];
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/test-counties-grid/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    9639ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[    9807ms] [ERROR] ./src/app/test-counties-grid/page.tsx
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ];
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+Caused by:
+    Syntax Error @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    9807ms] [ERROR] ./src/app/test-counties-grid/page.tsx
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ];
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+Caused by:
+    Syntax Error @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:70
+[    9815ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: 
+  x Unexpected token `div`. Expected jsx identifier
+    ,-[/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/app/test-counties-grid/page.tsx:22:1]
+ 22 |   ];
+ 23 | 
+ 24 |   return (
+ 25 |     <div className="min-h-screen bg-white">
+    :      ^^^
+ 26 |       {/* Hero Section */}
+ 27 |       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
+ 28 |         <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    `----
+
+
+Caused by:
+    Syntax Error
+    at getServerError (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/nodeStackFrames.js:40:15)
+    at _hydrate/_hydrate</</< (webpack-internal:///./node_modules/next/dist/client/index.js:797:43)
+    at sentryWrapped (webpack-internal:///./node_modules/@sentry/browser/build/npm/esm/dev/helpers.js:102:17)
+    at setTimeout handler*_wrapTimeFunction/< (webpack-internal:///./node_modules/@sentry/browser/build/npm/esm/dev/integrations/browserapierrors.js:101:21)
+    at _hydrate/_hydrate</< (webpack-internal:///./node_modules/next/dist/client/index.js:785:43)
+    at step (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:182:21)
+    at verb/< (webpack-internal:///./node_modules/tslib/tslib.es6.mjs:163:51)
+    at asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:8:28)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at promise callback*asyncGeneratorStep (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:15:33)
+    at _next (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:25:35)
+    at _async_to_generator/</< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:32:18)
+    at _async_to_generator/< (webpack-internal:///./node_modules/@swc/helpers/esm/_async_to_generator.js:21:16)
+    at _hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:871:21)
+    at hydrate (webpack-internal:///./node_modules/next/dist/client/index.js:684:21)
+    at pageBootrap (webpack-internal:///./node_modules/next/dist/client/page-bootstrap.js:27:26)
+    at  (webpack-internal:///./node_modules/next/dist/client/next-dev.js:25:43)
+    at promise callback* (webpack-internal:///./node_modules/next/dist/client/next-dev.js:23:4)
+    at ./node_modules/next/dist/client/next-dev.js (http://localhost:3000/_next/static/chunks/fallback/main.js:820:1)
+    at options.factory (http://localhost:3000/_next/static/chunks/fallback/webpack.js:647:31)
+    at __webpack_require__ (http://localhost:3000/_next/static/chunks/fallback/webpack.js:37:33)
+    at __webpack_exec__ (http://localhost:3000/_next/static/chunks/fallback/main.js:2316:61)
+    at  (http://localhost:3000/_next/static/chunks/fallback/main.js:2317:53)
+    at webpackJsonpCallback (http://localhost:3000/_next/static/chunks/fallback/webpack.js:1195:46)
+    at  (http://localhost:3000/_next/static/chunks/fallback/main.js:9:61)

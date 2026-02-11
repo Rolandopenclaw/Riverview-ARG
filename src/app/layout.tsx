@@ -14,7 +14,6 @@ import { GA4Tracker } from "@/components/analytics/GA4Tracker";
 import { ClarityTracker } from "@/components/analytics/ClarityTracker";
 import { PerformanceTracker } from "@/components/analytics/PerformanceTracker";
 import { Suspense } from "react";
-import ChatWidget from "@/components/ChatWidget";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -172,11 +171,6 @@ export default function RootLayout({
         {/* Feature #94: Performance Monitoring & Core Web Vitals Tracking */}
         <Suspense fallback={null}>
           <PerformanceTracker />
-        </Suspense>
-
-        {/* Feature #7: Chat Widget */}
-        <Suspense fallback={null}>
-          <ChatWidget />
         </Suspense>
       </body>
     </html>

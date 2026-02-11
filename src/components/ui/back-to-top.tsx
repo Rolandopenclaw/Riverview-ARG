@@ -89,8 +89,8 @@ export function BackToTop() {
         "transition-all duration-300 ease-out",
         // Hover effects
         "hover:scale-110 hover:shadow-xl",
-        // Size
-        "h-12 w-12",
+        // Size - Feature #53: Match chat button size (58px)
+        "h-[58px] w-[58px]",
         // Fade in animation
         "animate-in fade-in slide-in-from-bottom-4"
       )}

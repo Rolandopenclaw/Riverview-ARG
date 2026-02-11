@@ -3221,3 +3221,111 @@
   }
 }
 
+/* ============================================================================
+ * COUNTIES GRID - Feature #171
+ * ============================================================================
+ *
+ * Responsive grid for county cards:
+ * - 1 column on mobile (default)
+ * - 2 columns at 640px (tablet)
+ * - 3 columns at 1024px (desktop)
+ *
+ * Used for: "Most Searched Counties" sections on state pages
+ */
+
+.counties-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* 1 column on mobile */
+  gap: var(--spacing-lg); /* 24px gap between cards */
+}
+
+@media (min-width: 640px) {
+  .counties-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns at 640px (tablet) */
+  }
+}
+
+@media (min-width: 1024px) {
+  .counties-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns at 1024px (desktop) */
+  }
+}
+
+/* ============================================================================
+ * COUNTY CARD - Feature #172
+ * ============================================================================
+ *
+ * White card with location icon, county name (bold), and description.
+ * Has hover lift effect with translateY(-4px) and shadow-xl.
+ * Links to /counties/[slug].
+ */
+
+/* County card link wrapper */
+.county-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background-color: hsl(var(--color-background)); /* White background */
+  border-radius: var(--radius-lg); /* 8px rounded corners */
+  box-shadow: var(--elevation-md); /* Medium shadow */
+  padding: var(--spacing-5); /* 20px padding */
+  height: 100%; /* Full height for consistent sizing */
+  display: flex;
+  flex-direction: column;
+  transition: all var(--duration-fast) var(--ease-out); /* Smooth transitions */
+}
+
+/* Hover effect: lift and enhanced shadow */
+.county-card:hover {
+  box-shadow: var(--elevation-xl); /* Extra large shadow */
+  transform: translateY(-4px); /* Lift effect */
+}
+
+/* County card name - flex layout with icon */
+.county-card__name {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2); /* 8px gap between icon and text */
+  font-size: 1.125rem; /* 18px */
+  font-weight: 600; /* Semibold */
+  line-height: var(--line-height-tight); /* 1.25 */
+  color: hsl(var(--color-foreground)); /* Dark text */
+  margin-bottom: var(--spacing-3); /* 12px bottom margin */
+}
+
+/* Location icon - 18px with accent color */
+.county-card__icon {
+  width: 1.125rem; /* 18px */
+  height: 1.125rem; /* 18px */
+  color: hsl(var(--color-primary)); /* Blue-600 accent color */
+  flex-shrink: 0; /* Prevent icon from shrinking */
+}
+
+/* County card description */
+.county-card__description {
+  font-size: 0.9375rem; /* 15px */
+  line-height: var(--line-height-relaxed); /* 1.625 */
+  color: hsl(var(--color-muted-foreground)); /* Medium gray */
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .county-card__name {
+    font-size: 1rem; /* 16px on mobile */
+  }
+
+  .county-card__description {
+    font-size: 0.875rem; /* 14px on mobile */
+  }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .county-card {
+    transition: none !important;
+  }
+
+  .county-card:hover {
+    transform: none !important;
+  }
+}

@@ -1,6 +1,13 @@
 "use client"
 
 import { ReactNode } from "react"
+import { MapPin, Users } from "lucide-react"
+
+export interface HeroMetaItem {
+  icon: ReactNode
+  text: string
+  label?: string
+}
 
 interface HeroGradientPatternProps {
   /**
@@ -17,6 +24,11 @@ interface HeroGradientPatternProps {
    * Optional meta information to display below subtitle
    */
   metaInfo?: ReactNode
+
+  /**
+   * Optional structured meta items for county seat and population
+   */
+  metaItems?: HeroMetaItem[]
 
   /**
    * Optional background gradient colors (defaults to primary theme colors)

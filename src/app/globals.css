@@ -1772,6 +1772,70 @@
   font-size: var(--font-size-base); /* 1rem */
 }
 
+/* ============================================================================
+ * HERO META ITEMS - Feature #146
+ * ============================================================================
+ *
+ * Structured meta information display below hero subtitle.
+ * Features icon + text flex layout for county seat and population.
+ * Uses SVG icons sized 18px with rgba white color.
+ */
+
+/* Flex-wrap layout for meta items */
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-4); /* 16px gap between items */
+  justify-content: center;
+  align-items: center;
+}
+
+/* Individual meta item with icon + text flex layout */
+.hero-meta-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2); /* 8px gap between icon and text */
+  padding: var(--spacing-2) var(--spacing-3); /* 8px 12px padding */
+  background-color: rgba(255, 255, 255, 0.1); /* Subtle background */
+  border-radius: var(--radius-lg); /* 8px rounded corners */
+  backdrop-filter: blur(4px); /* Subtle blur effect */
+}
+
+/* SVG icon wrapper sized 18px with rgba white color */
+.hero-meta-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Text container for meta item */
+.hero-meta-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-0_5); /* 2px gap between label and value */
+  align-items: flex-start;
+}
+
+/* Optional label above value */
+.hero-meta-label {
+  font-size: var(--font-size-xs); /* 12px */
+  font-weight: var(--font-weight-medium); /* 500 */
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Main value text */
+.hero-meta-value {
+  font-size: var(--font-size-sm); /* 14px */
+  font-weight: var(--font-weight-semibold); /* 600 */
+  color: rgba(255, 255, 255, 0.95);
+}
+
 /* Responsive padding for hero */
 @media (min-width: 768px) {
   .hero {

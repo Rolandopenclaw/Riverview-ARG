@@ -51,13 +51,17 @@ interface HeroGradientPatternProps {
  * - White text with text shadows for readability
  * - Responsive typography (2.5rem mobile, 3.5rem desktop)
  * - Configurable county name, subtitle, and meta info
+ * - Structured meta items with icons for county seat and population
  *
  * Usage:
  * ```tsx
  * <HeroGradientPattern
  *   countyName="Miami-Dade County"
  *   subtitle="Florida Surplus Funds Recovery"
- *   metaInfo={<span>67 counties served</span>}
+ *   metaItems={[
+ *     { icon: <MapPin />, text: "Miami, FL", label: "County Seat" },
+ *     { icon: <Users />, text: "2.7M residents", label: "Population" }
+ *   ]}
  * />
  * ```
  */
@@ -65,6 +69,7 @@ export function HeroGradientPattern({
   countyName,
   subtitle,
   metaInfo,
+  metaItems,
   gradientFrom = "hsl(var(--color-primary))",
   gradientTo = "hsl(var(--color-primary-light))",
   className = "",
@@ -113,7 +118,28 @@ export function HeroGradientPattern({
         <p className="hero-subtitle">
           {subtitle}
         </p>
-        {metaInfo && (
+
+        {/* Structured Meta Items with Icons */}
+        {metaItems && metaItems.length > 0 && (
+          <div className="hero-meta">
+            {metaItems.map((item, index) => (
+              <div key={index} className="hero-meta-item">
+                <div className="hero-meta-icon">
+                  {item.icon}
+                </div>
+                <div className="hero-meta-text">
+                  {item.label && (
+                    <span className="hero-meta-label">{item.label}</span>
+                  )}
+                  <span className="hero-meta-value">{item.text}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {/* Legacy metaInfo support */}
+        {metaInfo && !metaItems && (
           <div className="hero-meta">
             {metaInfo}
           </div>

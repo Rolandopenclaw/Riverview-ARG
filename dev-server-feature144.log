@@ -27,3 +27,10 @@
 (Use `node --trace-deprecation ...` to show where the warning was created)
 <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/7.pack.gz_' -> '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/7.pack.gz'
  ✓ Compiled in 1101ms (3347 modules)
+ ✓ Compiled in 306ms (1120 modules)
+ ✓ Compiled in 485ms (1120 modules)
+ ✓ Compiled in 194ms (1120 modules)
+ ✓ Compiled in 156ms (1120 modules)
+ ○ Compiling /hero-demo ...
+ ✓ Compiled /hero-demo in 643ms (2198 modules)
+ GET /hero-demo 200 in 890ms

@@ -56,7 +56,7 @@ function SidebarSkeleton() {
 export function CountyPageWithSidebar({ county, children }: CountyPageWithSidebarProps) {
   return (
     <CountyPageWrapper county={county}>
-      <div className="grid grid-cols-1 lg:grid-cols-20 gap-8 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-20 gap-6 items-start">
         {/* Main Content - 17 columns on desktop (85%) */}
         <div className="lg:col-span-17 min-w-0">
           {/* Add proper breathing room with padding */}

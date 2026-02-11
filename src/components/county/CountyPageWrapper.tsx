@@ -21,5 +21,9 @@ export function CountyPageWrapper({ county, children }: CountyPageWrapperProps) 
     addCounty(county)
   }, [county.id]) // Only re-run if county.id changes
 
-  return <>{children}</>
+  return (
+    <div className="contents" suppressHydrationWarning>
+      {children}
+    </div>
+  )
 }

@@ -47,3 +47,50 @@ County not found in database: Collier
 County not found in database: Monroe
 County not found in database: Collier
  GET /counties/miami-dade?_rsc=ni3xi 200 in 16ms
+ GET / 200 in 47ms
+ GET /favicon.ico 200 in 13ms
+ GET /api/recoveries/historical?limit=10 200 in 141ms
+ GET /api/recoveries/historical?limit=10 200 in 136ms
+ GET /api/recoveries/historical?limit=10 200 in 33ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 37ms
+ GET /favicon.ico 200 in 7ms
+ ✓ Compiled in 735ms (3687 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /?_rsc=r3yhw 200 in 141ms
+ GET /counties/miami-dade?_rsc=49wem 200 in 144ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 156ms
+ ✓ Compiled in 283ms (3633 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /?_rsc=r3yhw 200 in 94ms
+ GET /counties/miami-dade?_rsc=49wem 200 in 99ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 66ms
+ ✓ Compiled /api/chat in 288ms (2392 modules)
+[Chat API] Received message: { sessionId: 'session_1770790096033_fejz1wzuf', messageLength: 43 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 876ms
+ ✓ Compiled /counties/broward in 224ms (3617 modules)
+ GET /counties/broward 200 in 310ms
+ ✓ Compiled /counties/palm-beach in 258ms (3619 modules)
+County not found in database: Martin
+County not found in database: Hendry
+County not found in database: Glades
+ GET /counties/palm-beach 200 in 336ms
+ ○ Compiling /states/[slug] ...
+ ✓ Compiled /states/[slug] in 779ms (2410 modules)
+ GET /states/florida 200 in 881ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade?_rsc=ni3xi 200 in 21ms

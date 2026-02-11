@@ -28,3 +28,4 @@
  GET /favicon.ico 200 in 3588ms
  ✓ Compiled /faq in 358ms (3397 modules)
  GET /faq 200 in 590ms
+[?25h

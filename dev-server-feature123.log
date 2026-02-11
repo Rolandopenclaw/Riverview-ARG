@@ -93,3 +93,30 @@ County not found in database: Collier
 [Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
 [Chat API] N8N webhook HTTP error: 403 Forbidden
  POST /api/chat 403 in 611ms
+ GET /api/recoveries/historical?limit=5 200 in 174ms
+ GET / 200 in 27ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1005ms (3748 modules)
+ GET /_next/static/css/app/layout.css?v=1770789284539 404 in 1279ms
+ GET /_next/static/chunks/app/page.js 404 in 1274ms
+ GET /_next/static/chunks/main-app.js?v=1770789284539 404 in 1275ms
+ GET /_next/static/chunks/webpack.js?v=1770789284539 404 in 1276ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 1275ms
+ GET /_next/static/chunks/app/layout.js 404 in 1274ms
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ GET /_next/static/chunks/app/template.js 404 in 20ms
+ GET /_next/static/chunks/app/global-error.js 404 in 20ms
+ GET /_next/static/chunks/app/not-found.js 404 in 25ms
+ ✓ Compiled /favicon.ico in 373ms (2474 modules)
+ GET /favicon.ico 200 in 419ms
+ GET / 200 in 82ms
+ GET /_next/static/css/app/layout.css?v=1770789315389 404 in 35ms
+ GET /_next/static/chunks/main-app.js?v=1770789315389 404 in 34ms
+ GET /_next/static/chunks/app/layout.js 404 in 38ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 39ms
+ GET /_next/static/chunks/app/page.js 404 in 39ms
+ GET /_next/static/chunks/app/template.js 404 in 49ms
+ GET /_next/static/chunks/app/not-found.js 404 in 34ms
+ GET /_next/static/chunks/app/global-error.js 404 in 34ms
+ GET /favicon.ico 200 in 7ms
+[?25h

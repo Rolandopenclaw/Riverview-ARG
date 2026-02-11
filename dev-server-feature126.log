@@ -1,0 +1,43 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 2s
+ ✓ Compiled /src/middleware in 152ms (404 modules)
+ ○ Compiling / ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled / in 3.4s (3453 modules)
+ ✓ Compiled in 481ms (1185 modules)
+ GET / 200 in 3927ms
+(node:45901) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ✓ Compiled /api/recoveries/historical in 407ms (2316 modules)
+ GET /api/recoveries/historical?limit=5 200 in 728ms
+ GET / 200 in 164ms
+ GET / 200 in 24ms
+ ✓ Compiled /favicon.ico in 207ms (2345 modules)
+ GET /favicon.ico 200 in 245ms
+ GET /api/recoveries/historical?limit=10 200 in 137ms
+ GET /api/recoveries/historical?limit=10 200 in 142ms
+ ✓ Compiled /api/chat in 213ms (2347 modules)
+[Chat API] Received message: { sessionId: 'session_1770789411750_7ia99x1h6', messageLength: 29 }
+[Chat API] Sending request to N8N webhook: {
+  url: 'https://n8n.lowcodedesigners.com/webhook/e7144e3f-79ad-4b18-93d4-7d5a8d49ba28/chat',
+  hasAuth: true
+}
+[Chat API] N8N webhook response: { status: 403, statusText: 'Forbidden' }
+[Chat API] N8N webhook HTTP error: 403 Forbidden
+ POST /api/chat 403 in 633ms
+ GET / 200 in 199ms
+ GET /favicon.ico 200 in 14ms
+ GET /api/recoveries/historical?limit=10 200 in 151ms
+ GET /api/recoveries/historical?limit=10 200 in 156ms

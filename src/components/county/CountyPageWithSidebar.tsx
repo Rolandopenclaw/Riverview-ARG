@@ -56,18 +56,23 @@ function SidebarSkeleton() {
 export function CountyPageWithSidebar({ county, children }: CountyPageWithSidebarProps) {
   return (
     <CountyPageWrapper county={county}>
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
-        {/* Main Content - 8 columns on desktop (67%) */}
-        <div className="lg:col-span-8 min-w-0">
-          {/* Minimal padding - let child sections control their own spacing */}
-          <div className="px-4 sm:px-6 lg:px-0">
-            {children}
+      <div className="grid grid-cols-1 lg:grid-cols-20 gap-8 items-start">
+        {/* Main Content - 17 columns on desktop (85%) */}
+        <div className="lg:col-span-17 min-w-0">
+          {/* Add proper breathing room with padding */}
+          <div className="px-4 lg:px-6 xl:px-8">
+            {/* Constrain content width for optimal reading (60-75 characters) */}
+            {/* Max-width ensures text doesn't stretch too wide on ultra-wide screens */}
+            {/* Approximately 900-1200px provides optimal readability while using 85% of available space */}
+            <div className="mx-auto max-w-5xl xl:max-w-6xl">
+              {children}
+            </div>
           </div>
         </div>
 
-        {/* Sidebar - 4 columns on desktop (33%), hidden on mobile */}
+        {/* Sidebar - 3 columns on desktop (15%), hidden on mobile */}
         {/* Lazy loaded with Suspense to prioritize main content rendering */}
-        <aside className="hidden lg:block lg:col-span-4" aria-label="County page sidebar">
+        <aside className="hidden lg:block lg:col-span-3" aria-label="County page sidebar">
           <Suspense fallback={<SidebarSkeleton />}>
             <CountySidebar county={county} />
           </Suspense>

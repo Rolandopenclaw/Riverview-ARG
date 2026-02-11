@@ -30,3 +30,12 @@
  GET /counties/broward?_rsc=18pxu 404 in 1936ms
  GET /counties/broward 200 in 320ms
  GET /_next/static/chunks/main-app.js?v=1770821809652 404 in 34ms
+ ✓ Compiled in 3.1s (3517 modules)
+ ✓ Compiled /_not-found in 342ms (2320 modules)
+ GET /counties/broward 404 in 629ms
+ ✓ Compiled /favicon.ico in 184ms (2352 modules)
+ GET /favicon.ico 200 in 229ms
+ ✓ Compiled /counties/miami-dade in 379ms (3539 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 484ms

@@ -212,9 +212,6 @@ const config: Config = {
       maxWidth: {
         'container': 'var(--container-max-width)',
       },
-      gridTemplateColumns: {
-        '20': 'repeat(20, minmax(0, 1fr))',
-      },
       textShadow: {
         'sm': '0 1px 2px rgba(0, 0, 0, 0.3)',
         'DEFAULT': '0 2px 4px rgba(0, 0, 0, 0.3)',

@@ -7,8 +7,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Callout } from "@/components/ui/callout"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
-import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, CountyPageWithSidebar, EligibilityCard, WhyChooseUsCard, LegalReferenceCard, RelatedResourcesCard } from "@/components/county"
-import { TwoColumnLayout } from "@/components/layout"
+import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, CountyPageWithSidebar } from "@/components/county"
 import {
   ArrowRight,
   MapPin,
@@ -182,7 +181,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
-              <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
+              <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-6xl lg:text-7xl">
                 Recover Surplus Funds in {county.name}, {county.stateCode}
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
@@ -441,10 +440,10 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
           </div>
         </section>
 
-        {/* Recovery Process Section - 65/35 Layout with Sidebar */}
-        <section className="py-16 sm:py-20 bg-gradient-to-br from-gray-50 to-blue-50 border-b border-gray-200">
+        {/* Recovery Process Section - Full Width */}
+        <section className="py-16 sm:py-24 bg-gradient-to-br from-gray-50 to-blue-50 border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="mx-auto max-w-2xl text-center mb-12">
+            <div className="mx-auto max-w-3xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
                 {county.name} Recovery Process
               </h2>
@@ -453,44 +452,33 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               </p>
             </div>
 
-            {/* Two-column layout using reusable component */}
-            <TwoColumnLayout
-              mainContent={
-                <div className="bg-white rounded-xl shadow-lg p-8 lg:p-10">
-                  <h3 className="text-2xl font-bold text-gray-900 mb-8">5-Step Recovery Timeline</h3>
-                  <div className="space-y-8">
-                    {processSteps.map((step, index) => (
-                      <div key={step.step} className="relative">
-                        {/* Connector line */}
-                        {index < processSteps.length - 1 && (
-                          <div className="absolute left-5 top-12 bottom-0 w-0.5 bg-gradient-to-b from-blue-200 to-blue-100" />
-                        )}
-                        <div className="flex items-start">
-                          <div className="flex-shrink-0">
-                            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-blue-700 shadow-lg">
-                              <span className="text-white font-bold text-lg">{step.step}</span>
-                            </div>
-                          </div>
-                          <div className="ml-6 flex-1">
-                            <h4 className="text-xl font-bold text-gray-900 mb-2">{step.title}</h4>
-                            <p className="text-gray-700 leading-relaxed">{step.description}</p>
+            <div className="max-w-4xl mx-auto">
+              {/* Main Timeline */}
+              <div className="bg-white rounded-xl shadow-lg p-8 lg:p-12">
+                <h3 className="text-2xl font-bold text-gray-900 mb-8">5-Step Recovery Timeline</h3>
+                <div className="space-y-12">
+                  {processSteps.map((step, index) => (
+                    <div key={step.step} className="relative">
+                      {/* Connector line */}
+                      {index < processSteps.length - 1 && (
+                        <div className="absolute left-5 top-12 bottom-0 w-0.5 bg-gradient-to-b from-blue-200 to-blue-100" />
+                      )}
+                      <div className="flex items-start">
+                        <div className="flex-shrink-0">
+                          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-blue-700 shadow-lg">
+                            <span className="text-white font-bold text-lg">{step.step}</span>
                           </div>
                         </div>
+                        <div className="ml-6 flex-1">
+                          <h4 className="text-xl font-bold text-gray-900 mb-2">{step.title}</h4>
+                          <p className="text-gray-700 leading-relaxed">{step.description}</p>
+                        </div>
                       </div>
-                    ))}
-                  </div>
+                    </div>
+                  ))}
                 </div>
-              }
-              sidebar={
-                <div className="space-y-6">
-                  <EligibilityCard
-                    countyName={county.name}
-                    eligibilityLink={statePath ? `${statePath}/eligibility-checker` : "/eligibility-checker"}
-                  />
-                  <WhyChooseUsCard />
-                </div>
-              }
-            />
+              </div>
+            </div>
           </div>
         </section>
 
@@ -671,10 +659,10 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
           </div>
         </section>
 
-        {/* FAQ Section - MOVED AFTER Services for better flow */}
-        <section className="py-16 sm:py-24 lg:py-28 bg-white border-b border-gray-200">
+        {/* FAQ Section */}
+        <section className="py-16 sm:py-24 lg:py-32 bg-white border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="mx-auto max-w-2xl text-center mb-16">
+            <div className="mx-auto max-w-3xl text-center mb-16">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
                 {county.name} Surplus Funds FAQ
               </h2>
@@ -683,39 +671,22 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               </p>
             </div>
 
-            {/* Two-Column Layout for FAQ with Sidebar */}
-            <TwoColumnLayout
-              mainContent={
-                <div className="pr-0 lg:pr-8">
-                  <Accordion type="single" collapsible className="w-full">
-                    {faqs.map((faq, index) => (
-                      <AccordionItem key={index} value={`item-${index}`}>
-                        <AccordionTrigger className="text-left hover:text-blue-600 hover:no-underline">
-                          <span className="text-lg font-semibold text-gray-900">{faq.question}</span>
-                        </AccordionTrigger>
-                        <AccordionContent>
-                          <p className="text-gray-600 leading-relaxed pt-2">
-                            {faq.answer}
-                          </p>
-                        </AccordionContent>
-                      </AccordionItem>
-                    ))}
-                  </Accordion>
-                </div>
-              }
-              sidebar={
-                <div className="space-y-6">
-                  {/* Legal Reference Card with State Statutes */}
-                  <LegalReferenceCard
-                    legalStatutes={county.legalStatutes}
-                    stateName={county.state}
-                  />
-
-                  {/* Related Resources Card */}
-                  <RelatedResourcesCard />
-                </div>
-              }
-            />
+            <div className="max-w-4xl mx-auto">
+              <Accordion type="single" collapsible className="w-full">
+                {faqs.map((faq, index) => (
+                  <AccordionItem key={index} value={`item-${index}`}>
+                    <AccordionTrigger className="text-left hover:text-blue-600 hover:no-underline px-4">
+                      <span className="text-lg font-semibold text-gray-900">{faq.question}</span>
+                    </AccordionTrigger>
+                    <AccordionContent className="px-4">
+                      <p className="text-gray-600 leading-relaxed pt-2 pb-4">
+                        {faq.answer}
+                      </p>
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </div>
           </div>
         </section>
 
@@ -813,7 +784,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         </section>
 
         {/* Final CTA */}
-        <section className="py-16 bg-blue-900">
+        <section className="py-20 sm:py-32 bg-blue-900">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold text-white mb-6">

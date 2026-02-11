@@ -142,3 +142,142 @@ County not found in database: Collier
  GET /contact?_rsc=bj8me 200 in 15ms
  ✓ Compiled /_not-found in 197ms (2501 modules)
  GET /_next/static/chunks/app/contact/page.js 404 in 356ms
+ ○ Compiling /how-it-works ...
+ ✓ Compiled /how-it-works in 2.6s (4214 modules)
+ GET /how-it-works 200 in 2884ms
+ ○ Compiling /blog/[slug] ...
+ ✓ Compiled /blog/[slug] in 520ms (4241 modules)
+No blog post found for slug: surplus-funds-recovery-deadlines
+No blog post found for slug: surplus-funds-recovery-deadlines
+ GET /blog/surplus-funds-recovery-deadlines 404 in 1201ms
+ ✓ Compiled /blog in 311ms (4245 modules)
+ GET /blog 200 in 364ms
+ GET /blog/blog-post-1-what-are-surplus-funds?_rsc=d6knx 200 in 16ms
+ ✓ Compiled in 648ms (4251 modules)
+ GET /blog/blog-post-1-what-are-surplus-funds?_rsc=non2i 200 in 45ms
+ ✓ Compiled /_not-found in 208ms (2446 modules)
+ GET /blog/blog-post-1-what-are-surplus-funds 404 in 260ms
+ GET /blog 200 in 30ms
+ GET /blog/blog-post-2-deadlines-urgency?_rsc=1z0bx 200 in 16ms
+ ⨯ Failed to generate static paths for /blog/[slug]:
+TypeError: Cannot read properties of undefined (reading 'call')
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at eval (webpack-internal:///(rsc)/./src/app/blog/[slug]/page.tsx:13:73)
+    at (rsc)/./src/app/blog/[slug]/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/blog/[slug]/page.js:526:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async collectGenerateParams (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js:921:21)
+    at async Object.loadStaticPaths (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/static-paths-worker.js:47:13) {
+  type: 'TypeError'
+}
+ ⨯ Failed to generate static paths for /blog/[slug]:
+TypeError: Cannot read properties of undefined (reading 'call')
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at eval (webpack-internal:///(rsc)/./src/app/blog/[slug]/page.tsx:13:73)
+    at (rsc)/./src/app/blog/[slug]/page.tsx (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/blog/[slug]/page.js:526:1)
+    at __webpack_require__ (/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js:33:43)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async collectGenerateParams (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js:921:21)
+    at async Object.loadStaticPaths (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/static-paths-worker.js:47:13) {
+  type: 'TypeError'
+}
+ ○ Compiling / ...
+ ✓ Compiled / in 2.2s (2487 modules)
+ GET / 200 in 2439ms
+ ✓ Compiled /api/recoveries/historical in 382ms (2543 modules)
+ GET /api/recoveries/historical?limit=10 200 in 559ms
+ GET /api/recoveries/historical?limit=10 200 in 550ms
+ GET /api/recoveries/historical?limit=10 200 in 37ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 706ms (4195 modules)
+ GET / 404 in 729ms
+ GET / 200 in 100ms
+ GET / 200 in 25ms
+ GET /_next/static/css/app/layout.css?v=1770815799853 404 in 18ms
+ GET /_next/static/chunks/main-app.js?v=1770815799853 404 in 19ms
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ GET / 200 in 50ms
+ GET /_next/static/css/app/layout.css?v=1770815805186 404 in 21ms
+ GET /_next/static/chunks/main-app.js?v=1770815805186 404 in 23ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/has-flag.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/has-flag' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/has-flag.js', but to 'Error: Can't resolve './vendor-chunks/has-flag' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/has-flag (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/has-flag.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/clsx' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/clsx.js', but to 'Error: Can't resolve './vendor-chunks/clsx' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/clsx (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/clsx.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/api/recoveries/historical/route' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/api/recoveries/historical/route.js', but to 'Error: Can't resolve '../../../../.next/server/app/api/recoveries/historical/route' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/api/recoveries/historical/route (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/api/recoveries/historical/route.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/module-details-from-path' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/module-details-from-path.js', but to 'Error: Can't resolve './vendor-chunks/module-details-from-path' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/module-details-from-path (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/module-details-from-path.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/balanced-match' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/balanced-match.js', but to 'Error: Can't resolve './vendor-chunks/balanced-match' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/balanced-match (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/vendor-chunks/balanced-match.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/_not-found/page.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js

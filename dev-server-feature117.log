@@ -118,3 +118,54 @@ County not found in database: Collier
  GET /services/foreclosure-surplus 200 in 329ms
  ✓ Compiled /services in 411ms (4225 modules)
  GET /services 200 in 467ms
+ GET / 200 in 42ms
+ GET /_next/static/chunks/app/page.js 404 in 13ms
+ GET / 200 in 31ms
+ GET /_next/static/chunks/app/page.js 404 in 13ms
+ ✓ Compiled in 149ms (1786 modules)
+ GET /contact?_rsc=1rc55 200 in 20ms
+ GET / 200 in 33ms
+ GET /_next/static/chunks/app/page.js 404 in 14ms
+ ✓ Compiled /how-it-works in 464ms (4212 modules)
+ GET /how-it-works 200 in 546ms
+ ✓ Compiled in 112ms (1794 modules)
+ GET /how-it-works?_rsc=1efnx 200 in 17ms
+ GET /contact?_rsc=1rc55 200 in 17ms
+ GET /contact?_rsc=1rc55 200 in 45ms
+ GET /how-it-works?_rsc=1efnx 200 in 90ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 1305ms (4616 modules)
+ GET /contact 200 in 1145ms
+ GET /how-it-works 200 in 1147ms
+ ✓ Compiled in 138ms (1794 modules)
+ ✓ Compiled /_error in 420ms (4211 modules)
+ GET /how-it-works 404 in 7ms
+ GET /contact 404 in 8ms
+ GET /how-it-works 404 in 7ms
+ GET /contact 404 in 7ms
+ GET /how-it-works 404 in 17ms
+ GET /contact 404 in 17ms
+ GET /how-it-works 404 in 8ms
+ GET /contact 404 in 7ms
+ GET /how-it-works 404 in 21ms
+ GET /contact 404 in 21ms
+ GET /how-it-works 404 in 19ms
+ GET /contact 404 in 18ms
+ GET /how-it-works 404 in 15ms
+ GET /contact 404 in 14ms
+ GET /how-it-works 404 in 15ms
+ GET /contact 404 in 15ms
+ ✓ Compiled in 801ms (4225 modules)
+ GET /how-it-works 200 in 863ms
+ GET /contact 200 in 865ms
+ GET /how-it-works 200 in 31ms
+ GET /contact 200 in 29ms
+ GET /_next/static/chunks/main-app.js?v=1770787882264 404 in 32ms
+ GET /_next/static/chunks/main-app.js?v=1770787882263 404 in 24ms
+ ✓ Compiled in 557ms (4220 modules)
+ GET / 200 in 69ms
+ ✓ Compiled /api/recoveries/historical in 472ms (2492 modules)
+ GET /api/recoveries/historical?limit=10 200 in 650ms
+ GET /api/recoveries/historical?limit=10 200 in 648ms
+ GET /api/recoveries/historical?limit=10 200 in 38ms

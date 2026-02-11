@@ -26,3 +26,11 @@
  GET / 200 in 729ms
  ✓ Compiled in 735ms (3479 modules)
  GET / 200 in 73ms
+ ✓ Compiled in 455ms (1186 modules)
+ ✓ Compiled in 144ms (1186 modules)
+ ✓ Compiled in 152ms (1186 modules)
+ ✓ Compiled in 354ms (1576 modules)
+ ✓ Compiled in 143ms (1186 modules)
+ ✓ Compiled in 531ms (1186 modules)
+ ✓ Compiled in 462ms (1576 modules)
+ ✓ Compiled in 928ms (1186 modules)

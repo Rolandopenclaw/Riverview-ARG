@@ -1367,25 +1367,255 @@
   padding-bottom: var(--spacing-16); /* 64px vertical spacing */
 }
 
-/* Section variants with different surface colors */
+/* ============================================================================
+ * SECTION VARIANT: --critical (Red Theme for Deadlines)
+ * ============================================================================
+ *
+ * Used for important deadline information and urgent notices.
+ * Red background with dark text for high visibility.
+ */
 .county-section--critical {
-  --county-section-surface: var(--color-warning); /* Warning yellow background */
+  --county-section-surface: 0 84.2% 95%; /* Light red background (#fee2e2) */
+  --county-section-foreground: var(--color-error); /* Dark red text */
+  --county-section-border: var(--color-error); /* Red borders */
+  background-color: hsl(var(--county-section-surface));
+  border: 2px solid hsl(var(--county-section-border));
+  border-radius: var(--radius-lg);
+  position: relative;
 }
 
+.county-section--critical .county-section__title {
+  color: hsl(var(--color-error));
+}
+
+.county-section--critical .county-section__subtitle {
+  color: hsl(var(--color-error));
+  opacity: 0.9;
+}
+
+.county-section--critical::before {
+  content: "⚠️";
+  position: absolute;
+  top: var(--spacing-4);
+  right: var(--spacing-4);
+  font-size: var(--font-size-3xl);
+  opacity: 0.3;
+}
+
+/* ============================================================================
+ * SECTION VARIANT: --services (Blue Theme)
+ * ============================================================================
+ *
+ * Used for services listings and feature descriptions.
+ * Light blue surface (#EFF6FF) with dark text.
+ */
 .county-section--services {
-  --county-section-surface: var(--color-muted); /* Light gray background */
+  --county-section-surface: 217.2 91.2% 95%; /* Light blue background (#eff6ff) */
+  --county-section-foreground: var(--color-foreground); /* Dark text */
+  background-color: hsl(var(--county-section-surface));
+  border-left: 4px solid hsl(var(--color-primary)); /* Blue left border */
 }
 
+.county-section--services .county-section__title {
+  color: hsl(var(--color-primary));
+}
+
+.county-section--services .county-section__subtitle {
+  color: hsl(var(--color-muted-foreground));
+}
+
+/* ============================================================================
+ * SECTION VARIANT: --cta (Dark Navy Theme)
+ * ============================================================================
+ *
+ * Used for call-to-action sections and important prompts.
+ * Dark navy background (#0F172A) with white text.
+ */
 .county-section--cta {
-  --county-section-surface: var(--color-primary); /* Primary blue background */
+  --county-section-surface: 222.2 84% 4.9%; /* Dark navy (#0f172a) */
+  --county-section-foreground: 210 40% 98%; /* White text */
+  background-color: hsl(var(--county-section-surface));
 }
 
+.county-section--cta .county-section__title {
+  color: hsl(var(--color-primary-foreground)); /* White text */
+}
+
+.county-section--cta .county-section__subtitle {
+  color: hsl(210 40% 90%); /* Light gray for better readability */
+}
+
+.county-section--cta .county-section__content {
+  color: hsl(210 40% 98%); /* White/light text for content */
+}
+
+/* ============================================================================
+ * SECTION VARIANT: --grid-layout (2-Column Grid at 1024px)
+ * ============================================================================
+ *
+ * Used for content that needs a 2-column layout on desktop.
+ * Responsive grid that switches from 1 column (mobile) to 2 columns (desktop).
+ */
 .county-section--grid-layout {
   --county-section-surface: var(--color-background); /* Default background */
+  background-color: hsl(var(--county-section-surface));
 }
 
+.county-section--grid-layout .county-section__content {
+  display: grid;
+  grid-template-columns: 1fr; /* 1 column on mobile */
+  gap: var(--spacing-8); /* 32px gap between columns */
+}
+
+@media (min-width: 1024px) {
+  .county-section--grid-layout .county-section__content {
+    grid-template-columns: 1fr 1fr; /* 2 equal columns at 1024px */
+  }
+}
+
+/* ============================================================================
+ * SECTION VARIANT: --split (Image/Map Grid - 1fr/1fr at 768px)
+ * ============================================================================
+ *
+ * Used for split layouts with image/map alongside content.
+ * Responsive grid that switches from stacked (mobile) to side-by-side (tablet+).
+ */
 .county-section--split {
-  --county-section-surface: var(--color-card); /* Card background */
+  --county-section-surface: var(--color-background); /* Default background */
+  background-color: hsl(var(--county-section-surface));
+}
+
+.county-section--split .county-section__content {
+  display: grid;
+  grid-template-columns: 1fr; /* Stacked on mobile */
+  gap: var(--spacing-6); /* 24px gap */
+}
+
+@media (min-width: 768px) {
+  .county-section--split .county-section__content {
+    grid-template-columns: 1fr 1fr; /* Equal split at 768px */
+    align-items: center; /* Vertically center content */
+  }
+}
+
+/* Special handling for images/maps in split layout */
+.county-section--split img,
+.county-section--split iframe,
+.county-section--split .map-container {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+
+/* ============================================================================
+ * PRINT STYLESHEET OPTIMIZATION - Feature #143
+ * ============================================================================
+ *
+ * Print media query optimizations for better printed output.
+ * - Prevents page breaks inside sections
+ * - Hides non-essential elements (hero, buttons)
+ * - Ensures text readability with white backgrounds
+ * - Adds borders where needed for visual separation
+ */
+
+@media print {
+  /* Prevent page breaks inside sections */
+  .county-section,
+  section {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* Override CTA variant background for print (white with black text) */
+  .county-section--cta {
+    --county-section-surface: 0 0% 100%; /* White background */
+  }
+
+  .county-section--cta .county-section__title,
+  .county-section--cta .county-section__subtitle,
+  .county-section--cta .county-section__content {
+    color: hsl(0 0% 0%); /* Black text for readability */
+  }
+
+  /* Hide hero sections in print mode */
+  .hero,
+  section[class*="gradient"],
+  .bg-gradient-to-r,
+  .bg-gradient-to-br {
+    display: none !important;
+  }
+
+  /* Hide buttons in print mode */
+  .btn,
+  button,
+  [class*="btn"],
+  [role="button"] {
+    display: none !important;
+  }
+
+  /* Add borders to service cards and county cards for print */
+  .service-card,
+  .county-card,
+  [class*="card"] {
+    border: 1px solid hsl(var(--color-border));
+    page-break-inside: avoid;
+  }
+
+  /* Hide mobile floating CTA */
+  .mobile-floating-cta,
+  [class*="floating"] {
+    display: none !important;
+  }
+
+  /* Hide chat widgets */
+  [class*="chat"],
+  [id*="chat"],
+  [role="log"] {
+    display: none !important;
+  }
+
+  /* Ensure links are underlined in print */
+  a {
+    text-decoration: underline;
+  }
+
+  /* Hide navigation and footer in print */
+  nav,
+  .navigation,
+  header nav,
+  footer {
+    display: none !important;
+  }
+
+  /* Ensure readable font sizes in print */
+  body {
+    font-size: 12pt;
+    line-height: 1.4;
+  }
+
+  /* Remove dark backgrounds for better print quality */
+  .bg-blue-900,
+  .bg-gray-900,
+  .bg-primary,
+  [class*="bg-"] {
+    background-color: white !important;
+    color: black !important;
+  }
+
+  /* Ensure text is black on all backgrounds */
+  p, h1, h2, h3, h4, h5, h6, li, td, th {
+    color: black !important;
+  }
+
+  /* Show URLs after links (optional - useful for print) */
+  a[href^="http"]::after,
+  a[href^="https"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: #666;
+    word-break: break-all;
+  }
 }
 
 /* Container with max-width and horizontal padding */
@@ -1455,3 +1685,97 @@
   gap: var(--spacing-4); /* 16px gap between CTAs */
 }
 
+/* ==========================================================================
+ * HERO GRADIENT PATTERN COMPONENT - Feature #144
+ * ==========================================================================
+ *
+ * Hero section with linear gradient background and decorative SVG wave pattern.
+ * Features responsive typography, white text with shadows, and pattern overlay.
+ *
+ * Usage:
+ * <section class="hero">
+ *   <div class="hero-pattern">...SVG pattern...</div>
+ *   <div class="hero-content">
+ *     <h1 class="hero-title">Title</h1>
+ *     <p class="hero-subtitle">Subtitle</p>
+ *     <div class="hero-meta">Meta info</div>
+ *   </div>
+ * </section>
+ */
+
+/* Base hero section with gradient background (135deg) */
+.hero {
+  position: relative;
+  background: linear-gradient(135deg, var(--hero-gradient-from, hsl(var(--color-primary))), var(--hero-gradient-to, hsl(var(--color-primary-light))));
+  overflow: hidden;
+  padding-top: var(--spacing-16); /* 64px */
+  padding-bottom: var(--spacing-16); /* 64px */
+}
+
+/* SVG wave pattern overlay at 40% opacity */
+.hero-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.4;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Hero content with relative positioning and max-width */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  padding-left: var(--spacing-6); /* 24px */
+  padding-right: var(--spacing-6); /* 24px */
+}
+
+@media (min-width: 768px) {
+  .hero-content {
+    padding-left: var(--spacing-8); /* 32px */
+    padding-right: var(--spacing-8); /* 32px */
+  }
+}
+
+/* Responsive hero title (2.5rem mobile, 3.5rem desktop) */
+.hero-title {
+  font-size: 2.5rem; /* 40px on mobile */
+  font-weight: var(--font-weight-bold); /* 700 */
+  line-height: var(--line-height-tight); /* 1.25 */
+  color: #ffffff;
+  margin-bottom: var(--spacing-6); /* 24px */
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 3.5rem; /* 56px on desktop */
+  }
+}
+
+/* Hero subtitle with 1.125rem size and rgba white text */
+.hero-subtitle {
+  font-size: 1.125rem; /* 18px */
+  line-height: var(--line-height-relaxed); /* 1.625 */
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: var(--spacing-4); /* 16px */
+  font-weight: var(--font-weight-normal); /* 400 */
+}
+
+/* Optional meta information below subtitle */
+.hero-meta {
+  margin-top: var(--spacing-4); /* 16px */
+  color: rgba(255, 255, 255, 0.9);
+  font-size: var(--font-size-base); /* 1rem */
+}
+
+/* Responsive padding for hero */
+@media (min-width: 768px) {
+  .hero {
+    padding-top: var(--spacing-24); /* 96px on desktop */
+    padding-bottom: var(--spacing-24); /* 96px on desktop */
+  }
+}

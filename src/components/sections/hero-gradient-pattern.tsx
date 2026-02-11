@@ -1,0 +1,112 @@
+"use client"
+
+import { ReactNode } from "react"
+
+interface HeroGradientPatternProps {
+  /**
+   * County or state name to display as the main title
+   */
+  countyName: string
+
+  /**
+   * Subtitle text (e.g., description or tagline)
+   */
+  subtitle: string
+
+  /**
+   * Optional meta information to display below subtitle
+   */
+  metaInfo?: ReactNode
+
+  /**
+   * Optional background gradient colors (defaults to primary theme colors)
+   */
+  gradientFrom?: string
+  gradientTo?: string
+
+  /**
+   * Optional CSS class name for additional styling
+   */
+  className?: string
+}
+
+/**
+ * Hero section with gradient background and decorative SVG wave pattern
+ *
+ * Features:
+ * - Linear gradient background (135deg angle)
+ * - Decorative SVG wave pattern overlay at 40% opacity
+ * - White text with text shadows for readability
+ * - Responsive typography (2.5rem mobile, 3.5rem desktop)
+ * - Configurable county name, subtitle, and meta info
+ *
+ * Usage:
+ * ```tsx
+ * <HeroGradientPattern
+ *   countyName="Miami-Dade County"
+ *   subtitle="Florida Surplus Funds Recovery"
+ *   metaInfo={<span>67 counties served</span>}
+ * />
+ * ```
+ */
+export function HeroGradientPattern({
+  countyName,
+  subtitle,
+  metaInfo,
+  gradientFrom = "hsl(var(--color-primary))",
+  gradientTo = "hsl(var(--color-primary-light))",
+  className = "",
+}: HeroGradientPatternProps) {
+  return (
+    <section
+      className={`hero relative ${className}`}
+      aria-labelledby="hero-title"
+    >
+      {/* Decorative SVG Wave Pattern Overlay */}
+      <div
+        className="hero-pattern"
+        aria-hidden="true"
+      >
+        <svg
+          className="w-full h-full"
+          viewBox="0 0 1440 320"
+          preserveAspectRatio="xMidYMid slice"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <linearGradient id="wave-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="rgba(255, 255, 255, 0.1)" />
+              <stop offset="100%" stopColor="rgba(255, 255, 255, 0.3)" />
+            </linearGradient>
+          </defs>
+          <path
+            fill="url(#wave-gradient)"
+            d="M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,181.3C960,181,1056,235,1152,234.7C1248,235,1344,181,1392,154.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+          />
+          <path
+            fill="rgba(255, 255, 255, 0.05)"
+            d="M0,256L48,245.3C96,235,192,213,288,197.3C384,181,480,171,576,165.3C672,160,768,160,864,176C960,192,1056,224,1152,218.7C1248,213,1344,171,1392,154.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+          />
+        </svg>
+      </div>
+
+      {/* Hero Content */}
+      <div className="hero-content">
+        <h1
+          id="hero-title"
+          className="hero-title"
+        >
+          {countyName}
+        </h1>
+        <p className="hero-subtitle">
+          {subtitle}
+        </p>
+        {metaInfo && (
+          <div className="hero-meta">
+            {metaInfo}
+          </div>
+        )}
+      </div>
+    </section>
+  )
+}

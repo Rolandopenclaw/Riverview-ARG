@@ -36,3 +36,21 @@ County not found in database: Rockwall
 County not found in database: Kaufman
  GET /counties/dallas 200 in 55ms
  GET /faq 200 in 29ms
+ ✓ Compiled / in 458ms (3607 modules)
+ GET / 200 in 530ms
+ ✓ Compiled /api/recoveries/historical in 271ms (2446 modules)
+ GET /api/recoveries/historical?limit=10 200 in 933ms
+ GET /api/recoveries/historical?limit=10 200 in 1580ms
+ ✓ Compiled /counties/miami-dade in 345ms (3663 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 437ms
+ GET /favicon.ico 200 in 7ms
+ ✓ Compiled /counties/broward in 335ms (3665 modules)
+ GET /counties/broward 200 in 461ms
+ ○ Compiling /counties/gilchrist ...
+ ✓ Compiled /counties/gilchrist in 744ms (3669 modules)
+ GET /counties/gilchrist 200 in 803ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 65ms

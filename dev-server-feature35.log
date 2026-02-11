@@ -180,3 +180,35 @@ County not found in database: Collier
  GET /states/california 404 in 13ms
  GET /states/california 404 in 12ms
  GET /states/california 404 in 6ms
+ GET /states/california 404 in 5ms
+ GET /states/california 404 in 5ms
+ GET /states/california 404 in 8ms
+ GET /states/california 404 in 13ms
+ GET /states/california 404 in 11ms
+ GET /states/florida 404 in 8ms
+ GET /states/florida 404 in 5ms
+ GET /states/florida 404 in 12ms
+ GET /states/florida 404 in 10ms
+ GET /states/florida 404 in 12ms
+ GET /states/florida 404 in 55ms
+ GET /states/florida 404 in 12ms
+ GET /states/florida 404 in 11ms
+ GET /states/florida 404 in 12ms
+ GET /states/florida 404 in 4ms
+ GET /states/florida 404 in 9ms
+ GET /states/florida 404 in 12ms
+ GET /states/florida 404 in 13ms
+ GET /states/florida 404 in 9ms
+ GET / 404 in 9ms
+ GET / 404 in 8ms
+ GET /favicon.ico 200 in 30ms
+ GET / 404 in 12ms
+ GET / 404 in 6ms
+ GET / 404 in 6ms
+ GET / 404 in 23ms
+ GET / 404 in 7ms
+ GET / 404 in 11ms
+ GET / 404 in 13ms
+ GET / 404 in 12ms
+ GET / 404 in 5ms
+[?25h

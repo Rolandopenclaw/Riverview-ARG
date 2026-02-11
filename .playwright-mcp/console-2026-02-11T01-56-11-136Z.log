@@ -1,2 +1,0 @@
-[     109ms] [ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/page.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
-[     111ms] [WARNING] [JavaScript Warning: "Loading failed for the <script> with source “http://localhost:3000/_next/static/chunks/app/page.js”." {file: "http://localhost:3000/" line: 1}] @ http://localhost:3000/:1

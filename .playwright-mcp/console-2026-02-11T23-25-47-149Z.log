@@ -1,5 +1,0 @@
-[    1138ms] [ERROR] [JavaScript Error: "The resource from “http://localhost:3001/_next/static/css/app/layout.css?v=1770852347656” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3001/" line: 0}] @ http://localhost:3001/:0
-[    1141ms] [ERROR] [JavaScript Error: "The resource from “http://localhost:3001/_next/static/chunks/main-app.js?v=1770852347656” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3001/" line: 0}] @ http://localhost:3001/:0
-[    1142ms] [WARNING] [JavaScript Warning: "Loading failed for the <script> with source “http://localhost:3001/_next/static/chunks/main-app.js?v=1770852347656”." {file: "http://localhost:3001/" line: 1}] @ http://localhost:3001/:1
-[    1143ms] SyntaxError: "" literal not terminated before end of script
-

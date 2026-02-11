@@ -1,3 +1,0 @@
-[      74ms] [WARNING] [JavaScript Warning: "This page is in Quirks Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”." {file: "http://localhost:3000/test-components-155-156" line: 0}] @ http://localhost:3000/test-components-155-156:0
-[   52869ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
-[   56684ms] [ERROR] Failed to fetch RSC payload for http://localhost:3000/test-components-155-156. Falling back to browser navigation. Error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37

@@ -1,6 +1,0 @@
-[    4738ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
-[    4740ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
-[    4741ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
-[    4854ms] [ERROR] Error fetching historical recoveries: Error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37
-[    4854ms] [ERROR] Error fetching historical recoveries: Error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37
-[    4888ms] [ERROR] [JavaScript Error: "Firefox can’t establish a connection to the server at ws://localhost:3000/_next/webpack-hmr." {file: "http://localhost:3000/_next/static/chunks/main-app.js?v=1770851710928 line 1154 > eval" line: 42}] @ http://localhost:3000/_next/static/chunks/main-app.js?v=1770851710928 line 1154 > eval:42

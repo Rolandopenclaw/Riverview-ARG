@@ -2507,3 +2507,612 @@
   }
 }
 
+/* ==========================================================================
+ * SIDEBAR CARD COMPONENT - Feature #162
+ * ==========================================================================
+ *
+ * White card component for sidebar sections (Why Choose Us, Legal Reference,
+ * Related Resources). Features header with icon, description, and actions area.
+ *
+ * Usage:
+ * <div class="sidebar-card">
+ *   <div class="sidebar-card-header">
+ *     <svg class="sidebar-card-icon">...</svg>
+ *     <h3 class="sidebar-card-title">Title</h3>
+ *   </div>
+ *   <p class="sidebar-card-description">Description text</p>
+ *   <div class="sidebar-card-actions">
+ *     <!-- Buttons or links -->
+ *   </div>
+ * </div>
+ */
+
+/* Base sidebar card with white background, shadow, and rounded corners */
+.sidebar-card {
+  background-color: hsl(var(--color-card)); /* White background */
+  box-shadow: var(--elevation-lg); /* Large shadow */
+  border-radius: var(--radius-xl); /* 12px rounded corners */
+  padding: var(--spacing-6); /* 24px padding */
+  transition: box-shadow var(--duration-fast) var(--ease-out);
+}
+
+/* Hover effect for sidebar card */
+.sidebar-card:hover {
+  box-shadow: var(--elevation-xl); /* Extra large shadow on hover */
+}
+
+/* ============================================================================
+ * SIDEBAR CARD HEADER - Feature #162
+ * ============================================================================
+ *
+ * Header section with icon and title.
+ * Flex layout with bottom border for visual separation.
+ */
+
+/* Header container with flex layout */
+.sidebar-card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3); /* 12px gap between icon and title */
+  padding-bottom: var(--spacing-4); /* 16px bottom padding */
+  border-bottom: 1px solid hsl(var(--color-border)); /* Border color */
+  margin-bottom: var(--spacing-4); /* 16px bottom margin */
+}
+
+/* SVG icon wrapper sized at 24px */
+.sidebar-card-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0; /* Prevent icon from shrinking */
+  color: hsl(var(--color-primary)); /* Brand blue color */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ============================================================================
+ * SIDEBAR CARD TITLE - Feature #162
+ * ============================================================================
+ *
+ * Title text with 1.25rem (20px) and 700 font-weight.
+ */
+
+.sidebar-card-title {
+  font-size: 1.25rem; /* 20px */
+  font-weight: var(--font-weight-bold); /* 700 weight */
+  line-height: var(--line-height-snug); /* 1.375 */
+  color: hsl(var(--color-foreground)); /* Dark text */
+  margin: 0;
+}
+
+/* ============================================================================
+ * SIDEBAR CARD DESCRIPTION - Feature #162
+ * ============================================================================
+ *
+ * Description text with 0.9375rem (15px) and muted color.
+ */
+
+.sidebar-card-description {
+  font-size: 0.9375rem; /* 15px */
+  line-height: var(--line-height-relaxed); /* 1.625 */
+  color: hsl(var(--color-muted-foreground)); /* Medium gray for secondary text */
+  margin-bottom: var(--spacing-4); /* 16px bottom margin */
+}
+
+/* ============================================================================
+ * SIDEBAR CARD ACTIONS - Feature #162
+ * ============================================================================
+ *
+ * Actions area for buttons and links.
+ * Vertical spacing between action items.
+ */
+
+.sidebar-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3); /* 12px gap between actions */
+}
+
+/* ============================================================================
+ * SIDEBAR CARD BUTTONS - Feature #162
+ * ============================================================================
+ *
+ * Primary and secondary button variants for sidebar cards.
+ * Primary: White background with blue text.
+ * Secondary: Transparent background with white border (for gradient cards).
+ */
+
+/* Primary button variant */
+.sidebar-card-btn.primary {
+  background-color: hsl(var(--color-background)); /* White background */
+  color: hsl(var(--color-primary)); /* Blue text */
+  border: none;
+  border-radius: var(--radius-md); /* 6px rounded corners */
+  padding: var(--spacing-3) var(--spacing-5); /* 12px 20px */
+  font-size: var(--font-size-base); /* 16px */
+  font-weight: var(--font-weight-semibold); /* 600 weight */
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-out);
+  text-align: center;
+  display: inline-block;
+  text-decoration: none;
+  width: 100%; /* Full width for sidebar */
+}
+
+/* Primary button hover state */
+.sidebar-card-btn.primary:hover {
+  background-color: hsl(var(--color-muted)); /* Light gray on hover */
+  transform: translateY(-1px); /* Subtle lift */
+  box-shadow: var(--elevation-md); /* Add shadow on hover */
+}
+
+/* Primary button active state */
+.sidebar-card-btn.primary:active {
+  transform: translateY(0); /* Remove lift on click */
+  box-shadow: var(--elevation-sm); /* Reduce shadow */
+}
+
+/* Secondary button variant (for gradient cards) */
+.sidebar-card-btn.secondary {
+  background-color: transparent; /* Transparent background */
+  color: hsl(210 40% 98%); /* White text */
+  border: 1px solid hsla(210 40% 98%, 0.5); /* White border with 50% opacity */
+  border-radius: var(--radius-md); /* 6px rounded corners */
+  padding: var(--spacing-3) var(--spacing-5); /* 12px 20px */
+  font-size: var(--font-size-base); /* 16px */
+  font-weight: var(--font-weight-semibold); /* 600 weight */
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-out);
+  text-align: center;
+  display: inline-block;
+  text-decoration: none;
+  width: 100%; /* Full width for sidebar */
+}
+
+/* Secondary button hover state */
+.sidebar-card-btn.secondary:hover {
+  background-color: hsla(210 40% 98%, 0.1); /* White with 10% opacity */
+  border-color: hsla(210 40% 98%, 0.7); /* More visible border */
+  transform: translateY(-1px); /* Subtle lift */
+}
+
+/* Secondary button active state */
+.sidebar-card-btn.secondary:active {
+  transform: translateY(0); /* Remove lift on click */
+}
+
+/* Focus states for accessibility */
+.sidebar-card-btn.primary:focus-visible,
+.sidebar-card-btn.secondary:focus-visible {
+  outline: 3px solid hsl(var(--color-primary));
+  outline-offset: 2px;
+  border-radius: var(--radius-md);
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .sidebar-card,
+  .sidebar-card-btn.primary,
+  .sidebar-card-btn.secondary {
+    transition: none !important;
+  }
+
+  .sidebar-card-btn.primary:hover,
+  .sidebar-card-btn.secondary:hover {
+    transform: none !important;
+  }
+}
+
+/* ==========================================================================
+ * ELIGIBILITY CARD WITH GRADIENT - Feature #161
+ * ==========================================================================
+ *
+ * Sidebar card with linear gradient background (blue to dark blue).
+ * White text with primary and secondary button variants.
+ * Used for Free Eligibility Check CTA in sidebar.
+ *
+ * Usage:
+ * <div class="eligibility-card">
+ *   <div class="sidebar-card-header">
+ *     <svg class="sidebar-card-icon">...</svg>
+ *     <h3 class="sidebar-card-title">Title</h3>
+ *   </div>
+ *   <p class="sidebar-card-description">Description</p>
+ *   <div class="sidebar-card-actions">
+ *     <a class="sidebar-card-btn primary">Primary</a>
+ *     <a class="sidebar-card-btn secondary">Secondary</a>
+ *   </div>
+ * </div>
+ */
+
+/* Base eligibility card with gradient background */
+.eligibility-card {
+  background: linear-gradient(135deg,
+    hsl(var(--color-primary)) 0%,
+    hsl(221.2 83.2% 40%) 100%
+  ); /* Blue to dark blue gradient */
+  color: hsl(210 40% 98%); /* White text */
+  box-shadow: var(--elevation-lg); /* Large shadow */
+  border-radius: var(--radius-xl); /* 12px rounded corners */
+  padding: var(--spacing-6); /* 24px padding */
+  transition: box-shadow var(--duration-fast) var(--ease-out);
+}
+
+/* Hover effect for eligibility card */
+.eligibility-card:hover {
+  box-shadow: var(--elevation-xl); /* Extra large shadow on hover */
+}
+
+/* ============================================================================
+ * ELIGIBILITY CARD HEADER OVERRIDE - Feature #161
+ * ============================================================================
+ *
+ * Override default sidebar card header border to use rgba white for gradient cards.
+ */
+
+/* Override header border for gradient cards */
+.eligibility-card .sidebar-card-header {
+  border-bottom-color: hsla(210 40% 98%, 0.2) !important; /* White with 20% opacity */
+}
+
+/* Override icon color for gradient cards */
+.eligibility-card .sidebar-card-icon {
+  color: hsla(210 40% 98%, 0.9) !important; /* White with 90% opacity */
+}
+
+/* ============================================================================
+ * ELIGIBILITY CARD DESCRIPTION - Feature #161
+ * ============================================================================
+ *
+ * Description text with rgba white color for better readability on gradient.
+ */
+
+.eligibility-card .sidebar-card-description {
+  color: hsla(210 40% 98%, 0.95); /* White with 95% opacity */
+  margin-bottom: var(--spacing-6); /* 24px bottom margin for more space */
+}
+
+/* ============================================================================
+ * ELIGIBILITY CARD PRIMARY BUTTON - Feature #161
+ * ============================================================================
+ *
+ * Primary button with white background and blue text.
+ */
+
+.eligibility-card .sidebar-card-btn.primary {
+  background-color: hsl(210 40% 98%) !important; /* White background */
+  color: hsl(var(--color-primary)) !important; /* Blue text */
+  border: none;
+  border-radius: var(--radius-md); /* 6px rounded corners */
+  padding: var(--spacing-3) var(--spacing-5); /* 12px 20px */
+  font-size: var(--font-size-base); /* 16px */
+  font-weight: var(--font-weight-semibold); /* 600 weight */
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-out);
+  text-align: center;
+  display: inline-block;
+  text-decoration: none;
+  width: 100%; /* Full width for sidebar */
+}
+
+/* Primary button hover state */
+.eligibility-card .sidebar-card-btn.primary:hover {
+  background-color: hsla(210 40% 98%, 0.9) !important; /* Slightly transparent white */
+  transform: translateY(-1px); /* Subtle lift */
+  box-shadow: var(--elevation-md); /* Add shadow */
+}
+
+/* Primary button active state */
+.eligibility-card .sidebar-card-btn.primary:active {
+  transform: translateY(0); /* Remove lift */
+  box-shadow: var(--elevation-sm); /* Reduce shadow */
+}
+
+/* ============================================================================
+ * ELIGIBILITY CARD SECONDARY BUTTON - Feature #161
+ * ============================================================================
+ *
+ * Secondary button with transparent background and white border.
+ */
+
+.eligibility-card .sidebar-card-btn.secondary {
+  background-color: transparent; /* Transparent background */
+  color: hsl(210 40% 98%); /* White text */
+  border: 1px solid hsla(210 40% 98%, 0.5); /* White border with 50% opacity */
+  border-radius: var(--radius-md); /* 6px rounded corners */
+  padding: var(--spacing-3) var(--spacing-5); /* 12px 20px */
+  font-size: var(--font-size-base); /* 16px */
+  font-weight: var(--font-weight-semibold); /* 600 weight */
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-out);
+  text-align: center;
+  display: inline-block;
+  text-decoration: none;
+  width: 100%; /* Full width for sidebar */
+}
+
+/* Secondary button hover state */
+.eligibility-card .sidebar-card-btn.secondary:hover {
+  background-color: hsla(210 40% 98%, 0.1) !important; /* White with 10% opacity */
+  border-color: hsla(210 40% 98%, 0.5) !important; /* More visible border - corrected opacity */
+  transform: translateY(-1px); /* Subtle lift */
+}
+
+/* Secondary button active state */
+.eligibility-card .sidebar-card-btn.secondary:active {
+  transform: translateY(0); /* Remove lift */
+}
+
+/* Focus states for accessibility */
+.eligibility-card .sidebar-card-btn.primary:focus-visible,
+.eligibility-card .sidebar-card-btn.secondary:focus-visible {
+  outline: 3px solid hsla(210 40% 98%, 0.6); /* White outline */
+  outline-offset: 2px;
+  border-radius: var(--radius-md);
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .eligibility-card,
+  .eligibility-card .sidebar-card-btn.primary,
+  .eligibility-card .sidebar-card-btn.secondary {
+    transition: none !important;
+  }
+
+  .eligibility-card .sidebar-card-btn.primary:hover,
+  .eligibility-card .sidebar-card-btn.secondary:hover {
+    transform: none !important;
+  }
+}
+
+/* ============================================================================
+ * WHY CHOOSE LIST - Feature #163
+ * ============================================================================
+ *
+ * List of benefit items with colored icons, titles, and descriptions.
+ * Each item has an icon on the left and text on the right.
+ * Used for "Why Choose Us" sections highlighting benefits.
+ *
+ * Variants:
+ * - gold: Amber-500 (#f59e0b) background
+ * - green: Success green (#10b981) background
+ * - blue: Primary blue (#3b82f6) background
+ */
+
+/* Base container for why choose list */
+.why-choose-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4); /* 16px gap between items */
+}
+
+/* Individual why choose item - flex layout with gap */
+.why-choose-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-4); /* 16px gap between icon and content */
+}
+
+/* Icon container - 24px (w-6 h-6) */
+.why-choose-item__icon {
+  width: 1.5rem; /* 24px */
+  height: 1.5rem; /* 24px */
+  flex-shrink: 0; /* Prevent icon from shrinking */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md); /* 6px rounded corners */
+  color: hsl(var(--color-background)); /* White text/icons */
+}
+
+/* Inner icon wrapper - 16px (w-4 h-4) */
+.why-choose-item__icon > div {
+  width: 1rem; /* 16px */
+  height: 1rem; /* 16px */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Gold variant - Amber background */
+.why-choose-item__icon.bg-amber-500 {
+  background-color: #f59e0b;
+}
+
+/* Green variant - Success green background */
+.why-choose-item__icon.bg-green-500 {
+  background-color: #10b981;
+}
+
+/* Blue variant - Primary blue background */
+.why-choose-item__icon.bg-blue-500 {
+  background-color: #3b82f6;
+}
+
+/* Title styling - 600 font-weight */
+.why-choose-item__title {
+  font-weight: 600; /* Semibold */
+  color: hsl(var(--color-foreground)); /* Foreground color */
+}
+
+/* Description styling - 0.875rem (14px), text-light color */
+.why-choose-item__description {
+  font-size: 0.875rem; /* 14px */
+  line-height: 1.5; /* 24px leading */
+  color: hsl(var(--color-muted-foreground)); /* Muted text color */
+  margin-top: var(--spacing-1); /* 4px spacing from title */
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .why-choose-item {
+    gap: var(--spacing-3); /* 12px gap on mobile */
+  }
+
+  .why-choose-item__title {
+    font-size: 0.9375rem; /* 15px on mobile */
+  }
+
+  .why-choose-item__description {
+    font-size: 0.8125rem; /* 13px on mobile */
+  }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .why-choose-item {
+    transition: none !important;
+  }
+}
+
+/* ============================================================================
+ * SERVICES SECTION - Feature #164
+ * ============================================================================
+ *
+ * Blue-themed section (#EFF6FF / bg-blue-50) with service cards in grid layout.
+ * Each card has icon, title, description, and Learn More link.
+ * Cards have hover lift effect with translateY(-4px) and shadow-xl.
+ */
+
+/* Section with blue background */
+.county-section--services {
+  background-color: #EFF6FF; /* Blue-50 */
+  padding-top: var(--spacing-12); /* 48px top padding */
+  padding-bottom: var(--spacing-12); /* 48px bottom padding */
+  padding-left: var(--spacing-4); /* 16px left padding */
+  padding-right: var(--spacing-4); /* 16px right padding */
+}
+
+/* Service cards grid - 3 columns at 768px (md) breakpoint */
+.service-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Single column on mobile */
+  gap: var(--spacing-6); /* 24px gap between cards */
+}
+
+@media (min-width: 768px) {
+  .service-cards-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns on tablet and up */
+  }
+}
+
+/* Service card link wrapper */
+.service-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Service card inner container */
+.service-card > div {
+  background-color: hsl(var(--color-background)); /* White background */
+  border-radius: var(--radius-lg); /* 8px rounded corners */
+  box-shadow: var(--elevation-md); /* Medium shadow */
+  padding: var(--spacing-6); /* 24px padding */
+  height: 100%; /* Full height for consistent sizing */
+  display: flex;
+  flex-direction: column;
+  transition: all var(--duration-fast) var(--ease-out); /* Smooth transitions */
+}
+
+/* Hover effect: lift and enhanced shadow */
+.service-card:hover > div {
+  box-shadow: var(--elevation-xl); /* Extra large shadow */
+  transform: translateY(-4px); /* Lift effect */
+}
+
+/* Icon container - 48px (w-12 h-12) */
+.service-card__icon {
+  width: 3rem; /* 48px */
+  height: 3rem; /* 48px */
+  flex-shrink: 0;
+  border-radius: 9999px; /* Fully rounded (circle) */
+  background-color: #DBEAFE; /* Blue-100 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: hsl(var(--color-primary)); /* Blue-600 */
+  margin-bottom: var(--spacing-4); /* 16px bottom margin */
+}
+
+/* Inner icon wrapper - 32px (w-8 h-8) */
+.service-card__icon > div {
+  width: 2rem; /* 32px */
+  height: 2rem; /* 32px */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card title - 1.25rem (20px), semibold */
+.service-card__title {
+  font-size: 1.25rem; /* 20px */
+  font-weight: 600; /* Semibold */
+  line-height: var(--line-height-tight); /* 1.25 */
+  color: hsl(var(--color-foreground)); /* Dark text */
+  margin-bottom: var(--spacing-3); /* 12px bottom margin */
+}
+
+/* Card description - 1rem (16px), muted color */
+.service-card__description {
+  font-size: 1rem; /* 16px */
+  line-height: var(--line-height-relaxed); /* 1.625 */
+  color: hsl(var(--color-muted-foreground)); /* Medium gray */
+  margin-bottom: var(--spacing-4); /* 16px bottom margin */
+  flex-grow: 1; /* Push link to bottom */
+}
+
+/* Learn More link - blue color, medium weight */
+.service-card__link {
+  color: hsl(var(--color-primary)); /* Blue-600 */
+  font-weight: 500; /* Medium */
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2); /* 8px gap between text and icon */
+  margin-top: auto; /* Push to bottom of card */
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+/* Link hover state */
+.service-card__link:hover {
+  color: #2563EB; /* Blue-700 - darker blue */
+}
+
+/* Arrow icon animation */
+.service-card__link svg {
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+
+/* Arrow moves right on hover */
+.service-card:hover .service-card__link svg {
+  transform: translateX(4px); /* Move right */
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .service-card__title {
+    font-size: 1.125rem; /* 18px on mobile */
+  }
+
+  .service-card__description {
+    font-size: 0.9375rem; /* 15px on mobile */
+  }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .service-card > div,
+  .service-card__link,
+  .service-card__link svg {
+    transition: none !important;
+  }
+
+  .service-card:hover > div {
+    transform: none !important;
+  }
+
+  .service-card:hover .service-card__link svg {
+    transform: none !important;
+  }
+}
+

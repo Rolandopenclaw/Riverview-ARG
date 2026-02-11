@@ -1,8 +1,0 @@
-[    1166ms] [WARNING] ./src/app/test-sentry/page.tsx
-Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry'). @ webpack-internal:///./node_modules/@sentry/core/build/esm/instrument/console.js:43
-[    1166ms] [WARNING] ./src/app/test-sentry/page.tsx
-Attempted import error: 'getCurrentHub' is not exported from '@sentry/nextjs' (imported as 'Sentry'). @ webpack-internal:///./node_modules/@sentry/core/build/esm/instrument/console.js:43
-[    4850ms] SyntaxError: "" literal not terminated before end of script
-
-[    4852ms] [ERROR] [JavaScript Error: "The resource from “http://localhost:3001/_next/static/chunks/main-app.js?v=1770852361424” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3001/" line: 0}] @ http://localhost:3001/:0
-[    4852ms] [WARNING] [JavaScript Warning: "Loading failed for the <script> with source “http://localhost:3001/_next/static/chunks/main-app.js?v=1770852361424”." {file: "http://localhost:3001/" line: 1}] @ http://localhost:3001/:1

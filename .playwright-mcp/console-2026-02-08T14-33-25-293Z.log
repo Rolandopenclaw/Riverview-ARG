@@ -1,2 +1,0 @@
-[     108ms] [ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/states/%5Bslug%5D/page.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/states/florida" line: 0}] @ http://localhost:3000/states/florida:0
-[     108ms] [WARNING] [JavaScript Warning: "Loading failed for the <script> with source “http://localhost:3000/_next/static/chunks/app/states/%5Bslug%5D/page.js”." {file: "http://localhost:3000/states/florida" line: 1}] @ http://localhost:3000/states/florida:1

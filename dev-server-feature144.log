@@ -34,3 +34,7 @@
  ○ Compiling /hero-demo ...
  ✓ Compiled /hero-demo in 643ms (2198 modules)
  GET /hero-demo 200 in 890ms
+ ✓ Compiled in 412ms (1120 modules)
+ ✓ Compiled in 2.2s (1510 modules)
+ ✓ Compiled in 566ms (1120 modules)
+[?25h

@@ -1,0 +1,519 @@
+- generic [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - navigation "Main navigation" [ref=e5]:
+      - generic [ref=e6]:
+        - link "Riverview Assets Recovery" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e9]:
+          - link "How It Works" [ref=e10] [cursor=pointer]:
+            - /url: /how-it-works
+          - link "Services" [ref=e11] [cursor=pointer]:
+            - /url: /services
+          - link "FAQ" [ref=e12] [cursor=pointer]:
+            - /url: /faq
+          - link "Blog" [ref=e13] [cursor=pointer]:
+            - /url: /blog
+        - generic [ref=e14]:
+          - link "Check Eligibility" [ref=e15] [cursor=pointer]:
+            - /url: /eligibility-checker
+          - link "Call Now" [ref=e16] [cursor=pointer]:
+            - /url: tel:+1-813-444-4241
+            - img [ref=e17]
+            - text: Call Now
+  - main [ref=e19]:
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: 🎉
+            - generic [ref=e27]: "WE NOW COVER THE WHOLE NATION:"
+            - generic [ref=e28]: Riverview Assets Recovery joined a network of specialized attorneys and recovery specialists. Therefore no matter your state or your situation we can help recover your funds
+          - button "Close announcement" [ref=e29] [cursor=pointer]:
+            - img [ref=e30]
+        - generic [ref=e33]:
+          - button "Go to announcement 1" [ref=e34] [cursor=pointer]
+          - button "Go to announcement 2" [ref=e35] [cursor=pointer]
+          - button "Go to announcement 3" [ref=e36] [cursor=pointer]
+      - region [ref=e37]:
+        - generic [ref=e40]: Loading recent recoveries...
+      - region "Recover Surplus Funds From Property Sales" [ref=e41]:
+        - generic [ref=e43]:
+          - heading "Recover Surplus Funds From Property Sales" [level=1] [ref=e44]
+          - paragraph [ref=e45]: Check if you have unclaimed funds from tax deed sales or foreclosures. Free eligibility check.
+          - status [ref=e47]:
+            - img [ref=e48]
+            - generic [ref=e51]: Helping residents nationwide recover surplus funds
+          - link "Find Your State" [ref=e53] [cursor=pointer]:
+            - /url: "#select-state"
+      - region "Trusted partner organizations" [ref=e54]:
+        - generic [ref=e55]:
+          - heading "Trusted by Industry Leaders" [level=2] [ref=e57]
+          - list "Our partner organizations" [ref=e58]:
+            - listitem [ref=e59]:
+              - generic [ref=e61]:
+                - generic [ref=e62]: County Clerks Association
+                - generic [ref=e63]: "Partner logo: County Clerks Association - Professional organization for county clerks"
+            - listitem [ref=e64]:
+              - generic [ref=e66]:
+                - generic [ref=e67]: National Tax Sale Association
+                - generic [ref=e68]: "Partner logo: National Tax Sale Association - Industry trade organization"
+            - listitem [ref=e69]:
+              - generic [ref=e71]:
+                - generic [ref=e72]: Property Law Institute
+                - generic [ref=e73]: "Partner logo: Property Law Institute - Legal research and education organization"
+            - listitem [ref=e74]:
+              - generic [ref=e76]:
+                - generic [ref=e77]: Foreclosure Prevention Network
+                - generic [ref=e78]: "Partner logo: Foreclosure Prevention Network - Nonprofit advocacy organization"
+            - listitem [ref=e79]:
+              - generic [ref=e81]:
+                - generic [ref=e82]: Real Estate Recovery Alliance
+                - generic [ref=e83]: "Partner logo: Real Estate Recovery Alliance - Professional association"
+            - listitem [ref=e84]:
+              - generic [ref=e86]:
+                - generic [ref=e87]: State Treasurers Coalition
+                - generic [ref=e88]: "Partner logo: State Treasurers Coalition - Government finance organization"
+          - paragraph [ref=e89]: We work with various organizations across the country to help recover surplus funds. Partner logos shown for reference.
+      - region "Select Your State" [ref=e90]:
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - heading "Select Your State" [level=2] [ref=e93]
+            - paragraph [ref=e94]: We currently serve 12 states nationwide. Find yours to learn more about surplus recovery in your area.
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - img [ref=e98]
+              - combobox "Search states" [ref=e101]
+            - button "Sort options" [ref=e104] [cursor=pointer]:
+              - img [ref=e105]
+              - generic [ref=e110]: A-Z
+              - img [ref=e111]
+            - paragraph [ref=e114]: Showing all 12 states
+          - region [ref=e115]
+      - region "Why Choose Riverview Assets Recovery?" [ref=e325]:
+        - generic [ref=e326]:
+          - generic [ref=e327]:
+            - heading "Why Choose Riverview Assets Recovery?" [level=2] [ref=e328]
+            - paragraph [ref=e329]: We're committed to recovering what's rightfully yours with complete transparency and professionalism.
+          - generic [ref=e331]:
+            - generic [ref=e332]:
+              - term [ref=e333]:
+                - img [ref=e334]
+                - text: No Upfront Fees
+              - definition [ref=e337]:
+                - paragraph [ref=e338]: We only get paid when you get paid. Our fees are contingency-based.
+            - generic [ref=e339]:
+              - term [ref=e340]:
+                - img [ref=e341]
+                - text: Transparent Process
+              - definition [ref=e343]:
+                - paragraph [ref=e344]: You'll know exactly what's happening every step of the way.
+            - generic [ref=e345]:
+              - term [ref=e346]:
+                - img [ref=e347]
+                - text: Expert Team
+              - definition [ref=e352]:
+                - paragraph [ref=e353]: Our experienced team knows surplus recovery inside and out.
+      - region "What Our Clients Say" [ref=e354]:
+        - generic [ref=e355]:
+          - generic [ref=e356]:
+            - heading "What Our Clients Say" [level=2] [ref=e357]
+            - paragraph [ref=e358]: Real stories from real people who recovered their surplus funds with our help.
+          - list "Client testimonials" [ref=e359]:
+            - listitem [ref=e360]:
+              - article [ref=e361]:
+                - img [ref=e362]
+                - generic "5 out of 5 stars" [ref=e365]:
+                  - img [ref=e366]
+                  - img [ref=e368]
+                  - img [ref=e370]
+                  - img [ref=e372]
+                  - img [ref=e374]
+                - blockquote [ref=e376]:
+                  - paragraph [ref=e377]: "\"I had no idea I was entitled to funds from my mother's property. Riverview found $12,500 I didn't know existed. The entire process was smooth and professional.\""
+                - generic [ref=e379]:
+                  - generic [ref=e380]: Recovered
+                  - generic [ref=e381]: $12,500
+                - generic [ref=e382]:
+                  - img "Photo of Margaret Johnson" [ref=e385]
+                  - generic [ref=e386]:
+                    - paragraph [ref=e387]: Margaret Johnson
+                    - paragraph [ref=e388]:
+                      - img [ref=e389]
+                      - text: Miami, FL
+            - listitem [ref=e392]:
+              - article [ref=e393]:
+                - img [ref=e394]
+                - generic "5 out of 5 stars" [ref=e397]:
+                  - img [ref=e398]
+                  - img [ref=e400]
+                  - img [ref=e402]
+                  - img [ref=e404]
+                  - img [ref=e406]
+                - blockquote [ref=e408]:
+                  - paragraph [ref=e409]: "\"After my foreclosure, I thought everything was lost. They helped me recover over $8,000 in surplus funds. I'm so grateful for their persistence and expertise.\""
+                - generic [ref=e411]:
+                  - generic [ref=e412]: Recovered
+                  - generic [ref=e413]: $8,200
+                - generic [ref=e414]:
+                  - img "Photo of Robert Chen" [ref=e417]
+                  - generic [ref=e418]:
+                    - paragraph [ref=e419]: Robert Chen
+                    - paragraph [ref=e420]:
+                      - img [ref=e421]
+                      - text: Tampa, FL
+            - listitem [ref=e424]:
+              - article [ref=e425]:
+                - img [ref=e426]
+                - generic "5 out of 5 stars" [ref=e429]:
+                  - img [ref=e430]
+                  - img [ref=e432]
+                  - img [ref=e434]
+                  - img [ref=e436]
+                  - img [ref=e438]
+                - blockquote [ref=e440]:
+                  - paragraph [ref=e441]: "\"The team was incredibly helpful and transparent throughout the entire process. They recovered $15,750 from my tax deed sale. Highly recommend their services!\""
+                - generic [ref=e443]:
+                  - generic [ref=e444]: Recovered
+                  - generic [ref=e445]: $15,750
+                - generic [ref=e446]:
+                  - img "Photo of Sarah Williams" [ref=e449]
+                  - generic [ref=e450]:
+                    - paragraph [ref=e451]: Sarah Williams
+                    - paragraph [ref=e452]:
+                      - img [ref=e453]
+                      - text: Orlando, FL
+            - listitem [ref=e456]:
+              - article [ref=e457]:
+                - img [ref=e458]
+                - generic "5 out of 5 stars" [ref=e461]:
+                  - img [ref=e462]
+                  - img [ref=e464]
+                  - img [ref=e466]
+                  - img [ref=e468]
+                  - img [ref=e470]
+                - blockquote [ref=e472]:
+                  - paragraph [ref=e473]: "\"I was skeptical at first, but they proved me wrong. Found $6,800 that I was entitled to. Professional, courteous, and efficient. Thank you!\""
+                - generic [ref=e475]:
+                  - generic [ref=e476]: Recovered
+                  - generic [ref=e477]: $6,800
+                - generic [ref=e478]:
+                  - img "Photo of Michael Torres" [ref=e481]
+                  - generic [ref=e482]:
+                    - paragraph [ref=e483]: Michael Torres
+                    - paragraph [ref=e484]:
+                      - img [ref=e485]
+                      - text: Jacksonville, FL
+            - listitem [ref=e488]:
+              - article [ref=e489]:
+                - img [ref=e490]
+                - generic "5 out of 5 stars" [ref=e493]:
+                  - img [ref=e494]
+                  - img [ref=e496]
+                  - img [ref=e498]
+                  - img [ref=e500]
+                  - img [ref=e502]
+                - blockquote [ref=e504]:
+                  - paragraph [ref=e505]: "\"After my husband passed away, dealing with finances was overwhelming. Riverview recovered $22,000 from his property sale. A true blessing during a difficult time.\""
+                - generic [ref=e507]:
+                  - generic [ref=e508]: Recovered
+                  - generic [ref=e509]: $22,000
+                - generic [ref=e510]:
+                  - img "Photo of Linda Martinez" [ref=e513]
+                  - generic [ref=e514]:
+                    - paragraph [ref=e515]: Linda Martinez
+                    - paragraph [ref=e516]:
+                      - img [ref=e517]
+                      - text: Fort Lauderdale, FL
+            - listitem [ref=e520]:
+              - article [ref=e521]:
+                - img [ref=e522]
+                - generic "5 out of 5 stars" [ref=e525]:
+                  - img [ref=e526]
+                  - img [ref=e528]
+                  - img [ref=e530]
+                  - img [ref=e532]
+                  - img [ref=e534]
+                - blockquote [ref=e536]:
+                  - paragraph [ref=e537]: "\"I received a letter and almost threw it away. So glad I called! They recovered $9,400 within 90 days. Excellent communication and results.\""
+                - generic [ref=e539]:
+                  - generic [ref=e540]: Recovered
+                  - generic [ref=e541]: $9,400
+                - generic [ref=e542]:
+                  - img "Photo of David Thompson" [ref=e545]
+                  - generic [ref=e546]:
+                    - paragraph [ref=e547]: David Thompson
+                    - paragraph [ref=e548]:
+                      - img [ref=e549]
+                      - text: St. Petersburg, FL
+          - generic [ref=e553]:
+            - generic [ref=e554]:
+              - img [ref=e555]
+              - img [ref=e557]
+              - img [ref=e559]
+              - img [ref=e561]
+              - img [ref=e563]
+            - generic [ref=e565]: Trusted by 2,500+ clients nationwide
+      - region "Real Success Stories" [ref=e566]:
+        - generic [ref=e567]:
+          - generic [ref=e568]:
+            - heading "Real Success Stories" [level=2] [ref=e569]
+            - paragraph [ref=e570]: Detailed case studies showing how we've helped clients recover their surplus funds. Every case is unique, but our commitment to maximizing your recovery never changes.
+          - list "Case studies" [ref=e571]:
+            - listitem [ref=e572]:
+              - article [ref=e573]:
+                - generic [ref=e574]:
+                  - img "Property image for Miami-Dade County Tax Deed Surplus Recovery" [ref=e575]
+                  - generic [ref=e577]:
+                    - img [ref=e578]
+                    - generic [ref=e581]: $28,500
+                    - generic [ref=e582]: Recovered
+                - generic [ref=e583]:
+                  - heading "Miami-Dade County Tax Deed Surplus Recovery" [level=3] [ref=e584]
+                  - paragraph [ref=e585]: Margaret inherited her mother's home in Miami but fell behind on property taxes during a difficult divorce. The county sold the property at a tax deed sale, leaving Margaret devastated and believing she had lost everything.
+                  - generic [ref=e586]:
+                    - generic [ref=e587]:
+                      - img [ref=e588]
+                      - generic [ref=e591]: Miami-Dade County, Florida
+                    - generic [ref=e592]:
+                      - img [ref=e593]
+                      - generic [ref=e596]: Recovered in 75 days
+                    - generic [ref=e597]:
+                      - img [ref=e598]
+                      - generic [ref=e603]: January 2025
+                  - generic [ref=e604]:
+                    - generic [ref=e605]: Tax Deed Sale
+                    - generic [ref=e606]: Heirship Claim
+                    - generic [ref=e607]: Quick Recovery
+                  - link "Read Full Case Study" [ref=e608] [cursor=pointer]:
+                    - /url: /case-studies/miami-dade-surplus
+                    - img [ref=e609]
+                    - generic [ref=e615]: Read Full Case Study
+                    - img [ref=e616]
+            - listitem [ref=e619]:
+              - article [ref=e620]:
+                - generic [ref=e621]:
+                  - img "Property image for Harris County Foreclosure Surplus Recovery" [ref=e622]
+                  - generic [ref=e624]:
+                    - img [ref=e625]
+                    - generic [ref=e628]: $42,750
+                    - generic [ref=e629]: Recovered
+                - generic [ref=e630]:
+                  - heading "Harris County Foreclosure Surplus Recovery" [level=3] [ref=e631]
+                  - paragraph [ref=e632]: The Mitchells lost their Houston home to foreclosure during James's extended unemployment. They relocated to Dallas for work and assumed the foreclosure was the end of the story.
+                  - generic [ref=e633]:
+                    - generic [ref=e634]:
+                      - img [ref=e635]
+                      - generic [ref=e638]: Harris County, Texas
+                    - generic [ref=e639]:
+                      - img [ref=e640]
+                      - generic [ref=e643]: Recovered in 90 days
+                    - generic [ref=e644]:
+                      - img [ref=e645]
+                      - generic [ref=e650]: December 2024
+                  - generic [ref=e651]:
+                    - generic [ref=e652]: Foreclosure
+                    - generic [ref=e653]: Married Couple
+                    - generic [ref=e654]: Contested Claim
+                  - link "Read Full Case Study" [ref=e655] [cursor=pointer]:
+                    - /url: /case-studies/harris-texas-foreclosure
+                    - img [ref=e656]
+                    - generic [ref=e662]: Read Full Case Study
+                    - img [ref=e663]
+            - listitem [ref=e666]:
+              - article [ref=e667]:
+                - generic [ref=e668]:
+                  - img "Property image for Maricopa County Tax Lien Surplus Recovery" [ref=e669]
+                  - generic [ref=e671]:
+                    - img [ref=e672]
+                    - generic [ref=e675]: $19,200
+                    - generic [ref=e676]: Recovered
+                - generic [ref=e677]:
+                  - heading "Maricopa County Tax Lien Surplus Recovery" [level=3] [ref=e678]
+                  - paragraph [ref=e679]: Robert, a real estate investor, lost a Phoenix rental property to a tax lien sale. He believed the property's equity was completely wiped out and never considered that surplus funds might exist.
+                  - generic [ref=e680]:
+                    - generic [ref=e681]:
+                      - img [ref=e682]
+                      - generic [ref=e685]: Maricopa County, Arizona
+                    - generic [ref=e686]:
+                      - img [ref=e687]
+                      - generic [ref=e690]: Recovered in 60 days
+                    - generic [ref=e691]:
+                      - img [ref=e692]
+                      - generic [ref=e697]: November 2024
+                  - generic [ref=e698]:
+                    - generic [ref=e699]: Tax Lien
+                    - generic [ref=e700]: Investment Property
+                    - generic [ref=e701]: Investor Client
+                  - link "Read Full Case Study" [ref=e702] [cursor=pointer]:
+                    - /url: /case-studies/maricopa-arizona-surplus
+                    - img [ref=e703]
+                    - generic [ref=e709]: Read Full Case Study
+                    - img [ref=e710]
+            - listitem [ref=e713]:
+              - article [ref=e714]:
+                - generic [ref=e715]:
+                  - img "Property image for Clark County Foreclosure Surplus Recovery" [ref=e716]
+                  - generic [ref=e718]:
+                    - img [ref=e719]
+                    - generic [ref=e722]: $35,600
+                    - generic [ref=e723]: Recovered
+                - generic [ref=e724]:
+                  - heading "Clark County Foreclosure Surplus Recovery" [level=3] [ref=e725]
+                  - paragraph [ref=e726]: Linda's Las Vegas condominium went into foreclosure after she was hospitalized for three months with COVID-19 and fell behind on payments. The foreclosure occurred while she was still recovering.
+                  - generic [ref=e727]:
+                    - generic [ref=e728]:
+                      - img [ref=e729]
+                      - generic [ref=e732]: Clark County, Nevada
+                    - generic [ref=e733]:
+                      - img [ref=e734]
+                      - generic [ref=e737]: Recovered in 105 days
+                    - generic [ref=e738]:
+                      - img [ref=e739]
+                      - generic [ref=e744]: October 2024
+                  - generic [ref=e745]:
+                    - generic [ref=e746]: Foreclosure
+                    - generic [ref=e747]: Medical Hardship
+                    - generic [ref=e748]: HOA Claim
+                  - link "Read Full Case Study" [ref=e749] [cursor=pointer]:
+                    - /url: /case-studies/clark-nevada-foreclosure
+                    - img [ref=e750]
+                    - generic [ref=e756]: Read Full Case Study
+                    - img [ref=e757]
+            - listitem [ref=e760]:
+              - article [ref=e761]:
+                - generic [ref=e762]:
+                  - img "Property image for Broward County Heirship Surplus Recovery" [ref=e763]
+                  - generic [ref=e765]:
+                    - img [ref=e766]
+                    - generic [ref=e769]: $51,300
+                    - generic [ref=e770]: Recovered
+                - generic [ref=e771]:
+                  - heading "Broward County Heirship Surplus Recovery" [level=3] [ref=e772]
+                  - paragraph [ref=e773]: After their father's passing, the Williams siblings discovered his Fort Lauderdale home had been sold for back taxes. None of the three siblings lived in Florida, and they were unaware of the tax deed sale until months later.
+                  - generic [ref=e774]:
+                    - generic [ref=e775]:
+                      - img [ref=e776]
+                      - generic [ref=e779]: Broward County, Florida
+                    - generic [ref=e780]:
+                      - img [ref=e781]
+                      - generic [ref=e784]: Recovered in 120 days
+                    - generic [ref=e785]:
+                      - img [ref=e786]
+                      - generic [ref=e791]: September 2024
+                  - generic [ref=e792]:
+                    - generic [ref=e793]: Tax Deed Sale
+                    - generic [ref=e794]: Multiple Heirs
+                    - generic [ref=e795]: Out-of-State
+                  - link "Read Full Case Study" [ref=e796] [cursor=pointer]:
+                    - /url: /case-studies/ Broward-florida-heirs
+                    - img [ref=e797]
+                    - generic [ref=e803]: Read Full Case Study
+                    - img [ref=e804]
+          - generic [ref=e808]:
+            - generic [ref=e809]:
+              - img [ref=e810]
+              - generic [ref=e813]:
+                - paragraph [ref=e814]: Think You Might Have Surplus Funds?
+                - paragraph [ref=e815]: We offer free eligibility checks with no obligation
+            - link "Check Your Eligibility" [ref=e816] [cursor=pointer]:
+              - /url: /contact
+              - text: Check Your Eligibility
+              - img [ref=e817]
+      - region "Ready to Check Your Eligibility?" [ref=e820]:
+        - generic [ref=e822]:
+          - heading "Ready to Check Your Eligibility?" [level=2] [ref=e823]
+          - paragraph [ref=e824]: Don't let your money sit unclaimed. Our free eligibility check takes just 2 minutes and could reveal thousands of dollars you're owed.
+          - link "Select Your State" [ref=e826] [cursor=pointer]:
+            - /url: "#select-state"
+            - text: Select Your State
+            - img [ref=e827]
+  - contentinfo "Footer" [ref=e830]:
+    - heading "Footer" [level=2] [ref=e831]
+    - generic [ref=e832]:
+      - generic [ref=e833]:
+        - generic [ref=e834]:
+          - generic [ref=e835]:
+            - text: Riverview Assets Recovery
+            - paragraph [ref=e836]: Professional surplus funds recovery services. Florida-based company providing nationwide surplus funds recovery assistance from tax deed sales and foreclosures.
+            - status [ref=e838]:
+              - img [ref=e839]
+              - generic [ref=e842]: Trusted by residents nationwide
+          - generic [ref=e844]:
+            - img [ref=e845]
+            - link "(813) 444-4241" [ref=e847] [cursor=pointer]:
+              - /url: tel:+1-813-444-4241
+          - generic [ref=e849]:
+            - img [ref=e850]
+            - link "contact@riverviewassetsrecoverygroup.com" [ref=e853] [cursor=pointer]:
+              - /url: mailto:contact@riverviewassetsrecoverygroup.com
+          - generic [ref=e855]:
+            - img [ref=e856]
+            - generic [ref=e859]: Florida, United States
+        - generic [ref=e860]:
+          - generic [ref=e861]:
+            - generic [ref=e862]:
+              - heading "Services" [level=3] [ref=e863]
+              - list [ref=e864]:
+                - listitem [ref=e865]:
+                  - link "Surplus Recovery" [ref=e866] [cursor=pointer]:
+                    - /url: /services/surplus-recovery
+                - listitem [ref=e867]:
+                  - link "Tax Deed Surplus" [ref=e868] [cursor=pointer]:
+                    - /url: /services/tax-deed-surplus
+                - listitem [ref=e869]:
+                  - link "Foreclosure Surplus" [ref=e870] [cursor=pointer]:
+                    - /url: /services/foreclosure-surplus
+            - generic [ref=e871]:
+              - heading "States We Serve" [level=3] [ref=e872]
+              - list [ref=e873]:
+                - listitem [ref=e874]:
+                  - link "Florida" [ref=e875] [cursor=pointer]:
+                    - /url: /states/florida
+                - listitem [ref=e876]:
+                  - link "Texas" [ref=e877] [cursor=pointer]:
+                    - /url: /states/texas
+                - listitem [ref=e878]:
+                  - link "Georgia" [ref=e879] [cursor=pointer]:
+                    - /url: /states/georgia
+                - listitem [ref=e880]:
+                  - link "California" [ref=e881] [cursor=pointer]:
+                    - /url: /states/california
+          - generic [ref=e882]:
+            - generic [ref=e883]:
+              - heading "Company" [level=3] [ref=e884]
+              - list [ref=e885]:
+                - listitem [ref=e886]:
+                  - link "About Us" [ref=e887] [cursor=pointer]:
+                    - /url: /about
+                - listitem [ref=e888]:
+                  - link "How It Works" [ref=e889] [cursor=pointer]:
+                    - /url: /how-it-works
+                - listitem [ref=e890]:
+                  - link "FAQ" [ref=e891] [cursor=pointer]:
+                    - /url: /faq
+                - listitem [ref=e892]:
+                  - link "Contact" [ref=e893] [cursor=pointer]:
+                    - /url: /contact
+            - generic [ref=e894]:
+              - heading "Legal" [level=3] [ref=e895]
+              - list [ref=e896]:
+                - listitem [ref=e897]:
+                  - link "Privacy Policy" [ref=e898] [cursor=pointer]:
+                    - /url: /privacy
+                - listitem [ref=e899]:
+                  - link "Terms of Service" [ref=e900] [cursor=pointer]:
+                    - /url: /terms
+                - listitem [ref=e901]:
+                  - link "Sitemap" [ref=e902] [cursor=pointer]:
+                    - /url: /site-map
+      - generic [ref=e904]:
+        - paragraph [ref=e905]:
+          - strong [ref=e906]: "DISCLAIMER:"
+          - text: Riverview Assets Recovery is not a law firm and does not provide legal advice. We are a professional service company that assists with surplus funds recovery. Results are not guaranteed, and fees are contingency-based only upon successful recovery.
+        - paragraph [ref=e907]: © 2026 Riverview Assets Recovery. All rights reserved.
+  - button "Open chat" [active] [ref=e908] [cursor=pointer]:
+    - img [ref=e909]

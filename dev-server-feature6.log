@@ -1,0 +1,151 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
+ ⚠ Port 3002 is in use, trying 3003 instead.
+ ⚠ Port 3003 is in use, trying 3004 instead.
+ ⚠ Port 3004 is in use, trying 3005 instead.
+ ⚠ Port 3005 is in use, trying 3006 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3006
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1551ms
+ ✓ Compiled /src/middleware in 212ms (404 modules)
+ ○ Compiling /contact ...
+ ⨯ ./src/components/contact-form.tsx
+Error: 
+  [31mx[0m Unexpected token `div`. Expected jsx identifier
+     ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/contact-form.tsx[0m:112:1]
+ [2m112[0m |   };
+ [2m113[0m | 
+ [2m114[0m |   return (
+ [2m115[0m |     <div className="w-full">
+     : [31;1m     ^^^[0m
+ [2m116[0m |       <div className="grid grid-cols-1 md:grid-cols-5 gap-0 shadow-2xl rounded-3xl overflow-hidden">
+ [2m117[0m |         {/* Left Panel - Navy Background */}
+ [2m118[0m |         <div
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/contact-form.tsx
+./src/app/contact/page.tsx
+ ⨯ ./src/components/contact-form.tsx
+Error: 
+  [31mx[0m Unexpected token `div`. Expected jsx identifier
+     ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/contact-form.tsx[0m:112:1]
+ [2m112[0m |   };
+ [2m113[0m | 
+ [2m114[0m |   return (
+ [2m115[0m |     <div className="w-full">
+     : [31;1m     ^^^[0m
+ [2m116[0m |       <div className="grid grid-cols-1 md:grid-cols-5 gap-0 shadow-2xl rounded-3xl overflow-hidden">
+ [2m117[0m |         {/* Left Panel - Navy Background */}
+ [2m118[0m |         <div
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/contact-form.tsx
+./src/app/contact/page.tsx
+ ○ (pwa) PWA support is disabled.
+ ⨯ ./src/components/contact-form.tsx
+Error: 
+  [31mx[0m Unexpected token `div`. Expected jsx identifier
+     ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/contact-form.tsx[0m:112:1]
+ [2m112[0m |   };
+ [2m113[0m | 
+ [2m114[0m |   return (
+ [2m115[0m |     <div className="w-full">
+     : [31;1m     ^^^[0m
+ [2m116[0m |       <div className="grid grid-cols-1 md:grid-cols-5 gap-0 shadow-2xl rounded-3xl overflow-hidden">
+ [2m117[0m |         {/* Left Panel - Navy Background */}
+ [2m118[0m |         <div
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/contact-form.tsx
+./src/app/contact/page.tsx
+ GET /contact 500 in 5724ms
+(node:15167) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ⨯ ./src/components/contact-form.tsx
+Error: 
+  [31mx[0m Unexpected token `div`. Expected jsx identifier
+     ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/contact-form.tsx[0m:112:1]
+ [2m112[0m |   };
+ [2m113[0m | 
+ [2m114[0m |   return (
+ [2m115[0m |     <div className="w-full">
+     : [31;1m     ^^^[0m
+ [2m116[0m |       <div className="grid grid-cols-1 md:grid-cols-5 gap-0 shadow-2xl rounded-3xl overflow-hidden">
+ [2m117[0m |         {/* Left Panel - Navy Background */}
+ [2m118[0m |         <div
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/contact-form.tsx
+./src/app/contact/page.tsx
+ ⨯ ./src/components/contact-form.tsx
+Error: 
+  [31mx[0m Unexpected token `div`. Expected jsx identifier
+     ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/contact-form.tsx[0m:112:1]
+ [2m112[0m |   };
+ [2m113[0m | 
+ [2m114[0m |   return (
+ [2m115[0m |     <div className="w-full">
+     : [31;1m     ^^^[0m
+ [2m116[0m |       <div className="grid grid-cols-1 md:grid-cols-5 gap-0 shadow-2xl rounded-3xl overflow-hidden">
+ [2m117[0m |         {/* Left Panel - Navy Background */}
+ [2m118[0m |         <div
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/contact-form.tsx
+./src/app/contact/page.tsx
+ GET /_next/static/webpack/00a99ed559242924.webpack.hot-update.json 500 in 459ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /contact 500 in 10ms
+ ⨯ ./src/components/contact-form.tsx
+Error: 
+  [31mx[0m Unexpected token `div`. Expected jsx identifier
+     ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/contact-form.tsx[0m:112:1]
+ [2m112[0m |   };
+ [2m113[0m | 
+ [2m114[0m |   return (
+ [2m115[0m |     <div className="w-full">
+     : [31;1m     ^^^[0m
+ [2m116[0m |       <div className="grid grid-cols-1 md:grid-cols-5 gap-0 shadow-2xl rounded-3xl overflow-hidden">
+ [2m117[0m |         {/* Left Panel - Navy Background */}
+ [2m118[0m |         <div
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/contact-form.tsx
+./src/app/contact/page.tsx
+ GET /_next/static/webpack/00a99ed559242924.webpack.hot-update.json 500 in 692ms
+ GET /contact 500 in 6ms
+[?25h

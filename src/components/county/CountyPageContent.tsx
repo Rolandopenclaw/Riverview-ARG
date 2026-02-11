@@ -676,22 +676,39 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               </p>
             </div>
 
-            <div className="mx-auto max-w-4xl">
-              <Accordion type="single" collapsible className="w-full">
-                {faqs.map((faq, index) => (
-                  <AccordionItem key={index} value={`item-${index}`}>
-                    <AccordionTrigger className="text-left hover:text-blue-600 hover:no-underline">
-                      <span className="text-lg font-semibold text-gray-900">{faq.question}</span>
-                    </AccordionTrigger>
-                    <AccordionContent>
-                      <p className="text-gray-600 leading-relaxed pt-2">
-                        {faq.answer}
-                      </p>
-                    </AccordionContent>
-                  </AccordionItem>
-                ))}
-              </Accordion>
-            </div>
+            {/* Two-Column Layout for FAQ with Sidebar */}
+            <TwoColumnLayout
+              mainContent={
+                <div className="pr-0 lg:pr-8">
+                  <Accordion type="single" collapsible className="w-full">
+                    {faqs.map((faq, index) => (
+                      <AccordionItem key={index} value={`item-${index}`}>
+                        <AccordionTrigger className="text-left hover:text-blue-600 hover:no-underline">
+                          <span className="text-lg font-semibold text-gray-900">{faq.question}</span>
+                        </AccordionTrigger>
+                        <AccordionContent>
+                          <p className="text-gray-600 leading-relaxed pt-2">
+                            {faq.answer}
+                          </p>
+                        </AccordionContent>
+                      </AccordionItem>
+                    ))}
+                  </Accordion>
+                </div>
+              }
+              sidebar={
+                <div className="space-y-6">
+                  {/* Legal Reference Card with State Statutes */}
+                  <LegalReferenceCard
+                    legalStatutes={county.legalStatutes}
+                    stateName={county.state}
+                  />
+
+                  {/* Related Resources Card */}
+                  <RelatedResourcesCard />
+                </div>
+              }
+            />
           </div>
         </section>
 

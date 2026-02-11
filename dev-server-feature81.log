@@ -1,0 +1,62 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1138ms
+ ✓ Compiled /src/middleware in 48ms
+ ✓ Compiled (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 3.5s (3451 modules)
+ HEAD / 200 in 3933ms
+ ✓ Compiled in 465ms (1184 modules)
+ ○ Compiling /counties/miami-dade ...
+ ✓ Compiled /counties/miami-dade in 567ms (3557 modules)
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 831ms
+ ✓ Compiled /_not-found in 221ms (3560 modules)
+ GET /_next/static/chunks/main-app.js?v=1770770955043 404 in 278ms
+ GET /_next/static/css/app/layout.css?v=1770770955043 404 in 280ms
+ GET /_next/static/chunks/app/layout.js 404 in 271ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 279ms
+ GET /_next/static/chunks/app/template.js 404 in 169ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 289ms
+ GET /_next/static/chunks/app/not-found.js 404 in 13ms
+ GET /_next/static/chunks/app/global-error.js 404 in 13ms
+ ✓ Compiled /favicon.ico in 196ms (2381 modules)
+ GET /favicon.ico 200 in 228ms
+ ✓ Compiled /counties/dallas in 296ms (3594 modules)
+County not found in database: Rockwall
+County not found in database: Kaufman
+ GET /counties/dallas 200 in 427ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 841ms (4190 modules)
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 922ms
+ GET /_next/static/css/app/layout.css?v=1770770992024 404 in 921ms
+ GET /_next/static/chunks/main-app.js?v=1770770992024 404 in 921ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 921ms
+ GET /_next/static/chunks/app/layout.js 404 in 917ms
+ GET /_next/static/chunks/app/template.js 404 in 773ms
+ GET /_next/static/chunks/app/not-found.js 404 in 59ms
+ GET /_next/static/chunks/app/global-error.js 404 in 58ms
+ GET / 200 in 57ms
+ ○ Compiling /faq ...
+ ✓ Compiled /faq in 785ms (4205 modules)
+ GET /faq 200 in 843ms
+ GET /_next/static/css/app/layout.css?v=1770771005322 404 in 25ms
+ GET /_next/static/chunks/main-app.js?v=1770771005322 404 in 25ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 26ms
+ GET /_next/static/chunks/app/layout.js 404 in 28ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 44ms
+ GET /_next/static/chunks/app/not-found.js 404 in 17ms
+ GET /_next/static/chunks/app/template.js 404 in 18ms
+ GET /_next/static/chunks/app/global-error.js 404 in 26ms
+ GET /favicon.ico 404 in 5ms

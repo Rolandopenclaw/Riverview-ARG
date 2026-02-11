@@ -39,3 +39,13 @@ County not found in database: Ventura
  ○ Compiling /contact ...
  ✓ Compiled /contact in 1184ms (3631 modules)
  GET /contact 200 in 1433ms
+ ✓ Compiled /api/contact in 233ms (2419 modules)
+[Contact API] Submission #259 created in 98ms { company: 'Test Company Inc', email: 'john@testcompany.com' }
+ POST /api/contact 200 in 364ms
+ GET / 200 in 71ms
+ GET /api/recoveries/historical?limit=10 200 in 136ms
+ GET /api/recoveries/historical?limit=10 200 in 154ms
+ ✓ Compiled /faq in 368ms (3646 modules)
+ GET /faq 200 in 451ms
+ ✓ Compiled in 1539ms (3601 modules)
+[?25h

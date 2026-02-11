@@ -101,3 +101,8 @@ County not found in database: Collier
  GET /states/florida 200 in 24ms
  GET /states/texas 200 in 28ms
  GET /states/georgia 200 in 27ms
+ GET /states/california 200 in 21ms
+ GET /states/colorado 200 in 18ms
+County not found in database: Monroe
+County not found in database: Collier
+ GET /counties/miami-dade 200 in 45ms

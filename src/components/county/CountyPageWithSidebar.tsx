@@ -3,6 +3,7 @@ import { CountyPageWrapper } from "./CountyPageWrapper"
 import { CountySidebar } from "./CountySidebar"
 import { ReactNode, Suspense } from "react"
 import { Skeleton } from "@/components/ui/skeleton"
+import TwoColumnLayout from "@/components/layout/TwoColumnLayout"
 
 interface CountyPageWithSidebarProps {
   county: CountyData
@@ -48,36 +49,34 @@ function SidebarSkeleton() {
  * Server component wrapper that adds sidebar layout to county pages
  * CountyPageWrapper handles client-side tracking
  *
+ * Uses the reusable TwoColumnLayout component for consistent 85/15 split
+ *
  * Performance optimizations:
  * - Lazy loading sidebar with Suspense to prioritize main content
  * - Skeleton loading state to prevent CLS (Cumulative Layout Shift)
  * - Proper aspect ratio preservation
  */
 export function CountyPageWithSidebar({ county, children }: CountyPageWithSidebarProps) {
+  // Sidebar content with lazy loading
+  const sidebarContent = (
+    <Suspense fallback={<SidebarSkeleton />}>
+      <CountySidebar county={county} />
+    </Suspense>
+  )
+
+  // Main content with width constraints (padding handled by TwoColumnLayout)
+  const mainContent = (
+    <div className="mx-auto max-w-5xl xl:max-w-6xl">
+      {children}
+    </div>
+  )
+
   return (
     <CountyPageWrapper county={county}>
-      <div className="grid grid-cols-1 lg:grid-cols-20 gap-6 items-start">
-        {/* Main Content - 17 columns on desktop (85%) */}
-        <div className="lg:col-span-17 min-w-0">
-          {/* Add proper breathing room with padding */}
-          <div className="px-4 lg:px-6 xl:px-8">
-            {/* Constrain content width for optimal reading (60-75 characters) */}
-            {/* Max-width ensures text doesn't stretch too wide on ultra-wide screens */}
-            {/* Approximately 900-1200px provides optimal readability while using 85% of available space */}
-            <div className="mx-auto max-w-5xl xl:max-w-6xl">
-              {children}
-            </div>
-          </div>
-        </div>
-
-        {/* Sidebar - 3 columns on desktop (15%), hidden on mobile */}
-        {/* Lazy loaded with Suspense to prioritize main content rendering */}
-        <aside className="hidden lg:block lg:col-span-3" aria-label="County page sidebar">
-          <Suspense fallback={<SidebarSkeleton />}>
-            <CountySidebar county={county} />
-          </Suspense>
-        </aside>
-      </div>
+      <TwoColumnLayout
+        mainContent={mainContent}
+        sidebar={sidebarContent}
+      />
     </CountyPageWrapper>
   )
 }

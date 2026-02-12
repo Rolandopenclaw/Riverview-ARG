@@ -24,3 +24,58 @@
  GET /faq 200 in 713ms
  GET /test-sidebar-legal-resources 200 in 28ms
  GET /counties/miami-dade 200 in 71ms
+ ○ Compiling / ...
+ ✓ Compiled / in 586ms (3635 modules)
+ GET / 200 in 851ms
+ ✓ Compiled /_not-found in 253ms (3638 modules)
+ GET /_next/static/chunks/app/layout.js 404 in 314ms
+ GET /_next/static/chunks/main-app.js?v=1770868911278 404 in 318ms
+ GET /_next/static/css/app/layout.css?v=1770868911278 404 in 319ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 318ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 327ms
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ GET /_next/static/chunks/app/template.js 404 in 23ms
+ GET /_next/static/chunks/app/not-found.js 404 in 24ms
+ GET /_next/static/chunks/app/global-error.js 404 in 24ms
+ ✓ Compiled /favicon.ico in 188ms (2439 modules)
+ GET /favicon.ico 200 in 221ms
+ GET /counties/miami-dade-county-florida 404 in 52ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 31ms
+ GET /_next/static/chunks/app/not-found.js 404 in 31ms
+ GET /_next/static/chunks/app/layout.js 404 in 31ms
+ GET /_next/static/chunks/app/template.js 404 in 31ms
+ GET /_next/static/chunks/app/global-error.js 404 in 31ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 37ms
+ GET /_next/static/css/app/layout.css?v=1770868914413 404 in 13ms
+ GET /_next/static/chunks/main-app.js?v=1770868914413 404 in 12ms
+ ✓ Compiled /counties/hillsborough in 364ms (3672 modules)
+County not found in database: Pasco
+County not found in database: Manatee
+ GET /counties/hillsborough 200 in 448ms
+ GET /_next/static/chunks/app/global-error.js 404 in 29ms
+ GET /_next/static/chunks/app/layout.js 404 in 29ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 31ms
+ GET /_next/static/chunks/app/not-found.js 404 in 29ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 30ms
+ GET /_next/static/chunks/app/template.js 404 in 30ms
+ GET /_next/static/chunks/main-app.js?v=1770868918504 404 in 12ms
+ GET /_next/static/css/app/layout.css?v=1770868918504 404 in 14ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1062ms (4268 modules)
+ GET / 404 in 1327ms
+ ✓ Compiled in 868ms (4249 modules)
+ ✓ Compiled in 321ms (4249 modules)
+ ✓ Compiled /counties/hillsborough in 347ms (2450 modules)
+County not found in database: Pasco
+County not found in database: Manatee
+ GET /counties/hillsborough 200 in 650ms
+ ✓ Compiled in 655ms (4251 modules)
+ GET / 404 in 56ms
+ ✓ Compiled /favicon.ico in 289ms (2482 modules)
+ GET /favicon.ico 200 in 330ms
+ ✓ Compiled in 750ms (4283 modules)
+ GET /?_rsc=1qpyc 200 in 79ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/chunks/app/page.js 404 in 10ms
+ GET /_next/static/webpack/79f7f3a8bc9acd1e.webpack.hot-update.json 404 in 74ms
+ GET / 404 in 14ms

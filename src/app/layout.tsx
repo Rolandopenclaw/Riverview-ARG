@@ -126,6 +126,81 @@ export default function RootLayout({
         )}
       </head>
       <body className={`${geistSans.variable} font-sans antialiased`}>
+        {/* Feature #180: Keyboard navigation focus indicators */}
+        <Script
+          id="keyboard-nav-script"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                'use strict';
+
+                /**
+                 * Feature #180: Keyboard Navigation Focus Indicators
+                 *
+                 * Tracks keyboard vs mouse navigation to provide appropriate focus styling.
+                 * Adds 'keyboard-nav' class to body when Tab key is pressed.
+                 * Removes 'keyboard-nav' class on mouse interaction.
+                 *
+                 * This ensures focus indicators (outline rings) are shown only when
+                 * the user is navigating with keyboard, not when clicking with mouse.
+                 * Mouse users don't need focus indicators since they have hover states
+                 * and direct click feedback.
+                 *
+                 * IMPLEMENTATION NOTES:
+                 * - Uses keydown event to detect Tab key (e.key === 'Tab')
+                 * - Uses mousedown event to detect mouse interaction
+                 * - Class name: 'keyboard-nav' (added to <body>)
+                 * - CSS can then use body.keyboard-nav selector to style focus-visible
+                 *
+                 * BROWSER SUPPORT:
+                 * - keydown event: All modern browsers
+                 * - mousedown event: All modern browsers
+                 * - classList API: IE10+
+                 *
+                 * ACCESSIBILITY:
+                 * - Respects user's preferred navigation method
+                 * - Follows WCAG 2.4.7 Focus Visible guidelines
+                 * - Complements existing :focus-visible pseudo-class
+                 */
+
+                /**
+                 * Add 'keyboard-nav' class to body on Tab key press
+                 * @param event - Keyboard event
+                 */
+                function handleKeyDown(event) {
+                  // Check if Tab key was pressed
+                  if (event.key === 'Tab') {
+                    // Add keyboard-nav class if not already present
+                    if (!document.body.classList.contains('keyboard-nav')) {
+                      document.body.classList.add('keyboard-nav');
+                      console.log("Feature #180: Keyboard navigation detected");
+                    }
+                  }
+                }
+
+                /**
+                 * Remove 'keyboard-nav' class on mouse interaction
+                 * @param event - Mouse event
+                 */
+                function handleMouseDown(event) {
+                  // Remove keyboard-nav class if present
+                  if (document.body.classList.contains('keyboard-nav')) {
+                    document.body.classList.remove('keyboard-nav');
+                    console.log("Feature #180: Mouse interaction detected");
+                  }
+                }
+
+                // Add event listeners to document
+                document.addEventListener('keydown', handleKeyDown);
+                document.addEventListener('mousedown', handleMouseDown);
+
+                // Log initialization
+                console.log("Feature #180: Keyboard navigation tracking initialized");
+              })();
+            `
+          }}
+        />
         {/* Feature #177: Smooth scroll navigation for anchor links */}
         <Script
           id="smooth-scroll-script"

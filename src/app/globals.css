@@ -584,15 +584,36 @@
    * - High contrast for visibility on all backgrounds
    */
 
-  /* Base focus styles for all interactive elements */
+  /*
+   * Feature #180: Keyboard Navigation Focus Indicators
+   *
+   * Only show focus indicators when user is navigating with keyboard.
+   * The JavaScript adds 'keyboard-nav' class to body when Tab key is pressed.
+   * Mouse users (who click) don't need focus indicators since they have
+   * hover states and direct click feedback.
+   *
+   * This follows WCAG 2.4.7 Focus Visible guideline which states:
+   * "Any keyboard operable user interface has a mode of operation where
+   * the keyboard focus indicator is visible."
+   *
+   * By showing focus indicators only for keyboard navigation, we respect
+   * the user's preferred navigation method while maintaining accessibility.
+   */
+
+  /* Hide focus indicators by default (for mouse users) */
   *:focus-visible {
+    outline: none;
+  }
+
+  /* Show focus indicators only when keyboard-nav class is present */
+  body.keyboard-nav *:focus-visible {
     outline: 3px solid #3b82f6; /* Brand blue, exceeds 2px minimum */
     outline-offset: 3px; /* Prevents layout shift */
     border-radius: 2px;
   }
 
   /* Stronger focus for links to ensure visibility */
-  a:focus-visible {
+  body.keyboard-nav a:focus-visible {
     outline: 3px solid #3b82f6;
     outline-offset: 3px;
     border-radius: 2px;
@@ -600,35 +621,35 @@
   }
 
   /* Focus styles for buttons (overrides default ring styles) */
-  button:focus-visible,
-  [role="button"]:focus-visible {
+  body.keyboard-nav button:focus-visible,
+  body.keyboard-nav [role="button"]:focus-visible {
     outline: 3px solid #3b82f6;
     outline-offset: 3px;
     border-radius: 4px;
   }
 
   /* Focus styles for form elements */
-  input:focus-visible,
-  textarea:focus-visible,
-  select:focus-visible {
+  body.keyboard-nav input:focus-visible,
+  body.keyboard-nav textarea:focus-visible,
+  body.keyboard-nav select:focus-visible {
     outline: 3px solid #3b82f6;
     outline-offset: 2px;
     border-radius: 4px;
   }
 
   /* Focus for checkbox and radio inputs */
-  input[type="checkbox"]:focus-visible,
-  input[type="radio"]:focus-visible {
+  body.keyboard-nav input[type="checkbox"]:focus-visible,
+  body.keyboard-nav input[type="radio"]:focus-visible {
     outline: 3px solid #3b82f6;
     outline-offset: 2px;
     border-radius: 2px;
   }
 
   /* Focus for custom interactive elements */
-  [tabindex="0"]:focus-visible,
-  [tabindex="1"]:focus-visible,
-  [tabindex="2"]:focus-visible,
-  [tabindex="3"]:focus-visible {
+  body.keyboard-nav [tabindex="0"]:focus-visible,
+  body.keyboard-nav [tabindex="1"]:focus-visible,
+  body.keyboard-nav [tabindex="2"]:focus-visible,
+  body.keyboard-nav [tabindex="3"]:focus-visible {
     outline: 3px solid #3b82f6;
     outline-offset: 3px;
     border-radius: 2px;

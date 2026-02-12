@@ -103,8 +103,11 @@ export function PageTransition({
   className = '',
 }: PageTransitionProps) {
   const [shouldAnimate, setShouldAnimate] = useState(true);
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
+    setMounted(true);
+
     // Check for reduced motion preference
     const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
     setShouldAnimate(!mediaQuery.matches);
@@ -120,6 +123,12 @@ export function PageTransition({
       mediaQuery.removeEventListener('change', handleChange);
     };
   }, []);
+
+  // Prevent hydration mismatch by rendering consistently on server and client
+  // Only render motion.div after client-side mount
+  if (!mounted) {
+    return <div className={className}>{children}</div>;
+  }
 
   // If user prefers reduced motion, don't animate
   if (!shouldAnimate) {

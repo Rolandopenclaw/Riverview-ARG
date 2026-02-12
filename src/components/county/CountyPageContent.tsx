@@ -10,6 +10,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, CountyPageWithSidebar } from "@/components/county"
 import TwoColumnLayout from "@/components/layout/TwoColumnLayout"
 import RecoveryProcessLayout from "@/components/layout/RecoveryProcessLayout"
+import FAQLayout from "@/components/layout/FAQLayout"
 import EligibilityCard from "@/components/county/sidebar/EligibilityCard"
 import WhyChooseUsCard from "@/components/county/sidebar/WhyChooseUsCard"
 import LegalReferenceCard from "@/components/county/sidebar/LegalReferenceCard"
@@ -691,7 +692,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
             </div>
 
             {/* Two Column Layout - FAQ Accordion (65%) + Sidebar (35%) */}
-            <TwoColumnLayout
+            <FAQLayout
               mainContent={
                 <Accordion type="single" collapsible className="w-full">
                   {faqs.map((faq, index) => (

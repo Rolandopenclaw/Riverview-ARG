@@ -28,3 +28,7 @@
 County not found in database: Liberty
 County not found in database: Chambers
  GET /counties/harris 200 in 727ms
+ ✓ Compiled in 180ms (1194 modules)
+ ✓ Compiled in 126ms (1194 modules)
+ ✓ Compiled in 116ms (1194 modules)
+[?25h

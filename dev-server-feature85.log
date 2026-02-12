@@ -1,0 +1,26 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1887ms
+ ✓ Compiled /src/middleware in 156ms (404 modules)
+ ○ Compiling /test-sidebar-legal-resources ...
+ ✓ Compiled /counties/miami-dade in 3.8s (3546 modules)
+ GET /test-sidebar-legal-resources 200 in 4174ms
+(node:25156) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ GET /counties/miami-dade 200 in 1661ms
+ ✓ Compiled /favicon.ico in 179ms (2381 modules)
+ GET /favicon.ico 200 in 211ms
+ ✓ Compiled /faq in 463ms (3579 modules)
+ GET /faq 200 in 713ms
+ GET /test-sidebar-legal-resources 200 in 28ms
+ GET /counties/miami-dade 200 in 71ms

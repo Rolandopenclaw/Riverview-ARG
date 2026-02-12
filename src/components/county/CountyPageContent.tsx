@@ -781,7 +781,11 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
         {/* Related Counties - Popular Counties */}
         <section className="py-16 sm:py-20 bg-gray-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <PopularCounties limit={6} />
+            <PopularCounties
+              limit={6}
+              currentStateCode={county.stateCode}
+              currentCountySlug={county.slug}
+            />
           </div>
         </section>
 

@@ -205,21 +205,6 @@ export const trackEmailClick = (emailAddress: string, location: string) => {
 };
 
 /**
- * Track chat widget interactions
- * @param action - The action performed (open, close, send_message)
- * @param messageId - Optional message ID for sent messages
- */
-export const trackChatInteraction = (action: 'open' | 'close' | 'send_message', messageId?: string) => {
-  if (typeof window !== 'undefined' && window.gtag && GA_MEASUREMENT_ID) {
-    window.gtag('event', 'riverview_chat_interaction', {
-      action: action,
-      message_id: messageId || 'none',
-      page_url: window.location.href,
-    });
-  }
-};
-
-/**
  * Track FAQ accordion interactions
  * @param questionId - ID of the FAQ question
  * @param questionText - The question text

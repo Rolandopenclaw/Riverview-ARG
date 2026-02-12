@@ -126,6 +126,87 @@ export default function RootLayout({
         )}
       </head>
       <body className={`${geistSans.variable} font-sans antialiased`}>
+        {/* Feature #177: Smooth scroll navigation for anchor links */}
+        <Script
+          id="smooth-scroll-script"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                'use strict';
+
+                /**
+                 * Feature #177: Smooth Scroll Navigation
+                 *
+                 * Adds JavaScript-based smooth scrolling for anchor links.
+                 * This is needed because CSS scroll-behavior: smooth was disabled
+                 * to improve performance and avoid animation jank.
+                 *
+                 * This component intercepts clicks on anchor links (href="#...") and
+                 * uses scrollIntoView with smooth behavior instead of instant jumping.
+                 */
+
+                // Select all anchor tags with href starting with #
+                var anchorLinks = document.querySelectorAll('a[href^="#"]');
+
+                /**
+                 * Handle smooth scroll for anchor links
+                 * @param event - Click event
+                 */
+                function handleClick(event) {
+                  var target = event.currentTarget;
+
+                  // Check if this is an anchor link
+                  var href = target.getAttribute("href");
+
+                  if (!href || !href.startsWith("#")) {
+                    return; // Not an anchor link, let default behavior happen
+                  }
+
+                  // Get the anchor value (e.g., "#main-content" -> "main-content")
+                  var anchorId = href.substring(1);
+
+                  // Skip processing for:
+                  // - href="#" (empty anchor)
+                  // - href="#eligibility" (opens modal/dialog, not scroll target)
+                  if (anchorId === "" || anchorId === "eligibility") {
+                    return;
+                  }
+
+                  // Prevent default instant jump
+                  event.preventDefault();
+
+                  // Find the target element
+                  var targetElement = document.getElementById(anchorId);
+
+                  if (!targetElement) {
+                    console.warn("Smooth scroll: Target element #" + anchorId + " not found");
+                    return;
+                  }
+
+                  // Use scrollIntoView with smooth behavior
+                  targetElement.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                  });
+
+                  // Update URL hash without jumping
+                  if (typeof window.history.pushState === "function") {
+                    window.history.pushState(null, "", href);
+                  }
+                }
+
+                // Add click event listener to each anchor link
+                anchorLinks.forEach(function(link) {
+                  link.addEventListener("click", handleClick);
+                });
+
+                // Log that smooth scroll is initialized
+                console.log("Feature #177: Smooth scroll navigation initialized");
+              })();
+            `
+          }}
+        />
         {/* Feature #54: Removed ThemeProvider - light theme only */}
         <a
           href="#main-content"

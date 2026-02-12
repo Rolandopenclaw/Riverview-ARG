@@ -1,0 +1,33 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
+ ⚠ Port 3002 is in use, trying 3003 instead.
+ ⚠ Port 3003 is in use, trying 3004 instead.
+ ⚠ Port 3004 is in use, trying 3005 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3005
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+[@sentry/nextjs] It seems like you don't have a global error handler set up. It is recommended that you add a 'global-error.js' file with Sentry instrumentation so that React rendering errors are reported to Sentry. Read more: https://docs.sentry.io/platforms/javascript/guides/nextjs/manual-setup/#react-render-errors-in-app-router (you can suppress this warning by setting SENTRY_SUPPRESS_GLOBAL_ERROR_HANDLER_FILE_WARNING=1 as environment variable)
+ ○ (pwa) PWA support is disabled.
+ ○ Compiling /instrumentation ...
+ ✓ Compiled /instrumentation in 686ms (1087 modules)
+ ✓ Ready in 2.5s
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1182ms (1625 modules)
+ GET /counties/miami-dade 404 in 1278ms
+ ✓ Compiled /_error in 475ms (2221 modules)
+ GET /counties/miami-dade 404 in 523ms
+ GET /counties/broward 404 in 5ms
+ GET /counties/broward 404 in 4ms
+(node:76372) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+   Reload env: .env.local
+ ✓ Compiled in 2.9s (2569 modules)
+[?25h

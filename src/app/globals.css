@@ -1573,13 +1573,6 @@
     display: none !important;
   }
 
-  /* Hide chat widgets */
-  [class*="chat"],
-  [id*="chat"],
-  [role="log"] {
-    display: none !important;
-  }
-
   /* Ensure links are underlined in print */
   a {
     text-decoration: underline;
@@ -2037,6 +2030,11 @@
   }
 }
 
+/* Feature #178: Fade-in class for lazy-loaded elements */
+.fade-in {
+  animation: fadeIn var(--duration-slow) var(--ease-out);
+}
+
 /* Respect reduced motion preference */
 @media (prefers-reduced-motion: reduce) {
   .stat-card.animated {
@@ -2047,6 +2045,17 @@
 
   .stat-card:hover {
     transform: none; /* No hover lift */
+  }
+
+  /* Feature #179: Disable fade-in animation for lazy elements */
+  .fade-in {
+    animation: none;
+    opacity: 1;
+  }
+
+  /* Feature #179: Remove loading attribute from lazy sections (via JS) */
+  [loading] {
+    opacity: 1;
   }
 }
 

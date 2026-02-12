@@ -1,0 +1,5 @@
+[      -1ms] [WARNING] [JavaScript Warning: "This page is in Almost Standards Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”." {file: "https://www.leg.state.fl.us/statutes/" line: 0}] @ https://www.leg.state.fl.us/statutes/:0
+[     311ms] [ERROR] [JavaScript Error: "Cookie “_ga_21KKHEC1NN” has been rejected for invalid domain." {file: "https://www.leg.state.fl.us/statutes/" line: 0}] @ https://www.leg.state.fl.us/statutes/:0
+[     311ms] [WARNING] [JavaScript Warning: "The value of the attribute “expires” for the cookie “_ga_21KKHEC1NN” has been overwritten." {file: "https://www.leg.state.fl.us/statutes/" line: 0}] @ https://www.leg.state.fl.us/statutes/:0
+[     311ms] [ERROR] [JavaScript Error: "Cookie “_ga_21KKHEC1NN” has been rejected for invalid domain." {file: "https://www.leg.state.fl.us/statutes/" line: 0}] @ https://www.leg.state.fl.us/statutes/:0
+[     311ms] [ERROR] [JavaScript Error: "Cookie “_ga” has been rejected for invalid domain." {file: "https://www.leg.state.fl.us/statutes/" line: 0}] @ https://www.leg.state.fl.us/statutes/:0

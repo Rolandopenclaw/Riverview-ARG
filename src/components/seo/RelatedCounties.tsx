@@ -10,7 +10,7 @@
 
 import Link from "next/link"
 import { MapPin, ArrowRight } from "lucide-react"
-import { getAllCounties, CountyData } from "@/lib/counties-data"
+import { getAllCounties, getTopCountiesByState, CountyData } from "@/lib/counties-data"
 
 export interface CountyLink {
   name: string
@@ -184,7 +184,7 @@ export function NeighboringCounties({
         state: county.state,
       }
     })
-    .filter((link): link is CountyLink => link !== undefined)
+    .filter((link): link is NonNullable<typeof link> => link !== undefined)
 
   return (
     <div className={`bg-gray-50 rounded-lg p-6 ${className}`}>
@@ -212,71 +212,104 @@ export function NeighboringCounties({
 
 /**
  * Popular Counties Component
- * Shows the most commonly searched county pages
+ * Shows the most commonly searched county pages from the SAME STATE as the current county
+ *
+ * Feature #176: Make Most Searched Counties state-specific
  */
 interface PopularCountiesProps {
   className?: string
   limit?: number
+  currentStateCode?: string // State code of the current county (e.g., "FL", "TX")
+  currentCountySlug?: string // Slug of the current county to exclude from list
 }
 
-export function PopularCounties({ className = "", limit = 6 }: PopularCountiesProps) {
-  // Most populous Florida counties (highest search volume)
-  const popularCounties: CountyLink[] = [
-    {
-      name: "Miami-Dade County",
-      slug: "miami-dade",
-      description: "Florida's largest county with luxury property surplus",
-    },
-    {
-      name: "Broward County",
-      slug: "broward",
-      description: "High-value surplus recovery in Fort Lauderdale area",
-    },
-    {
-      name: "Palm Beach County",
-      slug: "palm-beach",
-      description: "Luxury coastal property surplus recovery",
-    },
-    {
-      name: "Hillsborough County",
-      slug: "hillsborough",
-      description: "Tampa area surplus fund recovery services",
-    },
-    {
-      name: "Orange County",
-      slug: "orange",
-      description: "Orlando and Central Florida surplus recovery",
-    },
-    {
-      name: "Duval County",
-      slug: "duval",
-      description: "Jacksonville area surplus fund recovery",
-    },
-    {
-      name: "Pinellas County",
-      slug: "pinellas",
-      description: "St. Petersburg area surplus recovery",
-    },
-    {
-      name: "Lee County",
-      slug: "lee",
-      description: "Fort Myers and Southwest Florida surplus",
-    },
-    {
-      name: "Polk County",
-      slug: "polk",
-      description: "Central Florida surplus fund recovery",
-    },
-    {
-      name: "Pasco County",
-      slug: "pasco",
-      description: "Tampa Bay area surplus recovery services",
-    },
-  ].slice(0, limit)
+export function PopularCounties({
+  className = "",
+  limit = 6,
+  currentStateCode,
+  currentCountySlug
+}: PopularCountiesProps) {
+  // Feature #176: Get top counties from the same state, excluding current county
+  let popularCounties: CountyLink[] = []
+
+  if (currentStateCode) {
+    // Get top counties by population from the same state
+    const stateCounties = getTopCountiesByState(currentStateCode, limit + 1) // Get one extra to account for exclusion
+
+    // Filter out current county and convert to CountyLink format
+    popularCounties = stateCounties
+      .filter(county => county.slug !== currentCountySlug)
+      .slice(0, limit)
+      .map(county => ({
+        name: county.name,
+        slug: county.slug,
+        description: `Surplus funds recovery in ${county.name}, ${county.stateCode}`,
+        state: county.state,
+      }))
+  } else {
+    // Fallback to hardcoded Florida counties if no state code provided (backward compatibility)
+    popularCounties = [
+      {
+        name: "Miami-Dade County",
+        slug: "miami-dade",
+        description: "Florida's largest county with luxury property surplus",
+      },
+      {
+        name: "Broward County",
+        slug: "broward",
+        description: "High-value surplus recovery in Fort Lauderdale area",
+      },
+      {
+        name: "Palm Beach County",
+        slug: "palm-beach",
+        description: "Luxury coastal property surplus recovery",
+      },
+      {
+        name: "Hillsborough County",
+        slug: "hillsborough",
+        description: "Tampa area surplus fund recovery services",
+      },
+      {
+        name: "Orange County",
+        slug: "orange",
+        description: "Orlando and Central Florida surplus recovery",
+      },
+      {
+        name: "Duval County",
+        slug: "duval",
+        description: "Jacksonville area surplus fund recovery",
+      },
+      {
+        name: "Pinellas County",
+        slug: "pinellas",
+        description: "St. Petersburg area surplus recovery",
+      },
+      {
+        name: "Lee County",
+        slug: "lee",
+        description: "Fort Myers and Southwest Florida surplus",
+      },
+      {
+        name: "Polk County",
+        slug: "polk",
+        description: "Central Florida surplus fund recovery",
+      },
+      {
+        name: "Pasco County",
+        slug: "pasco",
+        description: "Tampa Bay area surplus recovery services",
+      },
+    ].slice(0, limit)
+  }
+
+  // Dynamic title based on state
+  const stateName = currentStateCode
+    ? getAllCounties().find(c => c.stateCode === currentStateCode)?.state || "Florida"
+    : "Florida"
 
   return (
     <RelatedCounties
-      title="Most Searched Florida Counties"
+      title={`Most Searched ${stateName} Counties`}
       counties={popularCounties}
       variant="grid"
       className={className}

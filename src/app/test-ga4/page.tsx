@@ -21,7 +21,6 @@ import {
   trackFileDownload,
   trackPhoneClick,
   trackEmailClick,
-  trackChatInteraction,
   trackFAQInteraction,
   trackError,
   isGA4Configured,
@@ -122,24 +121,6 @@ export default function GA4TestPage() {
       click_location: 'footer',
     });
     showStatus('✅ Email click tracked! Check GA debugger.');
-  };
-
-  const handleTrackChatOpen = () => {
-    trackChatInteraction('open');
-    debugGA4Event('riverview_chat_interaction', {
-      action: 'open',
-      message_id: 'none',
-    });
-    showStatus('✅ Chat open tracked! Check GA debugger.');
-  };
-
-  const handleTrackChatMessage = () => {
-    trackChatInteraction('send_message', 'msg-12345');
-    debugGA4Event('riverview_chat_interaction', {
-      action: 'send_message',
-      message_id: 'msg-12345',
-    });
-    showStatus('✅ Chat message tracked! Check GA debugger.');
   };
 
   const handleTrackFAQInteraction = () => {
@@ -274,16 +255,10 @@ export default function GA4TestPage() {
               </div>
             </div>
 
-            {/* Chat & FAQ Tracking */}
+            {/* FAQ Tracking */}
             <div className="border-b pb-6">
-              <h3 className="text-lg font-semibold mb-3">Chat & FAQ Tracking</h3>
+              <h3 className="text-lg font-semibold mb-3">FAQ Tracking</h3>
               <div className="flex flex-wrap gap-3">
-                <Button onClick={handleTrackChatOpen} disabled={!ga4Configured}>
-                  Track Chat Open
-                </Button>
-                <Button onClick={handleTrackChatMessage} disabled={!ga4Configured}>
-                  Track Chat Message
-                </Button>
                 <Button onClick={handleTrackFAQInteraction} disabled={!ga4Configured}>
                   Track FAQ Expand
                 </Button>

@@ -656,20 +656,20 @@
   }
 
   /* Ensure focus is visible on dark backgrounds */
-  .dark *:focus-visible,
-  [data-theme="dark"] *:focus-visible {
+  .dark body.keyboard-nav *:focus-visible,
+  [data-theme="dark"] body.keyboard-nav *:focus-visible {
     outline: 3px solid #60a5fa; /* Lighter blue for dark backgrounds */
     outline-offset: 3px;
   }
 
   /* High contrast mode support */
   @media (prefers-contrast: high) {
-    *:focus-visible {
+    body.keyboard-nav *:focus-visible {
       outline: 4px solid #000;
       outline-offset: 2px;
     }
 
-    a:focus-visible {
+    body.keyboard-nav a:focus-visible {
       outline: 4px solid #000;
       text-decoration: underline;
       text-decoration-thickness: 2px;
@@ -677,12 +677,12 @@
   }
 
   /* Respect reduced motion preference for focus transitions */
-  *:focus-visible {
+  body.keyboard-nav *:focus-visible {
     transition: outline-color var(--duration-instant) var(--ease-out); /* Feature #50: migrated from 0.1s */
   }
 
   @media (prefers-reduced-motion: reduce) {
-    *:focus-visible {
+    body.keyboard-nav *:focus-visible {
       transition: none;
     }
   }
@@ -952,11 +952,12 @@
  * Focus indicators adjusted for dark mode
  * Lighter blue for better visibility on dark backgrounds
  */
-.dark *:focus-visible {
+/* Feature #180: Dark mode focus indicators only for keyboard navigation */
+.dark body.keyboard-nav *:focus-visible {
   outline-color: #60a5fa; /* Lighter blue for dark backgrounds */
 }
 
-.dark a:focus-visible {
+.dark body.keyboard-nav a:focus-visible {
   outline-color: #60a5fa;
 }
 
@@ -1901,8 +1902,8 @@
   transform: translateY(-1px); /* Subtle lift effect */
 }
 
-/* Focus state for accessibility */
-.hero-badge:focus-visible {
+/* Feature #180: Focus state for accessibility - only when keyboard navigating */
+body.keyboard-nav .hero-badge:focus-visible {
   outline: 2px solid rgba(255, 255, 255, 0.6);
   outline-offset: 2px;
 }
@@ -2297,8 +2298,8 @@
   color: hsl(var(--color-primary));
 }
 
-/* Focus state for accessibility */
-.faq-question:focus-visible {
+/* Feature #180: Focus state for accessibility - only when keyboard navigating */
+body.keyboard-nav .faq-question:focus-visible {
   outline: 3px solid hsl(var(--color-primary));
   outline-offset: 2px;
   border-radius: var(--radius-md);
@@ -2715,9 +2716,9 @@
   transform: translateY(0); /* Remove lift on click */
 }
 
-/* Focus states for accessibility */
-.sidebar-card-btn.primary:focus-visible,
-.sidebar-card-btn.secondary:focus-visible {
+/* Feature #180: Focus states for accessibility - only when keyboard navigating */
+body.keyboard-nav .sidebar-card-btn.primary:focus-visible,
+body.keyboard-nav .sidebar-card-btn.secondary:focus-visible {
   outline: 3px solid hsl(var(--color-primary));
   outline-offset: 2px;
   border-radius: var(--radius-md);
@@ -2877,9 +2878,9 @@
   transform: translateY(0); /* Remove lift */
 }
 
-/* Focus states for accessibility */
-.eligibility-card .sidebar-card-btn.primary:focus-visible,
-.eligibility-card .sidebar-card-btn.secondary:focus-visible {
+/* Feature #180: Focus states for accessibility - only when keyboard navigating */
+body.keyboard-nav .eligibility-card .sidebar-card-btn.primary:focus-visible,
+body.keyboard-nav .eligibility-card .sidebar-card-btn.secondary:focus-visible {
   outline: 3px solid hsla(210 40% 98%, 0.6); /* White outline */
   outline-offset: 2px;
   border-radius: var(--radius-md);

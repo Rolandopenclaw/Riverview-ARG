@@ -8,6 +8,12 @@ import { Button } from "@/components/ui/button"
 import { Callout } from "@/components/ui/callout"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { CourthouseImage, GoogleMapsEmbed, CountyBoundaryMap, MobileFloatingCTA, CountyPageWithSidebar } from "@/components/county"
+import TwoColumnLayout from "@/components/layout/TwoColumnLayout"
+import RecoveryProcessLayout from "@/components/layout/RecoveryProcessLayout"
+import EligibilityCard from "@/components/county/sidebar/EligibilityCard"
+import WhyChooseUsCard from "@/components/county/sidebar/WhyChooseUsCard"
+import LegalReferenceCard from "@/components/county/sidebar/LegalReferenceCard"
+import RelatedResourcesCard from "@/components/county/sidebar/RelatedResourcesCard"
 import {
   ArrowRight,
   MapPin,
@@ -442,7 +448,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
           </div>
         </section>
 
-        {/* Recovery Process Section - Full Width */}
+        {/* Recovery Process Section - Two Column Layout (65/35) */}
         <section className="py-16 sm:py-24 bg-gradient-to-br from-gray-50 to-blue-50 border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center mb-16">
@@ -454,33 +460,44 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               </p>
             </div>
 
-            <div className="max-w-4xl mx-auto">
-              {/* Main Timeline */}
-              <div className="bg-white rounded-xl shadow-lg p-8 lg:p-12">
-                <h3 className="text-2xl font-bold text-gray-900 mb-8">5-Step Recovery Timeline</h3>
-                <div className="space-y-12">
-                  {processSteps.map((step, index) => (
-                    <div key={step.step} className="relative">
-                      {/* Connector line */}
-                      {index < processSteps.length - 1 && (
-                        <div className="absolute left-5 top-12 bottom-0 w-0.5 bg-gradient-to-b from-blue-200 to-blue-100" />
-                      )}
-                      <div className="flex items-start">
-                        <div className="flex-shrink-0">
-                          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-blue-700 shadow-lg">
-                            <span className="text-white font-bold text-lg">{step.step}</span>
+            {/* Two Column Layout - Main Timeline (65%) + Sidebar (35%) */}
+            <RecoveryProcessLayout
+              mainContent={
+                <div className="bg-white rounded-xl shadow-lg p-8 lg:p-12">
+                  <h3 className="text-2xl font-bold text-gray-900 mb-8">5-Step Recovery Timeline</h3>
+                  <div className="space-y-12">
+                    {processSteps.map((step, index) => (
+                      <div key={step.step} className="relative">
+                        {/* Connector line */}
+                        {index < processSteps.length - 1 && (
+                          <div className="absolute left-5 top-12 bottom-0 w-0.5 bg-gradient-to-b from-blue-200 to-blue-100" />
+                        )}
+                        <div className="flex items-start">
+                          <div className="flex-shrink-0">
+                            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-blue-700 shadow-lg">
+                              <span className="text-white font-bold text-lg">{step.step}</span>
+                            </div>
+                          </div>
+                          <div className="ml-6 flex-1">
+                            <h4 className="text-xl font-bold text-gray-900 mb-2">{step.title}</h4>
+                            <p className="text-gray-700 leading-relaxed">{step.description}</p>
                           </div>
                         </div>
-                        <div className="ml-6 flex-1">
-                          <h4 className="text-xl font-bold text-gray-900 mb-2">{step.title}</h4>
-                          <p className="text-gray-700 leading-relaxed">{step.description}</p>
-                        </div>
                       </div>
-                    </div>
-                  ))}
+                    ))}
+                  </div>
                 </div>
-              </div>
-            </div>
+              }
+              sidebar={
+                <div className="space-y-6">
+                  <EligibilityCard
+                    countyName={county.name}
+                    eligibilityLink={statePath ? `${statePath}/eligibility-checker` : "/eligibility-checker"}
+                  />
+                  <WhyChooseUsCard />
+                </div>
+              }
+            />
           </div>
         </section>
 
@@ -661,7 +678,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
           </div>
         </section>
 
-        {/* FAQ Section */}
+        {/* FAQ Section - Two Column Layout */}
         <section className="py-16 sm:py-24 lg:py-32 bg-white border-b border-gray-200">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center mb-16">
@@ -673,22 +690,49 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               </p>
             </div>
 
-            <div className="max-w-4xl mx-auto">
-              <Accordion type="single" collapsible className="w-full">
-                {faqs.map((faq, index) => (
-                  <AccordionItem key={index} value={`item-${index}`}>
-                    <AccordionTrigger className="text-left hover:text-blue-600 hover:no-underline px-4">
-                      <span className="text-lg font-semibold text-gray-900">{faq.question}</span>
-                    </AccordionTrigger>
-                    <AccordionContent className="px-4">
-                      <p className="text-gray-600 leading-relaxed pt-2 pb-4">
-                        {faq.answer}
-                      </p>
-                    </AccordionContent>
-                  </AccordionItem>
-                ))}
-              </Accordion>
-            </div>
+            {/* Two Column Layout - FAQ Accordion (65%) + Sidebar (35%) */}
+            <TwoColumnLayout
+              mainContent={
+                <Accordion type="single" collapsible className="w-full">
+                  {faqs.map((faq, index) => (
+                    <AccordionItem key={index} value={`item-${index}`}>
+                      <AccordionTrigger className="text-left hover:text-blue-600 hover:no-underline px-4">
+                        <span className="text-lg font-semibold text-gray-900">{faq.question}</span>
+                      </AccordionTrigger>
+                      <AccordionContent className="px-4">
+                        <p className="text-gray-600 leading-relaxed pt-2 pb-4">
+                          {faq.answer}
+                        </p>
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
+              }
+              sidebar={
+                <div className="space-y-6">
+                  <LegalReferenceCard
+                    legalStatutes={[
+                      {
+                        citation: county.laws.stateStatute,
+                        description: `${county.name} follows ${county.state} law for ${county.laws.claimType}. This statute governs how surplus funds are calculated, held, and disbursed.`,
+                        category: 'tax_deed'
+                      },
+                      county.laws.interestRate ? {
+                        citation: 'Interest on Held Funds',
+                        description: `The county earns ${county.laws.interestRate} on surplus funds held in custody, creating incentive to return funds promptly when properly claimed.`,
+                        category: 'general'
+                      } : null,
+                      {
+                        citation: 'Proof of Ownership Required',
+                        description: 'Claimants must provide documented proof of ownership or interest in property at time of sale. Proper documentation is critical for success.',
+                        category: 'general'
+                      }
+                    ].filter(Boolean)}
+                  />
+                  <RelatedResourcesCard />
+                </div>
+              }
+            />
           </div>
         </section>
 

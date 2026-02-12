@@ -79,3 +79,21 @@ County not found in database: Manatee
  GET /_next/static/chunks/app/page.js 404 in 10ms
  GET /_next/static/webpack/79f7f3a8bc9acd1e.webpack.hot-update.json 404 in 74ms
  GET / 404 in 14ms
+ GET /counties/florida/miami-dade-county 404 in 14ms
+ ✓ Compiled /counties in 397ms (4274 modules)
+ GET /counties 200 in 451ms
+ ✓ Compiled in 764ms (4288 modules)
+ GET /counties?_rsc=1m7d0 200 in 26ms
+ GET /counties/miami-dade 200 in 77ms
+ GET /_next/static/chunks/app/counties/miami-dade/page.js 404 in 20ms
+ ✓ Compiled in 886ms (4288 modules)
+ ✓ Compiled in 807ms (4288 modules)
+ ✓ Compiled in 588ms (4288 modules)
+ ✓ Compiled in 706ms (4288 modules)
+ ✓ Compiled in 668ms (4288 modules)
+ GET / 200 in 88ms
+ GET / 200 in 25ms
+ GET /_next/static/chunks/app/page.js 404 in 22ms
+ GET /favicon.ico 200 in 14ms
+ ✓ Compiled in 588ms (4284 modules)
+[?25h

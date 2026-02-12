@@ -1,0 +1,661 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - navigation "Main navigation" [ref=e5]:
+      - generic [ref=e6]:
+        - link "Riverview Assets Recovery" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e9]:
+          - link "How It Works" [ref=e10] [cursor=pointer]:
+            - /url: /how-it-works
+          - link "Services" [ref=e11] [cursor=pointer]:
+            - /url: /services
+          - link "FAQ" [ref=e12] [cursor=pointer]:
+            - /url: /faq
+          - link "Blog" [ref=e13] [cursor=pointer]:
+            - /url: /blog
+        - generic [ref=e14]:
+          - link "Check Eligibility" [ref=e15] [cursor=pointer]:
+            - /url: /eligibility-checker
+          - link "Call Now" [ref=e16] [cursor=pointer]:
+            - /url: tel:+1-813-444-4241
+            - img [ref=e17]
+            - text: Call Now
+        - button "Open mobile menu" [ref=e20]:
+          - img [ref=e21]
+  - main [ref=e25]:
+    - generic [ref=e28]:
+      - generic [ref=e31]:
+        - navigation "Breadcrumb" [ref=e34]:
+          - list [ref=e35]:
+            - listitem [ref=e36]:
+              - link "Home" [ref=e37] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e38]:
+              - img [ref=e39]
+              - link "Counties" [ref=e41] [cursor=pointer]:
+                - /url: /counties
+            - listitem [ref=e42]:
+              - img [ref=e43]
+              - text: Hillsborough County
+        - generic [ref=e47]:
+          - heading "Recover Surplus Funds in Hillsborough County, FL" [level=1] [ref=e48]
+          - paragraph [ref=e49]: By Feb 2026, 1,800 Hillsborough County residents reclaim about $111,600,000 in assets. Expert surplus funds recovery services in Hillsborough County, Florida.
+          - generic [ref=e50]:
+            - link "Check Your Eligibility" [ref=e51] [cursor=pointer]:
+              - /url: /eligibility-checker
+              - text: Check Your Eligibility
+              - img [ref=e52]
+            - link "Call (813) 444-4241" [ref=e55] [cursor=pointer]:
+              - /url: tel:+1-813-444-4241
+              - img [ref=e56]
+              - text: Call (813) 444-4241
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - heading "Hillsborough County Quick Facts" [level=2] [ref=e61]
+            - paragraph [ref=e62]: Essential information for surplus funds recovery in Hillsborough County, Florida.
+          - generic [ref=e63]:
+            - generic [ref=e65]:
+              - img [ref=e66]
+              - heading "County Seat" [level=3] [ref=e69]
+              - paragraph [ref=e70]: Tampa
+              - paragraph [ref=e71]: "Population: 1.5M"
+            - generic [ref=e73]:
+              - img [ref=e74]
+              - heading "County Clerk" [level=3] [ref=e79]
+              - paragraph [ref=e80]: Cindy Stuart
+              - paragraph [ref=e81]: Clerk of the Court
+              - link "(813) 276-8100" [ref=e82] [cursor=pointer]:
+                - /url: tel:8132768100
+                - img [ref=e83]
+                - text: (813) 276-8100
+            - generic [ref=e86]:
+              - img [ref=e87]
+              - heading "Tax Deed Deadline" [level=3] [ref=e90]
+              - paragraph [ref=e91]: 1 year from sale date
+              - paragraph [ref=e92]: From sale date
+            - generic [ref=e94]:
+              - img [ref=e95]
+              - heading "Area" [level=3] [ref=e101]
+              - paragraph [ref=e102]: 1,020 sq mi
+              - paragraph [ref=e103]: 4 neighboring counties
+        - generic [ref=e106]:
+          - img [ref=e108]
+          - heading "⚠️ Critical Deadline Warning" [level=2] [ref=e113]
+          - paragraph [ref=e114]: Hillsborough County surplus fund deadlines are strictly enforced. Missing a deadline means permanent loss of your money to the county. Don't lose your Tampa surplus!
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - heading "Tax Deed Sales" [level=3] [ref=e117]
+              - paragraph [ref=e118]: 1 year from sale date
+            - generic [ref=e119]:
+              - heading "Foreclosure Sales" [level=3] [ref=e120]
+              - paragraph [ref=e121]: 1-4 years from sale
+            - generic [ref=e122]:
+              - heading "Claim Window" [level=3] [ref=e123]
+              - paragraph [ref=e124]: Strict
+          - link "Check Your Eligibility Today" [ref=e125] [cursor=pointer]:
+            - /url: /eligibility-checker
+            - text: Check Your Eligibility Today
+            - img [ref=e126]
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - heading "Visit the Hillsborough County Courthouse" [level=2] [ref=e132]
+            - paragraph [ref=e133]: View the courthouse and get interactive directions to the Hillsborough County County Clerk's office.
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - heading "Hillsborough County Courthouse" [level=3] [ref=e136]
+              - img "Hillsborough County Courthouse building located at 800 E. Twiggs Street, Tampa, FL - Image not available" [ref=e137]:
+                - alert [ref=e138]:
+                  - img [ref=e140]
+                  - paragraph [ref=e148]: Hillsborough County
+                  - paragraph [ref=e149]: Courthouse Image
+              - paragraph [ref=e150]: The Hillsborough County Courthouse in Tampa handles all surplus fund claims and county court proceedings.
+            - generic [ref=e151]:
+              - heading "Interactive Location Map" [level=3] [ref=e152]
+              - generic [ref=e154]:
+                - generic [ref=e155]:
+                  - generic [ref=e156]:
+                    - img [ref=e157]
+                    - heading "Courthouse Location" [level=3] [ref=e160]
+                  - link "Open Hillsborough County courthouse location in Google Maps" [ref=e161] [cursor=pointer]:
+                    - /url: https://www.google.com/maps/search/?api=1&query=Hillsborough%20County%20County%20Courthouse%2C%20800%20E.%20Twiggs%20Street%2C%20Tampa%2C%20FL%2033602
+                    - img [ref=e162]
+                - iframe [ref=e167]:
+                  
+                - generic [ref=e168]:
+                  - paragraph [ref=e169]: 800 E. Twiggs Street, Tampa, FL 33602
+                  - link "Get Directions" [ref=e170] [cursor=pointer]:
+                    - /url: https://www.google.com/maps/search/?api=1&query=Hillsborough%20County%20County%20Courthouse%2C%20800%20E.%20Twiggs%20Street%2C%20Tampa%2C%20FL%2033602
+                    - text: Get Directions
+                    - img [ref=e171]
+        - generic [ref=e176]:
+          - generic [ref=e177]:
+            - heading "Hillsborough County County Boundary Map" [level=2] [ref=e178]
+            - paragraph [ref=e179]: Interactive map showing the geographical boundaries of Hillsborough County County, FL.
+          - generic [ref=e181]:
+            - img [ref=e185]
+            - img "Interactive map showing Hillsborough County County, FL boundary"
+        - generic [ref=e189]:
+          - generic [ref=e190]:
+            - heading "Why Hillsborough County Expertise Matters" [level=2] [ref=e191]
+            - paragraph [ref=e192]: With 1,500,000 residents and major cities like Tampa, Temple Terrace, Plant City, Hillsborough County has unique surplus fund opportunities.
+          - generic [ref=e193]:
+            - generic [ref=e194]:
+              - heading "Hillsborough County Market Dynamics" [level=3] [ref=e195]
+              - generic [ref=e196]:
+                - generic [ref=e197]:
+                  - img [ref=e198]
+                  - generic [ref=e201]:
+                    - heading "High Property Values" [level=4] [ref=e202]
+                    - paragraph [ref=e203]: Median home value of $320,000 leads to substantial surplus amounts.
+                - generic [ref=e204]:
+                  - img [ref=e205]
+                  - generic [ref=e208]:
+                    - heading "Major Population Center" [level=4] [ref=e209]
+                    - paragraph [ref=e210]: 1,500,000 residents create active real estate market and frequent surplus opportunities.
+                - generic [ref=e211]:
+                  - img [ref=e212]
+                  - generic [ref=e215]:
+                    - heading "Diverse Property Types" [level=4] [ref=e216]
+                    - paragraph [ref=e217]: From residential homes in Tampa to commercial properties, various property types generate surplus.
+            - generic [ref=e218]:
+              - heading "Local Recovery Process" [level=3] [ref=e219]
+              - generic [ref=e220]:
+                - generic [ref=e221]:
+                  - generic [ref=e223]: "1"
+                  - generic [ref=e224]:
+                    - heading "Property Research" [level=4] [ref=e225]
+                    - paragraph [ref=e226]: We search Hillsborough County records to identify surplus funds tied to your former property, including all eligible claim types.
+                - generic [ref=e227]:
+                  - generic [ref=e229]: "2"
+                  - generic [ref=e230]:
+                    - heading "Documentation Preparation" [level=4] [ref=e231]
+                    - paragraph [ref=e232]: We prepare all required forms and gather necessary supporting documents specific to Hillsborough County's procedures.
+                - generic [ref=e233]:
+                  - generic [ref=e235]: "3"
+                  - generic [ref=e236]:
+                    - heading "Tampa Filing" [level=4] [ref=e237]
+                    - paragraph [ref=e238]: We file your claim with the Hillsborough County County Clerk's office and navigate the processing system for timely results.
+                - generic [ref=e239]:
+                  - generic [ref=e241]: "4"
+                  - generic [ref=e242]:
+                    - heading "Fund Recovery" [level=4] [ref=e243]
+                    - paragraph [ref=e244]: Once approved, we ensure you receive your surplus funds promptly and securely.
+        - generic [ref=e246]:
+          - generic [ref=e247]:
+            - heading "Hillsborough County Recovery Process" [level=2] [ref=e248]
+            - paragraph [ref=e249]: Our proven 5-step process for recovering surplus funds in Hillsborough County. We handle everything from research to final payment.
+          - generic [ref=e250]:
+            - generic [ref=e252]:
+              - heading "5-Step Recovery Timeline" [level=3] [ref=e253]
+              - generic [ref=e254]:
+                - generic [ref=e256]:
+                  - generic [ref=e258]: "1"
+                  - generic [ref=e259]:
+                    - heading "Property Research" [level=4] [ref=e260]
+                    - paragraph [ref=e261]: We search Hillsborough County records to identify surplus funds tied to your former property, including all eligible claim types.
+                - generic [ref=e263]:
+                  - generic [ref=e265]: "2"
+                  - generic [ref=e266]:
+                    - heading "Documentation Preparation" [level=4] [ref=e267]
+                    - paragraph [ref=e268]: We prepare all required forms and gather necessary supporting documents specific to Hillsborough County's procedures.
+                - generic [ref=e270]:
+                  - generic [ref=e272]: "3"
+                  - generic [ref=e273]:
+                    - heading "Tampa Filing" [level=4] [ref=e274]
+                    - paragraph [ref=e275]: We file your claim with the Hillsborough County County Clerk's office and navigate the processing system for timely results.
+                - generic [ref=e277]:
+                  - generic [ref=e279]: "4"
+                  - generic [ref=e280]:
+                    - heading "Fund Recovery" [level=4] [ref=e281]
+                    - paragraph [ref=e282]: Once approved, we ensure you receive your surplus funds promptly and securely.
+            - generic [ref=e284]:
+              - generic [ref=e285]:
+                - generic [ref=e286]:
+                  - img [ref=e287]
+                  - heading "Free Eligibility Check" [level=3] [ref=e290]
+                - paragraph [ref=e291]: Don't wait - strict deadlines apply. Get a free eligibility check to see if you have unclaimed surplus funds from a tax deed sale or foreclosure auction in Hillsborough County.
+                - generic [ref=e292]:
+                  - link "Check Your Eligibility Free" [ref=e293] [cursor=pointer]:
+                    - /url: /eligibility-checker
+                  - link "Call (813) 444-4241" [ref=e294] [cursor=pointer]:
+                    - /url: tel:+1-813-444-4241
+                    - img [ref=e295]
+                    - text: Call (813) 444-4241
+              - generic [ref=e297]:
+                - heading "Why Choose Us" [level=4] [ref=e298]
+                - generic [ref=e299]:
+                  - generic [ref=e300]:
+                    - img [ref=e301]
+                    - generic [ref=e304]:
+                      - paragraph [ref=e305]: No Upfront Fees
+                      - paragraph [ref=e306]: We only get paid when you do
+                  - generic [ref=e307]:
+                    - img [ref=e308]
+                    - generic [ref=e311]:
+                      - paragraph [ref=e312]: Fast Processing
+                      - paragraph [ref=e313]: Most cases resolved in 60-90 days
+                  - generic [ref=e314]:
+                    - img [ref=e315]
+                    - generic [ref=e320]:
+                      - paragraph [ref=e321]: All Counties Covered
+                      - paragraph [ref=e322]: Serving multiple states
+        - generic [ref=e325]:
+          - generic [ref=e326]:
+            - heading "Hillsborough County Courthouse Information" [level=3] [ref=e327]
+            - generic [ref=e328]:
+              - generic [ref=e329]:
+                - img [ref=e330]
+                - generic [ref=e338]:
+                  - heading "Address" [level=4] [ref=e339]
+                  - paragraph [ref=e340]: 800 E. Twiggs Street, Tampa, FL 33602
+              - generic [ref=e341]:
+                - img [ref=e342]
+                - generic [ref=e344]:
+                  - heading "Clerk's Office" [level=4] [ref=e345]
+                  - paragraph [ref=e346]: (813) 276-8100
+              - generic [ref=e347]:
+                - img [ref=e348]
+                - generic [ref=e353]:
+                  - heading "County Clerk" [level=4] [ref=e354]
+                  - paragraph [ref=e355]: Cindy Stuart
+                  - paragraph [ref=e356]: Clerk of the Court
+              - generic [ref=e357]:
+                - img [ref=e358]
+                - generic [ref=e361]:
+                  - heading "Office Hours" [level=4] [ref=e362]
+                  - paragraph [ref=e363]: "Mon-Fri: 8:00 AM - 5:00 PM"
+              - generic [ref=e364]:
+                - img [ref=e365]
+                - generic [ref=e373]:
+                  - heading "Website" [level=4] [ref=e374]
+                  - link "www.hillsclerk.com" [ref=e375] [cursor=pointer]:
+                    - /url: https://www.hillsclerk.com
+          - generic [ref=e376]:
+            - heading "Major Cities in Hillsborough County" [level=3] [ref=e377]
+            - generic [ref=e378]:
+              - generic [ref=e379]:
+                - generic [ref=e380]:
+                  - img [ref=e381]
+                  - text: Tampa
+                - generic [ref=e384]:
+                  - img [ref=e385]
+                  - text: Temple Terrace
+                - generic [ref=e388]:
+                  - img [ref=e389]
+                  - text: Plant City
+                - generic [ref=e392]:
+                  - img [ref=e393]
+                  - text: Brandon
+              - generic [ref=e396]:
+                - heading "Neighboring Counties" [level=4] [ref=e397]
+                - generic [ref=e398]: PinellasPascoPolkManatee
+        - generic [ref=e400]:
+          - generic [ref=e401]:
+            - heading "Florida Surplus Fund Laws" [level=2] [ref=e402]
+            - paragraph [ref=e403]: Understanding FL Stat § 197.502 and how it protects your right to surplus funds in Hillsborough County.
+          - generic [ref=e404]:
+            - generic [ref=e405]:
+              - heading "Key Legal Requirements" [level=3] [ref=e406]
+              - generic [ref=e407]:
+                - generic [ref=e408]:
+                  - heading "FL Stat § 197.502" [level=4] [ref=e409]
+                  - paragraph [ref=e410]: Hillsborough County follows Florida law for Tax Deed & Foreclosure Surplus. This statute governs how surplus funds are calculated, held, and disbursed.
+                - generic [ref=e411]:
+                  - heading "Proof of Ownership Required" [level=4] [ref=e412]
+                  - paragraph [ref=e413]: Claimants must provide documented proof of ownership or interest in the property at the time of sale. Proper documentation is critical for success.
+            - generic [ref=e414]:
+              - heading "Hillsborough County Statistics" [level=3] [ref=e415]
+              - generic [ref=e416]:
+                - generic [ref=e417]:
+                  - paragraph [ref=e418]: $63,000
+                  - paragraph [ref=e419]: Median Income
+                - generic [ref=e420]:
+                  - paragraph [ref=e421]: $320,000
+                  - paragraph [ref=e422]: Median Home Value
+                - generic [ref=e423]:
+                  - paragraph [ref=e424]: 1,500,000
+                  - paragraph [ref=e425]: County Population
+                - generic [ref=e426]:
+                  - paragraph [ref=e427]: 1,020 sq mi
+                  - paragraph [ref=e428]: County Area
+        - generic [ref=e430]:
+          - generic [ref=e431]:
+            - heading "Hillsborough County Surplus Funds FAQ" [level=2] [ref=e432]
+            - paragraph [ref=e433]: Common questions about surplus fund recovery in Hillsborough County, Florida.
+          - generic [ref=e434]:
+            - generic [ref=e436]:
+              - button "How long do I have to claim surplus funds in Hillsborough County?" [ref=e438]:
+                - text: How long do I have to claim surplus funds in Hillsborough County?
+                - img [ref=e439]
+              - button "Where is the Hillsborough County Courthouse located?" [ref=e442]:
+                - text: Where is the Hillsborough County Courthouse located?
+                - img [ref=e443]
+              - button "What makes Hillsborough County surplus recovery unique?" [ref=e446]:
+                - text: What makes Hillsborough County surplus recovery unique?
+                - img [ref=e447]
+              - button "How much are surplus funds typically worth in Hillsborough County?" [ref=e450]:
+                - text: How much are surplus funds typically worth in Hillsborough County?
+                - img [ref=e451]
+              - button "Can I claim surplus funds if I live outside Hillsborough County or Florida?" [ref=e454]:
+                - text: Can I claim surplus funds if I live outside Hillsborough County or Florida?
+                - img [ref=e455]
+              - button "What is Florida's specific law for surplus funds in Hillsborough County?" [ref=e458]:
+                - text: What is Florida's specific law for surplus funds in Hillsborough County?
+                - img [ref=e459]
+            - generic [ref=e462]:
+              - generic [ref=e463]:
+                - generic [ref=e464]:
+                  - img [ref=e465]
+                  - heading "Legal References" [level=4] [ref=e471]
+                - generic [ref=e472]:
+                  - generic [ref=e473]:
+                    - paragraph [ref=e474]: FL Stat § 197.502
+                    - paragraph [ref=e475]: Hillsborough County follows Florida law for Tax Deed & Foreclosure Surplus. This statute governs how surplus funds are calculated, held, and disbursed.
+                  - generic [ref=e476]:
+                    - paragraph [ref=e477]: Proof of Ownership Required
+                    - paragraph [ref=e478]: Claimants must provide documented proof of ownership or interest in property at time of sale. Proper documentation is critical for success.
+                - paragraph [ref=e480]: "Note: Laws vary by state and county. Consult legal professionals for specific cases."
+              - generic [ref=e481]:
+                - generic [ref=e482]:
+                  - img [ref=e483]
+                  - heading "Related Resources" [level=3] [ref=e485]
+                - generic [ref=e486]:
+                  - link "How It Works" [ref=e487] [cursor=pointer]:
+                    - /url: /how-it-works
+                    - img [ref=e488]
+                    - text: How It Works
+                  - link "Eligibility Checker" [ref=e494] [cursor=pointer]:
+                    - /url: /eligibility-checker
+                    - img [ref=e495]
+                    - text: Eligibility Checker
+                  - link "FAQ" [ref=e498] [cursor=pointer]:
+                    - /url: /faq
+                    - img [ref=e499]
+                    - text: FAQ
+                  - link "Contact Us" [ref=e503] [cursor=pointer]:
+                    - /url: /contact
+                    - img [ref=e504]
+                    - text: Contact Us
+        - generic [ref=e507]:
+          - generic [ref=e508]:
+            - heading "Our Hillsborough County Services" [level=2] [ref=e509]
+            - paragraph [ref=e510]: Specialized surplus recovery services for all types of property sales in Hillsborough County.
+          - generic [ref=e511]:
+            - generic [ref=e512]:
+              - img [ref=e513]
+              - heading "Tax Deed Surplus Recovery" [level=3] [ref=e516]
+              - paragraph [ref=e517]: Recover surplus funds from Hillsborough County tax deed sales. We handle all paperwork and county procedures.
+              - link "Learn More" [ref=e518] [cursor=pointer]:
+                - /url: /services/tax-deed-surplus
+            - generic [ref=e519]:
+              - img [ref=e520]
+              - heading "Foreclosure Surplus Recovery" [level=3] [ref=e526]
+              - paragraph [ref=e527]: Professional assistance with foreclosure surplus claims in Hillsborough County courts and clerk offices.
+              - link "Learn More" [ref=e528] [cursor=pointer]:
+                - /url: /services/foreclosure-surplus
+            - generic [ref=e529]:
+              - img [ref=e530]
+              - heading "Full Recovery Service" [level=3] [ref=e535]
+              - paragraph [ref=e536]: Complete surplus fund recovery service covering all types of sales and procedures in Hillsborough County.
+              - link "Learn More" [ref=e537] [cursor=pointer]:
+                - /url: /services/surplus-recovery
+          - generic [ref=e538]:
+            - alert [ref=e539]:
+              - img [ref=e540]
+              - generic [ref=e544]:
+                - generic [ref=e545]: Important Information
+                - generic [ref=e546]: We specialize in Hillsborough County surplus fund recovery with deep knowledge of local procedures and deadlines. Our team has successfully recovered funds for hundreds of former property owners throughout Florida.
+            - alert [ref=e547]:
+              - img [ref=e548]
+              - generic [ref=e551]:
+                - generic [ref=e552]: No Upfront Fees
+                - generic [ref=e553]: We work on a contingency basis - you only pay if we successfully recover your surplus funds. This means zero financial risk to you when you work with our experienced team.
+            - alert [ref=e554]:
+              - img [ref=e555]
+              - generic [ref=e559]:
+                - generic [ref=e560]: Act Quickly
+                - generic [ref=e561]: Hillsborough County has strict deadlines for surplus fund claims. Waiting too long could mean permanent loss of your entitled funds. Contact us today for a free eligibility check before time runs out.
+        - generic [ref=e564]:
+          - heading "Counties Bordering Hillsborough County" [level=2] [ref=e565]
+          - generic [ref=e566]:
+            - link "Pinellas County" [ref=e567] [cursor=pointer]:
+              - /url: /counties/pinellas
+            - link "Pasco" [ref=e568] [cursor=pointer]:
+              - /url: /counties/pasco
+            - link "Polk County" [ref=e569] [cursor=pointer]:
+              - /url: /counties/polk
+            - link "Manatee" [ref=e570] [cursor=pointer]:
+              - /url: /counties/manatee
+        - generic [ref=e573]:
+          - heading "Most Searched Florida Counties" [level=2] [ref=e574]
+          - generic [ref=e575]:
+            - link "Miami-Dade County Surplus funds recovery in Miami-Dade County, FL Florida" [ref=e576] [cursor=pointer]:
+              - /url: /counties/miami-dade
+              - generic [ref=e577]:
+                - img [ref=e578]
+                - generic [ref=e581]:
+                  - heading "Miami-Dade County" [level=3] [ref=e582]
+                  - paragraph [ref=e583]: Surplus funds recovery in Miami-Dade County, FL
+                  - paragraph [ref=e584]: Florida
+                - img [ref=e585]
+            - link "Broward County Surplus funds recovery in Broward County, FL Florida" [ref=e588] [cursor=pointer]:
+              - /url: /counties/broward
+              - generic [ref=e589]:
+                - img [ref=e590]
+                - generic [ref=e593]:
+                  - heading "Broward County" [level=3] [ref=e594]
+                  - paragraph [ref=e595]: Surplus funds recovery in Broward County, FL
+                  - paragraph [ref=e596]: Florida
+                - img [ref=e597]
+            - link "Palm Beach County Surplus funds recovery in Palm Beach County, FL Florida" [ref=e600] [cursor=pointer]:
+              - /url: /counties/palm-beach
+              - generic [ref=e601]:
+                - img [ref=e602]
+                - generic [ref=e605]:
+                  - heading "Palm Beach County" [level=3] [ref=e606]
+                  - paragraph [ref=e607]: Surplus funds recovery in Palm Beach County, FL
+                  - paragraph [ref=e608]: Florida
+                - img [ref=e609]
+            - link "Orange County Surplus funds recovery in Orange County, FL Florida" [ref=e612] [cursor=pointer]:
+              - /url: /counties/orange
+              - generic [ref=e613]:
+                - img [ref=e614]
+                - generic [ref=e617]:
+                  - heading "Orange County" [level=3] [ref=e618]
+                  - paragraph [ref=e619]: Surplus funds recovery in Orange County, FL
+                  - paragraph [ref=e620]: Florida
+                - img [ref=e621]
+            - link "Duval County Surplus funds recovery in Duval County, FL Florida" [ref=e624] [cursor=pointer]:
+              - /url: /counties/duval
+              - generic [ref=e625]:
+                - img [ref=e626]
+                - generic [ref=e629]:
+                  - heading "Duval County" [level=3] [ref=e630]
+                  - paragraph [ref=e631]: Surplus funds recovery in Duval County, FL
+                  - paragraph [ref=e632]: Florida
+                - img [ref=e633]
+            - link "Pinellas County Surplus funds recovery in Pinellas County, FL Florida" [ref=e636] [cursor=pointer]:
+              - /url: /counties/pinellas
+              - generic [ref=e637]:
+                - img [ref=e638]
+                - generic [ref=e641]:
+                  - heading "Pinellas County" [level=3] [ref=e642]
+                  - paragraph [ref=e643]: Surplus funds recovery in Pinellas County, FL
+                  - paragraph [ref=e644]: Florida
+                - img [ref=e645]
+        - generic [ref=e650]:
+          - heading "Don't Let Hillsborough County Keep Your Money" [level=2] [ref=e651]
+          - paragraph [ref=e652]: If you lost property to tax sale or foreclosure in Hillsborough County, you may be entitled to substantial surplus funds. Our experts know the county's procedures and can help you recover what's rightfully yours.
+          - generic [ref=e653]:
+            - link "Free Eligibility Check" [ref=e654] [cursor=pointer]:
+              - /url: /eligibility-checker
+              - text: Free Eligibility Check
+              - img [ref=e655]
+            - link "Contact Our Experts" [ref=e658] [cursor=pointer]:
+              - /url: /contact
+          - generic [ref=e659]:
+            - paragraph [ref=e660]: ✓ No upfront fees - we only get paid when you do
+            - paragraph [ref=e661]: ✓ Hillsborough County procedure experts
+            - paragraph [ref=e662]: ✓ FL Stat § 197.502 specialists
+        - link "Check Your Eligibility" [ref=e665] [cursor=pointer]:
+          - /url: /eligibility-checker
+          - text: Check Your Eligibility
+          - img [ref=e666]
+      - complementary "County page sidebar" [ref=e670]:
+        - generic [ref=e671]:
+          - generic [ref=e672]:
+            - img [ref=e673]
+            - heading "Free Eligibility Check" [level=3] [ref=e676]
+          - paragraph [ref=e677]: Don't wait - strict deadlines apply. Get a free eligibility check to see if you have unclaimed surplus funds from a tax deed sale or foreclosure auction in Hillsborough County.
+          - generic [ref=e678]:
+            - link "Check Your Eligibility Free" [ref=e679] [cursor=pointer]:
+              - /url: /counties/hillsborough/eligibility-checker
+            - link "Call (813) 444-4241" [ref=e680] [cursor=pointer]:
+              - /url: tel:+1-813-444-4241
+              - img [ref=e681]
+              - text: Call (813) 444-4241
+        - generic [ref=e683]:
+          - heading "Why Choose Us" [level=4] [ref=e684]
+          - generic [ref=e685]:
+            - generic [ref=e686]:
+              - img [ref=e687]
+              - generic [ref=e690]:
+                - paragraph [ref=e691]: No Upfront Fees
+                - paragraph [ref=e692]: We only get paid when you do
+            - generic [ref=e693]:
+              - img [ref=e694]
+              - generic [ref=e697]:
+                - paragraph [ref=e698]: Fast Processing
+                - paragraph [ref=e699]: Most cases resolved in 60-90 days
+            - generic [ref=e700]:
+              - img [ref=e701]
+              - generic [ref=e706]:
+                - paragraph [ref=e707]: All Counties Covered
+                - paragraph [ref=e708]: Serving multiple states
+        - generic [ref=e709]:
+          - generic [ref=e710]:
+            - img [ref=e711]
+            - heading "Legal References" [level=4] [ref=e717]
+          - generic [ref=e718]:
+            - generic [ref=e719]:
+              - paragraph [ref=e720]: FL Stat § 197.502
+              - paragraph [ref=e721]: Tax deed sales - county must hold surplus funds for former owner or claimant
+            - generic [ref=e722]:
+              - paragraph [ref=e723]: FL Stat § 45.031
+              - paragraph [ref=e724]: Foreclosure surplus funds must be held by clerk and distributed to proper parties
+            - generic [ref=e725]:
+              - paragraph [ref=e726]: FL Stat § 717.101
+              - paragraph [ref=e727]: Unclaimed property law - disposition of unclaimed surplus funds
+            - generic [ref=e728]:
+              - paragraph [ref=e729]: FL Rules of Civil Procedure 1.540
+              - paragraph [ref=e730]: Time limits for claiming surplus funds are strictly enforced
+          - paragraph [ref=e732]: "Note: Laws vary by state and county. Consult legal professionals for specific cases."
+        - generic [ref=e733]:
+          - generic [ref=e734]:
+            - img [ref=e735]
+            - heading "Related Resources" [level=3] [ref=e737]
+          - generic [ref=e738]:
+            - link "How It Works" [ref=e739] [cursor=pointer]:
+              - /url: /how-it-works
+              - img [ref=e740]
+              - text: How It Works
+            - link "Eligibility Checker" [ref=e746] [cursor=pointer]:
+              - /url: /eligibility-checker
+              - img [ref=e747]
+              - text: Eligibility Checker
+            - link "FAQ" [ref=e750] [cursor=pointer]:
+              - /url: /faq
+              - img [ref=e751]
+              - text: FAQ
+            - link "Contact Us" [ref=e755] [cursor=pointer]:
+              - /url: /contact
+              - img [ref=e756]
+              - text: Contact Us
+  - contentinfo "Footer" [ref=e758]:
+    - heading "Footer" [level=2] [ref=e759]
+    - generic [ref=e760]:
+      - generic [ref=e761]:
+        - generic [ref=e762]:
+          - generic [ref=e763]:
+            - text: Riverview Assets Recovery
+            - paragraph [ref=e764]: Professional surplus funds recovery services. Florida-based company providing nationwide surplus funds recovery assistance from tax deed sales and foreclosures.
+            - status [ref=e766]:
+              - img [ref=e767]
+              - text: Trusted by residents nationwide
+          - generic [ref=e771]:
+            - img [ref=e772]
+            - link "(813) 444-4241" [ref=e774] [cursor=pointer]:
+              - /url: tel:+1-813-444-4241
+          - generic [ref=e776]:
+            - img [ref=e777]
+            - link "contact@riverviewassetsrecoverygroup.com" [ref=e780] [cursor=pointer]:
+              - /url: mailto:contact@riverviewassetsrecoverygroup.com
+          - generic [ref=e782]:
+            - img [ref=e783]
+            - text: Florida, United States
+        - generic [ref=e786]:
+          - generic [ref=e787]:
+            - generic [ref=e788]:
+              - heading "Services" [level=3] [ref=e789]
+              - list [ref=e790]:
+                - listitem [ref=e791]:
+                  - link "Surplus Recovery" [ref=e792] [cursor=pointer]:
+                    - /url: /services/surplus-recovery
+                - listitem [ref=e793]:
+                  - link "Tax Deed Surplus" [ref=e794] [cursor=pointer]:
+                    - /url: /services/tax-deed-surplus
+                - listitem [ref=e795]:
+                  - link "Foreclosure Surplus" [ref=e796] [cursor=pointer]:
+                    - /url: /services/foreclosure-surplus
+            - generic [ref=e797]:
+              - heading "States We Serve" [level=3] [ref=e798]
+              - list [ref=e799]:
+                - listitem [ref=e800]:
+                  - link "Florida" [ref=e801] [cursor=pointer]:
+                    - /url: /states/florida
+                - listitem [ref=e802]:
+                  - link "Texas" [ref=e803] [cursor=pointer]:
+                    - /url: /states/texas
+                - listitem [ref=e804]:
+                  - link "Georgia" [ref=e805] [cursor=pointer]:
+                    - /url: /states/georgia
+                - listitem [ref=e806]:
+                  - link "California" [ref=e807] [cursor=pointer]:
+                    - /url: /states/california
+          - generic [ref=e808]:
+            - generic [ref=e809]:
+              - heading "Company" [level=3] [ref=e810]
+              - list [ref=e811]:
+                - listitem [ref=e812]:
+                  - link "About Us" [ref=e813] [cursor=pointer]:
+                    - /url: /about
+                - listitem [ref=e814]:
+                  - link "How It Works" [ref=e815] [cursor=pointer]:
+                    - /url: /how-it-works
+                - listitem [ref=e816]:
+                  - link "FAQ" [ref=e817] [cursor=pointer]:
+                    - /url: /faq
+                - listitem [ref=e818]:
+                  - link "Contact" [ref=e819] [cursor=pointer]:
+                    - /url: /contact
+            - generic [ref=e820]:
+              - heading "Legal" [level=3] [ref=e821]
+              - list [ref=e822]:
+                - listitem [ref=e823]:
+                  - link "Privacy Policy" [ref=e824] [cursor=pointer]:
+                    - /url: /privacy
+                - listitem [ref=e825]:
+                  - link "Terms of Service" [ref=e826] [cursor=pointer]:
+                    - /url: /terms
+                - listitem [ref=e827]:
+                  - link "Sitemap" [ref=e828] [cursor=pointer]:
+                    - /url: /site-map
+      - generic [ref=e830]:
+        - paragraph [ref=e831]:
+          - strong [ref=e832]: "DISCLAIMER:"
+          - text: Riverview Assets Recovery is not a law firm and does not provide legal advice. We are a professional service company that assists with surplus funds recovery. Results are not guaranteed, and fees are contingency-based only upon successful recovery.
+        - paragraph [ref=e833]: © 2026 Riverview Assets Recovery. All rights reserved.

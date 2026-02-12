@@ -27,3 +27,10 @@
  GET /test-reduced-motion?_rsc=199mi 404 in 354ms
  GET /test-reduced-motion 200 in 137ms
  ✓ Compiled in 782ms (3320 modules)
+ ✓ Compiled in 715ms (3320 modules)
+ ✓ Compiled in 720ms (3320 modules)
+ ✓ Compiled in 605ms (3320 modules)
+ ✓ Compiled in 498ms (3320 modules)
+ ✓ Compiled in 601ms (3320 modules)
+ ✓ Compiled in 545ms (3320 modules)
+[?25h

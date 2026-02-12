@@ -2,17 +2,65 @@
 > florida.riverviewassetsrecovery@0.1.0 dev
 > next dev
 
- ⚠ Port 3000 is in use, trying 3001 instead.
- ⚠ Port 3001 is in use, trying 3002 instead.
- ⚠ Port 3002 is in use, trying 3003 instead.
- ⚠ Port 3003 is in use, trying 3004 instead.
- ⚠ Port 3004 is in use, trying 3005 instead.
   ▲ Next.js 14.2.31
-  - Local:        http://localhost:3005
+  - Local:        http://localhost:3000
   - Environments: .env.local
   - Experiments (use with caution):
     · instrumentationHook
 
  ✓ Starting...
  ○ (pwa) PWA support is disabled.
- ✓ Ready in 1931ms
+ ✓ Ready in 1296ms
+ ✓ Compiled /src/middleware in 167ms (404 modules)
+ ○ Compiling /counties/miami-dade ...
+ ✓ Compiled /counties/miami-dade in 2.3s (3539 modules)
+ ✓ Compiled in 805ms (1194 modules)
+ GET /counties/miami-dade 200 in 3194ms
+(node:31562) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ✓ Compiled / in 461ms (3613 modules)
+ GET / 200 in 710ms
+ ✓ Compiled /api/recoveries/historical in 248ms (2418 modules)
+ GET /api/recoveries/historical?limit=10 200 in 498ms
+ GET /api/recoveries/historical?limit=10 200 in 408ms
+ GET /api/recoveries/historical?limit=10 200 in 408ms
+ GET /api/recoveries/historical?limit=10 200 in 495ms
+ GET /api/recoveries/historical?limit=10 200 in 39ms
+ GET /api/recoveries/historical?limit=10 200 in 44ms
+ GET /api/recoveries/historical?limit=10 200 in 41ms
+ ✓ Compiled in 190ms (1237 modules)
+ GET /?_rsc=r3yhw 200 in 20ms
+ ✓ Compiled in 289ms (3655 modules)
+ GET /?_rsc=r3yhw 200 in 17ms
+ GET / 200 in 65ms
+ ✓ Compiled /favicon.ico in 273ms (2447 modules)
+ GET /favicon.ico 200 in 313ms
+ GET /api/recoveries/historical?limit=10 200 in 152ms
+ GET /api/recoveries/historical?limit=10 200 in 147ms
+ GET /api/recoveries/historical?limit=10 200 in 112ms
+ GET /api/recoveries/historical?limit=10 200 in 113ms
+ GET /api/recoveries/historical?limit=10 200 in 34ms
+ GET /api/recoveries/historical?limit=10 200 in 37ms
+ GET /api/recoveries/historical?limit=10 200 in 39ms
+ ✓ Compiled /_not-found in 230ms (3673 modules)
+ GET /states/florida/miami-dade-county 404 in 287ms
+ ✓ Compiled in 755ms (3688 modules)
+ GET /states/florida/miami-dade-county?_rsc=wdlzv 404 in 27ms
+ GET /?_rsc=r3yhw 200 in 32ms
+ GET /states/florida/miami-dade-county 404 in 30ms
+ ✓ Compiled /counties/hillsborough in 303ms (3676 modules)
+County not found in database: Pasco
+County not found in database: Manatee
+ GET /counties/hillsborough 200 in 384ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 828ms (4272 modules)
+ GET /_next/static/css/app/layout.css?v=1770869189623 404 in 1122ms
+ GET /_next/static/chunks/main-app.js?v=1770869189623 404 in 1121ms
+ GET /?_rsc=r3yhw 200 in 516ms
+ GET /?_rsc=r3yhw 200 in 9ms
+ GET /_next/static/css/app/layout.css?v=1770869190852 404 in 41ms
+ GET /_next/static/css/app/layout.css?v=1770869190852 404 in 15ms
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ✓ Compiled /counties/broward in 439ms (4274 modules)
+ GET /counties/broward 200 in 526ms
+ GET /counties/miami-dade 200 in 70ms

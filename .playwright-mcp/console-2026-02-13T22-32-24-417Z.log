@@ -11,3 +11,4 @@
 [    1853ms] [ERROR] Error fetching historical recoveries: Error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37
 [    5055ms] [WARNING] [JavaScript Warning: "This page is in Quirks Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”." {file: "http://localhost:3000/case-studies/harris-texas-foreclosure" line: 0}] @ http://localhost:3000/case-studies/harris-texas-foreclosure:0
 [   16285ms] [WARNING] [JavaScript Warning: "The resource at “http://localhost:3000/_next/static/media/4473ecc91f70f139-s.p.woff” preloaded with link preload was not used within a few seconds. Make sure all attributes of the preload tag are set correctly." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[   28519ms] [ERROR] Error sending message: Error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37

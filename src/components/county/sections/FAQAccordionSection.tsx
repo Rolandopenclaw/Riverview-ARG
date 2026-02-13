@@ -54,10 +54,10 @@ export function FAQAccordionSection({ county }: FAQAccordionSectionProps) {
               </Accordion>
             </div>
           }
-          sidebarContent={
+          sidebar={
             /* Sidebar (35%) - Legal Reference + Related Resources */
             <div className="space-y-6">
-              <LegalReferenceCard county={county} />
+              <LegalReferenceCard stateName={county.stateName} legalStatutes={county.legalStatutes} />
               <RelatedResourcesCard />
             </div>
           }

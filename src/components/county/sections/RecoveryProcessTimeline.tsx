@@ -116,10 +116,10 @@ export function RecoveryProcessTimeline({ county }: RecoveryProcessTimelineProps
               </div>
             </div>
           }
-          sidebarContent={
+          sidebar={
             /* Sidebar (35%) - Cards */
             <div className="space-y-6">
-              <EligibilityCard county={county} />
+              <EligibilityCard countyName={county.name} />
               <WhyChooseUsCard />
             </div>
           }

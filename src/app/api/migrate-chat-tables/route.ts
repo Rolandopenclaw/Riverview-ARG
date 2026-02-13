@@ -19,7 +19,7 @@ export async function POST() {
     console.log('🚀 Starting chat tables creation...\n');
 
     // Read migration SQL file
-    const migrationPath = path.join(process.cwd(), 'migrations', '002_create_chat_tables.sql');
+    const migrationPath = path.join(process.cwd(), 'migrations', '002_create_chat_tables_v2.sql');
     const migrationSQL = fs.readFileSync(migrationPath, 'utf-8');
 
     // Execute migration (split by semicolons to handle multiple statements)

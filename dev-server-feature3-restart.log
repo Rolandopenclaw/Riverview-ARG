@@ -13,3 +13,230 @@
  ✓ Ready in 1264ms
  ✓ Compiled /src/middleware in 164ms (404 modules)
  ○ Compiling /api/migrate-chat-tables ...
+ ✓ Compiled /api/migrate-chat-tables in 815ms (816 modules)
+🚀 Starting chat tables creation...
+
+Error executing statement: syntax error at or near "EXCEPTION"
+Migration error: error: syntax error at or near "EXCEPTION"
+    at eval (webpack-internal:///(rsc)/./node_modules/@neondatabase/serverless/index.mjs:1359:74)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/migrate-chat-tables/route.ts:39:17)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
+    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
+    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
+    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
+    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  length: 97,
+  severity: 'ERROR',
+  code: '42601',
+  detail: undefined,
+  hint: undefined,
+  position: '1',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'scan.l',
+  line: '1244',
+  routine: 'scanner_yyerror'
+}
+ POST /api/migrate-chat-tables 500 in 1128ms
+🚀 Starting chat tables creation...
+
+Error executing statement: syntax error at or near "EXCEPTION"
+Migration error: error: syntax error at or near "EXCEPTION"
+    at eval (webpack-internal:///(rsc)/./node_modules/@neondatabase/serverless/index.mjs:1359:74)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/migrate-chat-tables/route.ts:39:17)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
+    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
+    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
+    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
+    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  length: 97,
+  severity: 'ERROR',
+  code: '42601',
+  detail: undefined,
+  hint: undefined,
+  position: '1',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'scan.l',
+  line: '1244',
+  routine: 'scanner_yyerror'
+}
+ POST /api/migrate-chat-tables 500 in 142ms
+ ✓ Compiled in 149ms (816 modules)
+🚀 Starting chat tables creation...
+
+Error executing statement: relation "chat_sessions" does not exist
+Migration error: error: relation "chat_sessions" does not exist
+    at eval (webpack-internal:///(rsc)/./node_modules/@neondatabase/serverless/index.mjs:1359:74)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/migrate-chat-tables/route.ts:39:17)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
+    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
+    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
+    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
+    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  length: 111,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'namespace.c',
+  line: '637',
+  routine: 'RangeVarGetRelidExtended'
+}
+ POST /api/migrate-chat-tables 500 in 182ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.9s (3499 modules)
+🚀 Starting chat tables creation...
+
+ ✓ Compiled in 478ms (1180 modules)
+ GET / 200 in 3441ms
+Error executing statement: relation "chat_sessions" does not exist
+Migration error: error: relation "chat_sessions" does not exist
+    at eval (webpack-internal:///(rsc)/./node_modules/@neondatabase/serverless/index.mjs:1359:74)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async POST$1 (webpack-internal:///(rsc)/./src/app/api/migrate-chat-tables/route.ts:39:17)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@sentry/nextjs/build/cjs/common/wrapRouteHandlerWithSentry.js:36:30)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:57228
+    at async eT.execute (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:46851)
+    at async eT.handle (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:6:58760)
+    at async doRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1496:28)
+    at async DevServer.renderPageComponent (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:1962:32)
+    at async DevServer.pipeImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/base-server.js:818:17)
+    at async /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:179:21)
+    at async handleRequest (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:359:24)
+    at async requestHandlerImpl (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/router-server.js:383:13)
+    at async Server.requestListener (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  length: 111,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'namespace.c',
+  line: '637',
+  routine: 'RangeVarGetRelidExtended'
+}
+ POST /api/migrate-chat-tables 500 in 2678ms
+(node:12193) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ✓ Compiled /api/recoveries/historical in 171ms (2312 modules)
+ GET /api/recoveries/historical?limit=10 200 in 331ms
+ GET /api/recoveries/historical?limit=10 200 in 39ms
+ GET /api/recoveries/historical?limit=10 200 in 40ms
+ GET /api/recoveries/historical?limit=10 200 in 41ms
+ ✓ Compiled in 234ms (1180 modules)
+ GET /?_rsc=r3yhw 200 in 29ms
+ ✓ Compiled in 491ms (3440 modules)
+ GET /?_rsc=r3yhw 200 in 110ms
+ GET / 200 in 195ms
+ ✓ Compiled /favicon.ico in 314ms (2289 modules)
+ GET /favicon.ico 200 in 359ms
+ ✓ Compiled /api/recoveries/historical in 159ms (2343 modules)
+ GET /api/recoveries/historical?limit=10 200 in 297ms
+ GET /api/recoveries/historical?limit=10 200 in 298ms
+ GET /api/recoveries/historical?limit=10 200 in 359ms
+ GET /api/recoveries/historical?limit=10 200 in 357ms
+ ✓ Compiled in 392ms (3526 modules)
+ GET /?_rsc=r3yhw 200 in 97ms
+ GET /?_rsc=r3yhw 200 in 62ms
+ ✓ Compiled /_not-found in 424ms (3515 modules)
+ GET /_next/static/css/app/layout.css?v=1771020298171 404 in 465ms
+ GET /_next/static/css/app/layout.css?v=1771020298155 404 in 486ms
+ GET /_next/static/css/app/layout.css?v=1771020298171 404 in 14ms
+ GET /_next/static/css/app/layout.css?v=1771020298155 404 in 16ms
+ GET / 200 in 58ms
+ GET /_next/static/css/app/layout.css?v=1771020303629 404 in 22ms
+ GET /_next/static/chunks/main-app.js?v=1771020303629 404 in 23ms
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ○ Compiling /api/migrate-chat-tables ...
+ ✓ Compiled /api/migrate-chat-tables in 764ms (3531 modules)
+ GET /?_rsc=r3yhw 200 in 18ms
+ GET /api/migrate-chat-tables 200 in 1062ms
+ GET /api/health 404 in 53ms
+ GET / 200 in 48ms
+ GET /_next/static/chunks/main-app.js?v=1771020335477 404 in 15ms
+ GET /api/migrate-chat-tables 200 in 283ms
+ ✓ Compiled /api/migrate-counties in 234ms (2318 modules)
+ GET /api/migrate-counties 200 in 472ms

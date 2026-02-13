@@ -5,6 +5,7 @@ import { generateMultiLocationOrganizationSchema } from "@/lib/schema";
 import { Header } from "@/components/sections/header";
 import { Footer } from "@/components/sections/footer";
 import { BackToTop } from "@/components/ui/back-to-top";
+import { ChatWidget } from "@/components/ChatWidget";
 import { ErrorProvider } from "@/components/error-provider";
 import { OfflineBanner } from "@/components/offline-banner";
 // Feature #54: Removed ThemeProvider - light theme only
@@ -312,6 +313,11 @@ export default function RootLayout({
         {/* Feature #57: Back to top floating button */}
         <ErrorProvider>
           <BackToTop />
+        </ErrorProvider>
+
+        {/* Feature #192: Chat Widget floating button */}
+        <ErrorProvider>
+          <ChatWidget />
         </ErrorProvider>
 
         {/* Feature #85: GA4 Route Change Tracking */}

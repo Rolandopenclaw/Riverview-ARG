@@ -1,11 +1,11 @@
 "use client";
 
 import { MessageCircle, Send } from "lucide-react";
-import { useState, useRef, useEffect, FormEvent } from "react";
+import { useState, useRef, useEffect, FormEvent, KeyboardEvent } from "react";
 import { cn } from "@/lib/utils";
 
 /**
- * ChatWidget Component - Features #192, #194, #195, #196, #197, #198, #190, #191
+ * ChatWidget Component - Features #192, #194, #195, #196, #197, #198, #190, #191, #203, #199, #200
  *
  * Floating chat button in bottom-right corner that opens chat window.
  *
@@ -22,6 +22,9 @@ import { cn } from "@/lib/utils";
  * - Typing effect animation for bot responses (#196)
  * - Loading indicator with bounce animation (#197)
  * - Chat input area with send button (#198)
+ * - Full keyboard navigation with focus management (#203)
+ * - Send messages to webhook and display responses (#199)
+ * - sessionStorage conversation persistence (#200)
  */
 
 interface Message {
@@ -32,13 +35,69 @@ interface Message {
   isTyping?: boolean; // Feature #196: Track typing animation state
 }
 
+// Feature #200: Storage keys for sessionStorage
+const CHAT_STORAGE_KEY = 'riverview_chat_messages';
+const SESSION_STORAGE_KEY = 'riverview_chat_session';
+
 export function ChatWidget() {
+  // Feature #200: Load messages and session ID from sessionStorage on mount
   const [isOpen, setIsOpen] = useState(false);
-  const [messages, setMessages] = useState<Message[]>([]);
+  const [messages, setMessages] = useState<Message[]>(() => {
+    if (typeof window !== 'undefined') {
+      try {
+        const stored = sessionStorage.getItem(CHAT_STORAGE_KEY);
+        if (stored) {
+          const parsed = JSON.parse(stored);
+          // Convert timestamp strings back to Date objects
+          return parsed.map((msg: any) => ({
+            ...msg,
+            timestamp: new Date(msg.timestamp)
+          }));
+        }
+      } catch (error) {
+        console.error('Error loading chat from sessionStorage:', error);
+      }
+    }
+    return [];
+  });
+
   const [inputValue, setInputValue] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [sessionId] = useState(() => crypto.randomUUID()); // Feature #190: Session ID for chat continuity
+
+  // Feature #200: Load or create session ID
+  const [sessionId] = useState(() => {
+    if (typeof window !== 'undefined') {
+      try {
+        const storedSession = sessionStorage.getItem(SESSION_STORAGE_KEY);
+        if (storedSession) {
+          return storedSession;
+        }
+      } catch (error) {
+        console.error('Error loading session ID from sessionStorage:', error);
+      }
+    }
+    // Create new session ID
+    const newSessionId = crypto.randomUUID();
+    // Save to sessionStorage
+    if (typeof window !== 'undefined') {
+      try {
+        sessionStorage.setItem(SESSION_STORAGE_KEY, newSessionId);
+      } catch (error) {
+        console.error('Error saving session ID to sessionStorage:', error);
+      }
+    }
+    return newSessionId;
+  });
+
   const messagesEndRef = useRef<HTMLDivElement>(null);
+
+  // Feature #203: Keyboard navigation refs
+  const chatWindowRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const minimizeButtonRef = useRef<HTMLButtonElement>(null);
+  const chatButtonRef = useRef<HTMLButtonElement>(null);
+  const lastFocusedElementRef = useRef<HTMLElement | null>(null);
 
   /**
    * Auto-scroll to bottom when new messages arrive - Feature #195
@@ -46,6 +105,114 @@ export function ChatWidget() {
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, isLoading]); // Include isLoading to scroll when loading indicator appears
+
+  /**
+   * Feature #200: Save messages to sessionStorage on every update
+   */
+  useEffect(() => {
+    if (typeof window !== 'undefined' && messages.length > 0) {
+      try {
+        sessionStorage.setItem(CHAT_STORAGE_KEY, JSON.stringify(messages));
+      } catch (error) {
+        console.error('Error saving chat to sessionStorage:', error);
+      }
+    }
+  }, [messages]);
+
+  /**
+   * Feature #200: Clear sessionStorage when user explicitly closes chat (X button)
+   */
+  const closeChatAndClear = () => {
+    if (typeof window !== 'undefined') {
+      try {
+        sessionStorage.removeItem(CHAT_STORAGE_KEY);
+        sessionStorage.removeItem(SESSION_STORAGE_KEY);
+      } catch (error) {
+        console.error('Error clearing chat from sessionStorage:', error);
+      }
+    }
+    setIsOpen(false);
+  };
+
+  /**
+   * Feature #203: Focus management when chat opens/closes
+   * - Save last focused element when opening chat
+   * - Move focus to input when chat opens
+   * - Restore focus to chat button when chat closes
+   */
+  useEffect(() => {
+    if (isOpen) {
+      // Save the currently focused element
+      lastFocusedElementRef.current = document.activeElement as HTMLElement;
+      // Focus input field after chat opens
+      setTimeout(() => {
+        inputRef.current?.focus();
+      }, 100);
+    } else {
+      // Restore focus to chat button when closed
+      if (lastFocusedElementRef.current) {
+        setTimeout(() => {
+          lastFocusedElementRef.current?.focus();
+        }, 100);
+      }
+    }
+  }, [isOpen]);
+
+  /**
+   * Feature #203: Focus trap within chat window
+   * - Tab key cycles through focusable elements
+   * - Shift+Tab cycles backwards
+   * - Prevents tabbing outside modal
+   */
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key !== 'Tab') return;
+
+      const chatWindow = chatWindowRef.current;
+      if (!chatWindow) return;
+
+      const focusableElements = chatWindow.querySelectorAll(
+        'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+      );
+      const firstFocusable = focusableElements[0] as HTMLElement;
+      const lastFocusable = focusableElements[focusableElements.length - 1] as HTMLElement;
+
+      if (e.shiftKey) {
+        // Shift+Tab: if at first element, wrap to last
+        if (document.activeElement === firstFocusable) {
+          e.preventDefault();
+          lastFocusable.focus();
+        }
+      } else {
+        // Tab: if at last element, wrap to first
+        if (document.activeElement === lastFocusable) {
+          e.preventDefault();
+          firstFocusable.focus();
+        }
+      }
+    };
+
+    document.addEventListener('keydown', handleKeyDown);
+    return () => document.removeEventListener('keydown', handleKeyDown);
+  }, [isOpen]);
+
+  /**
+   * Feature #203: Escape key closes chat
+   */
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const handleEscape = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setIsOpen(false);
+      }
+    };
+
+    document.addEventListener('keydown', handleEscape);
+    return () => document.removeEventListener('keydown', handleEscape);
+  }, [isOpen]);
 
   /**
    * Toggle chat window open/closed
@@ -158,8 +325,9 @@ export function ChatWidget() {
 
   return (
     <>
-      {/* Floating Chat Button */}
+      {/* Floating Chat Button - Feature #203: Has ref for focus restoration */}
       <button
+        ref={chatButtonRef}
         onClick={toggleChat}
         className={cn(
           // Fixed positioning at bottom right
@@ -178,7 +346,7 @@ export function ChatWidget() {
           "hover:shadow-xl",
           "hover:scale-105",
           "transition-all duration-200",
-          // Focus styles for accessibility
+          // Focus styles for accessibility - Feature #203
           "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
         )}
         aria-expanded={isOpen}
@@ -193,8 +361,10 @@ export function ChatWidget() {
       </button>
 
       {/* Chat Window - Feature #194: Expandable chat window with header */}
+      {/* Feature #203: Added ref for focus trap */}
       {isOpen && (
         <div
+          ref={chatWindowRef}
           className={cn(
             // Fixed positioning next to button
             "fixed bottom-24 right-6 z-50",
@@ -221,7 +391,9 @@ export function ChatWidget() {
               <h2 className="text-lg font-semibold pr-16">Have a question?</h2>
 
               {/* Minimize button - Feature #194 */}
+              {/* Feature #203: Added ref for keyboard navigation */}
               <button
+                ref={minimizeButtonRef}
                 onClick={() => setIsOpen(false)}
                 className="absolute top-4 right-10 text-white hover:text-gray-200 transition-colors p-1"
                 aria-label="Minimize chat"
@@ -245,8 +417,11 @@ export function ChatWidget() {
               </button>
 
               {/* Close button - Feature #194: Clears session */}
+              {/* Feature #200: Clears sessionStorage when X button is clicked */}
+              {/* Feature #203: Added ref for keyboard navigation */}
               <button
-                onClick={() => setIsOpen(false)}
+                ref={closeButtonRef}
+                onClick={closeChatAndClear}
                 className="absolute top-4 right-4 text-white hover:text-gray-200 transition-colors p-1"
                 aria-label="Close chat"
                 title="Close chat"
@@ -384,9 +559,11 @@ export function ChatWidget() {
             </div>
 
             {/* Chat Input Area - Feature #198: Input field and send button */}
+            {/* Feature #203: Input ref for auto-focus when chat opens */}
             <div className="border-t border-gray-200 p-4 shrink-0">
               <form onSubmit={handleSubmit} className="flex gap-2">
                 <input
+                  ref={inputRef}
                   type="text"
                   value={inputValue}
                   onChange={(e) => setInputValue(e.target.value)}

@@ -44,6 +44,7 @@ const SESSION_STORAGE_KEY = 'riverview_chat_session';
 export function ChatWidget() {
   // Feature #200: Load messages and session ID from sessionStorage on mount
   const [isOpen, setIsOpen] = useState(false);
+  const [hasShownGreeting, setHasShownGreeting] = useState(false);
   const [messages, setMessages] = useState<Message[]>(() => {
     if (typeof window !== "undefined") {
       try {
@@ -107,6 +108,31 @@ export function ChatWidget() {
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, isLoading]); // Include isLoading to scroll when loading indicator appears
+
+  /**
+   * Feature #201: Show branded greeting message on first open
+   * Only shows if no messages exist in sessionStorage (first-time visitor)
+   * Greeting: "Hi! Welcome to Riverview Assets Recovery. How can I assist you with surplus funds recovery?"
+   */
+  useEffect(() => {
+    // Only show greeting when chat opens and hasn't been shown yet
+    if (isOpen && !hasShownGreeting) {
+      // Check if this is truly first time (no messages in storage)
+      if (messages.length === 0) {
+        const greetingMessage: Message = {
+          id: 'greeting-' + Date.now(),
+          content: 'Hi! Welcome to Riverview Assets Recovery. How can I assist you with surplus funds recovery?',
+          isUser: false,
+          timestamp: new Date()
+        };
+        setMessages([greetingMessage]);
+        setHasShownGreeting(true);
+      } else {
+        // Already have messages from sessionStorage, mark greeting as shown
+        setHasShownGreeting(true);
+      }
+    }
+  }, [isOpen, hasShownGreeting, messages.length]);
 
   /**
    * Feature #200: Save messages to sessionStorage on every update
@@ -364,6 +390,7 @@ export function ChatWidget() {
 
       {/* Chat Window - Feature #194: Expandable chat window with header */}
       {/* Feature #203: Added ref for focus trap */}
+      {/* Feature #204: Added comprehensive ARIA attributes */}
       {isOpen && (
         <div
           ref={chatWindowRef}
@@ -385,20 +412,23 @@ export function ChatWidget() {
           )}
           role="dialog"
           aria-modal="true"
-          aria-label="Chat window"
+          aria-labelledby="chat-heading"
+          aria-label="Chat window for Riverview Assets Recovery support"
         >
           <div className="flex flex-col h-full">
             {/* Header - Feature #194 requirements: Navy background, "Have a question?" title, minimize/close buttons */}
+            {/* Feature #204: Added id for aria-labelledby on chat window */}
             <div className="relative bg-[#001A33] text-white p-4 rounded-t-lg shrink-0">
-              <h2 className="text-lg font-semibold pr-16">Have a question?</h2>
+              <h2 id="chat-heading" className="text-lg font-semibold pr-16">Have a question?</h2>
 
               {/* Minimize button - Feature #194 */}
               {/* Feature #203: Added ref for keyboard navigation */}
+              {/* Feature #204: Enhanced ARIA label for clarity */}
               <button
                 ref={minimizeButtonRef}
                 onClick={() => setIsOpen(false)}
                 className="absolute top-4 right-10 text-white hover:text-gray-200 transition-colors p-1"
-                aria-label="Minimize chat"
+                aria-label="Minimize chat window"
                 title="Minimize chat"
               >
                 <svg
@@ -421,11 +451,12 @@ export function ChatWidget() {
               {/* Close button - Feature #194: Clears session */}
               {/* Feature #200: Clears sessionStorage when X button is clicked */}
               {/* Feature #203: Added ref for keyboard navigation */}
+              {/* Feature #204: Enhanced ARIA label for clarity */}
               <button
                 ref={closeButtonRef}
                 onClick={closeChatAndClear}
                 className="absolute top-4 right-4 text-white hover:text-gray-200 transition-colors p-1"
-                aria-label="Close chat"
+                aria-label="Close chat and clear conversation"
                 title="Close chat"
               >
                 <svg
@@ -448,7 +479,14 @@ export function ChatWidget() {
             </div>
 
             {/* Messages Display Area - Feature #195: Scrollable messages with styled bubbles */}
-            <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-gray-50">
+            {/* Feature #204: Added aria-live for screen reader announcements of new messages */}
+            <div
+              className="flex-1 overflow-y-auto p-4 space-y-4 bg-gray-50"
+              role="log"
+              aria-live="polite"
+              aria-atomic="false"
+              aria-label="Chat messages"
+            >
               {messages.length === 0 ? (
                 // Empty state message
                 <div className="flex items-center justify-center h-full">
@@ -562,11 +600,13 @@ export function ChatWidget() {
 
             {/* Chat Input Area - Feature #198: Input field and send button */}
             {/* Feature #203: Input ref for auto-focus when chat opens */}
+            {/* Feature #204: Added ARIA labels for input and send button */}
             <div className="border-t border-gray-200 p-4 shrink-0">
               <form onSubmit={handleSubmit} className="flex gap-2">
                 <input
                   ref={inputRef}
                   type="text"
+                  id="chat-input"
                   value={inputValue}
                   onChange={(e) => setInputValue(e.target.value)}
                   onKeyDown={(e) => {
@@ -578,6 +618,8 @@ export function ChatWidget() {
                   }}
                   placeholder="Type your message..."
                   disabled={isLoading || messages.some(m => m.isTyping)} // Feature #196: Disable during typing
+                  aria-label="Type your message to Riverview Assets Recovery"
+                  aria-describedby="chat-instructions"
                   className={cn(
                     "flex-1 rounded-full px-4 py-2",
                     "border border-gray-300",
@@ -586,6 +628,9 @@ export function ChatWidget() {
                     "text-sm"
                   )}
                 />
+                <span id="chat-instructions" className="sr-only">
+                  Press Enter to send your message. Use Shift+Enter for a new line.
+                </span>
                 <button
                   type="submit"
                   disabled={!inputValue.trim() || isLoading || messages.some(m => m.isTyping)} // Feature #196: Disable during typing
@@ -599,7 +644,7 @@ export function ChatWidget() {
                     "transition-all duration-200",
                     "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#001A33] focus-visible:ring-offset-2"
                   )}
-                  aria-label="Send message"
+                  aria-label="Send message to Riverview Assets Recovery"
                   title="Send message"
                 >
                   {isLoading ? (

@@ -47,3 +47,53 @@
  ✓ Compiled in 801ms (4284 modules)
  GET /?_rsc=r3yhw 200 in 39ms
  GET /contact?_rsc=1rc55 200 in 40ms
+ ✓ Compiled in 339ms (4284 modules)
+ GET /contact?_rsc=1rc55 200 in 56ms
+ GET /?_rsc=r3yhw 200 in 57ms
+ ✓ Compiled in 308ms (4284 modules)
+ GET /?_rsc=r3yhw 200 in 35ms
+ GET /contact?_rsc=1rc55 200 in 36ms
+ ✓ Compiled in 296ms (4284 modules)
+ GET /?_rsc=r3yhw 200 in 38ms
+ GET /contact?_rsc=1rc55 200 in 38ms
+ ✓ Compiled in 403ms (4284 modules)
+ GET /contact?_rsc=1rc55 200 in 27ms
+ ✓ Compiled in 307ms (4284 modules)
+ GET /contact?_rsc=1rc55 200 in 28ms
+ ✓ Compiled in 279ms (4284 modules)
+ GET /contact?_rsc=1rc55 200 in 24ms
+ ✓ Compiled in 276ms (4284 modules)
+ GET /contact?_rsc=1rc55 200 in 21ms
+ GET / 200 in 181ms
+ GET /favicon.ico 200 in 12ms
+ ✓ Compiled in 397ms (4284 modules)
+ GET /contact?_rsc=1rc55 200 in 67ms
+ GET /api/recoveries/historical?limit=10 200 in 178ms
+ GET /api/recoveries/historical?limit=10 200 in 119ms
+ GET /api/recoveries/historical?limit=10 200 in 119ms
+ GET /api/recoveries/historical?limit=10 200 in 146ms
+ GET /api/recoveries/historical?limit=10 200 in 36ms
+ GET /api/recoveries/historical?limit=10 200 in 35ms
+ GET /api/recoveries/historical?limit=10 200 in 38ms
+ ✓ Compiled in 457ms (4284 modules)
+ GET /?_rsc=r3yhw 200 in 24ms
+ ✓ Compiled /_not-found in 298ms (4271 modules)
+ POST /api/chat 404 in 371ms
+ GET / 200 in 52ms
+ GET /favicon.ico 200 in 8ms
+ ✓ Compiled /_error in 386ms (4273 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /api/recoveries/historical?limit=10 404 in 518ms
+ GET /api/recoveries/historical?limit=10 404 in 518ms
+ GET /_next/static/webpack/713d16f525458bee.webpack.hot-update.json 404 in 515ms
+ GET / 200 in 30ms
+ GET /api/recoveries/historical?limit=10 404 in 38ms
+ GET /api/recoveries/historical?limit=10 404 in 36ms
+ GET /api/recoveries/historical?limit=10 404 in 22ms
+ GET /api/recoveries/historical?limit=10 404 in 23ms
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ GET / 200 in 24ms
+ GET /api/recoveries/historical?limit=10 200 in 145ms
+ GET /api/recoveries/historical?limit=10 200 in 134ms
+ GET /api/recoveries/historical?limit=10 200 in 123ms
+ GET /api/recoveries/historical?limit=10 200 in 127ms

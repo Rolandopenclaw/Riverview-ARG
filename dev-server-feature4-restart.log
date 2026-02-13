@@ -1,0 +1,29 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1216ms
+ ✓ Compiled /src/middleware in 155ms (404 modules)
+ ○ Compiling /api/employer/contact ...
+ ✓ Compiled /api/employer/contact in 808ms (816 modules)
+ GET /api/employer/contact 405 in 990ms
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled /favicon.ico in 105ms (845 modules)
+ GET /favicon.ico 200 in 127ms
+[Employer Contact API] Submission #272 created in 107ms {
+  company_name: 'Persistence Test Company',
+  contact_name: 'After Restart Test',
+  email: 'persistence-test@example.com'
+}
+ POST /api/employer/contact 200 in 129ms
+ ✓ Compiled /api/chat in 132ms (847 modules)
+[Feature #190] Sending message to N8N webhook: { sessionId: 'test-001', messageLength: 18 }

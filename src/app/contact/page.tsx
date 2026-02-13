@@ -14,33 +14,6 @@ export const metadata: Metadata = generateSEO({
   ]
 })
 
-const contactInfo = [
-  {
-    icon: Phone,
-    title: "Phone",
-    details: "(813) 444-4241",
-    description: "Call us for immediate assistance"
-  },
-  {
-    icon: Mail,
-    title: "Email",
-    details: "contact@riverviewassetsrecoverygroup.com",
-    description: "Send us your questions anytime"
-  },
-  {
-    icon: MapPin,
-    title: "Service Area",
-    details: "All 67 Florida Counties",
-    description: "We serve the entire state of Florida"
-  },
-  {
-    icon: Clock,
-    title: "Business Hours",
-    details: "Mon-Fri: 9AM-6PM EST",
-    description: "Saturday consultations available"
-  }
-]
-
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
@@ -71,7 +44,7 @@ export default function ContactPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      
+
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
         <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 sm:py-24">
@@ -81,7 +54,7 @@ export default function ContactPage() {
                 Contact Our Surplus Recovery Experts
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
-                Ready to recover your surplus funds? Get in touch with our experienced team for a free consultation 
+                Ready to recover your surplus funds? Get in touch with our experienced team for a free consultation
                 about your Florida property surplus recovery case.
               </p>
             </div>
@@ -128,15 +101,15 @@ export default function ContactPage() {
                   Do you work in my county?
                 </h3>
                 <p className="text-gray-600">
-                  Yes! We provide surplus recovery services in all 67 Florida counties and are familiar with each county&apos;s specific procedures.
+                  Yes! We provide surplus recovery services in all 67 Florida counties and are familiar with each county's specific procedures.
                 </p>
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">
-                  What if I&apos;m not eligible?
+                  What if I'm not eligible?
                 </h3>
                 <p className="text-gray-600">
-                  Our free eligibility check will determine if you have a valid claim. If not eligible, there&apos;s no cost or obligation to you.
+                  Our free eligibility check will determine if you have a valid claim. If not eligible, there's no cost or obligation to you.
                 </p>
               </div>
             </div>

@@ -1,0 +1,48 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
+ ⚠ Port 3002 is in use, trying 3003 instead.
+ ⚠ Port 3003 is in use, trying 3004 instead.
+ ⚠ Port 3004 is in use, trying 3005 instead.
+ ⚠ Port 3005 is in use, trying 3006 instead.
+ ⚠ Port 3006 is in use, trying 3007 instead.
+ ⚠ Port 3007 is in use, trying 3008 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3008
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1234ms
+ ○ Compiling /src/middleware ...
+ ✓ Compiled /src/middleware in 600ms (404 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 3.9s (3309 modules)
+ ✓ Compiled in 649ms (1118 modules)
+ GET /florida/broward-county 404 in 4595ms
+ ○ Compiling /favicon.ico ...
+(node:43996) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz_' -> '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/server-development/0.pack.gz'
+ ✓ Compiled /favicon.ico in 4.2s (2223 modules)
+ GET /favicon.ico 200 in 4365ms
+ ✓ Compiled in 914ms (3341 modules)
+ ✓ Compiled in 408ms (3341 modules)
+ ✓ Compiled in 388ms (3341 modules)
+ ✓ Compiled in 906ms (3341 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 590ms (3923 modules)
+ GET /counties/florida-broward-county 404 in 640ms
+ ✓ Compiled in 521ms (3937 modules)
+ GET /counties/florida-broward-county 404 in 321ms
+ ○ Compiling /counties/broward ...
+ ✓ Compiled /counties/broward in 1147ms (4133 modules)
+ GET /counties/broward 200 in 1284ms
+[?25h

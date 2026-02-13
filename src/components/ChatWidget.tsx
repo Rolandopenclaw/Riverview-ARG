@@ -5,7 +5,7 @@ import { useState, useRef, useEffect, FormEvent, KeyboardEvent } from "react";
 import { cn } from "@/lib/utils";
 
 /**
- * ChatWidget Component - Features #192, #194, #195, #196, #197, #198, #190, #191, #203, #199, #200
+ * ChatWidget Component - Features #192, #194, #195, #196, #197, #198, #190, #191, #203, #199, #200, #201, #204
  *
  * Floating chat button in bottom-right corner that opens chat window.
  *
@@ -25,6 +25,8 @@ import { cn } from "@/lib/utils";
  * - Full keyboard navigation with focus management (#203)
  * - Send messages to webhook and display responses (#199)
  * - sessionStorage conversation persistence (#200)
+ * - Company-branded initial greeting message (#201)
+ * - ARIA accessibility attributes for screen readers (#204)
  */
 
 interface Message {

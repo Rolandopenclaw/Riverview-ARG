@@ -1,0 +1,49 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1451ms
+ ✓ Compiled /src/middleware in 435ms (404 modules)
+ ○ Compiling /contact ...
+ ⨯ Error: aborted
+    at abortIncoming (node:_http_server:847:17)
+    at socketOnClose (node:_http_server:841:3)
+    at Socket.emit (node:events:520:35)
+    at TCP.<anonymous> (node:net:346:12)
+ ✓ Compiled /_error in 3.8s (4074 modules)
+ GET /contact 200 in 4289ms
+(node:45550) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ○ Compiling / ...
+ ✓ Compiled / in 616ms (4182 modules)
+ GET / 200 in 930ms
+ ✓ Compiled /favicon.ico in 192ms (2411 modules)
+ GET /favicon.ico 200 in 228ms
+ ✓ Compiled /api/recoveries/historical in 242ms (2465 modules)
+ GET /api/recoveries/historical?limit=10 200 in 421ms
+ GET /api/recoveries/historical?limit=10 200 in 367ms
+ GET /api/recoveries/historical?limit=10 200 in 369ms
+ GET /api/recoveries/historical?limit=10 200 in 427ms
+ ✓ Compiled /api/chat in 253ms (2467 modules)
+[Feature #190] Sending message to N8N webhook: {
+  sessionId: '6ada7505-1996-47bd-9b0e-bfeec3b176f4',
+  messageLength: 57
+}
+[Feature #190] N8N webhook response received: {
+  sessionId: '6ada7505-1996-47bd-9b0e-bfeec3b176f4',
+  responseKeys: [ 'output' ]
+}
+ POST /api/chat 200 in 6666ms
+ ✓ Compiled in 801ms (4284 modules)
+ GET /?_rsc=r3yhw 200 in 39ms
+ GET /contact?_rsc=1rc55 200 in 40ms

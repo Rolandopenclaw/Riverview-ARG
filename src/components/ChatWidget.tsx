@@ -5,7 +5,7 @@ import { useState, useRef, useEffect, FormEvent } from "react";
 import { cn } from "@/lib/utils";
 
 /**
- * ChatWidget Component - Features #192, #194, #195, #198
+ * ChatWidget Component - Features #192, #194, #195, #196, #197, #198, #190, #191
  *
  * Floating chat button in bottom-right corner that opens chat window.
  *
@@ -17,6 +17,10 @@ import { cn } from "@/lib/utils";
  * - Shadow and transition animations
  * - Expandable chat window with header (#194)
  * - Scrollable messages area with styled bubbles (#195)
+ * - N8N webhook integration with authentication (#190)
+ * - Error handling for API failures (#191)
+ * - Typing effect animation for bot responses (#196)
+ * - Loading indicator with bounce animation (#197)
  * - Chat input area with send button (#198)
  */
 
@@ -394,7 +398,7 @@ export function ChatWidget() {
                     }
                   }}
                   placeholder="Type your message..."
-                  disabled={isLoading}
+                  disabled={isLoading || messages.some(m => m.isTyping)} // Feature #196: Disable during typing
                   className={cn(
                     "flex-1 rounded-full px-4 py-2",
                     "border border-gray-300",
@@ -405,7 +409,7 @@ export function ChatWidget() {
                 />
                 <button
                   type="submit"
-                  disabled={!inputValue.trim() || isLoading}
+                  disabled={!inputValue.trim() || isLoading || messages.some(m => m.isTyping)} // Feature #196: Disable during typing
                   className={cn(
                     "inline-flex items-center justify-center",
                     "rounded-full px-4 py-2",

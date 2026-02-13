@@ -79,3 +79,139 @@
  GET /api/recoveries/historical?limit=10 200 in 449ms
  GET /api/recoveries/historical?limit=10 200 in 457ms
  GET /api/recoveries/historical?limit=10 200 in 391ms
+ ✓ Compiled in 399ms (3531 modules)
+ GET /?_rsc=r3yhw 200 in 22ms
+ ○ Compiling /states/[slug] ...
+ ✓ Compiled /states/[slug] in 635ms (3567 modules)
+ GET /?_rsc=r3yhw 200 in 26ms
+ GET /states/alabama 200 in 1197ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 912ms (4149 modules)
+ GET /?_rsc=r3yhw 200 in 379ms
+ GET /?_rsc=jfwof 200 in 13ms
+ GET /?_rsc=r3yhw 200 in 9ms
+ GET /_next/static/css/app/layout.css?v=1771021344956 404 in 46ms
+ GET /?_rsc=1ch0c 200 in 10ms
+ GET /_next/static/css/app/layout.css?v=1771021344956 404 in 13ms
+ GET / 200 in 38ms
+ GET /_next/static/css/app/layout.css?v=1771021345031 404 in 24ms
+ GET /_next/static/chunks/main-app.js?v=1771021345031 404 in 23ms
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ✓ Compiled /api/chat in 291ms (2422 modules)
+[Feature #190] Sending message to N8N webhook: {
+  sessionId: '511c2807-526c-423d-b9bc-8cd6380fd941',
+  messageLength: 12
+}
+[Feature #190] N8N webhook response received: {
+  sessionId: '511c2807-526c-423d-b9bc-8cd6380fd941',
+  responseKeys: [ 'output' ]
+}
+ POST /api/chat 200 in 3631ms
+ GET / 200 in 149ms
+ GET /favicon.ico 200 in 16ms
+ GET /api/recoveries/historical?limit=10 200 in 162ms
+ GET /api/recoveries/historical?limit=10 200 in 110ms
+ GET /api/recoveries/historical?limit=10 200 in 160ms
+ GET /api/recoveries/historical?limit=10 200 in 111ms
+ GET /api/recoveries/historical?limit=10 200 in 40ms
+ GET /api/recoveries/historical?limit=10 200 in 44ms
+ GET /api/recoveries/historical?limit=10 200 in 41ms
+ ✓ Compiled in 1001ms (4165 modules)
+ GET /?_rsc=r3yhw 200 in 71ms
+ GET /?_rsc=r3yhw 200 in 65ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 138ms
+ GET /api/recoveries/historical?limit=10 200 in 149ms
+ GET /api/recoveries/historical?limit=10 200 in 148ms
+ GET /api/recoveries/historical?limit=10 200 in 113ms
+ GET /api/recoveries/historical?limit=10 200 in 113ms
+ GET /api/recoveries/historical?limit=10 200 in 36ms
+ GET /api/recoveries/historical?limit=10 200 in 39ms
+ GET /api/recoveries/historical?limit=10 200 in 129ms
+ ⨯ ./src/components/sections/partner-logos.tsx
+Error: 
+  [31mx[0m Unexpected token `section`. Expected jsx identifier
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/sections/partner-logos.tsx[0m:40:1]
+ [2m40[0m | 
+ [2m41[0m | export function PartnerLogos({ className = "" }: PartnerLogosProps) {
+ [2m42[0m |   return (
+ [2m43[0m |     <section
+    : [31;1m     ^^^^^^^[0m
+ [2m44[0m |       className={`bg-white border-y border-gray-200 py-10 sm:py-12 ${className}`}
+ [2m45[0m |       aria-label="Trusted partner organizations"
+ [2m46[0m |     >
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/partner-logos.tsx
+./src/app/page.tsx
+ ⨯ ./src/components/sections/partner-logos.tsx
+Error: 
+  [31mx[0m Unexpected token `section`. Expected jsx identifier
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/sections/partner-logos.tsx[0m:40:1]
+ [2m40[0m | 
+ [2m41[0m | export function PartnerLogos({ className = "" }: PartnerLogosProps) {
+ [2m42[0m |   return (
+ [2m43[0m |     <section
+    : [31;1m     ^^^^^^^[0m
+ [2m44[0m |       className={`bg-white border-y border-gray-200 py-10 sm:py-12 ${className}`}
+ [2m45[0m |       aria-label="Trusted partner organizations"
+ [2m46[0m |     >
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/partner-logos.tsx
+./src/app/page.tsx
+ ⨯ ./src/components/sections/partner-logos.tsx
+Error: 
+  [31mx[0m Unexpected token `section`. Expected jsx identifier
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/sections/partner-logos.tsx[0m:40:1]
+ [2m40[0m | 
+ [2m41[0m | export function PartnerLogos({ className = "" }: PartnerLogosProps) {
+ [2m42[0m |   return (
+ [2m43[0m |     <section
+    : [31;1m     ^^^^^^^[0m
+ [2m44[0m |       className={`bg-white border-y border-gray-200 py-10 sm:py-12 ${className}`}
+ [2m45[0m |       aria-label="Trusted partner organizations"
+ [2m46[0m |     >
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/partner-logos.tsx
+./src/app/page.tsx
+ ○ (pwa) PWA support is disabled.
+ ✓ Compiled in 1072ms (4165 modules)
+ GET / 500 in 1346ms
+ GET /?_rsc=r3yhw 200 in 136ms
+ GET /favicon.ico 200 in 13ms
+ ✓ Compiled in 859ms (4165 modules)
+ GET / 200 in 303ms
+ GET / 200 in 675ms
+ GET /api/recoveries/historical?limit=10 200 in 141ms
+ GET /api/recoveries/historical?limit=10 200 in 73ms
+ GET /api/recoveries/historical?limit=10 200 in 73ms
+ GET /api/recoveries/historical?limit=10 200 in 121ms
+ GET /api/recoveries/historical?limit=10 200 in 43ms
+ GET /api/recoveries/historical?limit=10 200 in 41ms
+ GET /api/recoveries/historical?limit=10 200 in 127ms
+ GET /api/recoveries/historical?limit=10 200 in 67ms
+ GET /api/recoveries/historical?limit=10 200 in 71ms
+ GET /api/recoveries/historical?limit=10 200 in 161ms
+ GET /api/recoveries/historical?limit=10 200 in 154ms
+ ✓ Compiled in 647ms (4165 modules)
+ GET /?_rsc=r3yhw 200 in 58ms
+ GET /?_rsc=r3yhw 200 in 58ms
+ GET / 200 in 169ms
+ GET /api/recoveries/historical?limit=10 200 in 145ms
+ GET /api/recoveries/historical?limit=10 200 in 152ms
+ GET /api/recoveries/historical?limit=10 200 in 136ms
+ GET /api/recoveries/historical?limit=10 200 in 136ms

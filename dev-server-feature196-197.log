@@ -1,0 +1,124 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3002
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1856ms
+ ✓ Compiled /src/middleware in 168ms (404 modules)
+ ○ Compiling / ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled / in 3.1s (3451 modules)
+ ✓ Compiled in 544ms (1184 modules)
+ GET / 200 in 3715ms
+(node:32853) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /api/recoveries/historical in 1486ms (2290 modules)
+ ✓ Compiled (2344 modules)
+ GET /favicon.ico 200 in 1836ms
+ GET /api/recoveries/historical?limit=10 200 in 1424ms
+ GET /api/recoveries/historical?limit=10 200 in 1387ms
+ GET /api/recoveries/historical?limit=10 200 in 1431ms
+ GET /api/recoveries/historical?limit=10 200 in 1405ms
+ ✓ Compiled /api/chat in 219ms (2346 modules)
+[Feature #190] Sending message to N8N webhook: {
+  sessionId: '820a9c61-7810-4f3f-b49f-49cee49f2b0b',
+  messageLength: 46
+}
+[Feature #190] N8N webhook response received: {
+  sessionId: '820a9c61-7810-4f3f-b49f-49cee49f2b0b',
+  responseKeys: [ 'output' ]
+}
+ POST /api/chat 200 in 4155ms
+ ✓ Compiled in 950ms (3530 modules)
+ GET /?_rsc=r3yhw 200 in 43ms
+ ⨯ ./src/components/sections/partner-logos.tsx
+Error: 
+  [31mx[0m Unexpected token `section`. Expected jsx identifier
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/sections/partner-logos.tsx[0m:40:1]
+ [2m40[0m | 
+ [2m41[0m | export function PartnerLogos({ className = "" }: PartnerLogosProps) {
+ [2m42[0m |   return (
+ [2m43[0m |     <section
+    : [31;1m     ^^^^^^^[0m
+ [2m44[0m |       className={`bg-white border-y border-gray-200 py-10 sm:py-12 ${className}`}
+ [2m45[0m |       aria-label="Trusted partner organizations"
+ [2m46[0m |     >
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/partner-logos.tsx
+./src/app/page.tsx
+ ⨯ ./src/components/sections/partner-logos.tsx
+Error: 
+  [31mx[0m Unexpected token `section`. Expected jsx identifier
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/sections/partner-logos.tsx[0m:40:1]
+ [2m40[0m | 
+ [2m41[0m | export function PartnerLogos({ className = "" }: PartnerLogosProps) {
+ [2m42[0m |   return (
+ [2m43[0m |     <section
+    : [31;1m     ^^^^^^^[0m
+ [2m44[0m |       className={`bg-white border-y border-gray-200 py-10 sm:py-12 ${className}`}
+ [2m45[0m |       aria-label="Trusted partner organizations"
+ [2m46[0m |     >
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/partner-logos.tsx
+./src/app/page.tsx
+ ⨯ ./src/components/sections/partner-logos.tsx
+Error: 
+  [31mx[0m Unexpected token `section`. Expected jsx identifier
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/sections/partner-logos.tsx[0m:40:1]
+ [2m40[0m | 
+ [2m41[0m | export function PartnerLogos({ className = "" }: PartnerLogosProps) {
+ [2m42[0m |   return (
+ [2m43[0m |     <section
+    : [31;1m     ^^^^^^^[0m
+ [2m44[0m |       className={`bg-white border-y border-gray-200 py-10 sm:py-12 ${className}`}
+ [2m45[0m |       aria-label="Trusted partner organizations"
+ [2m46[0m |     >
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/partner-logos.tsx
+./src/app/page.tsx
+ ✓ Compiled in 418ms (3530 modules)
+ GET /?_rsc=r3yhw 200 in 58ms
+ ✓ Compiled in 620ms (3530 modules)
+ GET /?_rsc=r3yhw 200 in 46ms
+ ✓ Compiled in 559ms (3530 modules)
+ GET /?_rsc=r3yhw 200 in 38ms
+ GET / 200 in 198ms
+ GET /api/recoveries/historical?limit=10 200 in 156ms
+ GET /api/recoveries/historical?limit=10 200 in 164ms
+ GET /api/recoveries/historical?limit=10 200 in 131ms
+ GET /api/recoveries/historical?limit=10 200 in 131ms
+[Feature #190] Sending message to N8N webhook: {
+  sessionId: 'fb42da03-b440-4fa6-94e9-6d7a8e6a711b',
+  messageLength: 33
+}
+[Feature #190] N8N webhook response received: {
+  sessionId: 'fb42da03-b440-4fa6-94e9-6d7a8e6a711b',
+  responseKeys: [ 'output' ]
+}
+ POST /api/chat 200 in 3140ms

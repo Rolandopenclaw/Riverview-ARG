@@ -27,3 +27,69 @@
  ✓ Compiled in 376ms (3474 modules)
  ✓ Compiled in 342ms (3474 modules)
  ✓ Compiled in 322ms (3474 modules)
+ ✓ Compiled in 332ms (3474 modules)
+ ✓ Compiled in 260ms (3474 modules)
+ ✓ Compiled in 873ms (1184 modules)
+ ⨯ ./src/components/sections/partner-logos.tsx
+Error: 
+  [31mx[0m Unexpected token `section`. Expected jsx identifier
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/sections/partner-logos.tsx[0m:40:1]
+ [2m40[0m | 
+ [2m41[0m | export function PartnerLogos({ className = "" }: PartnerLogosProps) {
+ [2m42[0m |   return (
+ [2m43[0m |     <section
+    : [31;1m     ^^^^^^^[0m
+ [2m44[0m |       className={`bg-white border-y border-gray-200 py-10 sm:py-12 ${className}`}
+ [2m45[0m |       aria-label="Trusted partner organizations"
+ [2m46[0m |     >
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/partner-logos.tsx
+./src/app/page.tsx
+ ⨯ ./src/components/sections/partner-logos.tsx
+Error: 
+  [31mx[0m Unexpected token `section`. Expected jsx identifier
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/sections/partner-logos.tsx[0m:40:1]
+ [2m40[0m | 
+ [2m41[0m | export function PartnerLogos({ className = "" }: PartnerLogosProps) {
+ [2m42[0m |   return (
+ [2m43[0m |     <section
+    : [31;1m     ^^^^^^^[0m
+ [2m44[0m |       className={`bg-white border-y border-gray-200 py-10 sm:py-12 ${className}`}
+ [2m45[0m |       aria-label="Trusted partner organizations"
+ [2m46[0m |     >
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/partner-logos.tsx
+./src/app/page.tsx
+ ⨯ ./src/components/sections/partner-logos.tsx
+Error: 
+  [31mx[0m Unexpected token `section`. Expected jsx identifier
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/sections/partner-logos.tsx[0m:40:1]
+ [2m40[0m | 
+ [2m41[0m | export function PartnerLogos({ className = "" }: PartnerLogosProps) {
+ [2m42[0m |   return (
+ [2m43[0m |     <section
+    : [31;1m     ^^^^^^^[0m
+ [2m44[0m |       className={`bg-white border-y border-gray-200 py-10 sm:py-12 ${className}`}
+ [2m45[0m |       aria-label="Trusted partner organizations"
+ [2m46[0m |     >
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/partner-logos.tsx
+./src/app/page.tsx
+ ✓ Compiled in 197ms (1184 modules)
+ ✓ Compiled in 418ms (1184 modules)
+ ✓ Compiled in 315ms (1184 modules)

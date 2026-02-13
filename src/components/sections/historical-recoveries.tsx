@@ -67,16 +67,19 @@ export function HistoricalRecoveries({
     fetchRecoveries()
   }, [limit])
 
+  // Pause rotation on hover
+  const [isPaused, setIsPaused] = useState(false)
+
   // Auto-rotate through recoveries
   useEffect(() => {
-    if (!autoRotate || recoveries.length === 0) return
+    if (!autoRotate || recoveries.length === 0 || isPaused) return
 
     const interval = setInterval(() => {
       setCurrentIndex((prev) => (prev + 1) % recoveries.length)
     }, rotationInterval * 1000)
 
     return () => clearInterval(interval)
-  }, [autoRotate, recoveries.length, rotationInterval])
+  }, [autoRotate, recoveries.length, rotationInterval, isPaused])
 
   const formatAmount = (amount: string) => {
     const num = parseFloat(amount)
@@ -203,7 +206,11 @@ export function HistoricalRecoveries({
         </div>
 
         {/* Recovery Display - Navy Card with Yellow Accent */}
-        <div className="relative min-h-[200px] sm:min-h-[240px] flex items-center justify-center">
+        <div
+          className="relative min-h-[200px] sm:min-h-[240px] flex items-center justify-center"
+          onMouseEnter={() => setIsPaused(true)}
+          onMouseLeave={() => setIsPaused(false)}
+        >
           <AnimatePresence mode="wait">
             <motion.div
               key={currentIndex}

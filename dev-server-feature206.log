@@ -28,3 +28,33 @@
  GET /api/recoveries/historical?limit=10 200 in 3525ms
  GET /api/recoveries/historical?limit=10 200 in 3467ms
  GET /api/recoveries/historical?limit=10 200 in 3528ms
+ ✓ Compiled in 733ms (3442 modules)
+ ✓ Compiled in 498ms (3442 modules)
+ ✓ Compiled in 421ms (3442 modules)
+ ⨯ ./src/components/sections/partner-logos.tsx
+Error: 
+  [31mx[0m Expression expected
+    ,-[[36;1;4m/Users/chrisnjonjo/Documents/riverview-assets-recovery/src/components/sections/partner-logos.tsx[0m:29:1]
+ [2m29[0m |     description: "Partner logo: State Treasurers Coalition - Government finance organization"
+ [2m30[0m |   }
+ [2m31[0m | ]
+ [2m32[0m | ]
+    : [31;1m^[0m
+ [2m33[0m | 
+ [2m34[0m | interface PartnerLogosProps {
+ [2m35[0m |   className?: string
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/partner-logos.tsx
+./src/app/page.tsx
+ ✓ Compiled in 425ms (3442 modules)
+ ✓ Compiled in 331ms (3442 modules)
+ ✓ Compiled in 537ms (3442 modules)
+ ✓ Compiled in 520ms (3442 modules)
+ ✓ Compiled in 715ms (3442 modules)
+ ✓ Compiled in 1184ms (3442 modules)
+[?25h

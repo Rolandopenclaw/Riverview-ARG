@@ -1,0 +1,11 @@
+Total messages: 17 (Errors: 8, Warnings: 7)
+Returning 8 messages for level "error"
+
+[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/css/app/layout.css?v=1771021146575” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/main-app.js?v=1771021146575” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app-pages-internals.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/page.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/layout.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/not-found.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/template.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[ERROR] [JavaScript Error: "The resource from “http://localhost:3000/_next/static/chunks/app/global-error.js” was blocked due to MIME type (“text/html”) mismatch (X-Content-Type-Options: nosniff)." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0

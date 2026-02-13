@@ -1,0 +1,29 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3001
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1172ms
+ ✓ Compiled /src/middleware in 152ms (404 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 2.9s (3451 modules)
+ ✓ Compiled in 523ms (1184 modules)
+ GET / 200 in 3476ms
+(node:30577) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 1297ms (2290 modules)
+ GET /favicon.ico 200 in 1334ms
+ ✓ Compiled in 651ms (3474 modules)
+ ✓ Compiled in 327ms (3474 modules)
+ ✓ Compiled in 376ms (3474 modules)
+ ✓ Compiled in 342ms (3474 modules)
+ ✓ Compiled in 322ms (3474 modules)

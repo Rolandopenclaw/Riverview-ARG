@@ -25,6 +25,7 @@ interface Message {
   content: string;
   isUser: boolean;
   timestamp: Date;
+  isTyping?: boolean; // Feature #196: Track typing animation state
 }
 
 export function ChatWidget() {
@@ -32,6 +33,7 @@ export function ChatWidget() {
   const [messages, setMessages] = useState<Message[]>([]);
   const [inputValue, setInputValue] = useState("");
   const [isLoading, setIsLoading] = useState(false);
+  const [sessionId] = useState(() => crypto.randomUUID()); // Feature #190: Session ID for chat continuity
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
   /**
@@ -39,7 +41,7 @@ export function ChatWidget() {
    */
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
-  }, [messages]);
+  }, [messages, isLoading]); // Include isLoading to scroll when loading indicator appears
 
   /**
    * Toggle chat window open/closed
@@ -49,9 +51,11 @@ export function ChatWidget() {
   };
 
   /**
-   * Handle form submission - Feature #198
+   * Handle form submission - Feature #198, #190, #196
+   *
+   * Sends user message to N8N webhook API with typing effect animation.
    */
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
     // Don't submit if empty or loading
@@ -65,21 +69,87 @@ export function ChatWidget() {
       timestamp: new Date()
     };
     setMessages(prev => [...prev, userMessage]);
+    const messageToSend = inputValue.trim();
     setInputValue("");
     setIsLoading(true);
 
-    // TODO: In future feature, send to API
-    // For now, just simulate bot response after 1 second
-    setTimeout(() => {
+    try {
+      // Feature #190: Send to N8N webhook API
+      const response = await fetch('/api/chat', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          message: messageToSend,
+          sessionId
+        })
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        // Handle API errors
+        const errorMessage: Message = {
+          id: (Date.now() + 1).toString(),
+          content: data.error || "Sorry, I'm having trouble connecting right now. Please try again.",
+          isUser: false,
+          timestamp: new Date()
+        };
+        setMessages(prev => [...prev, errorMessage]);
+        setIsLoading(false);
+        return;
+      }
+
+      // Extract bot response from N8N data
+      const botResponseText = data.output || data.message || data.responseText || "I received your message but couldn't generate a response.";
+
+      // Feature #196: Create bot message with typing animation
+      const botMessageId = (Date.now() + 1).toString();
       const botMessage: Message = {
+        id: botMessageId,
+        content: "", // Start empty for typing effect
+        isUser: false,
+        timestamp: new Date(),
+        isTyping: true // Mark as typing
+      };
+      setMessages(prev => [...prev, botMessage]);
+
+      // Feature #196: Typing effect - 25ms per character
+      const characters = botResponseText.split('');
+      let currentContent = '';
+
+      for (let i = 0; i < characters.length; i++) {
+        currentContent += characters[i];
+        setMessages(prev => prev.map(msg =>
+          msg.id === botMessageId
+            ? { ...msg, content: currentContent }
+            : msg
+        ));
+        // 25ms delay per character
+        await new Promise(resolve => setTimeout(resolve, 25));
+      }
+
+      // Mark typing as complete
+      setMessages(prev => prev.map(msg =>
+        msg.id === botMessageId
+          ? { ...msg, isTyping: false }
+          : msg
+      ));
+
+      setIsLoading(false);
+
+    } catch (error) {
+      console.error('Error sending message:', error);
+      const errorMessage: Message = {
         id: (Date.now() + 1).toString(),
-        content: "Thank you for your message! This is a demo. The chat functionality will be connected to the N8N API in an upcoming feature.",
+        content: "Sorry, I can't reach the chat service right now. Please try again.",
         isUser: false,
         timestamp: new Date()
       };
-      setMessages(prev => [...prev, botMessage]);
+      setMessages(prev => [...prev, errorMessage]);
       setIsLoading(false);
-    }, 1000);
+    }
   };
 
   return (
@@ -253,11 +323,58 @@ export function ChatWidget() {
                         )}
                       >
                         {message.content}
+                        {/* Feature #196: Show typing cursor while animating */}
+                        {message.isTyping && (
+                          <span className="inline-block w-2 h-4 ml-1 bg-[#001A33] animate-pulse" />
+                        )}
                       </div>
                     </div>
                   </div>
                 ))
               )}
+
+              {/* Feature #197: Loading indicator with bounce animation */}
+              {isLoading && (
+                <div className="flex w-full justify-start">
+                  <div className="flex gap-2 max-w-[80%]">
+                    {/* Bot avatar */}
+                    <div
+                      className={cn(
+                        "flex-shrink-0 w-8 h-8 rounded-full",
+                        "bg-[#001A33]",
+                        "flex items-center justify-center",
+                        "text-[#F8FF00] font-semibold text-sm",
+                        "shadow-sm"
+                      )}
+                      aria-hidden="true"
+                    >
+                      R
+                    </div>
+
+                    {/* Loading indicator with 3 bouncing dots */}
+                    <div className="bg-white px-4 py-2 rounded-tl-lg rounded-tr-lg rounded-bl-sm shadow-sm">
+                      <div className="flex gap-1 items-center">
+                        {/* Dot 1 - 0ms delay */}
+                        <div
+                          className="w-2 h-2 bg-gray-400 rounded-full animate-bounce"
+                          style={{ animationDelay: '0ms' }}
+                        />
+                        {/* Dot 2 - 150ms delay */}
+                        <div
+                          className="w-2 h-2 bg-gray-400 rounded-full animate-bounce"
+                          style={{ animationDelay: '150ms' }}
+                        />
+                        {/* Dot 3 - 300ms delay */}
+                        <div
+                          className="w-2 h-2 bg-gray-400 rounded-full animate-bounce"
+                          style={{ animationDelay: '300ms' }}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+
               {/* Auto-scroll anchor - Feature #195 */}
               <div ref={messagesEndRef} />
             </div>

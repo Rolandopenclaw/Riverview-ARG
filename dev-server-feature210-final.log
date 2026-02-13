@@ -1,0 +1,81 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 1249ms
+ ✓ Compiled /src/middleware in 370ms (404 modules)
+ ○ Compiling / ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled / in 7.3s (3442 modules)
+ GET / 200 in 7324ms
+ GET / 200 in 23ms
+(node:30055) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ✓ Compiled /api/recoveries/historical in 239ms (2315 modules)
+ GET /api/recoveries/historical?limit=10 200 in 422ms
+ GET /api/recoveries/historical?limit=10 200 in 361ms
+ GET /api/recoveries/historical?limit=10 200 in 411ms
+ GET /api/recoveries/historical?limit=10 200 in 361ms
+ GET /api/recoveries/historical?limit=10 200 in 39ms
+ GET /api/recoveries/historical?limit=10 200 in 41ms
+ GET /api/recoveries/historical?limit=10 200 in 43ms
+ GET / 200 in 71ms
+ ✓ Compiled /favicon.ico in 163ms (2344 modules)
+ GET /favicon.ico 200 in 192ms
+ GET /api/recoveries/historical?limit=10 200 in 146ms
+ GET /api/recoveries/historical?limit=10 200 in 86ms
+ GET /api/recoveries/historical?limit=10 200 in 140ms
+ GET /api/recoveries/historical?limit=10 200 in 86ms
+ GET /api/recoveries/historical?limit=10 200 in 35ms
+ GET /api/recoveries/historical?limit=10 200 in 38ms
+ GET /api/recoveries/historical?limit=10 200 in 38ms
+ ✓ Compiled in 257ms (3528 modules)
+ GET /?_rsc=r3yhw 200 in 31ms
+ GET /?_rsc=r3yhw 200 in 31ms
+ HEAD / 200 in 71ms
+ GET / 200 in 32ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 992ms (3517 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /api/recoveries/historical?limit=10 404 in 1037ms
+ GET /api/recoveries/historical?limit=10 404 in 1037ms
+ GET /api/recoveries/historical?limit=10 404 in 1149ms
+ GET /_next/static/webpack/215e9284329f3c93.webpack.hot-update.json 404 in 318ms
+ GET /api/recoveries/historical?limit=10 404 in 1167ms
+ GET / 200 in 40ms
+ GET /api/recoveries/historical?limit=10 404 in 31ms
+ GET /api/recoveries/historical?limit=10 404 in 21ms
+ GET /api/recoveries/historical?limit=10 404 in 20ms
+ GET /api/recoveries/historical?limit=10 404 in 20ms
+ ✓ Compiled in 565ms (3502 modules)
+ ✓ Compiled in 310ms (3502 modules)
+ ✓ Compiled in 386ms (3502 modules)
+ GET / 200 in 103ms
+ ✓ Compiled /favicon.ico in 150ms (2346 modules)
+ GET /favicon.ico 200 in 192ms
+ GET /api/recoveries/historical?limit=10 200 in 156ms
+ GET /api/recoveries/historical?limit=10 200 in 166ms
+ GET /api/recoveries/historical?limit=10 200 in 133ms
+ GET /api/recoveries/historical?limit=10 200 in 143ms
+ ✓ Compiled in 430ms (3531 modules)
+ ✓ Compiled in 0ms (2346 modules)
+ ✓ Compiled in 0ms (2346 modules)
+ ✓ Compiled in 0ms (2346 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/bb058a78b59d4712.webpack.hot-update.json 404 in 717ms
+ GET / 200 in 161ms
+ ✓ Compiled in 443ms (3531 modules)
+ GET /?_rsc=r3yhw 200 in 21ms
+ GET /api/recoveries/historical?limit=10 200 in 376ms
+ GET /api/recoveries/historical?limit=10 200 in 449ms
+ GET /api/recoveries/historical?limit=10 200 in 457ms
+ GET /api/recoveries/historical?limit=10 200 in 391ms

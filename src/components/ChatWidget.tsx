@@ -159,6 +159,9 @@ export function ChatWidget() {
         console.error('Error clearing chat from sessionStorage:', error);
       }
     }
+    // Clear the messages state and reset greeting flag
+    setMessages([]);
+    setHasShownGreeting(false);
     setIsOpen(false);
   };
 

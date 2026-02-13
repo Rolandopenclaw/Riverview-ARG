@@ -43,7 +43,7 @@ export function ChatWidget() {
   // Feature #200: Load messages and session ID from sessionStorage on mount
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>(() => {
-    if (typeof window !== 'undefined') {
+    if (typeof window !== "undefined") {
       try {
         const stored = sessionStorage.getItem(CHAT_STORAGE_KEY);
         if (stored) {
@@ -66,7 +66,7 @@ export function ChatWidget() {
 
   // Feature #200: Load or create session ID
   const [sessionId] = useState(() => {
-    if (typeof window !== 'undefined') {
+    if (typeof window !== "undefined") {
       try {
         const storedSession = sessionStorage.getItem(SESSION_STORAGE_KEY);
         if (storedSession) {
@@ -79,7 +79,7 @@ export function ChatWidget() {
     // Create new session ID
     const newSessionId = crypto.randomUUID();
     // Save to sessionStorage
-    if (typeof window !== 'undefined') {
+    if (typeof window !== "undefined") {
       try {
         sessionStorage.setItem(SESSION_STORAGE_KEY, newSessionId);
       } catch (error) {
@@ -110,7 +110,7 @@ export function ChatWidget() {
    * Feature #200: Save messages to sessionStorage on every update
    */
   useEffect(() => {
-    if (typeof window !== 'undefined' && messages.length > 0) {
+    if (typeof window !== "undefined" && messages.length > 0) {
       try {
         sessionStorage.setItem(CHAT_STORAGE_KEY, JSON.stringify(messages));
       } catch (error) {
@@ -123,7 +123,7 @@ export function ChatWidget() {
    * Feature #200: Clear sessionStorage when user explicitly closes chat (X button)
    */
   const closeChatAndClear = () => {
-    if (typeof window !== 'undefined') {
+    if (typeof window !== "undefined") {
       try {
         sessionStorage.removeItem(CHAT_STORAGE_KEY);
         sessionStorage.removeItem(SESSION_STORAGE_KEY);

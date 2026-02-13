@@ -139,14 +139,14 @@ export default function Home() {
       {/* Announcement Banner */}
       <AnnouncementBanner />
 
-      {/* Historical Recoveries - Recent Activity */}
-      <HistoricalRecoveries limit={10} autoRotate={true} rotationInterval={4} testError={false} />
-
       {/* Hero Section with IP-based Geo-Detection */}
       <HeroWithGeoDetection />
 
-      {/* Partner Logos Section */}
+      {/* Partner Logos Section - Trusted by Industry Leaders */}
       <PartnerLogos />
+
+      {/* Historical Recoveries - Recent Activity */}
+      <HistoricalRecoveries limit={10} autoRotate={true} rotationInterval={4} testError={false} />
 
       {/* State Selection Section */}
       <section id="select-state" aria-labelledby="state-selection-heading" className="py-16 sm:py-24 bg-white">

@@ -240,3 +240,64 @@ Migration error: error: relation "chat_sessions" does not exist
  GET /api/migrate-chat-tables 200 in 283ms
  ✓ Compiled /api/migrate-counties in 234ms (2318 modules)
  GET /api/migrate-counties 200 in 472ms
+ ✓ Compiled in 458ms (3441 modules)
+ GET /?_rsc=r3yhw 200 in 121ms
+ ✓ Compiled in 251ms (3441 modules)
+ GET /?_rsc=r3yhw 200 in 22ms
+ ✓ Compiled in 312ms (3441 modules)
+ GET /?_rsc=r3yhw 200 in 24ms
+ ✓ Compiled /api/employer/contact in 153ms (2314 modules)
+[Employer Contact API] Submission #273 created in 193ms {
+  company_name: 'Test Feature 2 Verification',
+  contact_name: 'QA Tester',
+  email: 'test@example.com'
+}
+ POST /api/employer/contact 200 in 391ms
+ ✓ Compiled in 282ms (3498 modules)
+ GET /?_rsc=r3yhw 200 in 30ms
+ GET / 200 in 177ms
+ ✓ Compiled /_not-found in 354ms (2316 modules)
+ GET /_next/static/chunks/main-app.js?v=1771020436807 404 in 428ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 428ms
+ GET /_next/static/chunks/app/page.js 404 in 428ms
+ GET /_next/static/chunks/app/template.js 404 in 419ms
+ GET /_next/static/chunks/app/not-found.js 404 in 184ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 436ms
+ GET /_next/static/chunks/app/global-error.js 404 in 18ms
+ ✓ Compiled /favicon.ico in 290ms (2345 modules)
+ GET /favicon.ico 200 in 320ms
+ GET / 200 in 96ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 39ms
+ GET /_next/static/chunks/app/not-found.js 404 in 37ms
+ GET /_next/static/chunks/app/template.js 404 in 39ms
+ GET /_next/static/chunks/app/page.js 404 in 42ms
+ GET /_next/static/chunks/app/global-error.js 404 in 40ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 52ms
+ GET /_next/static/chunks/main-app.js?v=1771020457830 404 in 16ms
+ GET / 200 in 29ms
+ GET /_next/static/chunks/main-app.js?v=1771020459463 404 in 28ms
+ GET /_next/static/chunks/app/page.js 404 in 28ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 29ms
+ GET /_next/static/chunks/app/template.js 404 in 24ms
+ GET /_next/static/chunks/app/not-found.js 404 in 28ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 63ms
+ GET /_next/static/chunks/app/global-error.js 404 in 35ms
+ GET /favicon.ico 200 in 7ms
+ GET / 200 in 25ms
+ ✓ Compiled in 389ms (3529 modules)
+ GET /?_rsc=r3yhw 200 in 25ms
+ ✓ Compiled in 489ms (3529 modules)
+ GET /?_rsc=r3yhw 200 in 30ms
+ ✓ Compiled in 618ms (3531 modules)
+ GET /?_rsc=r3yhw 200 in 91ms
+ HEAD /_next/static/chunks/main-app.js 404 in 33ms
+ GET / 200 in 43ms
+ GET /_next/static/chunks/main-app.js?v=1771020509555 404 in 32ms
+ GET /_next/static/chunks/app/page.js 404 in 31ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 32ms
+ GET /_next/static/chunks/app/template.js 404 in 27ms
+ GET /_next/static/media/4473ecc91f70f139-s.p.woff 404 in 61ms
+ GET /_next/static/chunks/app/not-found.js 404 in 25ms
+ GET /_next/static/chunks/app/global-error.js 404 in 26ms
+ GET /favicon.ico 200 in 15ms
+[?25h

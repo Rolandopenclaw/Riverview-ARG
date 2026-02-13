@@ -120,14 +120,14 @@ export function HistoricalRecoveries({
     return (
       <section
         className={cn(
-          "bg-gradient-to-r from-navy-900 to-navy-800 border-y border-yellow-400 py-6",
+          "bg-white border-y border-gray-200 py-12 sm:py-16",
           className
         )}
         aria-labelledby="historical-recoveries-heading"
       >
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="flex items-center justify-center">
-            <div className="animate-pulse text-yellow-400">
+            <div className="animate-pulse text-[#001A33]">
               Loading recent recoveries...
             </div>
           </div>
@@ -141,13 +141,13 @@ export function HistoricalRecoveries({
     return (
       <section
         className={cn(
-          "bg-gradient-to-r from-navy-900 to-navy-800 border-y border-yellow-400 py-6",
+          "bg-white border-y border-gray-200 py-12 sm:py-16",
           className
         )}
         aria-labelledby="historical-recoveries-heading"
       >
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="flex items-center justify-center text-yellow-100">
+          <div className="flex items-center justify-center text-gray-600">
             <span className="text-sm">
               💰 Recent recovery data temporarily unavailable. Contact us to check your eligibility!
             </span>
@@ -162,13 +162,13 @@ export function HistoricalRecoveries({
     return (
       <section
         className={cn(
-          "bg-gradient-to-r from-navy-900 to-navy-800 border-y border-yellow-400 py-6",
+          "bg-white border-y border-gray-200 py-12 sm:py-16",
           className
         )}
         aria-labelledby="historical-recoveries-heading"
       >
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="flex items-center justify-center text-yellow-100">
+          <div className="flex items-center justify-center text-gray-600">
             <span className="text-sm">
               💰 We've helped thousands recover surplus funds nationwide. Contact us to check your eligibility!
             </span>
@@ -183,58 +183,63 @@ export function HistoricalRecoveries({
   return (
     <section
       className={cn(
-        "bg-gradient-to-r from-navy-900 to-navy-800 border-y border-yellow-400 py-6",
+        "bg-white border-y border-gray-200 py-12 sm:py-16",
         className
       )}
       aria-labelledby="historical-recoveries-heading"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* Section Header */}
-        <div className="flex items-center gap-2 mb-4">
-          <DollarSign className="h-6 w-6 text-yellow-400" aria-hidden="true" />
+        <div className="text-center mb-8 sm:mb-12">
           <h2
             id="historical-recoveries-heading"
-            className="text-xl font-bold text-white"
+            className="text-3xl sm:text-4xl font-bold text-[#001A33]"
           >
             Recent Surplus Funds Recoveries
           </h2>
+          <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+            Real recoveries from real people across the nation. See how we've helped reclaim surplus funds.
+          </p>
         </div>
 
-        {/* Recovery Display */}
-        <div className="relative min-h-[120px] flex items-center justify-center">
+        {/* Recovery Display - Navy Card with Yellow Accent */}
+        <div className="relative min-h-[200px] sm:min-h-[240px] flex items-center justify-center">
           <AnimatePresence mode="wait">
             <motion.div
               key={currentIndex}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -20 }}
-              transition={{ duration: 0.5 }}
-              className="text-center"
+              initial={{ opacity: 0, y: 30, scale: 0.95 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -30, scale: 0.95 }}
+              transition={{ duration: 0.6, ease: "easeInOut" }}
+              className="w-full max-w-2xl mx-auto"
             >
-              {/* Recovery Icon and Type */}
-              <div className="flex items-center justify-center gap-2 mb-3">
-                {getRecoveryIcon(currentRecovery.type)}
-                <span className="text-sm font-semibold text-yellow-400 uppercase tracking-wide">
-                  {getRecoveryLabel(currentRecovery.type)}
-                </span>
-              </div>
+              {/* Navy Card Container */}
+              <div className="bg-[#001A33] rounded-xl sm:rounded-2xl shadow-xl p-6 sm:p-8 border-2 border-[#F8FF00]">
+                {/* Recovery Icon and Type */}
+                <div className="flex items-center justify-center gap-2 mb-4">
+                  {getRecoveryIcon(currentRecovery.type)}
+                  <span className="text-sm font-semibold text-[#F8FF00] uppercase tracking-wide">
+                    {getRecoveryLabel(currentRecovery.type)}
+                  </span>
+                </div>
 
-              {/* Recovery Amount */}
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">
-                {formatAmount(currentRecovery.amount)}
-              </div>
+                {/* Recovery Amount */}
+                <div className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-3 text-center">
+                  {formatAmount(currentRecovery.amount)}
+                </div>
 
-              {/* Recovery Location */}
-              <div className="flex items-center justify-center gap-2 text-gray-300">
-                <MapPin className="h-4 w-4" aria-hidden="true" />
-                <span className="text-lg">
-                  {currentRecovery.county} County, {currentRecovery.state}
-                </span>
-              </div>
+                {/* Recovery Location */}
+                <div className="flex items-center justify-center gap-2 text-gray-300 mb-2">
+                  <MapPin className="h-5 w-5" aria-hidden="true" />
+                  <span className="text-lg sm:text-xl">
+                    {currentRecovery.county} County, {currentRecovery.state}
+                  </span>
+                </div>
 
-              {/* Recovery Date */}
-              <div className="text-sm text-gray-400 mt-2">
-                {formatDate(currentRecovery.date)}
+                {/* Recovery Date */}
+                <div className="text-sm text-gray-400 text-center">
+                  {formatDate(currentRecovery.date)}
+                </div>
               </div>
             </motion.div>
           </AnimatePresence>
@@ -242,16 +247,16 @@ export function HistoricalRecoveries({
 
         {/* Navigation Dots */}
         {recoveries.length > 1 && (
-          <div className="flex items-center justify-center gap-2 mt-4">
+          <div className="flex items-center justify-center gap-3 mt-8">
             {recoveries.map((_, index) => (
               <button
                 key={index}
                 onClick={() => setCurrentIndex(index)}
                 className={cn(
-                  "h-2 rounded-full transition-all duration-300",
+                  "h-2.5 rounded-full transition-all duration-300",
                   index === currentIndex
-                    ? "w-8 bg-yellow-400"
-                    : "w-2 bg-gray-600 hover:bg-gray-500"
+                    ? "w-10 bg-[#001A33]"
+                    : "w-2.5 bg-gray-400 hover:bg-gray-500"
                 )}
                 aria-label={`Show recovery ${index + 1} of ${recoveries.length}`}
                 aria-current={index === currentIndex ? "true" : undefined}
@@ -262,7 +267,7 @@ export function HistoricalRecoveries({
 
         {/* Total Count */}
         <div className="text-center mt-4">
-          <p className="text-sm text-gray-400">
+          <p className="text-sm text-gray-600">
             Showing {currentIndex + 1} of {recoveries.length} recent recoveries
           </p>
         </div>

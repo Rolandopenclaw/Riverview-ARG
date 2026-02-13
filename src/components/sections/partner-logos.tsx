@@ -13,6 +13,14 @@ export interface PartnerLogo {
 // In production, replace with actual logo images in /public/images/partners/
 const partnerLogos: PartnerLogo[] = [
   {
+    name: "County Clerks Association",
+    description: "Partner logo: County Clerks Association - Professional organization for county clerks"
+  },
+  {
+    name: "National Tax Sale Association",
+    description: "Partner logo: National Tax Sale Association - Industry trade organization"
+  },
+  {
     name: "Property Law Institute",
     description: "Partner logo: Property Law Institute - Legal research and education organization"
   },
@@ -23,10 +31,6 @@ const partnerLogos: PartnerLogo[] = [
   {
     name: "Real Estate Recovery Alliance",
     description: "Partner logo: Real Estate Recovery Alliance - Professional association"
-  },
-  {
-    name: "State Treasurers Coalition",
-    description: "Partner logo: State Treasurers Coalition - Government finance organization"
   }
 ]
 
@@ -83,7 +87,7 @@ export function PartnerLogos({ className = "" }: PartnerLogosProps) {
 
         {/* Desktop: Grid layout */}
         <div
-          className="hidden sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-6"
+          className="hidden sm:grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6"
           role="list"
           aria-label="Our partner organizations"
         >
@@ -97,9 +101,9 @@ export function PartnerLogos({ className = "" }: PartnerLogosProps) {
                 className="h-20 flex items-center justify-center px-4 bg-gray-50 rounded-lg border border-gray-200
                   grayscale opacity-60 transition-all duration-300
                   group-hover:grayscale-0 group-hover:opacity-100 group-hover:border-blue-300 group-hover:shadow-md"
-              >
-                {/* Text-based placeholder logo */}
-                <div className="text-center">
+                >
+                  {/* Text-based placeholder logo */}
+                  <div className="text-center">
                   <span
                     className="text-xs font-semibold text-gray-700 group-hover:text-blue-700 block"
                     aria-hidden="true"
@@ -117,7 +121,6 @@ export function PartnerLogos({ className = "" }: PartnerLogosProps) {
         {/* Subtext - clarifies these are partners, not endorsements */}
         <p className="text-center text-xs text-gray-500 mt-6 max-w-3xl mx-auto">
           We work with various organizations across the country to help recover surplus funds.
-          Partner logos shown for reference.
         </p>
       </div>
     </section>

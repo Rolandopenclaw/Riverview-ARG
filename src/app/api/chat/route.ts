@@ -14,6 +14,8 @@ import { NextRequest, NextResponse } from 'next/server';
  */
 
 export async function POST(request: NextRequest) {
+  let body: any = {};
+
   try {
     // Get environment variables
     const webhookUrl = process.env.N8N_CHAT_WEBHOOK_URL;
@@ -30,7 +32,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Parse request body
-    const body = await request.json();
+    body = await request.json();
     const { message, sessionId } = body;
 
     // Validate required fields

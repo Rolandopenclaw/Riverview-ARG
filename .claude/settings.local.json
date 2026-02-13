@@ -21,7 +21,9 @@
       "mcp__serena__find_symbol",
       "mcp__serena__replace_symbol_body",
       "mcp__playwright__browser_evaluate",
-      "mcp__playwright__browser_click"
+      "mcp__playwright__browser_click",
+      "mcp__zai-mcp-server__ui_to_artifact",
+      "Bash(npx tsc:*)"
     ],
     "deny": [],
     "ask": []

@@ -149,6 +149,46 @@ export function calculateRecoveryStats(county: CountyData): {
 }
 
 /**
+ * Generates FAQ content specific to a county
+ */
+export function generateCountyFAQs(county: CountyData): Array<{ question: string; answer: string }> {
+  const faqs: Array<{ question: string; answer: string }> = [
+    {
+      question: `How long do I have to claim surplus funds in ${county.name}?`,
+      answer: `For tax deed sales, you have ${county.deadlines.taxDeedSurplus}. For foreclosure surplus, ${county.deadlines.foreclosureSurplus}. ${county.name} strictly enforces these deadlines. Missing a deadline means permanent loss of your funds.`
+    },
+    {
+      question: `Where is the ${county.name} Courthouse located?`,
+      answer: `The ${county.name} Courthouse is located at ${getSafeFieldValue(county.courthouse?.address, "the courthouse", "courthouse.address")}, ${getSafeFieldValue(county.courthouse?.city, "N/A", "courthouse.city")}, ${county.stateCode} ${getSafeFieldValue(county.courthouse?.zip, "", "courthouse.zip")}. The Clerk's office handles surplus fund claims and can be reached at ${getSafeFieldValue(county.courthouse?.phone, "see clerk information", "courthouse.phone")}.`
+    },
+    {
+      question: `What makes ${county.name} surplus recovery unique?`,
+      answer: `${county.name} has specific procedures for surplus fund claims governed by ${county.laws.stateStatute}. With a population of ${county.population.toLocaleString()} and major cities like ${county.majorCities.slice(0, 3).join(", ")}, the county processes numerous surplus claims annually.`
+    },
+    {
+      question: `How much are surplus funds typically worth in ${county.name}?`,
+      answer: county.surplusStats
+        ? `Surplus funds in ${county.name} typically range ${county.surplusStats.avgRecovery}. The median home value is ${getSafeFieldValue(county.demographics?.medianHomeValue, "N/A", "demographics.medianHomeValue")}, which influences surplus amounts.`
+        : `Surplus funds in ${county.name} vary based on property value and sale type. With median home values of ${getSafeFieldValue(county.demographics?.medianHomeValue, "N/A", "demographics.medianHomeValue")}, claims can range from thousands to tens of thousands of dollars.`
+    },
+    {
+      question: `Can I claim surplus funds if I live outside ${county.name} or ${county.state}?`,
+      answer: `Yes, you can claim surplus funds regardless of where you currently live, including out-of-state and international residents. Many ${county.name} property owners have moved or are investors. We assist clients worldwide in recovering their ${county.name} surplus funds.`
+    }
+  ]
+
+  // Add state-specific FAQ
+  if (county.stateCode === "FL") {
+    faqs.push({
+      question: `What is Florida's specific law for surplus funds in ${county.name}?`,
+      answer: `${county.laws.stateStatute} governs surplus funds in ${county.name}. Florida law requires county to hold surplus funds for former owners, but imposes strict deadlines. The county earns ${county.laws.interestRate || "statutory interest"} on held funds, creating incentive to return funds promptly when properly claimed.`
+    })
+  }
+
+  return faqs
+}
+
+/**
  * FLORIDA COUNTIES (67 counties)
  * Florida Statutes Chapter 197 - Tax Deed Surplus
  * Florida Statutes Chapter 702 - Foreclosure Surplus

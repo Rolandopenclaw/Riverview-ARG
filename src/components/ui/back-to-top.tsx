@@ -6,18 +6,20 @@ import { cn } from "@/lib/utils";
 
 /**
  * BackToTop Component - Feature #57
+ * Feature #193: Repositioned to bottom-left to avoid chat overlap
  *
  * Floating button that appears after scrolling down, allowing users to
  * quickly return to the top of the page. Improves navigation on long pages.
  *
  * Features:
  * - Shows after scrolling 500px
- * - Fixed position at bottom right
+ * - Feature #193: Fixed position at bottom LEFT (opposite chat button)
  * - Safe-area-inset support for notched devices
  * - Smooth scroll animation
  * - Respects prefers-reduced-motion
  * - Keyboard accessible
  * - ARIA labeled for screen readers
+ * - Feature #193: Same size as chat button (56x56px - w-14 h-14)
  */
 export function BackToTop() {
   const [isVisible, setIsVisible] = useState(false);
@@ -74,11 +76,11 @@ export function BackToTop() {
     <button
       onClick={scrollToTop}
       className={cn(
-        // Fixed positioning at bottom right
-        "fixed bottom-28 right-6 z-40",
+        // Feature #193: Fixed positioning at bottom LEFT (opposite chat button)
+        "fixed bottom-6 left-6 z-40",
         // Safe area insets for notched devices (Feature #33)
         "pb-[env(safe-area-inset-bottom,24px)]",
-        "pr-[env(safe-area-inset-right,24px)]",
+        "pl-[env(safe-area-inset-left,24px)]",
         // Button styling
         "inline-flex items-center justify-center",
         "rounded-full shadow-lg",
@@ -89,8 +91,8 @@ export function BackToTop() {
         "transition-all duration-300 ease-out",
         // Hover effects
         "hover:scale-110 hover:shadow-xl",
-        // Size - Feature #53: Match chat button size (58px)
-        "h-[58px] w-[58px]",
+        // Feature #193: Match chat button size (56x56px - w-14 h-14)
+        "w-14 h-14",
         // Fade in animation
         "animate-in fade-in slide-in-from-bottom-4"
       )}

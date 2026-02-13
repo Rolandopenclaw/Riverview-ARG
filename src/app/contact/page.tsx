@@ -1,7 +1,6 @@
 import { Metadata } from "next"
 import { generateSEO } from "@/lib/seo"
-import { NativeContactForm } from "@/components/forms/native-contact-form"
-import { Phone, Mail, MapPin, Clock } from "lucide-react"
+import { SplitPanelContactForm } from "@/components/forms/split-panel-contact-form"
 
 export const metadata: Metadata = generateSEO({
   title: "Contact Us - Riverview Assets Recovery",
@@ -89,47 +88,10 @@ export default function ContactPage() {
           </div>
         </section>
 
-        {/* Contact Info Section */}
-        <section className="py-16 bg-white">
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="mx-auto max-w-2xl text-center mb-16">
-              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Get In Touch
-              </h2>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
-                Multiple ways to reach us for your surplus funds recovery needs.
-              </p>
-            </div>
-            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
-              {contactInfo.map((info) => (
-                <div key={info.title} className="text-center">
-                  <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-blue-100">
-                    <info.icon className="h-6 w-6 text-blue-600" />
-                  </div>
-                  <h3 className="mt-6 text-lg font-semibold text-gray-900">{info.title}</h3>
-                  <p className="mt-2 text-base font-medium text-blue-600">{info.details}</p>
-                  <p className="mt-1 text-sm text-gray-600">{info.description}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Form Section */}
+        {/* Split Panel Contact Form Section */}
         <section className="py-16 bg-gray-50">
-          <div className="mx-auto max-w-4xl px-6 lg:px-8">
-            <div className="mx-auto max-w-2xl text-center mb-12">
-              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Send Us a Message
-              </h2>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
-                Fill out the form below and we&apos;ll get back to you within 24 hours to discuss your surplus recovery case.
-              </p>
-            </div>
-            
-            <div className="bg-white rounded-lg shadow-lg p-8">
-              <NativeContactForm />
-            </div>
+          <div className="mx-auto px-4 lg:px-8">
+            <SplitPanelContactForm />
           </div>
         </section>
 

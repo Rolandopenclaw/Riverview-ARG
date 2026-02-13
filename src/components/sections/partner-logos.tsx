@@ -13,10 +13,6 @@ export interface PartnerLogo {
 // In production, replace with actual logo images in /public/images/partners/
 const partnerLogos: PartnerLogo[] = [
   {
-    name: "County Clerks Association",
-    description: "Partner logo: County Clerks Association - Professional organization for county clerks"
-  },
-  {
     name: "National Tax Sale Association",
     description: "Partner logo: National Tax Sale Association - Industry trade organization"
   },
@@ -85,9 +81,9 @@ export function PartnerLogos({ className = "" }: PartnerLogosProps) {
           </div>
         </div>
 
-        {/* Desktop: Grid layout - centered with balanced columns */}
+        {/* Desktop: Grid layout - centered with balanced columns (4 cards) */}
         <div
-          className="hidden sm:grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 max-w-6xl mx-auto"
+          className="hidden sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto"
           role="list"
           aria-label="Our partner organizations"
         >

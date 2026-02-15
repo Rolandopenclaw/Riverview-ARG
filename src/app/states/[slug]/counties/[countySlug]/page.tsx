@@ -1,6 +1,7 @@
 import { Metadata } from "next"
 import { CountyPageTemplate, generateCountyMetadata } from "@/components/county"
 import { getAllCounties } from "@/lib/counties-data"
+import { getStateBySlug } from "@/lib/states-data"
 import { notFound } from "next/navigation"
 
 interface StateCountyPageProps {
@@ -58,10 +59,15 @@ export default async function StateCountyPage({ params }: StateCountyPageProps) 
     notFound()
   }
 
-  // Validate county belongs to the specified state
+  // Get state from slug to get proper state code
   // This prevents /states/texas/counties/broward (wrong state for county)
-  const stateCodeFromSlug = slug.toUpperCase()
-  if (county.stateCode !== stateCodeFromSlug) {
+  const state = getStateBySlug(slug)
+  if (!state) {
+    notFound()
+  }
+
+  // Validate county belongs to the specified state
+  if (county.stateCode !== state.abbreviation) {
     notFound()
   }
 

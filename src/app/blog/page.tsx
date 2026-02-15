@@ -7,12 +7,12 @@ import { ReadingTime } from "@/components/ui/reading-time"
 import { ArrowRight, Calendar } from "lucide-react"
 
 export const metadata: Metadata = generateSEO({
-  title: "Surplus Funds Recovery Blog - Expert Insights & Florida Property News",
-  description: "Expert insights on surplus funds recovery, Florida foreclosure laws, tax deed sales, and property auction news. Learn from our experienced team of recovery specialists.",
+  title: "Surplus Funds Recovery Blog - Expert Insights & National Property News",
+  description: "Expert insights on surplus funds recovery, foreclosure laws, tax deed sales, and property auction news. Learn from our experienced team of recovery specialists.",
   path: "/blog",
   keywords: [
     "surplus funds blog",
-    "florida foreclosure news",
+    "foreclosure news",
     "tax deed sale insights",
     "property recovery blog",
     "surplus funds recovery tips"
@@ -32,7 +32,7 @@ export default async function BlogPage() {
               Surplus Funds Recovery Blog
             </h1>
             <p className="mt-6 text-lg leading-8 text-blue-100">
-              Expert insights, Florida property news, and practical guidance for surplus funds recovery. 
+              Expert insights, property news, and practical guidance for surplus funds recovery.
               Stay informed with the latest updates from our experienced recovery specialists.
             </p>
           </div>
@@ -50,9 +50,9 @@ export default async function BlogPage() {
                 <div className="text-xs text-blue-600 mt-1">Expert-written guides</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-900">67</div>
-                <div className="text-sm font-medium text-blue-700">Florida Counties</div>
-                <div className="text-xs text-blue-600 mt-1">Complete coverage</div>
+                <div className="text-3xl font-bold text-blue-900">12</div>
+                <div className="text-sm font-medium text-blue-700">States Covered</div>
+                <div className="text-xs text-blue-600 mt-1">Nationwide service</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-900">24/7</div>
@@ -72,7 +72,7 @@ export default async function BlogPage() {
               Featured Articles
             </h2>
             <p className="mt-6 text-lg leading-8 text-gray-600">
-              In-depth guides and expert insights on surplus funds recovery in Florida.
+              In-depth guides and expert insights on surplus funds recovery nationwide.
             </p>
           </div>
 
@@ -165,8 +165,8 @@ export default async function BlogPage() {
               Ready to Recover Your Surplus Funds?
             </h2>
             <p className="text-xl text-blue-100 mb-10 leading-relaxed">
-              Don&apos;t let strict deadlines cost you thousands. Our expert team has recovered millions 
-              for Florida property owners. Get your free eligibility check today.
+              Don&apos;t let strict deadlines cost you thousands. Our expert team has recovered millions
+              for property owners nationwide. Get your free eligibility check today.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">

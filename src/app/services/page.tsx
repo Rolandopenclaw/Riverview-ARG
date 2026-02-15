@@ -16,14 +16,14 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = generateSEO({
-  title: "Surplus Funds Recovery Services in Florida",
-  description: "Professional surplus funds recovery services for tax deed sales and foreclosures across all 67 Florida counties. No upfront fees - we only get paid when you get paid.",
+  title: "Nationwide Surplus Funds Recovery Services",
+  description: "Professional surplus funds recovery services for tax deed sales and foreclosures across counties nationwide. No upfront fees - we only get paid when you get paid.",
   path: "/services",
   keywords: [
     "surplus funds recovery services",
     "tax deed surplus recovery",
-    "foreclosure surplus recovery", 
-    "florida surplus funds services",
+    "foreclosure surplus recovery",
+    "nationwide surplus funds services",
     "overage funds recovery"
   ]
 })
@@ -33,7 +33,7 @@ const services = [
     icon: Building,
     title: "Surplus Recovery Services",
     slug: "surplus-recovery",
-    description: "Our comprehensive surplus funds recovery service for all types of property sales in Florida.",
+    description: "Our comprehensive surplus funds recovery service for all types of property sales nationwide.",
     features: [
       "All property types (residential, commercial, vacant land)",
       "Tax deed and foreclosure sales",
@@ -42,12 +42,12 @@ const services = [
       "No upfront fees - contingency based"
     ],
     timeline: "60-90 days average",
-    counties: "All 67 Florida counties"
+    counties: "Counties nationwide"
   },
   {
     icon: Gavel,
     title: "Tax Deed Surplus Recovery",
-    slug: "tax-deed-surplus", 
+    slug: "tax-deed-surplus",
     description: "Specialized recovery of surplus funds from tax deed sales when properties sell for more than owed taxes.",
     features: [
       "Tax deed sale specialization",
@@ -57,7 +57,7 @@ const services = [
       "Statutory deadline management"
     ],
     timeline: "45-75 days average",
-    counties: "22 priority counties + statewide"
+    counties: "Priority counties nationwide"
   },
   {
     icon: Home,
@@ -85,7 +85,7 @@ const benefits = [
   {
     icon: Clock,
     title: "Time-Sensitive Expertise",
-    description: "We understand Florida's strict deadlines and ensure your claim is filed within statutory limits."
+    description: "We understand strict statutory deadlines and ensure your claim is filed within time limits."
   },
   {
     icon: FileText,
@@ -94,8 +94,8 @@ const benefits = [
   },
   {
     icon: Users,
-    title: "Statewide Coverage",
-    description: "Licensed to operate in all 67 Florida counties with local expertise in each jurisdiction."
+    title: "Nationwide Coverage",
+    description: "Licensed to operate in counties nationwide with local expertise in each jurisdiction."
   },
   {
     icon: Shield,
@@ -105,7 +105,7 @@ const benefits = [
   {
     icon: CheckCircle,
     title: "Proven Results",
-    description: "Track record of successful recoveries across Florida's diverse county systems."
+    description: "Track record of successful recoveries across diverse county systems nationwide."
   }
 ]
 
@@ -121,14 +121,14 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Surplus Funds Recovery Services",
-  "description": "Professional surplus funds recovery services for tax deed sales and foreclosures in Florida",
+  "description": "Professional surplus funds recovery services for tax deed sales and foreclosures nationwide",
   "provider": {
     "@type": "Organization",
     "name": "Riverview Assets Recovery"
   },
   "areaServed": {
-    "@type": "State",
-    "name": "Florida"
+    "@type": "Country",
+    "name": "United States"
   },
   "serviceType": "Financial Recovery Services",
   "hasOfferCatalog": {
@@ -162,7 +162,7 @@ export default function ServicesPage() {
                 Surplus Funds Recovery Services
               </h1>
               <p className="mt-6 text-lg leading-8 text-blue-100">
-                Professional surplus funds recovery across all 67 Florida counties. We specialize in recovering 
+                Professional surplus funds recovery across counties nationwide. We specialize in recovering
                 surplus funds from tax deed sales and foreclosure auctions with no upfront fees.
               </p>
             </div>
@@ -236,7 +236,7 @@ export default function ServicesPage() {
                 Why Choose Our Services
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                Professional expertise, transparent process, and proven results across Florida.
+                Professional expertise, transparent process, and proven results nationwide.
               </p>
             </div>
 
@@ -289,33 +289,33 @@ export default function ServicesPage() {
               <div className="bg-blue-50 p-8 rounded-lg">
                 <h3 className="text-xl font-bold text-blue-900 mb-4">Service Areas</h3>
                 <p className="text-blue-800 mb-6">
-                  We provide surplus funds recovery services in all 67 Florida counties, with specialized 
-                  expertise in our 22 priority counties where we maintain enhanced local relationships 
+                  We provide surplus funds recovery services in counties nationwide, with specialized
+                  expertise in multiple priority counties where we maintain enhanced local relationships
                   and expedited processing.
                 </p>
-                
+
                 <div className="grid grid-cols-2 gap-4 text-sm text-blue-700">
                   <div>
-                    <p className="font-semibold mb-2">Priority Counties:</p>
+                    <p className="font-semibold mb-2">Priority States:</p>
                     <ul className="space-y-1">
-                      <li>Miami-Dade</li>
-                      <li>Pinellas</li>
-                      <li>Broward</li>
-                      <li>Orange</li>
-                      <li>+ 18 more</li>
+                      <li>Florida</li>
+                      <li>Texas</li>
+                      <li>California</li>
+                      <li>Georgia</li>
+                      <li>+ 8 more</li>
                     </ul>
                   </div>
                   <div>
-                    <p className="font-semibold mb-2">Statewide Coverage:</p>
+                    <p className="font-semibold mb-2">Nationwide Coverage:</p>
                     <ul className="space-y-1">
-                      <li>All 67 counties</li>
+                      <li>12 states covered</li>
                       <li>Tax deed specialists</li>
                       <li>Foreclosure experts</li>
                       <li>Local procedures</li>
                     </ul>
                   </div>
                 </div>
-                
+
                 <Button variant="outline" asChild className="w-full mt-6 border-blue-300 text-blue-700 hover:bg-blue-100">
                   <Link href="/counties">
                     View All Counties
@@ -353,7 +353,7 @@ export default function ServicesPage() {
               </div>
 
               <p className="mt-6 text-sm text-blue-200">
-                No upfront fees • Contingency-based pricing • Licensed in all 67 Florida counties
+                No upfront fees • Contingency-based pricing • Licensed in counties nationwide
               </p>
             </div>
           </div>

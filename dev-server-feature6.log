@@ -216,3 +216,59 @@
  GET /api/recoveries/historical?limit=10 404 in 224ms
  GET /api/recoveries/historical?limit=10 404 in 259ms
  GET /api/recoveries/historical?limit=10 404 in 206ms
+ ✓ Compiled in 2.4s (4258 modules)
+ GET /?_rsc=r3yhw 200 in 140ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /?_rsc=r3yhw 200 in 23ms
+ GET /?_rsc=r3yhw 200 in 22ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 124ms
+ GET / 200 in 115ms
+ GET / 200 in 115ms
+ GET /api/recoveries/historical?limit=10 404 in 18ms
+ GET /api/recoveries/historical?limit=10 404 in 83ms
+ GET /api/recoveries/historical?limit=10 404 in 37ms
+ GET /api/recoveries/historical?limit=10 404 in 19ms
+ GET /api/recoveries/historical?limit=10 404 in 13ms
+ GET /api/recoveries/historical?limit=10 404 in 7ms
+ GET /api/recoveries/historical?limit=10 404 in 40ms
+ GET /api/recoveries/historical?limit=10 404 in 12ms
+ GET /api/recoveries/historical?limit=10 404 in 15ms
+ GET /api/recoveries/historical?limit=10 404 in 23ms
+ GET /api/recoveries/historical?limit=10 404 in 16ms
+ GET /api/recoveries/historical?limit=10 404 in 12ms
+[Feature #190] Sending message to N8N webhook: { sessionId: 'test', messageLength: 4 }
+ GET / 200 in 52ms
+ ✓ Compiled /favicon.ico in 379ms (2469 modules)
+ GET /favicon.ico 200 in 747ms
+ GET /api/recoveries/historical?limit=10 404 in 649ms
+ GET /api/recoveries/historical?limit=10 404 in 5ms
+ GET /api/recoveries/historical?limit=10 404 in 5ms
+ GET /api/recoveries/historical?limit=10 404 in 5ms
+[Feature #190] N8N webhook response received: { sessionId: 'test', responseKeys: [ 'output' ] }
+ POST /api/chat 200 in 3146ms
+[Feature #190] Sending message to N8N webhook: {
+  sessionId: '3082416c-2b2a-4ba2-8f28-71863a647eb7',
+  messageLength: 65
+}
+[Feature #190] N8N webhook response received: {
+  sessionId: '3082416c-2b2a-4ba2-8f28-71863a647eb7',
+  responseKeys: [ 'output' ]
+}
+ POST /api/chat 200 in 3124ms
+ GET / 200 in 69ms
+ GET /api/recoveries/historical?limit=10 404 in 9ms
+ GET /api/recoveries/historical?limit=10 404 in 6ms
+ GET /api/recoveries/historical?limit=10 404 in 5ms
+ GET /api/recoveries/historical?limit=10 404 in 7ms
+[Feature #190] Sending message to N8N webhook: {
+  sessionId: '35358e2d-ddd1-460b-9f05-ccfb4d4ea4ba',
+  messageLength: 20
+}
+[Feature #190] N8N webhook response received: {
+  sessionId: '35358e2d-ddd1-460b-9f05-ccfb4d4ea4ba',
+  responseKeys: [ 'output' ]
+}
+ POST /api/chat 200 in 2807ms
+[?25h

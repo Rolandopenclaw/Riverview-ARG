@@ -43,3 +43,6 @@
  ✓ Compiled in 2s (1184 modules)
  ✓ Compiled in 1191ms (1184 modules)
 <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/6.pack.gz_' -> '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/6.pack.gz'
+ ✓ Compiled in 1041ms (1184 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz_' -> '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/cache/webpack/client-development/2.pack.gz'
+[?25h

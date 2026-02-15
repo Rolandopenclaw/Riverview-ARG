@@ -159,7 +159,7 @@ export default async function StatePage({ params }: StatePageProps) {
                 return (
                   <Link
                     key={county}
-                    href={`/counties/${countySlug}`}
+                    href={`/states/${state.slug}/counties/${countySlug}`}
                     className="bg-white rounded-lg p-4 border border-gray-200 hover:border-blue-500 transition-colors block"
                   >
                     <div className="flex items-center gap-2">
@@ -172,7 +172,7 @@ export default async function StatePage({ params }: StatePageProps) {
             </div>
             <div className="mt-8 text-center">
               <Button size="lg" variant="outline" asChild>
-                <Link href={`/counties?state=${state.slug}`}>
+                <Link href={`/states/${state.slug}/counties`}>
                   Browse All {countiesTerm}
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>

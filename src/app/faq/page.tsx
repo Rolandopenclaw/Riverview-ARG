@@ -8,12 +8,12 @@ import { ArrowRight, Phone } from "lucide-react"
 import { FAQAccordion } from "@/components/faq-accordion"
 
 export const metadata: Metadata = generateSEO({
-  title: "Frequently Asked Questions - Surplus Funds Recovery in Florida",
-  description: "Get answers to common questions about surplus funds recovery in Florida. Learn about the process, fees, timelines, and eligibility for tax deed and foreclosure surplus recovery.",
+  title: "Frequently Asked Questions - Nationwide Surplus Funds Recovery",
+  description: "Get answers to common questions about surplus funds recovery nationwide. Learn about the process, fees, timelines, and eligibility for tax deed and foreclosure surplus recovery.",
   path: "/faq",
   keywords: [
     "surplus funds FAQ",
-    "florida surplus recovery questions",
+    "nationwide surplus recovery questions",
     "tax deed surplus questions",
     "foreclosure surplus FAQ",
     "surplus funds recovery help"
@@ -97,7 +97,7 @@ const faqCategories = [
       },
       {
         question: "Is this legitimate or a scam?",
-        answer: "Surplus funds recovery is a legitimate process established by Florida law. However, there are scams in this industry. We are a legitimate business with transparent processes, contingency-based pricing, and clear communication throughout the process."
+        answer: "Surplus funds recovery is a legitimate process established by state laws. However, there are scams in this industry. We are a legitimate business with transparent processes, contingency-based pricing, and clear communication throughout the process."
       },
       {
         question: "Can I file the claim myself?",
@@ -118,7 +118,7 @@ const faqCategories = [
       },
       {
         question: "What if I live out of state?",
-        answer: "Living outside Florida doesn't disqualify you from surplus recovery. We handle cases for clients nationwide who previously owned Florida property. We can manage the entire process remotely and keep you updated throughout."
+        answer: "Living outside the state where your property was located doesn't disqualify you from surplus recovery. We handle cases for clients nationwide. We can manage the entire process remotely and keep you updated throughout."
       },
       {
         question: "What if my claim is denied?",
@@ -131,7 +131,7 @@ const faqCategories = [
     faqs: [
       {
         question: "Why should I choose your company?",
-        answer: "We offer no upfront fees, experienced expertise in Florida surplus recovery, transparent communication, and coverage across all 67 Florida counties. Our contingency-based pricing means we're motivated to maximize your recovery."
+        answer: "We offer no upfront fees, experienced expertise in surplus recovery, transparent communication, and coverage across counties nationwide. Our contingency-based pricing means we're motivated to maximize your recovery."
       },
       {
         question: "How do I get started?",
@@ -190,7 +190,7 @@ export default function FAQPage() {
                 <ReadingTime readingTime={readingTime} className="text-sm" />
               </div>
               <p className="mt-6 text-lg leading-8 text-blue-100">
-                Get answers to common questions about surplus funds recovery in Florida.
+                Get answers to common questions about surplus funds recovery nationwide.
                 Can&apos;t find what you&apos;re looking for? Contact us for personalized help.
               </p>
             </div>
@@ -259,7 +259,7 @@ export default function FAQPage() {
               </div>
 
               <p className="mt-6 text-sm text-blue-200">
-                No upfront fees • Contingency-based pricing • Licensed in all 67 Florida counties
+                No upfront fees • Contingency-based pricing • Licensed in counties nationwide
               </p>
             </div>
           </div>

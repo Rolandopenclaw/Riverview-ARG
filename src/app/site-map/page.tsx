@@ -266,19 +266,21 @@ export default function SitemapPage() {
 
 function SitemapSection({
   title,
+  sectionId,
   isExpanded,
   onToggle,
   badge,
   children,
 }: {
   title: string
+  sectionId: string
   isExpanded: boolean
   onToggle: () => void
   badge?: string
   children: React.ReactNode
 }) {
   return (
-    <div className="bg-white rounded-lg border border-gray-200 overflow-hidden">
+    <div id={sectionId} className="bg-white rounded-lg border border-gray-200 overflow-hidden">
       <button
         onClick={onToggle}
         className="w-full px-6 py-4 flex items-center justify-between text-left hover:bg-gray-50 transition-colors"

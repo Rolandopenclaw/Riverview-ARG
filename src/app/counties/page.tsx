@@ -1,8 +1,8 @@
 import { redirect } from 'next/navigation'
 
-// REDIRECT: Old /counties page now uses state-based structure
-// Redirect to Florida counties page as default (most counties)
+// REDIRECT: Old /counties page now redirects to sitemap States section
+// Provides users with comprehensive view of all available states and counties
 export default function OldCountiesPage() {
-  // Redirect to Florida counties listing
-  redirect('/states/florida/counties')
+  // Redirect to sitemap with States section visible
+  redirect('/site-map#states')
 }

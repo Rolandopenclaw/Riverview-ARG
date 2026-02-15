@@ -90,29 +90,6 @@ function getSubdomain(hostname: string): string | null {
 export function middleware(request: NextRequest) {
   const url = request.nextUrl.clone()
   const hostname = request.headers.get('host') || ''
-  const pathname = url.pathname
-
-  // NEW URL STRUCTURE: Support /states/[state]/counties/[county] paths
-  // Rewrite internally to old /counties/[county] structure
-  // This allows gradual migration without duplicating files
-  const stateCountiesMatch = pathname.match(/^\/states\/([^\/]+)\/counties\/(.+)$/)
-  if (stateCountiesMatch) {
-    const [, stateSlug, countySlug] = stateCountiesMatch
-
-    // Only rewrite for known states
-    if (Object.values(STATE_SUBDOMAINS).includes(stateSlug)) {
-      const oldPathUrl = request.nextUrl.clone()
-      oldPathUrl.pathname = `/counties/${countySlug}`
-
-      // Return rewrite with canonical header pointing to new URL
-      const response = NextResponse.rewrite(oldPathUrl)
-      response.headers.set(
-        'x-canonical-url',
-        `https://${hostname}${pathname}`
-      )
-      return response
-    }
-  }
 
   // If subdomain routing is disabled, just continue
   if (!ENABLE_SUBDOMAIN_ROUTING) {

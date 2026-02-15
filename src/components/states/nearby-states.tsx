@@ -29,6 +29,7 @@ export function NearbyStates({ states }: NearbyStatesProps) {
                 className="group bg-white rounded-lg shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-150 ease-out overflow-hidden border border-gray-200 hover:border-blue-500"
               >
                 <div className={`h-24 bg-gradient-to-br ${state.color} relative`}>
+                  <div className="absolute inset-0 bg-black/40 pointer-events-none" aria-hidden="true"></div>
                   <div className="absolute bottom-3 left-4">
                     <h3 className="text-xl font-bold text-white group-hover:text-blue-100 transition-colors">
                       {state.name}

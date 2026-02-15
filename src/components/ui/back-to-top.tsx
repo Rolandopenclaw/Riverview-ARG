@@ -7,13 +7,14 @@ import { cn } from "@/lib/utils";
 /**
  * BackToTop Component - Feature #57
  * Feature #193: Repositioned to bottom-left to avoid chat overlap
+ * Feature #222: Repositioned to middle-right (same side as chat widget)
  *
  * Floating button that appears after scrolling down, allowing users to
  * quickly return to the top of the page. Improves navigation on long pages.
  *
  * Features:
  * - Shows after scrolling 500px
- * - Feature #193: Fixed position at bottom LEFT (opposite chat button)
+ * - Feature #222: Fixed position at middle RIGHT (same side as chat button)
  * - Safe-area-inset support for notched devices
  * - Smooth scroll animation
  * - Respects prefers-reduced-motion
@@ -76,11 +77,11 @@ export function BackToTop() {
     <button
       onClick={scrollToTop}
       className={cn(
-        // Feature #193: Fixed positioning at bottom LEFT (opposite chat button)
-        "fixed bottom-6 left-6 z-40",
+        // Feature #222: Fixed positioning at middle RIGHT (same side as chat button)
+        "fixed bottom-[30vh] right-6 z-40",
         // Safe area insets for notched devices (Feature #33)
         "pb-[env(safe-area-inset-bottom,24px)]",
-        "pl-[env(safe-area-inset-left,24px)]",
+        "pr-[env(safe-area-inset-right,24px)]",
         // Button styling
         "inline-flex items-center justify-center",
         "rounded-full shadow-lg",

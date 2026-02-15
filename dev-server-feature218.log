@@ -32,3 +32,15 @@
  ○ Compiling /how-it-works ...
  ✓ Compiled /how-it-works in 581ms (3470 modules)
  GET /how-it-works 200 in 664ms
+ ✓ Compiled in 475ms (1158 modules)
+ ⚠ Found a change in next.config.mjs. Restarting the server to apply the changes...
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3001
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 3.2s

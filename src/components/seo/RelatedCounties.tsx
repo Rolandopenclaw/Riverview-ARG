@@ -34,13 +34,17 @@ function generateNavigationSchema(counties: CountyLink[]) {
     '@context': 'https://schema.org',
     '@type': 'SiteNavigationElement',
     name: 'Related Counties',
-    url: '/counties',
-    itemListElement: counties.map((county) => ({
-      '@type': 'ListItem',
-      position: counties.indexOf(county) + 1,
-      name: county.name,
-      url: `https://riverviewassetsrecoverygroup.com/counties/${county.slug}`,
-    })),
+    url: '/states/florida/counties',
+    itemListElement: counties.map((county) => {
+      // Use state from county data, default to 'florida' for backward compatibility
+      const stateSlug = county.state || 'florida'
+      return {
+        '@type': 'ListItem',
+        position: counties.indexOf(county) + 1,
+        name: county.name,
+        url: `https://riverviewassetsrecoverygroup.com/states/${stateSlug}/counties/${county.slug}`,
+      }
+    }),
   }
 }
 
@@ -64,56 +68,60 @@ export function RelatedCounties({
 
         {variant === "grid" ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {counties.map((county) => (
-              <Link
-                key={county.slug}
-                href={`/counties/${county.slug}`}
-                className="group bg-white p-4 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-150 ease-out border border-gray-200 hover:border-primary"
-              >
-                <div className="flex items-start gap-3">
-                  <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" aria-hidden="true" />
-                  <div className="flex-1">
-                    <h3 className="font-semibold text-gray-900 group-hover:text-primary transition-colors">
-                      {county.name}
-                    </h3>
-                    {county.description && (
-                      <p className="text-sm text-gray-600 mt-1 line-clamp-2">
-                        {county.description}
-                      </p>
-                    )}
-                    {county.state && (
-                      <p className="text-xs text-gray-500 mt-2">{county.state}</p>
-                    )}
-                  </div>
-                  <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-primary transition-colors flex-shrink-0" aria-hidden="true" />
-                </div>
-              </Link>
-            ))}
-          </div>
-        ) : (
-          <div className="space-y-3">
-            {counties.map((county) => (
-              <Link
-                key={county.slug}
-                href={`/counties/${county.slug}`}
-                className="group block bg-white p-4 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-150 ease-out border border-gray-200 hover:border-primary"
-              >
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <MapPin className="h-5 w-5 text-primary" aria-hidden="true" />
-                    <div>
+            {counties.map((county) => {
+              // Use state from county data, default to 'florida' for backward compatibility
+              const stateSlug = county.state || 'florida'
+              return (
+                <Link
+                  key={county.slug}
+                  href={`/states/${stateSlug}/counties/${county.slug}`}
+                  className="group bg-white p-4 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-150 ease-out border border-gray-200 hover:border-primary"
+                >
+                  <div className="flex items-start gap-3">
+                    <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" aria-hidden="true" />
+                    <div className="flex-1">
                       <h3 className="font-semibold text-gray-900 group-hover:text-primary transition-colors">
                         {county.name}
                       </h3>
                       {county.description && (
-                        <p className="text-sm text-gray-600">{county.description}</p>
+                        <p className="text-sm text-gray-600 mt-1 line-clamp-2">
+                          {county.description}
+                        </p>
                       )}
                     </div>
                   </div>
-                  <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-primary transition-colors" aria-hidden="true" />
-                </div>
-              </Link>
-            ))}
+                </Link>
+              )
+            })}
+          </div>
+        ) : (
+          <div className="space-y-3">
+            {counties.map((county) => {
+              // Use state from county data, default to 'florida' for backward compatibility
+              const stateSlug = county.state || 'florida'
+              return (
+                <Link
+                  key={county.slug}
+                  href={`/states/${stateSlug}/counties/${county.slug}`}
+                  className="group block bg-white p-4 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-150 ease-out border border-gray-200 hover:border-primary"
+                >
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-3">
+                      <MapPin className="h-5 w-5 text-primary" aria-hidden="true" />
+                      <div>
+                        <h3 className="font-semibold text-gray-900 group-hover:text-primary transition-colors">
+                          {county.name}
+                        </h3>
+                        {county.description && (
+                          <p className="text-sm text-gray-600">{county.description}</p>
+                        )}
+                      </div>
+                    </div>
+                    <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-primary transition-colors" aria-hidden="true" />
+                  </div>
+                </Link>
+              )
+            })}
           </div>
         )}
       </div>
@@ -194,17 +202,21 @@ export function NeighboringCounties({
 
       {/* Feature #157: Neighbor County Pills */}
       <div className="flex flex-wrap gap-3">
-        {countyLinks.map((county) => (
-          <Link
-            key={county.slug}
-            href={`/counties/${county.slug}`}
-            className="neighbor-pill inline-flex items-center gap-2 bg-[hsl(var(--color-services-surface))] hover:bg-[hsl(var(--color-primary-hover))] text-[hsl(var(--color-services-text))] font-medium rounded-full px-4 py-2 transition-all duration-150 ease-out hover:-translate-y-0.5 hover:shadow-md"
-          >
-            <span className="text-sm sm:text-base">
-              {county.name}
-            </span>
-          </Link>
-        ))}
+        {countyLinks.map((county) => {
+          // Convert state name to slug (e.g., "Florida" -> "florida")
+          const stateSlug = (county.state || 'Florida').toLowerCase()
+          return (
+            <Link
+              key={county.slug}
+              href={`/states/${stateSlug}/counties/${county.slug}`}
+              className="neighbor-pill inline-flex items-center gap-2 bg-[hsl(var(--color-services-surface))] hover:bg-[hsl(var(--color-primary-hover))] text-[hsl(var(--color-services-text))] font-medium rounded-full px-4 py-2 transition-all duration-150 ease-out hover:-translate-y-0.5 hover:shadow-md"
+            >
+              <span className="text-sm sm:text-base">
+                {county.name}
+              </span>
+            </Link>
+          )
+        })}
       </div>
     </div>
   )
@@ -338,18 +350,22 @@ export function RegionalCounties({ regions, className = "" }: RegionalCountiesPr
         <div key={region.regionName} className="bg-gray-50 rounded-lg p-6">
           <h2 className="text-xl font-bold text-gray-900 mb-4">{region.regionName}</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            {region.counties.map((county) => (
-              <Link
-                key={county.slug}
-                href={`/counties/${county.slug}`}
-                className="flex items-center gap-2 bg-white p-3 rounded border border-gray-200 hover:border-primary hover:shadow-md hover:-translate-y-1 transition-all duration-150 ease-out"
-              >
-                <MapPin className="h-4 w-4 text-primary flex-shrink-0" />
-                <span className="text-sm font-medium text-gray-900 hover:text-primary">
-                  {county.name}
-                </span>
-              </Link>
-            ))}
+            {region.counties.map((county) => {
+              // Convert state name to slug (e.g., "Florida" -> "florida")
+              const stateSlug = (county.state || 'Florida').toLowerCase()
+              return (
+                <Link
+                  key={county.slug}
+                  href={`/states/${stateSlug}/counties/${county.slug}`}
+                  className="flex items-center gap-2 bg-white p-3 rounded border border-gray-200 hover:border-primary hover:shadow-md hover:-translate-y-1 transition-all duration-150 ease-out"
+                >
+                  <MapPin className="h-4 w-4 text-primary flex-shrink-0" />
+                  <span className="text-sm font-medium text-gray-900 hover:text-primary">
+                    {county.name}
+                  </span>
+                </Link>
+              )
+            })}
           </div>
         </div>
       ))}

@@ -1,0 +1,29 @@
+[    4958ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[    4959ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[    4959ms] [WARNING] IP-based geolocation failed: Error @ webpack-internal:///(app-pages-browser)/./node_modules/@sentry/core/build/esm/instrument/console.js:43
+[   14248ms] [WARNING] [JavaScript Warning: "The resource at “http://localhost:3000/_next/static/media/4473ecc91f70f139-s.p.woff” preloaded with link preload was not used within a few seconds. Make sure all attributes of the preload tag are set correctly." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[   32113ms] [WARNING] [JavaScript Warning: "The resource at “http://localhost:3000/_next/static/media/4473ecc91f70f139-s.p.woff” preloaded with link preload was not used within a few seconds. Make sure all attributes of the preload tag are set correctly." {file: "http://localhost:3000/" line: 0}] @ http://localhost:3000/:0
+[   39667ms] [ERROR] Warning: The final argument passed to useEffect changed size between renders. The order and size of this array must remain constant.
+
+Previous: [true, true, 1]
+Incoming: [true, true]
+ChatWidget@webpack-internal:///(app-pages-browser)/./src/components/ChatWidget.tsx:35:132
+m@webpack-internal:///(app-pages-browser)/./node_modules/react-error-boundary/dist/react-error-boundary.js:40:73
+_c1@webpack-internal:///(app-pages-browser)/./src/components/ui/error-boundary.tsx:228:20
+ErrorProvider@webpack-internal:///(app-pages-browser)/./src/components/error-provider.tsx:20:20
+body
+html
+RootLayout (Server)
+RedirectErrorBoundary@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:57:27
+RedirectBoundary@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:107:20
+NotFoundErrorBoundary@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:29:27
+NotFoundBoundary@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:116:20
+DevRootNotFoundBoundary@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/dev-root-not-found-boundary.js:33:20
+ReactDevOverlay@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/ReactDevOverlay.js:38:27
+HotReload@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:327:23
+Router@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/app-router.js:229:19
+ErrorBoundaryHandler@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:76:27
+ErrorBoundary@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:185:26
+AppRouter@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/app-router.js:613:32
+ServerRoot@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:117:27
+Root@webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:122:20 @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:37

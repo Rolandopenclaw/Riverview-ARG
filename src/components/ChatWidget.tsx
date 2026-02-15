@@ -40,11 +40,23 @@ interface Message {
 // Feature #200: Storage keys for sessionStorage
 const CHAT_STORAGE_KEY = 'riverview_chat_messages';
 const SESSION_STORAGE_KEY = 'riverview_chat_session';
+const GREETING_SHOWN_KEY = 'riverview_chat_greeting_shown';
 
 export function ChatWidget() {
   // Feature #200: Load messages and session ID from sessionStorage on mount
   const [isOpen, setIsOpen] = useState(false);
-  const [hasShownGreeting, setHasShownGreeting] = useState(false);
+  const [hasShownGreeting, setHasShownGreeting] = useState(() => {
+    // Check sessionStorage to see if greeting was already shown in this session
+    if (typeof window !== "undefined") {
+      try {
+        return sessionStorage.getItem(GREETING_SHOWN_KEY) === 'true';
+      } catch (error) {
+        console.error('Error checking greeting status:', error);
+        return false;
+      }
+    }
+    return false;
+  });
   const [messages, setMessages] = useState<Message[]>(() => {
     if (typeof window !== "undefined") {
       try {
@@ -126,13 +138,30 @@ export function ChatWidget() {
           timestamp: new Date()
         };
         setMessages([greetingMessage]);
+        // Mark greeting as shown in sessionStorage so it persists across close/reopen
+        if (typeof window !== "undefined") {
+          try {
+            sessionStorage.setItem(GREETING_SHOWN_KEY, 'true');
+          } catch (error) {
+            console.error('Error saving greeting status:', error);
+          }
+        }
         setHasShownGreeting(true);
       } else {
         // Already have messages from sessionStorage, mark greeting as shown
+        if (typeof window !== "undefined") {
+          try {
+            sessionStorage.setItem(GREETING_SHOWN_KEY, 'true');
+          } catch (error) {
+            console.error('Error saving greeting status:', error);
+          }
+        }
         setHasShownGreeting(true);
       }
     }
-  }, [isOpen, hasShownGreeting, messages.length]);
+    // Only re-run when isOpen changes or hasShownGreeting changes
+    // DO NOT include messages.length - it causes infinite loop when clearing messages
+  }, [isOpen, hasShownGreeting]);
 
   /**
    * Feature #200: Save messages to sessionStorage on every update
@@ -155,13 +184,15 @@ export function ChatWidget() {
       try {
         sessionStorage.removeItem(CHAT_STORAGE_KEY);
         sessionStorage.removeItem(SESSION_STORAGE_KEY);
+        sessionStorage.removeItem(GREETING_SHOWN_KEY); // Clear greeting shown flag
       } catch (error) {
         console.error('Error clearing chat from sessionStorage:', error);
       }
     }
-    // Clear the messages state and reset greeting flag
+    // Clear the messages state only
+    // Note: We do NOT reset hasShownGreeting state - it persists for this page session
+    // This prevents the greeting from showing again on next open (which is correct UX)
     setMessages([]);
-    setHasShownGreeting(false);
     setIsOpen(false);
   };
 

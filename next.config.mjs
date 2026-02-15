@@ -67,6 +67,14 @@ const nextConfig = {
         destination: '/',
         permanent: true,
       },
+      // NEW URL STRUCTURE: Redirect old /counties/[county] to new /states/florida/counties/[county]
+      // This preserves SEO value during URL structure migration
+      // Only redirect Florida counties for now (most counties in old system)
+      {
+        source: '/counties/:path',
+        destination: '/states/florida/counties/:path',
+        permanent: true, // 301 redirect for SEO
+      },
     ]
   },
   

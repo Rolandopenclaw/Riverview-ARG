@@ -1,0 +1,74 @@
+
+> florida.riverviewassetsrecovery@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
+ ⚠ Port 3002 is in use, trying 3003 instead.
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3003
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · instrumentationHook
+
+ ✓ Starting...
+ ○ (pwa) PWA support is disabled.
+ ✓ Ready in 2.2s
+ ✓ Compiled /src/middleware in 379ms (404 modules)
+ ○ Compiling /states/[slug]/counties ...
+ ✓ Compiled /states/[slug]/counties in 2.9s (3344 modules)
+ ✓ Compiled in 315ms (1122 modules)
+ ⨯ Error: Cannot find module './vendor-chunks/@swc.js'
+Require stack:
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/counties/page.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/static-paths-worker.js
+- /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/jest-worker/processChild.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1420:15)
+    at /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16) {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/webpack-runtime.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/counties/page.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/dev/static-paths-worker.js',
+    '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/compiled/jest-worker/processChild.js'
+  ],
+  page: '/states/florida/counties'
+}
+ ○ Compiling /_error ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (189kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (139kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/states/[slug]/counties/page' in /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/counties/page.js', but to 'Error: Can't resolve '../../../../.next/server/app/states/[slug]/counties/page' in '/Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/states/[slug]/counties/page (expected /Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/counties/page.js)
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-app-loader.js
+<w>  at file /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-app-loader.js
+<w>  at resolve commonjs /Users/chrisnjonjo/Documents/riverview-assets-recovery/node_modules/next/dist/build/webpack/loaders/next-app-loader.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/chrisnjonjo/Documents/riverview-assets-recovery/.next/server/app/states/[slug]/counties/page.js'
+ ✓ Compiled /_error in 2.4s (3926 modules)
+Could not find files for /_error in .next/build-manifest.json
+Could not find files for /_error in .next/build-manifest.json
+ GET /states/florida/counties 500 in 5915ms
+ ✓ Compiled /favicon.ico in 186ms (2294 modules)
+ GET /favicon.ico 200 in 226ms
+ ○ Compiling /states/florida/counties/broward ...

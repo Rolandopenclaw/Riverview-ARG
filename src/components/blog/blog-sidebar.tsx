@@ -81,7 +81,7 @@ export function BlogSidebar() {
             Our Recovery Services
           </Link>
           <Link
-            href="/counties"
+            href="/states/florida/counties"
             className="flex items-center text-sm text-gray-600 hover:text-blue-600 transition-colors"
           >
             <MapPin className="h-4 w-4 mr-3 flex-shrink-0" aria-hidden="true" />
@@ -103,27 +103,27 @@ export function BlogSidebar() {
           Popular Counties
         </h4>
         <div className="grid grid-cols-2 gap-2 text-xs">
-          <Link href="/counties/miami-dade" className="text-gray-600 hover:text-blue-600 transition-colors">
+          <Link href="/states/florida/counties/miami-dade" className="text-gray-600 hover:text-blue-600 transition-colors">
             Miami-Dade
           </Link>
-          <Link href="/counties/broward" className="text-gray-600 hover:text-blue-600 transition-colors">
+          <Link href="/states/florida/counties/broward" className="text-gray-600 hover:text-blue-600 transition-colors">
             Broward
           </Link>
-          <Link href="/counties/palm-beach" className="text-gray-600 hover:text-blue-600 transition-colors">
+          <Link href="/states/florida/counties/palm-beach" className="text-gray-600 hover:text-blue-600 transition-colors">
             Palm Beach
           </Link>
-          <Link href="/counties/hillsborough" className="text-gray-600 hover:text-blue-600 transition-colors">
+          <Link href="/states/florida/counties/hillsborough" className="text-gray-600 hover:text-blue-600 transition-colors">
             Hillsborough
           </Link>
-          <Link href="/counties/orange" className="text-gray-600 hover:text-blue-600 transition-colors">
+          <Link href="/states/florida/counties/orange" className="text-gray-600 hover:text-blue-600 transition-colors">
             Orange
           </Link>
-          <Link href="/counties/pinellas" className="text-gray-600 hover:text-blue-600 transition-colors">
+          <Link href="/states/florida/counties/pinellas" className="text-gray-600 hover:text-blue-600 transition-colors">
             Pinellas
           </Link>
         </div>
         <Link
-          href="/counties"
+          href="/states/florida/counties"
           className="inline-flex items-center text-xs text-blue-600 hover:text-blue-800 font-medium mt-3"
         >
           View All Counties →

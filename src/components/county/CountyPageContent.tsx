@@ -51,7 +51,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
               { name: "Home", href: "/" },
               { name: "States", href: "/states" },
               { name: county.state, href: `/states/${county.stateCode.toLowerCase()}`, current: false },
-              { name: "Counties", href: `/states/${county.stateCode.toLowerCase()}/counties`, current: false },
+              { name: "Counties", href: `/site-map#state-${stateId}`, current: false },
               { name: county.name, href: `/states/${county.stateCode.toLowerCase()}/counties/${county.slug}`, current: true }
             ]} />
           </div>

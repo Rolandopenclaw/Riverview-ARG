@@ -44,12 +44,14 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
       />
 
       <div className="min-h-screen bg-white">
-        {/* Breadcrumbs Navigation - Click "Counties" to navigate to sitemap and scroll to state section */}
+        {/* Breadcrumbs Navigation - 5-level path: Home > States > [State] > Counties > [County] */}
         <div className="bg-white border-b border-slate-200">
           <div className="mx-auto px-4 lg:px-6 xl:px-8">
             <Breadcrumbs items={[
               { name: "Home", href: "/" },
-              { name: "Counties", href: `/site-map#state-${stateId}` },
+              { name: "States", href: "/states" },
+              { name: county.state, href: `/states/${county.stateCode.toLowerCase()}`, current: false },
+              { name: "Counties", href: `/states/${county.stateCode.toLowerCase()}/counties`, current: false },
               { name: county.name, href: `/states/${county.stateCode.toLowerCase()}/counties/${county.slug}`, current: true }
             ]} />
           </div>

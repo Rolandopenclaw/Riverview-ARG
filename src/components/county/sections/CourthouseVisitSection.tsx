@@ -23,7 +23,10 @@ export function CourthouseVisitSection({ county }: CourthouseVisitSectionProps) 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           {/* Left: Courthouse Image */}
           <div className="order-2 md:order-1">
-            <CourthouseImage county={county} />
+            <CourthouseImage
+              county={county}
+              src={county.courthouse.imageUrl}
+            />
           </div>
 
           {/* Right: Google Maps Embed */}

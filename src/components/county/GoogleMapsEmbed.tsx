@@ -32,16 +32,13 @@ export function GoogleMapsEmbed({
   // Extract data from county object
   const countyName = county.name
   const courthouseAddress = county.courthouse.address
-  const coordinates = county.geography.coordinates
+  const { lat, lng } = county.geography.coordinates
 
-  // Construct Google Maps search query
-  const searchQuery = encodeURIComponent(`${countyName} County Courthouse, ${courthouseAddress}`)
+  // Google Maps Embed API URL using coordinates for precise location
+  const embedUrl = `https://www.google.com/maps?q=${lat},${lng}&output=embed&z=15`
 
-  // Google Maps Embed API URL (mode=search for location search)
-  const embedUrl = `https://www.google.com/maps?q=${searchQuery}&output=embed`
-
-  // Direct Google Maps URL for opening in new tab
-  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${searchQuery}`
+  // Direct Google Maps URL for opening in new tab (also uses coordinates)
+  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`
 
   // Handle embed error
   const handleError = () => {

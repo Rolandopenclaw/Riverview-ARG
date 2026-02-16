@@ -61,56 +61,53 @@ export default function SitemapPage() {
   const router = useRouter()
   const [searchQuery, setSearchQuery] = useState("")
   const [expandedSections, setExpandedSections] = useState<Set<string>>(new Set(["main", "states"]))
+  const [hash, setHash] = useState(typeof window !== 'undefined' ? window.location.hash : '')
 
   // Handle hash-based scrolling to specific state sections
   useEffect(() => {
-    // Function to handle scrolling
-    const scrollToHash = () => {
-      const hash = window.location.hash
-      if (!hash) return
-
-      // First expand the states section if needed
-      if (hash.startsWith("#state-") || hash === "#states") {
-        setExpandedSections(prev => new Set([...prev, "states"]))
-      }
-
-      // Wait for DOM to update after state expansion, then scroll
-      // Use multiple attempts with increasing delays to ensure element exists
-      const attemptScroll = (attempt = 0) => {
-        if (attempt > 5) return // Max 5 attempts
-
-        setTimeout(() => {
-          let element = null
-          if (hash.startsWith("#state-")) {
-            element = document.getElementById(hash.substring(1)) // Remove # for getElementById
-          } else if (hash === "#states") {
-            element = document.getElementById("states")
-          }
-
-          if (element) {
-            console.log(`[Sitemap] Scrolling to ${hash} (attempt ${attempt + 1})`)
-            element.scrollIntoView({ behavior: "smooth", block: "start" })
-          } else {
-            console.log(`[Sitemap] Element ${hash} not found, retrying... (attempt ${attempt + 1})`)
-            attemptScroll(attempt + 1)
-          }
-        }, 300 + (attempt * 200)) // 300ms, 500ms, 700ms, 900ms, 1100ms
-      }
-
-      attemptScroll()
-    }
-
-    // Scroll on mount
-    scrollToHash()
-
-    // Listen for hash changes
+    // Update hash state when it changes
     const handleHashChange = () => {
-      scrollToHash()
+      setHash(window.location.hash)
     }
 
     window.addEventListener("hashchange", handleHashChange)
     return () => window.removeEventListener("hashchange", handleHashChange)
-  }, []) // Run once on mount
+  }, [])
+
+  // Scroll when hash changes
+  useEffect(() => {
+    if (!hash) return
+
+    // Function to handle scrolling
+    const scrollToHash = (attempt = 0) => {
+      if (attempt > 5) return // Max 5 attempts
+
+      setTimeout(() => {
+        let element = null
+        if (hash.startsWith("#state-")) {
+          element = document.getElementById(hash.substring(1)) // Remove # for getElementById
+        } else if (hash === "#states") {
+          element = document.getElementById("states")
+        }
+
+        if (element) {
+          console.log(`[Sitemap] Scrolling to ${hash} (attempt ${attempt + 1})`)
+          element.scrollIntoView({ behavior: "smooth", block: "start" })
+        } else {
+          console.log(`[Sitemap] Element ${hash} not found, retrying... (attempt ${attempt + 1})`)
+          scrollToHash(attempt + 1)
+        }
+      }, 300 + (attempt * 200)) // 300ms, 500ms, 700ms, 900ms, 1100ms
+    }
+
+    // First expand the states section if needed
+    if (hash.startsWith("#state-") || hash === "#states") {
+      setExpandedSections(prev => new Set([...prev, "states"]))
+    }
+
+    // Then scroll
+    scrollToHash()
+  }, [hash]) // Re-run when hash changes
 
   // Filter states and counties based on search
   const filteredStates = useMemo(() => {

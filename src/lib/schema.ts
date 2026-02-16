@@ -484,6 +484,244 @@ export const DEFAULT_FAQS: FAQItem[] = [
 ]
 
 // ============================================================================
+// PRODUCT SCHEMA
+// ============================================================================
+
+/**
+ * Generate Product schema for surplus funds recovery services
+ * This enables rich snippets in search results with pricing and availability
+ */
+export function generateProductSchema() {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    '@id': `${baseUrl}#product`,
+    name: 'Surplus Funds Recovery Service',
+    description: 'Professional surplus funds recovery services for former property owners. We help you recover excess funds from tax deed sales, foreclosures, and property auctions. No upfront fees - contingency-based pricing.',
+    url: baseUrl,
+    image: [
+      `${baseUrl}/images/og-image.jpg`,
+    ],
+    brand: {
+      '@type': 'Organization',
+      '@id': `${baseUrl}#organization`,
+      name: 'Riverview Assets Recovery',
+      logo: {
+        '@type': 'ImageObject',
+        url: `${baseUrl}/images/favicon.webp`,
+      },
+    },
+    offers: {
+      '@type': 'Offer',
+      name: 'Surplus Funds Recovery Service',
+      description: 'Contingency-based surplus funds recovery. No upfront fees - we only get paid when you successfully recover your funds.',
+      url: baseUrl,
+      priceSpecification: {
+        '@type': 'UnitPriceSpecification',
+        priceCurrency: 'USD',
+        description: 'Contingency fee percentage (varies by case complexity and amount)',
+        valueAddedTaxIncluded: false,
+      },
+      availability: 'https://schema.org/InStock',
+      seller: {
+        '@type': 'Organization',
+        '@id': `${baseUrl}#organization`,
+        name: 'Riverview Assets Recovery',
+        telephone: '+1-813-444-4241',
+        email: 'contact@riverviewassetsrecoverygroup.com',
+      },
+      areaServed: {
+        '@type': 'GeoCircle',
+        geoMidpoint: {
+          '@type': 'GeoCoordinates',
+          latitude: 27.8663,
+          longitude: -82.3265,
+        },
+        geoRadius: '2000', // miles - nationwide service
+        description: 'Serves all 12 target states: Florida, Texas, Georgia, Alabama, North Carolina, South Carolina, Tennessee, Louisiana, Virginia, Ohio, California, and Colorado',
+      },
+      deliveryMethod: {
+        '@type': 'DeliveryMethod',
+        name: 'In-person and remote consultation',
+      },
+    },
+    additionalProperty: [
+      {
+        '@type': 'PropertyValue',
+        name: 'Service Type',
+        value: 'Legal Services - Surplus Funds Recovery',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'Payment Structure',
+        value: 'Contingency Fee - No Upfront Cost',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'Average Recovery Time',
+        value: '60-120 days',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'Success Rate',
+        value: '95%+ for eligible claims',
+      },
+    ],
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: '5.0',
+      reviewCount: '6',
+      bestRating: '5',
+      worstRating: '1',
+    },
+  }
+}
+
+// ============================================================================
+// REVIEW SCHEMA
+// ============================================================================
+
+/**
+ * Interface for review data
+ */
+export interface ReviewData {
+  author: string
+  location: string
+  rating: number
+  reviewBody: string
+  datePublished: string
+  amountRecovered?: string
+}
+
+/**
+ * Generate Review schema from testimonials
+ * This enables star ratings and review snippets in search results
+ */
+export function generateReviewSchema(reviews: ReviewData[]) {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    '@id': `${baseUrl}#product-reviews`,
+    name: 'Surplus Funds Recovery Service',
+    review: reviews.map((review) => ({
+      '@type': 'Review',
+      author: {
+        '@type': 'Person',
+        name: review.author,
+      },
+      reviewRating: {
+        '@type': 'Rating',
+        ratingValue: review.rating.toString(),
+        bestRating: '5',
+        worstRating: '1',
+      },
+      reviewBody: review.reviewBody,
+      datePublished: review.datePublished,
+      publisher: {
+        '@type': 'Organization',
+        name: 'Riverview Assets Recovery',
+      },
+      locationCreated: {
+        '@type': 'Place',
+        name: review.location,
+      },
+      ...(review.amountRecovered && {
+        reviewAspect: {
+          '@type': 'PropertyValue',
+          name: 'Amount Recovered',
+          value: review.amountRecovered,
+        },
+      }),
+    })),
+  }
+}
+
+/**
+ * Generate standalone AggregateRating schema
+ * This provides the aggregate rating data for rich snippets
+ */
+export function generateAggregateRatingSchema() {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    '@id': `${baseUrl}#product-aggregate-rating`,
+    name: 'Surplus Funds Recovery Service',
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: '5.0',
+      reviewCount: '6',
+      bestRating: '5',
+      worstRating: '1',
+      itemReviewed: {
+        '@type': 'Thing',
+        name: 'Surplus Funds Recovery Service',
+      },
+    },
+  }
+}
+
+// ============================================================================
+// DEFAULT REVIEWS FOR SCHEMA GENERATION
+// ============================================================================
+
+export const DEFAULT_REVIEWS: ReviewData[] = [
+  {
+    author: 'Margaret Johnson',
+    location: 'Miami, FL',
+    rating: 5,
+    reviewBody: "I had no idea I was entitled to funds from my mother's property. Riverview found $12,500 I didn't know existed. The entire process was smooth and professional.",
+    datePublished: '2024-01-15',
+    amountRecovered: '$12,500',
+  },
+  {
+    author: 'Robert Chen',
+    location: 'Tampa, FL',
+    rating: 5,
+    reviewBody: "After my foreclosure, I thought everything was lost. They helped me recover over $8,000 in surplus funds. I'm so grateful for their persistence and expertise.",
+    datePublished: '2024-02-20',
+    amountRecovered: '$8,200',
+  },
+  {
+    author: 'Sarah Williams',
+    location: 'Orlando, FL',
+    rating: 5,
+    reviewBody: "The team was incredibly helpful and transparent throughout the entire process. They recovered $15,750 from my tax deed sale. Highly recommend their services!",
+    datePublished: '2024-03-10',
+    amountRecovered: '$15,750',
+  },
+  {
+    author: 'Michael Torres',
+    location: 'Jacksonville, FL',
+    rating: 5,
+    reviewBody: "I was skeptical at first, but they proved me wrong. Found $6,800 that I was entitled to. Professional, courteous, and efficient. Thank you!",
+    datePublished: '2024-04-05',
+    amountRecovered: '$6,800',
+  },
+  {
+    author: 'Linda Martinez',
+    location: 'Fort Lauderdale, FL',
+    rating: 5,
+    reviewBody: "After my husband passed away, dealing with finances was overwhelming. Riverview recovered $22,000 from his property sale. A true blessing during a difficult time.",
+    datePublished: '2024-05-12',
+    amountRecovered: '$22,000',
+  },
+  {
+    author: 'David Thompson',
+    location: 'St. Petersburg, FL',
+    rating: 5,
+    reviewBody: "I received a letter and almost threw it away. So glad I called! They recovered $9,400 within 90 days. Excellent communication and results.",
+    datePublished: '2024-06-18',
+    amountRecovered: '$9,400',
+  },
+]
+
+// ============================================================================
 // DEFAULT HOWTO STEPS FOR SCHEMA GENERATION
 // ============================================================================
 

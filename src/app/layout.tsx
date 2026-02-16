@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import { generateMultiLocationOrganizationSchema } from "@/lib/schema";
+import { generateMultiLocationOrganizationSchema, generateProductSchema, generateReviewSchema, DEFAULT_REVIEWS } from "@/lib/schema";
 import { Header } from "@/components/sections/header";
 import { Footer } from "@/components/sections/footer";
 import { BackToTop } from "@/components/ui/back-to-top";
@@ -63,12 +63,14 @@ export const metadata: Metadata = {
         height: 630,
         alt: "Riverview Assets Recovery - Surplus Funds Recovery Services",
       },
-      {
-        url: "/images/favicon.webp",
-        width: 32,
-        height: 32,
-        alt: "Riverview Assets Recovery Logo",
-      },
+    ],
+  },
+  icons: {
+    icon: [
+      { url: "/icon", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-icon", sizes: "180x180", type: "image/png" },
     ],
   },
   twitter: {
@@ -95,10 +97,25 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Organization Schema */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(generateMultiLocationOrganizationSchema()),
+          }}
+        />
+        {/* Product Schema */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(generateProductSchema()),
+          }}
+        />
+        {/* Review Schema */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(generateReviewSchema(DEFAULT_REVIEWS)),
           }}
         />
         {/* Feature #85: Google Analytics 4 */}

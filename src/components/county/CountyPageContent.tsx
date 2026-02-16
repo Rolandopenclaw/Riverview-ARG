@@ -34,6 +34,7 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
   // Get the state data to find the state ID for sitemap scrolling
   const stateData = getStateByAbbreviation(county.stateCode)
   const stateId = stateData?.id || county.stateCode.toLowerCase()
+  const stateSlug = stateData?.slug || county.stateCode.toLowerCase()
 
   return (
     <>
@@ -50,9 +51,9 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
             <Breadcrumbs items={[
               { name: "Home", href: "/" },
               { name: "States", href: "/states" },
-              { name: county.state, href: `/states/${county.stateCode.toLowerCase()}`, current: false },
+              { name: county.state, href: `/states/${stateSlug}`, current: false },
               { name: "Counties", href: `/site-map#state-${stateId}`, current: false },
-              { name: county.name, href: `/states/${county.stateCode.toLowerCase()}/counties/${county.slug}`, current: true }
+              { name: county.name, href: `/states/${stateSlug}/counties/${county.slug}`, current: true }
             ]} />
           </div>
         </div>

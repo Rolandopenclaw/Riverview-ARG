@@ -1,7 +1,7 @@
 "use client"
 
-import { useState, useMemo, useEffect, useLayoutEffect } from "react"
-import { useSearchParams } from "next/navigation"
+import { useState, useMemo, useEffect, useRef } from "react"
+import { useRouter } from "next/navigation"
 import Link from "next/link"
 import { Search, ChevronRight, Home, FileText, HelpCircle, Shield, Scale } from "lucide-react"
 import { statesData } from "@/lib/states-data"
@@ -58,49 +58,54 @@ const servicePages = [
 ]
 
 export default function SitemapPage() {
-  const searchParams = useSearchParams()
+  const router = useRouter()
   const [searchQuery, setSearchQuery] = useState("")
   const [expandedSections, setExpandedSections] = useState<Set<string>>(new Set(["main", "states"]))
 
   // Handle hash-based scrolling to specific state sections
-  // Use useLayoutEffect to ensure DOM is ready before scrolling
-  useLayoutEffect(() => {
-    const hash = window.location.hash
-
+  useEffect(() => {
     // Function to handle scrolling
-    const scrollToHash = (targetHash: string) => {
+    const scrollToHash = () => {
+      const hash = window.location.hash
+      if (!hash) return
+
       // First expand the states section if needed
-      if (targetHash && (targetHash.startsWith("#state-") || targetHash === "#states")) {
+      if (hash.startsWith("#state-") || hash === "#states") {
         setExpandedSections(prev => new Set([...prev, "states"]))
       }
 
       // Wait for DOM to update after state expansion, then scroll
-      setTimeout(() => {
-        if (targetHash.startsWith("#state-")) {
-          const element = document.getElementById(targetHash.substring(1)) // Remove # for getElementById
-          if (element) {
-            element.scrollIntoView({ behavior: "smooth", block: "start" })
+      // Use multiple attempts with increasing delays to ensure element exists
+      const attemptScroll = (attempt = 0) => {
+        if (attempt > 5) return // Max 5 attempts
+
+        setTimeout(() => {
+          let element = null
+          if (hash.startsWith("#state-")) {
+            element = document.getElementById(hash.substring(1)) // Remove # for getElementById
+          } else if (hash === "#states") {
+            element = document.getElementById("states")
           }
-        } else if (targetHash === "#states") {
-          const element = document.getElementById("states")
+
           if (element) {
+            console.log(`[Sitemap] Scrolling to ${hash} (attempt ${attempt + 1})`)
             element.scrollIntoView({ behavior: "smooth", block: "start" })
+          } else {
+            console.log(`[Sitemap] Element ${hash} not found, retrying... (attempt ${attempt + 1})`)
+            attemptScroll(attempt + 1)
           }
-        }
-      }, 350)
+        }, 300 + (attempt * 200)) // 300ms, 500ms, 700ms, 900ms, 1100ms
+      }
+
+      attemptScroll()
     }
 
-    // Initial scroll on mount or navigation
-    if (hash) {
-      scrollToHash(hash)
-    }
+    // Scroll on mount
+    scrollToHash()
 
     // Listen for hash changes
     const handleHashChange = () => {
-      const newHash = window.location.hash
-      if (newHash) {
-        scrollToHash(newHash)
-      }
+      scrollToHash()
     }
 
     window.addEventListener("hashchange", handleHashChange)

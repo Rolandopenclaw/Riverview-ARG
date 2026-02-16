@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react"
 import Link from "next/link"
 import { cn } from "@/lib/utils"
+import { getStateByAbbreviation } from "@/lib/states-data"
 
 interface PopularCountiesSectionProps {
   stateCode: string
@@ -46,6 +47,11 @@ export function PopularCountiesSection({ stateCode }: PopularCountiesSectionProp
     return null
   }
 
+  // Get state data for sitemap link
+  const stateData = getStateByAbbreviation(stateCode)
+  const stateId = stateData?.id || stateCode.toLowerCase()
+  const sitemapHref = `/site-map#state-${stateId}`
+
   return (
     <section className="py-16 sm:py-20 bg-white">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -80,6 +86,23 @@ export function PopularCountiesSection({ stateCode }: PopularCountiesSectionProp
               </p>
             </Link>
           ))}
+        </div>
+
+        {/* Browse All Counties Button */}
+        <div className="mt-12 text-center">
+          <Link
+            href={sitemapHref}
+            className={cn(
+              "inline-flex items-center gap-2 px-8 py-4",
+              "bg-blue-600 text-white font-semibold rounded-lg",
+              "hover:bg-blue-700 transition-colors duration-200",
+              "shadow-md hover:shadow-xl",
+              "text-decoration-none text-inherit"
+            )}
+          >
+            <span>Browse All Counties</span>
+            <ArrowRight className="w-5 h-5" strokeWidth={2} />
+          </Link>
         </div>
       </div>
     </section>

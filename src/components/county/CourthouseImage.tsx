@@ -36,12 +36,17 @@ interface CourthouseImageProps {
 export function CourthouseImage({
   src,
   alt,
-  countyName,
+  county,
   className = '',
   priority = false
 }: CourthouseImageProps) {
   const [isLoading, setIsLoading] = useState(true)
   const [hasError, setHasError] = useState(false)
+
+  // Extract county name for alt text (remove "County" suffix if present to avoid duplication)
+  const countyName = county.name.replace(/ County$/, '')
+  const defaultAlt = `${countyName} County Courthouse`
+  const imageAlt = alt || defaultAlt
 
   // Generate blur placeholder
   const blurPlaceholder = getPlaceholderForType('courthouse')
@@ -52,7 +57,7 @@ export function CourthouseImage({
       <div className={`relative overflow-hidden rounded-lg ${className}`} style={{ aspectRatio: '16/9', minHeight: '300px' }}>
         <Image
           src="/county-placeholder.webp"
-          alt={`${alt} - Generic courthouse placeholder image`}
+          alt={`${imageAlt} - Generic courthouse placeholder image`}
           fill
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           className="object-cover"
@@ -94,7 +99,7 @@ export function CourthouseImage({
       {/* Optimized Next.js Image with blur-up effect */}
       <Image
         src={src}
-        alt={alt}
+        alt={imageAlt}
         fill
         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         className={`object-cover transition-all duration-500 ease-in-out ${isLoading ? 'opacity-0' : 'opacity-100'}`}

@@ -55,7 +55,7 @@ export default async function StateCountiesPage({ params }: StateCountiesPagePro
   }
 
   // Get all counties for this state
-  const counties = getCountiesByState(state.abbreviation)
+  const counties = getCountiesByState(state.abbreviation) || []
 
   // Louisiana uses "parishes" instead of "counties"
   const isLouisiana = state.name === 'Louisiana'

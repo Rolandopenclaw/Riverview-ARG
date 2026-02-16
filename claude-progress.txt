@@ -914,3 +914,75 @@ The Google Maps embed implementation is **already correct** and does not rely on
 ### Next Steps:
 Continue with remaining 4 features from the backlog.
 
+
+## Session Summary - February 16, 2026 (Feature #29)
+
+### Feature Completed: #29 ✅ PASSING
+
+**Feature #29: Document coordinate-based map approach in code comments** ✅ PASSING
+
+**Implementation:**
+Added comprehensive documentation to GoogleMapsEmbed component explaining:
+1. Coordinate-based location approach vs address search
+2. Why coordinates are used instead of address search
+3. IP-location locking problem and how coordinates solve it
+4. URL construction details with parameter explanations
+5. Zoom level choice (z=15) and rationale
+6. Coordinate data source from county.geography.coordinates
+7. Benefits for out-of-state property research
+
+**Documentation Structure:**
+- Main JSDoc comment block with comprehensive explanation
+- Organized into clear sections with headings
+- Includes real-world examples (Miami-Dade from Texas)
+- Explains technical details (URL parameters, zoom levels)
+- Describes business value (out-of-state research)
+- Inline comments for URL construction with parameter explanations
+
+**Key Sections Added:**
+1. "Coordinate-Based Location Approach" - Main overview
+2. "Why Coordinates Instead of Address Search?" - Problem/solution explanation
+3. "Coordinate Data Source" - Where coordinates come from
+4. "URL Construction Details" - Technical implementation details
+5. "Zoom Level Rationale (z=15)" - Why zoom 15 was chosen
+6. "Benefits for Out-of-State Property Research" - Business value
+
+**Inline Comments:**
+- CRITICAL comment explaining IP-location locking prevention
+- Parameter-by-parameter breakdown of embedUrl
+- Comment on mapsUrl using same coordinate approach
+
+**Verification:**
+✅ Component still works correctly after documentation changes
+✅ No TypeScript errors introduced
+✅ Google Maps iframe displays with correct coordinates
+✅ Verified with browser automation on Travis County page
+✅ Map coordinates: 30.2672,-97.7431 (Austin, TX)
+✅ No console errors related to documentation changes
+✅ Comments are clear, well-structured, and helpful for future developers
+✅ Follows project documentation style (JSDoc format)
+
+**Screenshots:**
+- feature-29-documentation-verification.png - Travis County page with Google Maps embed
+
+**Code Changes:**
+- Modified: src/components/county/GoogleMapsEmbed.tsx
+  - Added 63 lines of comprehensive documentation
+  - Enhanced JSDoc comment with detailed explanation
+  - Added inline comments for URL construction
+
+### Current Progress:
+- **Total Features**: 29
+- **Passing**: 27 (93.1%)
+- **In Progress**: 0
+- **Pending**: 2
+
+### Notes:
+- Feature fully implemented and verified with browser automation
+- Documentation is clear, comprehensive, and well-structured
+- All verification tests passed
+- No blocking issues found
+- Ready for final features
+
+### Next Steps:
+Continue with remaining 2 features from the backlog to reach 100% completion.

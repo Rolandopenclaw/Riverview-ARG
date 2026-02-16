@@ -2,14 +2,10 @@
 
 import { useState } from 'react'
 import { MapPin, ExternalLink } from 'lucide-react'
+import type { CountyData } from '@/lib/counties-data'
 
 interface GoogleMapsEmbedProps {
-  countyName: string
-  courthouseAddress: string
-  coordinates?: {
-    lat: number
-    lng: number
-  }
+  county: CountyData
   className?: string
 }
 
@@ -28,13 +24,15 @@ interface GoogleMapsEmbedProps {
  * - Accessible to screen readers
  */
 export function GoogleMapsEmbed({
-  countyName,
-  courthouseAddress,
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  coordinates,
+  county,
   className = ''
 }: GoogleMapsEmbedProps) {
   const [hasError, setHasError] = useState(false)
+
+  // Extract data from county object
+  const countyName = county.name
+  const courthouseAddress = county.courthouse.address
+  const coordinates = county.geography.coordinates
 
   // Construct Google Maps search query
   const searchQuery = encodeURIComponent(`${countyName} County Courthouse, ${courthouseAddress}`)

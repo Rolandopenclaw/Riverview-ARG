@@ -45,25 +45,31 @@ export function CourthouseImage({
   // Generate blur placeholder
   const blurPlaceholder = getPlaceholderForType('courthouse')
 
-  // If no image source or error occurred, show placeholder with error announcement
+  // If no image source or error occurred, show WebP placeholder with error announcement
   if (!src || hasError) {
     return (
-      <div
-        className={`bg-gradient-to-br from-blue-100 to-blue-200 rounded-lg flex items-center justify-center ${className}`}
-        style={{ minHeight: '300px' }}
-        role="img"
-        aria-label={`${alt} - Image not available`}
-      >
-        <div className="text-center p-8" role="alert" aria-live="polite" aria-atomic="true">
-          <div className="w-20 h-20 mx-auto mb-4 bg-blue-300 rounded-lg flex items-center justify-center">
-            <Building2 className="h-10 w-10 text-blue-600" aria-hidden="true" />
+      <div className={`relative overflow-hidden rounded-lg ${className}`} style={{ aspectRatio: '16/9', minHeight: '300px' }}>
+        <Image
+          src="/county-placeholder.webp"
+          alt={`${alt} - Generic courthouse placeholder image`}
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          className="object-cover"
+          priority={priority}
+          fetchPriority={priority ? 'high' : 'auto'}
+        />
+        {hasError && (
+          <div
+            className="absolute inset-0 flex items-center justify-center bg-black/50"
+            role="alert"
+            aria-live="polite"
+            aria-atomic="true"
+          >
+            <p className="text-white text-sm font-medium px-4 py-2 bg-black/70 rounded">
+              Image unavailable
+            </p>
           </div>
-          <p className="text-blue-700 font-semibold text-lg">{countyName}</p>
-          <p className="text-blue-600 text-sm mt-1">Courthouse Image</p>
-          {hasError && (
-            <p className="text-blue-500 text-xs mt-2">Image unavailable</p>
-          )}
-        </div>
+        )}
       </div>
     )
   }

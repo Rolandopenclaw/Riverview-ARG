@@ -448,3 +448,73 @@ Continue with remaining features from the backlog.
 - All touch targets are easily tappable on touch screens
 - Proper visual feedback on tap with scale animation
 
+
+## Session Summary - February 16, 2026 (Features #15 and #16)
+
+### Features Completed: #15 and #16 ✅ PASSING
+
+**Feature #15: Sitemap state section has temporary highlight on scroll** ✅ PASSING
+
+**Implementation:**
+- Added `highlightedState` state to track which state section should be highlighted
+- Modified scroll effect to apply yellow #F8FF00 background at 20% opacity when navigating to state section
+- Highlight fades smoothly after 1 second using CSS transition (duration-1000)
+- Applied conditional className to state sections: `bg-[#F8FF00]/20` when highlighted
+
+**Verification:**
+- Tested from Travis County page → clicked Counties breadcrumb → scrolled to Texas section ✓
+- Tested from Miami-Dade County page → clicked Counties breadcrumb → scrolled to Florida section ✓
+- Verified highlight appears briefly and fades smoothly
+- Confirmed no console errors during testing
+
+**Screenshots Taken:**
+- feature-15-sitemap-highlight-texas.png - Texas section with highlight
+- feature-15-sitemap-highlight-florida.png - Florida section with highlight
+
+**Feature #16: Mobile simplified breadcrumb design** ✅ PASSING
+
+**Implementation:**
+- Modified Breadcrumbs component to show different layouts based on screen size
+- Desktop (>= 768px): Shows full breadcrumb with all navigation levels
+- Mobile (< 768px): Shows simplified "Home > ... > [Current Page]" format
+- Used `hidden md:flex` for desktop breadcrumb and `flex md:hidden` for mobile breadcrumb
+
+**Verification:**
+- Tested on mobile width (375px) → shows "Home > ... > Travis County" ✓
+- Tested on smaller mobile (320px) → simplified breadcrumb fits within screen ✓
+- Tested on desktop (1280px) → shows full breadcrumb "Home > States > Texas > Counties > Travis County" ✓
+- Verified breadcrumb fits within screen width on mobile
+- Confirmed no console errors during testing
+
+**Screenshots Taken:**
+- feature-16-mobile-breadcrumb-travis.png - Mobile breadcrumb at 375px
+- feature-16-mobile-breadcrumb-320px.png - Mobile breadcrumb at 320px
+- feature-16-desktop-breadcrumb-full.png - Desktop full breadcrumb
+
+### Code Changes:
+**Modified Files:**
+- src/app/site-map/page.tsx
+  - Added highlightedState state management
+  - Applied highlight effect when scrolling to state sections
+  - Added smooth fade transition after 1 second
+
+- src/components/seo/Breadcrumbs.tsx
+  - Split breadcrumb into desktop and mobile versions
+  - Desktop: Full breadcrumb with all levels (hidden on mobile)
+  - Mobile: Simplified "Home > ... > Current" format (hidden on desktop)
+
+### Current Progress:
+- **Total Features**: 29
+- **Passing**: 16 (55.2%)
+- **In Progress**: 0
+- **Pending**: 13
+
+### Next Steps:
+Continue with remaining features from the backlog.
+
+### Notes:
+- Both features fully implemented and verified with browser automation
+- No blocking issues found
+- All verification tests passed
+- Responsive design working correctly across screen sizes
+

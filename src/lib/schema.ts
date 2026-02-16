@@ -747,3 +747,294 @@ export const DEFAULT_HOWTO_STEPS: HowToStep[] = [
     text: 'Once your claim is approved, the government releases your surplus funds. We receive our contingency fee, and you receive the remaining balance.',
   },
 ]
+
+// ============================================================================
+// DATASET SCHEMA FOR COUNTY DATA
+// ============================================================================
+
+/**
+ * Interface for county dataset item
+ */
+interface CountyDatasetItem {
+  name: string
+  state: string
+  population: number
+  courthouse: {
+    address: string
+    city: string
+    zip: string
+    phone: string
+  }
+  deadlines: {
+    taxDeedSurplus: string
+    foreclosureSurplus: string
+    claimWindow: string
+  }
+}
+
+/**
+ * Generate Dataset schema for county-level structured data
+ * This exposes county information (deadlines, courthouse info, population) to search engines and AI systems
+ *
+ * @param counties - Array of county data objects
+ * @param stateCode - State code (e.g., 'fl', 'tx')
+ * @returns Dataset schema object
+ */
+export function generateCountyDatasetSchema(
+  counties: CountyDatasetItem[],
+  stateCode: string
+) {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
+  const stateMetadata = STATE_METADATA[stateCode]
+
+  if (!stateMetadata) {
+    console.warn(`No metadata found for state code: ${stateCode}`)
+    return null
+  }
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    '@id': `${baseUrl}/datasets/${stateCode}-counties#dataset`,
+    name: `${stateMetadata.name} County Surplus Funds Recovery Data`,
+    description: `Comprehensive dataset of counties in ${stateMetadata.name} including surplus funds recovery deadlines, courthouse information, and population data. Used for surplus funds recovery services across ${stateMetadata.name}.`,
+    url: `${baseUrl}/datasets/${stateCode}-counties`,
+    identifier: `${stateCode}-counties-surplus-data`,
+    keywords: [
+      'surplus funds',
+      'tax deed surplus',
+      'foreclosure surplus',
+      'county deadlines',
+      'courthouse information',
+      'population data',
+      stateMetadata.name,
+      'overage funds',
+      'excess proceeds'
+    ],
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+    creator: {
+      '@type': 'Organization',
+      '@id': `${baseUrl}#organization`,
+      name: 'Riverview Assets Recovery',
+      url: baseUrl,
+      telephone: '+1-813-444-4241',
+      email: 'contact@riverviewassetsrecoverygroup.com',
+    },
+    provider: {
+      '@type': 'Organization',
+      '@id': `${baseUrl}#organization`,
+      name: 'Riverview Assets Recovery',
+      url: baseUrl,
+    },
+    publisher: {
+      '@type': 'Organization',
+      '@id': `${baseUrl}#organization`,
+      name: 'Riverview Assets Recovery',
+      url: baseUrl,
+    },
+    temporalCoverage: `2024/2025`,
+    spatialCoverage: {
+      '@type': 'Place',
+      name: stateMetadata.name,
+      geo: {
+        '@type': 'GeoShape',
+        box: `SW: ${getStateCenterLat(stateCode) - 2},${getStateCenterLng(stateCode) - 2} NE: ${getStateCenterLat(stateCode) + 2},${getStateCenterLng(stateCode) + 2}`,
+      },
+    },
+    distribution: [
+      {
+        '@type': 'DataDownload',
+        name: `${stateMetadata.name} County Data JSON`,
+        description: `Download comprehensive county data for ${stateMetadata.name} including deadlines, courthouse information, and population statistics.`,
+        encodingFormat: 'application/json',
+        contentUrl: `${baseUrl}/api/datasets/${stateCode}-counties.json`,
+        contentSize: `${JSON.stringify(counties).length} bytes`,
+      },
+    ],
+    variableMeasured: [
+      {
+        '@type': 'PropertyValue',
+        name: 'population',
+        description: 'County population count',
+        propertyType: 'Integer',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'taxDeedSurplusDeadline',
+        description: 'Tax deed surplus claim deadline',
+        propertyType: 'Text',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'foreclosureSurplusDeadline',
+        description: 'Foreclosure surplus claim deadline',
+        propertyType: 'Text',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'claimWindow',
+        description: 'General claim window period',
+        propertyType: 'Text',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'courthouseAddress',
+        description: 'Courthouse street address',
+        propertyType: 'Text',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'courthousePhone',
+        description: 'Courthouse contact phone number',
+        propertyType: 'Text',
+      },
+    ],
+    about: {
+      '@type': 'Thing',
+      name: 'Surplus Funds Recovery',
+      description: 'Legal process for recovering excess funds from property tax deed sales and foreclosure auctions',
+    },
+    includedInDataCatalog: {
+      '@type': 'DataCatalog',
+      name: 'Riverview Assets Recovery County Data Catalog',
+      url: `${baseUrl}/datasets`,
+      dataset: Object.keys(STATE_METADATA).map(code => ({
+        '@type': 'Dataset',
+        name: `${STATE_METADATA[code].name} County Data`,
+        url: `${baseUrl}/datasets/${code}-counties`,
+      })),
+    },
+  }
+}
+
+/**
+ * Generate national dataset schema containing all states
+ *
+ * @returns National dataset schema object
+ */
+export function generateNationalDatasetSchema() {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    '@id': `${baseUrl}/datasets/national-counties#dataset`,
+    name: 'National County Surplus Funds Recovery Data',
+    description: 'Comprehensive dataset of counties across 12 states including surplus funds recovery deadlines, courthouse information, and population data. Covers Florida, Texas, Georgia, Alabama, North Carolina, South Carolina, Tennessee, Louisiana, Virginia, Ohio, California, and Colorado.',
+    url: `${baseUrl}/datasets/national-counties`,
+    identifier: 'national-counties-surplus-data',
+    keywords: [
+      'surplus funds',
+      'tax deed surplus',
+      'foreclosure surplus',
+      'county deadlines',
+      'courthouse information',
+      'population data',
+      'national',
+      'nationwide',
+      'multi-state',
+      'overage funds',
+      'excess proceeds',
+      'Florida',
+      'Texas',
+      'Georgia',
+      'Alabama',
+      'North Carolina',
+      'South Carolina',
+      'Tennessee',
+      'Louisiana',
+      'Virginia',
+      'Ohio',
+      'California',
+      'Colorado',
+    ],
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+    creator: {
+      '@type': 'Organization',
+      '@id': `${baseUrl}#organization`,
+      name: 'Riverview Assets Recovery',
+      url: baseUrl,
+      telephone: '+1-813-444-4241',
+      email: 'contact@riverviewassetsrecoverygroup.com',
+    },
+    provider: {
+      '@type': 'Organization',
+      '@id': `${baseUrl}#organization`,
+      name: 'Riverview Assets Recovery',
+      url: baseUrl,
+    },
+    publisher: {
+      '@type': 'Organization',
+      '@id': `${baseUrl}#organization`,
+      name: 'Riverview Assets Recovery',
+      url: baseUrl,
+    },
+    temporalCoverage: '2024/2025',
+    spatialCoverage: {
+      '@type': 'Place',
+      name: 'United States (12 States)',
+      geo: {
+        '@type': 'GeoShape',
+        box: 'SW: 25.0,-125.0 NE: 42.0,-75.0',
+      },
+    },
+    distribution: [
+      {
+        '@type': 'DataDownload',
+        name: 'National County Data JSON',
+        description: 'Download comprehensive county data for all 12 states including deadlines, courthouse information, and population statistics.',
+        encodingFormat: 'application/json',
+        contentUrl: `${baseUrl}/api/datasets/national-counties.json`,
+        contentSize: '2.5 MB',
+      },
+    ],
+    variableMeasured: [
+      {
+        '@type': 'PropertyValue',
+        name: 'population',
+        description: 'County population count',
+        propertyType: 'Integer',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'taxDeedSurplusDeadline',
+        description: 'Tax deed surplus claim deadline',
+        propertyType: 'Text',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'foreclosureSurplusDeadline',
+        description: 'Foreclosure surplus claim deadline',
+        propertyType: 'Text',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'claimWindow',
+        description: 'General claim window period',
+        propertyType: 'Text',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'courthouseAddress',
+        description: 'Courthouse street address',
+        propertyType: 'Text',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'courthousePhone',
+        description: 'Courthouse contact phone number',
+        propertyType: 'Text',
+      },
+    ],
+    about: {
+      '@type': 'Thing',
+      name: 'Surplus Funds Recovery',
+      description: 'Legal process for recovering excess funds from property tax deed sales and foreclosure auctions',
+    },
+    includedInDataCatalog: {
+      '@type': 'DataCatalog',
+      name: 'Riverview Assets Recovery County Data Catalog',
+      url: `${baseUrl}/datasets`,
+    },
+  }
+}

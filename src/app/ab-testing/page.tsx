@@ -49,9 +49,10 @@ export default function ABTestingPage() {
 
         {/* Hero CTA Test */}
         <section className="mb-16">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Test 1: Hero CTA Text</h2>
           <Card>
             <CardHeader>
-              <CardTitle>Test 1: Hero CTA Text</CardTitle>
+              <CardTitle className="sr-only">Test 1: Hero CTA Text</CardTitle>
               <CardDescription>
                 Testing different CTA button text to see which gets more clicks.
                 Variants: "Find Your State" vs "Check Your Eligibility" vs "Start Recovery Now"
@@ -75,9 +76,10 @@ export default function ABTestingPage() {
 
         {/* Simple Component Test */}
         <section className="mb-16">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Test 2: Card Layout Variants</h2>
           <Card>
             <CardHeader>
-              <CardTitle>Test 2: Card Layout Variants</CardTitle>
+              <CardTitle className="sr-only">Test 2: Card Layout Variants</CardTitle>
               <CardDescription>
                 Testing different card layouts with different visual styles.
               </CardDescription>

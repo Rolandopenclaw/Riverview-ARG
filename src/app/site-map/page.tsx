@@ -255,6 +255,7 @@ export default function SitemapPage() {
               </div>
             ) : (
               <div className="space-y-8">
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">States by Region</h2>
                 {filteredStatesByRegion.map(({ region, states }) => (
                   <div key={region}>
                     <h3 className="text-xl font-semibold text-gray-900 mb-4">{region} Region</h3>

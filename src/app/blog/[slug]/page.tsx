@@ -142,9 +142,9 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
 
         {/* Call to Action */}
         <div className="mt-16 p-8 bg-blue-50 rounded-lg">
-          <h3 className="text-2xl font-bold text-blue-900 mb-4">
+          <h2 className="text-2xl font-bold text-blue-900 mb-4">
             Think You May Be Owed Surplus Funds?
-          </h3>
+          </h2>
           <p className="text-blue-800 mb-6">
             Don{"'"}t wait - strict deadlines apply. Get a free eligibility check to see if you have
             unclaimed surplus funds from a tax deed sale or foreclosure auction.

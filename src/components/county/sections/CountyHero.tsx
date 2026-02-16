@@ -2,12 +2,17 @@ import { MapPin, Users } from "lucide-react"
 import Link from "next/link"
 import { CountyData } from "@/lib/counties-data"
 import { Button } from "@/components/ui/button"
+import { getStateByAbbreviation } from "@/lib/states-data"
 
 interface CountyHeroProps {
   county: CountyData
 }
 
 export function CountyHero({ county }: CountyHeroProps) {
+  // Get state data for linking
+  const stateData = getStateByAbbreviation(county.stateCode)
+  const stateSlug = stateData?.slug || county.state.toLowerCase().replace(/\s+/g, '-')
+
   // Dynamic state label: "{State} Asset Recovery"
   const stateLabel = `${county.state} Asset Recovery`
 
@@ -59,7 +64,7 @@ export function CountyHero({ county }: CountyHeroProps) {
             </div>
           </div>
 
-          {/* CTA Buttons - Design Addition (2 buttons) */}
+          {/* CTA Buttons - Design Addition (3 buttons) */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button
               asChild
@@ -68,6 +73,20 @@ export function CountyHero({ county }: CountyHeroProps) {
             >
               <Link href="/eligibility-checker">
                 Check Your Eligibility
+                <svg className="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </Link>
+            </Button>
+
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="w-full sm:w-auto bg-transparent border-white/30 text-white hover:bg-[#F8FF00] hover:text-[#001A33] hover:border-[#F8FF00] transition-all duration-200 text-base font-semibold"
+            >
+              <Link href={`/states/${stateSlug}`}>
+                {stateLabel}
                 <svg className="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>

@@ -66,7 +66,7 @@ export default async function StateCountiesPage({ params }: StateCountiesPagePro
 
   return (
     <>
-      <Breadcrumbs breadcrumbs={breadcrumbs} />
+      <Breadcrumbs items={breadcrumbs} />
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white">

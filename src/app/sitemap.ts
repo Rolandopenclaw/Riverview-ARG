@@ -16,6 +16,7 @@
 import { MetadataRoute } from 'next'
 import { getSupportedStateCodes, STATE_METADATA } from '@/lib/subdomain'
 import { getAllCounties } from '@/lib/counties-db'
+import { getAllBlogPosts } from '@/lib/blog'
 
 // Define all site paths
 const MAIN_DOMAIN_PATHS = [
@@ -73,8 +74,28 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Fallback: continue with main domain URLs only
   }
 
-  // 3. Blog posts (main domain) - TODO: Add dynamic blog post fetching
-  // For now, we'll add the main blog page only
+  // 3. Feature #14: Dynamically fetch all published blog posts
+  try {
+    const blogPosts = getAllBlogPosts()
+
+    // Add published blog post URLs to sitemap
+    for (const post of blogPosts) {
+      if (post.published) {
+        const publishDate = new Date(post.publishDate)
+        sitemapEntries.push({
+          url: `${baseUrl}/blog/${post.slug}`,
+          lastModified: publishDate,
+          changeFrequency: 'monthly',
+          priority: 0.7,
+        })
+      }
+    }
+
+    console.log(`[Sitemap] Added ${blogPosts.filter(p => p.published).length} published blog posts`)
+  } catch (error) {
+    console.error('[Sitemap] Error fetching blog posts:', error)
+    // Fallback: continue with other URLs only
+  }
 
   return sitemapEntries
 }

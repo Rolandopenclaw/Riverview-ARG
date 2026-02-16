@@ -35,11 +35,14 @@ export function CountyHero({ county }: CountyHeroProps) {
 
       <div className="relative z-10 mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
-          {/* Badge */}
-          <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-6 text-sm font-medium text-white">
+          {/* Badge - Clickable link to state page */}
+          <Link
+            href={`/states/${stateSlug}`}
+            className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-6 text-sm font-medium text-white hover:bg-white/20 transition-colors"
+          >
             <MapPin className="w-4 h-4" strokeWidth={2} />
             <span>{stateLabel}</span>
-          </div>
+          </Link>
 
           {/* Title */}
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight tracking-tight mb-6 font-serif">
@@ -64,7 +67,7 @@ export function CountyHero({ county }: CountyHeroProps) {
             </div>
           </div>
 
-          {/* CTA Buttons - Design Addition (3 buttons) */}
+          {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4">
             <Button
               asChild
@@ -73,20 +76,6 @@ export function CountyHero({ county }: CountyHeroProps) {
             >
               <Link href="/eligibility-checker" className="min-h-[44px]">
                 Check Your Eligibility
-                <svg className="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                </svg>
-              </Link>
-            </Button>
-
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="w-full sm:w-auto min-h-[44px] bg-transparent border-white/30 text-white hover:bg-[#F8FF00] hover:text-[#001A33] hover:border-[#F8FF00] transition-all duration-200 ease-in-out text-base sm:text-lg font-semibold"
-            >
-              <Link href={`/states/${stateSlug}`} className="min-h-[44px]">
-                {stateLabel}
                 <svg className="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>

@@ -49,7 +49,8 @@ export function Breadcrumbs({ items, className = "" }: BreadcrumbsProps) {
       />
 
       <nav aria-label="Breadcrumb" className={`py-5 sm:py-6 ${className}`}>
-        <ol className="flex items-center gap-2 text-sm">
+        {/* Desktop: Full breadcrumb */}
+        <ol className="hidden md:flex items-center gap-2 text-sm">
           {items.map((item, index) => (
             <li key={index} className="flex items-center">
               {index > 0 && (
@@ -70,6 +71,33 @@ export function Breadcrumbs({ items, className = "" }: BreadcrumbsProps) {
               )}
             </li>
           ))}
+        </ol>
+
+        {/* Mobile: Simplified breadcrumb (Home > ... > Current) */}
+        <ol className="flex md:hidden items-center gap-2 text-sm">
+          {/* First item: Home */}
+          <li className="flex items-center">
+            <Link
+              href={items[0].href}
+              className="text-[#001A33] hover:text-[#001A33] hover:font-semibold font-medium transition-colors duration-200 min-h-[44px] min-w-[44px] inline-flex items-center justify-center px-2 py-1"
+            >
+              {items[0].name}
+            </Link>
+          </li>
+
+          {/* Ellipsis for middle items */}
+          <li className="flex items-center">
+            <ChevronRight className="h-4 w-4 text-gray-400 mx-2" aria-hidden="true" />
+            <span className="text-gray-600 font-medium">...</span>
+          </li>
+
+          {/* Last item: Current page */}
+          <li className="flex items-center">
+            <ChevronRight className="h-4 w-4 text-gray-400 mx-2" aria-hidden="true" />
+            <span className="text-gray-600 font-medium min-h-[44px] min-w-[44px] inline-flex items-center justify-center px-2" aria-current="page">
+              {items[items.length - 1].name}
+            </span>
+          </li>
         </ol>
       </nav>
     </>

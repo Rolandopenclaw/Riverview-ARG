@@ -749,6 +749,198 @@ export const DEFAULT_HOWTO_STEPS: HowToStep[] = [
 ]
 
 // ============================================================================
+// VIDEOOBJECT SCHEMA
+// ============================================================================
+
+/**
+ * Interface for video data
+ */
+export interface VideoData {
+  name: string
+  description: string
+  thumbnailUrl: string
+  uploadDate: string
+  duration: string // ISO 8601 duration format (e.g., "PT5M30S" = 5 minutes 30 seconds)
+  transcriptUrl?: string
+  contentUrl?: string
+  embedUrl?: string
+  publication?: {
+    name: string
+    publisherUrl: string
+  }
+  expires?: string
+}
+
+/**
+ * Generate VideoObject schema for video content
+ * This enables video rich snippets in search results with thumbnails, duration, and descriptions
+ *
+ * @param video - Video data object
+ * @param videoPageUrl - URL of the page where the video is hosted
+ * @returns VideoObject schema object
+ */
+export function generateVideoObjectSchema(video: VideoData, videoPageUrl: string) {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    '@id': `${videoPageUrl}#video`,
+    name: video.name,
+    description: video.description,
+    thumbnailUrl: [
+      video.thumbnailUrl,
+      // Include multiple sizes for better compatibility
+      video.thumbnailUrl.replace('.jpg', '_large.jpg'),
+      video.thumbnailUrl.replace('.jpg', '_small.jpg'),
+    ].filter((url, index, arr) => arr.indexOf(url) === index), // Deduplicate
+    uploadDate: video.uploadDate,
+    duration: video.duration,
+    ...(video.transcriptUrl && {
+      transcript: video.transcriptUrl,
+    }),
+    ...(video.contentUrl && {
+      contentUrl: video.contentUrl,
+    }),
+    ...(video.embedUrl && {
+      embedUrl: video.embedUrl,
+    }),
+    ...(video.publication && {
+      publication: {
+        '@type': 'BroadcastEvent',
+        name: video.publication.name,
+        isLiveBroadcast: false,
+        startDate: video.uploadDate,
+        ...(video.publication.publisherUrl && {
+          url: video.publication.publisherUrl,
+        }),
+      },
+    }),
+    ...(video.expires && {
+      expires: video.expires,
+    }),
+    url: videoPageUrl,
+    publisher: {
+      '@type': 'Organization',
+      '@id': `${baseUrl}#organization`,
+      name: 'Riverview Assets Recovery',
+      logo: {
+        '@type': 'ImageObject',
+        url: `${baseUrl}/images/favicon.webp`,
+      },
+    },
+    author: {
+      '@type': 'Organization',
+      '@id': `${baseUrl}#organization`,
+      name: 'Riverview Assets Recovery',
+    },
+    about: {
+      '@type': 'Thing',
+      name: 'Surplus Funds Recovery',
+      description: 'Legal process for recovering excess funds from property tax deed sales and foreclosure auctions',
+    },
+    keywords: [
+      'surplus funds recovery',
+      'tax deed surplus',
+      'foreclosure surplus',
+      'overage funds',
+      'excess proceeds',
+      'legal tutorial',
+      'financial education',
+      'property rights',
+    ],
+    interactivityType: 'active',
+    potentialAction: {
+      '@type': 'SeekToAction',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: `${videoPageUrl}?t={seek_to_second_number}`,
+      },
+      startOffset: {
+        '@type': 'PropertyValue',
+        name: 'startOffset',
+        valueRequired: true,
+        defaultValue: 0,
+      },
+      endOffset: {
+        '@type': 'PropertyValue',
+        name: 'endOffset',
+        valueRequired: false,
+      },
+    },
+    regionsAllowed: 'US',
+    requiresSubscription: false,
+    inLanguage: 'en',
+  }
+}
+
+/**
+ * Helper function to convert minutes to ISO 8601 duration format
+ * Example: 5 minutes 30 seconds -> "PT5M30S"
+ *
+ * @param minutes - Duration in minutes (can be decimal, e.g., 5.5)
+ * @returns ISO 8601 duration string
+ */
+export function minutesToISO8601Duration(minutes: number): string {
+  const totalSeconds = Math.floor(minutes * 60)
+  const hours = Math.floor(totalSeconds / 3600)
+  const remainingMinutes = Math.floor((totalSeconds % 3600) / 60)
+  const seconds = totalSeconds % 60
+
+  let duration = 'PT'
+  if (hours > 0) {
+    duration += `${hours}H`
+  }
+  if (remainingMinutes > 0) {
+    duration += `${remainingMinutes}M`
+  }
+  if (seconds > 0 || (hours === 0 && remainingMinutes === 0)) {
+    duration += `${seconds}S`
+  }
+
+  return duration
+}
+
+/**
+ * Generate VideoObject schema for tutorial videos
+ * Specialized helper for educational/tutorial video content
+ *
+ * @param video - Video data object
+ * @param videoPageUrl - URL of the page where the video is hosted
+ * @param learningResourceType - Type of learning resource (e.g., "Tutorial", "Explanation", "Webinar")
+ * @returns VideoObject schema with educational properties
+ */
+export function generateEducationalVideoSchema(
+  video: VideoData,
+  videoPageUrl: string,
+  learningResourceType: 'Tutorial' | 'Explanation' | 'Webinar' | 'CaseStudy' | 'FAQ'
+) {
+  const baseSchema = generateVideoObjectSchema(video, videoPageUrl)
+
+  return {
+    ...baseSchema,
+    educationalLevel: 'Beginner',
+    learningResourceType,
+    teaches: [
+      'How to identify surplus funds eligibility',
+      'Surplus funds recovery process',
+      'Required documentation for claims',
+      'Deadline requirements by state',
+      'Understanding tax deed sales',
+      'Understanding foreclosure surplus',
+    ],
+    educationalUse: 'tutorial',
+    accessibilityFeature: [
+      'transcript',
+      'publicSubtitles',
+      ...(video.transcriptUrl ? ['transcript'] : []),
+    ],
+    accessibilityAPI: 'ARIA',
+    accessibilitySummary: 'Video includes closed captions and transcript for accessibility compliance',
+  }
+}
+
+// ============================================================================
 // DATASET SCHEMA FOR COUNTY DATA
 // ============================================================================
 

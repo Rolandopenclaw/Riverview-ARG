@@ -17,6 +17,22 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
         disallow: ['/_next/', '/api/', '/src/', '/node_modules/', '*.json'],
       },
+      // AI Crawler Directives
+      {
+        userAgent: 'GPTBot',
+        allow: ['/llm.txt'],
+        disallow: ['/api/', '/_next/'],
+      },
+      {
+        userAgent: 'Google-Extended',
+        allow: ['/llm.txt'],
+        disallow: ['/api/', '/_next/'],
+      },
+      {
+        userAgent: 'CCBot',
+        allow: ['/llm.txt'],
+        disallow: ['/api/', '/_next/'],
+      },
     ],
     sitemap: `${baseUrl}/sitemap.xml`,
   }
@@ -35,6 +51,22 @@ export function generateStateSubdomainRobots(stateCode: string, stateSlug: strin
         userAgent: '*',
         allow: '/',
         disallow: ['/_next/', '/api/', '/src/', '/node_modules/', '*.json'],
+      },
+      // AI Crawler Directives
+      {
+        userAgent: 'GPTBot',
+        allow: ['/llm.txt'],
+        disallow: ['/api/', '/_next/'],
+      },
+      {
+        userAgent: 'Google-Extended',
+        allow: ['/llm.txt'],
+        disallow: ['/api/', '/_next/'],
+      },
+      {
+        userAgent: 'CCBot',
+        allow: ['/llm.txt'],
+        disallow: ['/api/', '/_next/'],
       },
     ],
     sitemap: `${subdomainUrl}/sitemap.xml`,

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#001A33"/>
+
+  <!-- Yellow accent shape -->
+  <circle cx="1000" cy="315" r="200" fill="#F8FF00" opacity="0.1"/>
+
+  <!-- Content container -->
+  <g transform="translate(100, 250)">
+    <!-- Title -->
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#FFFFFF">
+      Riverview Assets Recovery
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="70" font-family="Arial, sans-serif" font-size="48" fill="#F8FF00">
+      News & Updates
+    </text>
+
+    <!-- Description -->
+    <text x="0" y="140" font-family="Arial, sans-serif" font-size="28" fill="#6B7280">
+      Latest insights on surplus funds recovery
+    </text>
+  </g>
+
+  <!-- Website URL -->
+  <text x="100" y="580" font-family="Arial, sans-serif" font-size="20" fill="#6B7280">
+    riverviewassetsrecoverygroup.com
+  </text>
+</svg>

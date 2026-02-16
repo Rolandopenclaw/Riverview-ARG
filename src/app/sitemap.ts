@@ -1,6 +1,11 @@
 /**
  * Dynamic Sitemap Generation for Multi-Domain Setup
  *
+ * Feature #11: Updated to dynamically include ALL counties from database
+ * - Fetches counties from PostgreSQL database
+ * - Includes all 12 target states: FL, TX, GA, AL, NC, TN, CA, CO, LA, VA, SC, MS
+ * - Replaces static county list with dynamic database queries
+ *
  * This file generates sitemaps for:
  * 1. Main domain (riverviewassetsrecoverygroup.com)
  * 2. State subdomains (florida.*, texas.*, etc.)
@@ -10,6 +15,7 @@
 
 import { MetadataRoute } from 'next'
 import { getSupportedStateCodes, STATE_METADATA } from '@/lib/subdomain'
+import { getAllCounties } from '@/lib/counties-db'
 
 // Define all site paths
 const MAIN_DOMAIN_PATHS = [
@@ -29,17 +35,7 @@ const MAIN_DOMAIN_PATHS = [
   { path: '/terms', priority: 0.3, changeFreq: 'yearly' },
 ]
 
-// Florida counties (main domain)
-const FLORIDA_COUNTIES = [
-  'alachua', 'brevard', 'broward', 'clay', 'collier', 'duval', 'escambia',
-  'flagler', 'gilchrist', 'hendry', 'highlands', 'hillsborough', 'jackson',
-  'lake', 'lee', 'leon', 'manatee', 'marion', 'miami-dade', 'monroe',
-  'okaloosa', 'orange', 'osceola', 'palm-beach', 'pasco', 'pinellas',
-  'polk', 'santa-rosa', 'sarasota', 'seminole', 'st-johns', 'st-lucie',
-  'volusia', 'washington'
-]
-
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://riverviewassetsrecoverygroup.com'
   const lastModified = new Date()
   const sitemapEntries: MetadataRoute.Sitemap = []
@@ -54,14 +50,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   }
 
-  // 2. Florida county pages (main domain)
-  for (const county of FLORIDA_COUNTIES) {
-    sitemapEntries.push({
-      url: `${baseUrl}/counties/${county}`,
-      lastModified,
-      changeFrequency: 'monthly',
-      priority: 0.9,
-    })
+  // 2. Feature #11: Dynamically fetch ALL counties from database
+  // This includes all 12 target states: FL, TX, GA, AL, NC, TN, CA, CO, LA, VA, SC, MS
+  try {
+    const allCounties = await getAllCounties()
+
+    // Add county pages to sitemap
+    // URL structure: /states/{stateSlug}/counties/{countySlug}
+    for (const county of allCounties) {
+      const stateSlug = STATE_METADATA[county.stateCode]?.slug || county.stateCode.toLowerCase()
+      sitemapEntries.push({
+        url: `${baseUrl}/states/${stateSlug}/counties/${county.slug}`,
+        lastModified,
+        changeFrequency: 'monthly',
+        priority: 0.9,
+      })
+    }
+
+    console.log(`[Sitemap] Added ${allCounties.length} counties from database`)
+  } catch (error) {
+    console.error('[Sitemap] Error fetching counties from database:', error)
+    // Fallback: continue with main domain URLs only
   }
 
   // 3. Blog posts (main domain) - TODO: Add dynamic blog post fetching

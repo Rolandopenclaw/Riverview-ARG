@@ -1,2 +1,0 @@
-[POST] http://localhost:3001/monitoring?o=0&p=0 => [401] Unauthorized
-[POST] http://localhost:3001/monitoring?o=0&p=0 => [401] Unauthorized

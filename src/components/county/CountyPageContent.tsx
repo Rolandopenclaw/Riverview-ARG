@@ -2,6 +2,7 @@ import { generateCountyLocalBusinessSchema } from "@/lib/schema"
 import { Breadcrumbs } from "@/components/seo"
 import { CountyPageWithSidebar, MobileFloatingCTA } from "@/components/county"
 import { CountyData } from "@/lib/counties-data"
+import { getStateByAbbreviation } from "@/lib/states-data"
 
 // New section components
 import { CountyHero } from "./sections/CountyHero"
@@ -30,6 +31,10 @@ interface CountyPageTemplateProps {
 export function CountyPageContent({ county, statePath }: CountyPageTemplateProps) {
   const countySchema = generateCountyLocalBusinessSchema(county.stateCode.toLowerCase(), county.name)
 
+  // Get the state data to find the state ID for sitemap scrolling
+  const stateData = getStateByAbbreviation(county.stateCode)
+  const stateId = stateData?.id || county.stateCode.toLowerCase()
+
   return (
     <>
       {/* Schema Markup */}
@@ -39,13 +44,13 @@ export function CountyPageContent({ county, statePath }: CountyPageTemplateProps
       />
 
       <div className="min-h-screen bg-white">
-        {/* Breadcrumbs Navigation */}
+        {/* Breadcrumbs Navigation - Click "Counties" to navigate to sitemap and scroll to state section */}
         <div className="bg-white border-b border-slate-200">
           <div className="mx-auto px-4 lg:px-6 xl:px-8">
             <Breadcrumbs items={[
               { name: "Home", href: "/" },
-              { name: "Counties", href: "/counties" },
-              { name: county.name, href: `/counties/${county.slug}`, current: true }
+              { name: "Counties", href: `/site-map#state-${stateId}` },
+              { name: county.name, href: `/states/${county.stateCode.toLowerCase()}/counties/${county.slug}`, current: true }
             ]} />
           </div>
         </div>

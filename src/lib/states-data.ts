@@ -455,6 +455,10 @@ export function getStateBySlug(slug: string): StateData | undefined {
   return statesData.find(state => state.slug === slug)
 }
 
+export function getStateByAbbreviation(abbreviation: string): StateData | undefined {
+  return statesData.find(state => state.abbreviation === abbreviation)
+}
+
 export function getStatesBySearch(query: string): StateData[] {
   if (!query.trim()) {
     return statesData

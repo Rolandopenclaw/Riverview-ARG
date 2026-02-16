@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useMemo } from "react"
+import { useState, useMemo, useEffect } from "react"
 import Link from "next/link"
 import { Search, ChevronRight, Home, FileText, HelpCircle, Shield, Scale } from "lucide-react"
 import { statesData } from "@/lib/states-data"
@@ -59,6 +59,35 @@ const servicePages = [
 export default function SitemapPage() {
   const [searchQuery, setSearchQuery] = useState("")
   const [expandedSections, setExpandedSections] = useState<Set<string>>(new Set(["main", "states"]))
+
+  // Handle hash-based scrolling to specific state sections
+  useEffect(() => {
+    // Check if we have a hash in the URL (e.g., #state-texas, #state-florida)
+    const hash = window.location.hash
+    if (hash && hash.startsWith("#state-")) {
+      const stateId = hash.replace("#state-", "")
+
+      // Expand the states section if not already expanded
+      setExpandedSections(prev => new Set([...prev, "states"]))
+
+      // Wait for the section to expand, then scroll
+      setTimeout(() => {
+        const element = document.getElementById(hash.substring(1)) // Remove # for getElementById
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth", block: "start" })
+        }
+      }, 100)
+    } else if (hash === "#states") {
+      // Scroll to the states section
+      setExpandedSections(prev => new Set([...prev, "states"]))
+      setTimeout(() => {
+        const element = document.getElementById("states")
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth", block: "start" })
+        }
+      }, 100)
+    }
+  }, [])
 
   // Filter states and counties based on search
   const filteredStates = useMemo(() => {
@@ -208,7 +237,7 @@ export default function SitemapPage() {
                           : counties.slice(0, 10) // Show first 10 counties by default
 
                         return (
-                          <div key={state.id} className="bg-white rounded-lg border border-gray-200 p-6">
+                          <div key={state.id} id={`state-${state.id}`} className="bg-white rounded-lg border border-gray-200 p-6 scroll-mt-8">
                             <Link
                               href={`/states/${state.slug}`}
                               className="flex items-center justify-between group"

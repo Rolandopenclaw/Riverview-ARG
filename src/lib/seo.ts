@@ -67,18 +67,12 @@ export function generateSEO({
       siteName: "Riverview Assets Recovery",
       images: [
         {
-          url: type === "article" 
+          url: type === "article"
             ? `${baseUrl}/images/blog-og-image.jpg`
             : `${baseUrl}/images/og-image.jpg`,
           width: 1200,
           height: 630,
           alt: title,
-        },
-        {
-          url: `${baseUrl}/images/favicon.webp`,
-          width: 32,
-          height: 32,
-          alt: "Riverview Assets Recovery Logo",
         },
       ],
       ...(type === "article" && {

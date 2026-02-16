@@ -10,6 +10,7 @@ export const metadata: Metadata = generateSEO({
   title: "Surplus Funds Recovery Blog - Expert Insights & National Property News",
   description: "Expert insights on surplus funds recovery, foreclosure laws, tax deed sales, and property auction news. Learn from our experienced team of recovery specialists.",
   path: "/blog",
+  type: "article",
   keywords: [
     "surplus funds blog",
     "foreclosure news",

@@ -91,6 +91,11 @@ export function middleware(request: NextRequest) {
   const url = request.nextUrl.clone()
   const hostname = request.headers.get('host') || ''
 
+  // Allow sitemap and robots.txt to pass through without middleware processing
+  if (url.pathname === '/sitemap.xml' || url.pathname === '/robots.txt') {
+    return NextResponse.next()
+  }
+
   // If subdomain routing is disabled, just continue
   if (!ENABLE_SUBDOMAIN_ROUTING) {
     return NextResponse.next()
@@ -150,9 +155,7 @@ export const config = {
      * - _next/image (image optimization files)
      * - favicon.ico (favicon file)
      * - public folder files
-     * - sitemap.xml (sitemap file)
-     * - robots.txt (robots file)
      */
-    '/((?!_next/static|_next/image|favicon.ico|sitemap.xml|robots.txt|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)',
+    '/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)',
   ],
 }

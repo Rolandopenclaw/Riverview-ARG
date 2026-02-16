@@ -169,6 +169,79 @@ export function generateArticleSchema({
   }
 }
 
+/**
+ * Generate BreadcrumbList schema for blog posts
+ * Feature #20: Implement Article Breadcrumb Schema
+ *
+ * @param options - Breadcrumb options
+ * @returns BreadcrumbList schema object
+ */
+export function generateBreadcrumbSchema({
+  blogTitle,
+  blogUrl,
+  category,
+  categoryUrl,
+  articleTitle,
+  articleUrl
+}: {
+  blogTitle: string
+  blogUrl: string
+  category?: string
+  categoryUrl?: string
+  articleTitle: string
+  articleUrl: string
+}) {
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://riverviewassetsrecoverygroup.com"
+
+  // Build breadcrumb items
+  const breadcrumbList = [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: baseUrl
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: blogTitle,
+      item: `${baseUrl}${blogUrl}`
+    }
+  ]
+
+  // Add category if provided
+  if (category && categoryUrl) {
+    breadcrumbList.push({
+      "@type": "ListItem",
+      position: 3,
+      name: category,
+      item: `${baseUrl}${categoryUrl}`
+    })
+
+    // Add article
+    breadcrumbList.push({
+      "@type": "ListItem",
+      position: 4,
+      name: articleTitle,
+      item: `${baseUrl}${articleUrl}`
+    })
+  } else {
+    // Add article directly after blog
+    breadcrumbList.push({
+      "@type": "ListItem",
+      position: 3,
+      name: articleTitle,
+      item: `${baseUrl}${articleUrl}`
+    })
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: breadcrumbList
+  }
+}
+
 export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",

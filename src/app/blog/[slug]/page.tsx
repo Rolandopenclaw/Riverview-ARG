@@ -4,7 +4,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { ReadingTime } from "@/components/ui/reading-time"
 import { ArrowLeft, Phone, Calendar } from "lucide-react"
-import { generateSEO, generateArticleSchema } from "@/lib/seo"
+import { generateSEO, generateArticleSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { getBlogPostBySlug, getAllBlogPosts } from "@/lib/blog"
 import { formatMarkdownContent, generateTableOfContents } from "@/lib/markdown"
 import { BlogLayout } from "@/components/blog/blog-layout"
@@ -74,12 +74,26 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
     readTime: post.readTime
   })
 
+  // Feature #20: Generate breadcrumb schema for blog posts
+  const breadcrumbSchema = generateBreadcrumbSchema({
+    blogTitle: "Blog",
+    blogUrl: "/blog",
+    category: post.category,
+    categoryUrl: post.category ? `/blog/category/${post.category.toLowerCase().replace(/\s+/g, '-')}` : undefined,
+    articleTitle: post.title,
+    articleUrl: `/blog/${params.slug}`
+  })
+
   return (
     <>
       {/* JSON-LD Schema */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
       {/* Header Navigation */}

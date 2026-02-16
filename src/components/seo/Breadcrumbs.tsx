@@ -57,13 +57,13 @@ export function Breadcrumbs({ items, className = "" }: BreadcrumbsProps) {
               )}
 
               {item.current ? (
-                <span className="text-gray-700 font-medium" aria-current="page">
+                <span className="text-gray-600 font-medium" aria-current="page">
                   {item.name}
                 </span>
               ) : (
                 <Link
                   href={item.href}
-                  className="text-primary hover:text-[#001A33] hover:font-semibold font-medium transition-colors"
+                  className="text-[#001A33] hover:text-[#001A33] hover:font-semibold font-medium transition-colors duration-200"
                 >
                   {item.name}
                 </Link>

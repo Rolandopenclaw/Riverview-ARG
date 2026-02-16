@@ -659,3 +659,89 @@ Continue with remaining features from the backlog.
 ### Next Steps:
 Continue with remaining 7 features from the backlog.
 
+
+## Session Summary - February 16, 2026 (Features #23 and #24)
+
+### Features Completed: #23 and #24 ✅ PASSING
+
+**Feature #23: Modify Google Maps Embed URL to use coordinates** ✅ PASSING
+
+**Implementation:**
+- Changed Google Maps Embed URL from address-based search to coordinate-based location
+- Old format: `https://www.google.com/maps?q=${searchQuery}&output=embed` (where searchQuery was encoded address)
+- New format: `https://www.google.com/maps?q=${lat},${lng}&output=embed&z=15`
+- Removed unused `searchQuery` variable
+- Added `z=15` zoom parameter for better visibility
+- Updated both embed iframe and directions link to use coordinates
+
+**Benefits:**
+- Prevents map from being locked to user's IP location
+- Ensures correct courthouse location is displayed regardless of where user is located
+- More precise location pinning
+- Consistent behavior across all users
+
+**Verification:**
+- Travis County, TX: Using coordinates 30.2672,-97.7431 ✓
+- Miami-Dade County, FL: Using coordinates 25.7617,-80.1918 ✓
+- Both embed iframe and "Get Directions" links use coordinates ✓
+- Maps load correctly and show courthouse locations ✓
+
+**Feature #24: Update CourthouseVisitSection to pass county to GoogleMapsEmbed** ✅ PASSING
+
+**Verification:**
+- Confirmed that CourthouseVisitSection.tsx already passes `county={{county}}` to GoogleMapsEmbed
+- No changes needed - feature was already implemented correctly
+- GoogleMapsEmbed receives full county object with coordinates data
+
+### Technical Implementation:
+
+**File Modified:**
+- `src/components/county/GoogleMapsEmbed.tsx` (lines 32-44)
+
+**Before:**
+```typescript
+const searchQuery = encodeURIComponent(`${countyName} County Courthouse, ${courthouseAddress}`)
+const embedUrl = `https://www.google.com/maps?q=${searchQuery}&output=embed`
+const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${searchQuery}`
+```
+
+**After:**
+```typescript
+const { lat, lng } = county.geography.coordinates
+const embedUrl = `https://www.google.com/maps?q=${lat},${lng}&output=embed&z=15`
+const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`
+```
+
+### Browser Automation Tests Performed:
+1. Navigated to Travis County, TX page
+2. Verified Google Maps iframe src: `https://www.google.com/maps?q=30.2672,-97.7431&output=embed&z=15`
+3. Verified directions link: `https://www.google.com/maps/search/?api=1&query=30.2672,-97.7431`
+4. Navigated to Miami-Dade County, FL page
+5. Verified Google Maps iframe src: `https://www.google.com/maps?q=25.7617,-80.1918&output=embed&z=15`
+6. Verified directions link: `https://www.google.com/maps/search/?api=1&query=25.7617,-80.1918`
+
+### Screenshot Taken:
+- feature-23-24-google-maps-coordinates-travis.png - Miami-Dade County page showing Google Maps embed with coordinate-based location
+
+### Mock Data Check:
+✅ No mock data patterns found in src/ directory
+
+### Console Errors:
+- Pre-existing hydration warnings (not related to Google Maps changes)
+- No new errors introduced by coordinate-based URL changes
+
+### Current Progress:
+- **Total Features**: 29
+- **Passing**: 24 (82.8%)
+- **In Progress**: 0
+- **Pending**: 5
+
+### Next Steps:
+Continue with remaining 5 features from the backlog.
+
+### Notes:
+- Both features fully implemented and verified with browser automation
+- Coordinate-based maps provide more accurate and consistent location display
+- No blocking issues found
+- All verification tests passed
+

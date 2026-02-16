@@ -3,12 +3,13 @@
 import { useState } from 'react'
 import Image from 'next/image'
 import { Building2 } from 'lucide-react'
+import type { CountyData } from '@/lib/counties-data'
 import { getPlaceholderForType, blurUpAnimation } from '@/lib/blur-placeholder'
 
 interface CourthouseImageProps {
   src?: string
-  alt: string
-  countyName: string
+  alt?: string
+  county: CountyData
   className?: string
   priority?: boolean
 }

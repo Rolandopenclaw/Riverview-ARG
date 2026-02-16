@@ -61,33 +61,59 @@ export default function SitemapPage() {
   const [expandedSections, setExpandedSections] = useState<Set<string>>(new Set(["main", "states"]))
 
   // Handle hash-based scrolling to specific state sections
+  // Separate effect for expanding sections based on hash
   useEffect(() => {
-    // Check if we have a hash in the URL (e.g., #state-texas, #state-florida)
     const hash = window.location.hash
-    if (hash && hash.startsWith("#state-")) {
-      const stateId = hash.replace("#state-", "")
-
-      // Expand the states section if not already expanded
+    if (hash && (hash.startsWith("#state-") || hash === "#states")) {
+      // Expand the states section
       setExpandedSections(prev => new Set([...prev, "states"]))
+    }
+  }, [])
 
-      // Wait for the section to expand, then scroll
-      setTimeout(() => {
+  // Separate effect for scrolling after DOM is updated
+  useEffect(() => {
+    const hash = window.location.hash
+    if (!hash) return
+
+    // Wait for next tick to ensure DOM is updated after section expansion
+    setTimeout(() => {
+      if (hash.startsWith("#state-")) {
         const element = document.getElementById(hash.substring(1)) // Remove # for getElementById
         if (element) {
           element.scrollIntoView({ behavior: "smooth", block: "start" })
         }
-      }, 100)
-    } else if (hash === "#states") {
-      // Scroll to the states section
-      setExpandedSections(prev => new Set([...prev, "states"]))
-      setTimeout(() => {
+      } else if (hash === "#states") {
         const element = document.getElementById("states")
         if (element) {
           element.scrollIntoView({ behavior: "smooth", block: "start" })
         }
-      }, 100)
+      }
+    }, 300)
+
+    // Listen for hash changes
+    const handleHashChange = () => {
+      const newHash = window.location.hash
+      if (newHash && (newHash.startsWith("#state-") || newHash === "#states")) {
+        setExpandedSections(prev => new Set([...prev, "states"]))
+      }
+      setTimeout(() => {
+        if (newHash.startsWith("#state-")) {
+          const element = document.getElementById(newHash.substring(1))
+          if (element) {
+            element.scrollIntoView({ behavior: "smooth", block: "start" })
+          }
+        } else if (newHash === "#states") {
+          const element = document.getElementById("states")
+          if (element) {
+            element.scrollIntoView({ behavior: "smooth", block: "start" })
+          }
+        }
+      }, 300)
     }
-  }, [])
+
+    window.addEventListener("hashchange", handleHashChange)
+    return () => window.removeEventListener("hashchange", handleHashChange)
+  }, []) // Run once on mount
 
   // Filter states and counties based on search
   const filteredStates = useMemo(() => {

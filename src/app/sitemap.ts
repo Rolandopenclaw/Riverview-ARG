@@ -17,6 +17,7 @@ import { MetadataRoute } from 'next'
 import { getSupportedStateCodes, STATE_METADATA } from '@/lib/subdomain'
 import { getAllCounties } from '@/lib/counties-db'
 import { getAllBlogPosts } from '@/lib/blog'
+import { getAllCities } from '@/lib/cities'
 
 // Define all site paths
 const MAIN_DOMAIN_PATHS = [
@@ -94,6 +95,26 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     console.log(`[Sitemap] Added ${blogPosts.filter(p => p.published).length} published blog posts`)
   } catch (error) {
     console.error('[Sitemap] Error fetching blog posts:', error)
+    // Fallback: continue with other URLs only
+  }
+
+  // 4. Feature #22: Add all city landing pages to sitemap
+  try {
+    const allCities = getAllCities()
+
+    // Add city pages to sitemap
+    for (const city of allCities) {
+      sitemapEntries.push({
+        url: `${baseUrl}/cities/${city.slug}`,
+        lastModified,
+        changeFrequency: 'monthly',
+        priority: 0.9,
+      })
+    }
+
+    console.log(`[Sitemap] Added ${allCities.length} city landing pages`)
+  } catch (error) {
+    console.error('[Sitemap] Error fetching cities:', error)
     // Fallback: continue with other URLs only
   }
 

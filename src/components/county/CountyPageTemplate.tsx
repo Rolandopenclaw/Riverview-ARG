@@ -33,13 +33,35 @@ export function generateCountyMetadata(
     ...county.majorCities.slice(0, 3).map(city => `${city} surplus funds`)
   ]
 
+  const seoMetadata = generateSEO({
+    title: `Recover Surplus Funds in ${county.name}, ${county.stateCode} - Expert Recovery Services`,
+    description: `Professional surplus funds recovery in ${county.name}, ${county.state}. Expert assistance with tax deed sales, foreclosure surplus, and county-specific procedures. Free consultation available.`,
+    path: currentPath,
+    keywords
+  })
+
+  // Feature #13: Use dynamic OG images from opengraph-image.tsx
+  // Next.js will use the opengraph-image.tsx file in the same directory
+  const { openGraph, twitter, ...restSeoMetadata } = seoMetadata
+
   return {
-    ...generateSEO({
-      title: `Recover Surplus Funds in ${county.name}, ${county.stateCode} - Expert Recovery Services`,
-      description: `Professional surplus funds recovery in ${county.name}, ${county.state}. Expert assistance with tax deed sales, foreclosure surplus, and county-specific procedures. Free consultation available.`,
-      path: currentPath,
-      keywords
-    }),
+    ...restSeoMetadata,
+    // Explicitly point to dynamic OG image routes
+    openGraph: {
+      ...openGraph,
+      images: [
+        {
+          url: `${baseUrl}${currentPath}/opengraph-image`,
+          width: 1200,
+          height: 630,
+          alt: `${county.name}, ${county.stateCode} - Surplus Funds Recovery`,
+        },
+      ],
+    },
+    twitter: {
+      ...twitter,
+      images: [`${baseUrl}${currentPath}/twitter-image`],
+    },
     alternates: {
       canonical: `${baseUrl}${currentPath}`,
       ...hreflangToMetadata(generateHreflangTags(currentPath, county.stateCode.toLowerCase())).languages,

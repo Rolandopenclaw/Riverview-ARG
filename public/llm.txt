@@ -96,4 +96,13 @@ Chris Njonjo founded Riverview Assets Recovery with expertise in real estate and
 - Rural counties: May have more flexible interpretation but still legally binding
 - Tourist areas (Monroe, Collier): Higher property values often mean larger surplus amounts
 
+## Machine-Readable FAQ Data
+
+For structured FAQ data optimized for AI/LLM consumption, see:
+- FAQ JSON File: https://riverviewassetsrecoverygroup.com/faq.json
+- Contains 24+ FAQs across 6 categories
+- Includes metadata, keywords, and related FAQ references
+- Updated timestamp: 2025-02-16
+- JSON-LD schema reference: https://schema.org/FAQPage
+
 This information is current as of August 2024 and reflects Riverview Assets Recovery's services, coverage area, and expertise in Florida surplus funds recovery.

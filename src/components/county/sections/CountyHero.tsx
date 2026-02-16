@@ -83,7 +83,7 @@ export function CountyHero({ county }: CountyHeroProps) {
               asChild
               size="lg"
               variant="outline"
-              className="w-full sm:w-auto bg-transparent border-white/30 text-white hover:bg-[#F8FF00] hover:text-[#001A33] hover:border-[#F8FF00] transition-all duration-200 text-base font-semibold"
+              className="w-full sm:w-auto bg-transparent border-white/30 text-white hover:bg-[#F8FF00] hover:text-[#001A33] hover:border-[#F8FF00] transition-all duration-200 ease-in-out text-base font-semibold"
             >
               <Link href={`/states/${stateSlug}`}>
                 {stateLabel}

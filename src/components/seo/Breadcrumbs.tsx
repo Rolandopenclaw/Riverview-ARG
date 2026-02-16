@@ -49,7 +49,7 @@ export function Breadcrumbs({ items, className = "" }: BreadcrumbsProps) {
       />
 
       <nav aria-label="Breadcrumb" className={`py-5 sm:py-6 ${className}`}>
-        <ol className="flex items-center space-x-2 text-sm">
+        <ol className="flex items-center gap-2 text-sm">
           {items.map((item, index) => (
             <li key={index} className="flex items-center">
               {index > 0 && (
@@ -57,13 +57,13 @@ export function Breadcrumbs({ items, className = "" }: BreadcrumbsProps) {
               )}
 
               {item.current ? (
-                <span className="text-gray-600 font-medium" aria-current="page">
+                <span className="text-gray-600 font-medium min-h-[44px] min-w-[44px] inline-flex items-center justify-center px-2" aria-current="page">
                   {item.name}
                 </span>
               ) : (
                 <Link
                   href={item.href}
-                  className="text-[#001A33] hover:text-[#001A33] hover:font-semibold font-medium transition-colors duration-200"
+                  className="text-[#001A33] hover:text-[#001A33] hover:font-semibold active:text-blue-600 active:scale-95 font-medium transition-colors duration-200 min-h-[44px] min-w-[44px] inline-flex items-center justify-center px-2 py-1"
                 >
                   {item.name}
                 </Link>

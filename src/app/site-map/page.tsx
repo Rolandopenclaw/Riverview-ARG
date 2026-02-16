@@ -62,6 +62,7 @@ export default function SitemapPage() {
   const [searchQuery, setSearchQuery] = useState("")
   const [expandedSections, setExpandedSections] = useState<Set<string>>(new Set(["main", "states"]))
   const [hash, setHash] = useState(typeof window !== 'undefined' ? window.location.hash : '')
+  const [highlightedState, setHighlightedState] = useState<string | null>(null)
 
   // Handle hash-based scrolling to specific state sections
   useEffect(() => {
@@ -84,8 +85,11 @@ export default function SitemapPage() {
 
       setTimeout(() => {
         let element = null
+        let stateId = null
+
         if (hash.startsWith("#state-")) {
-          element = document.getElementById(hash.substring(1)) // Remove # for getElementById
+          stateId = hash.substring(1) // Remove # but keep state-{id}
+          element = document.getElementById(stateId)
         } else if (hash === "#states") {
           element = document.getElementById("states")
         }
@@ -93,6 +97,15 @@ export default function SitemapPage() {
         if (element) {
           console.log(`[Sitemap] Scrolling to ${hash} (attempt ${attempt + 1})`)
           element.scrollIntoView({ behavior: "smooth", block: "start" })
+
+          // Trigger highlight for state sections
+          if (stateId) {
+            setHighlightedState(stateId)
+            // Remove highlight after 1 second
+            setTimeout(() => {
+              setHighlightedState(null)
+            }, 1000)
+          }
         } else {
           console.log(`[Sitemap] Element ${hash} not found, retrying... (attempt ${attempt + 1})`)
           scrollToHash(attempt + 1)
@@ -257,7 +270,13 @@ export default function SitemapPage() {
                           : counties.slice(0, 10) // Show first 10 counties by default
 
                         return (
-                          <div key={state.id} id={`state-${state.id}`} className="bg-white rounded-lg border border-gray-200 p-6 scroll-mt-8">
+                          <div
+                            key={state.id}
+                            id={`state-${state.id}`}
+                            className={`bg-white rounded-lg border border-gray-200 p-6 scroll-mt-8 transition-all duration-1000 ${
+                              highlightedState === `state-${state.id}` ? 'bg-[#F8FF00]/20' : ''
+                            }`}
+                          >
                             <Link
                               href={`/states/${state.slug}`}
                               className="flex items-center justify-between group"

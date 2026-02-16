@@ -65,13 +65,13 @@ export function CountyHero({ county }: CountyHeroProps) {
           </div>
 
           {/* CTA Buttons - Design Addition (3 buttons) */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4">
             <Button
               asChild
               size="lg"
-              className="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white text-base font-semibold shadow-lg"
+              className="w-full sm:w-auto min-h-[44px] bg-blue-600 hover:bg-blue-700 text-white text-base sm:text-lg font-semibold shadow-lg"
             >
-              <Link href="/eligibility-checker">
+              <Link href="/eligibility-checker" className="min-h-[44px]">
                 Check Your Eligibility
                 <svg className="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
@@ -83,9 +83,9 @@ export function CountyHero({ county }: CountyHeroProps) {
               asChild
               size="lg"
               variant="outline"
-              className="w-full sm:w-auto bg-transparent border-white/30 text-white hover:bg-[#F8FF00] hover:text-[#001A33] hover:border-[#F8FF00] transition-all duration-200 ease-in-out text-base font-semibold"
+              className="w-full sm:w-auto min-h-[44px] bg-transparent border-white/30 text-white hover:bg-[#F8FF00] hover:text-[#001A33] hover:border-[#F8FF00] transition-all duration-200 ease-in-out text-base sm:text-lg font-semibold"
             >
-              <Link href={`/states/${stateSlug}`}>
+              <Link href={`/states/${stateSlug}`} className="min-h-[44px]">
                 {stateLabel}
                 <svg className="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
@@ -97,9 +97,9 @@ export function CountyHero({ county }: CountyHeroProps) {
               asChild
               size="lg"
               variant="outline"
-              className="w-full sm:w-auto bg-transparent border-white/30 text-white hover:bg-white/10 hover:border-white/50 text-base font-semibold"
+              className="w-full sm:w-auto min-h-[44px] bg-transparent border-white/30 text-white hover:bg-white/10 hover:border-white/50 text-base sm:text-lg font-semibold"
             >
-              <a href="tel:+18134444241">
+              <a href="tel:+18134444241" className="min-h-[44px]">
                 <svg className="mr-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>

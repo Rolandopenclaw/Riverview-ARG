@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import Image from "next/image"
 import { usePathname } from "next/navigation"
 import { Phone, Mail, MapPin } from "lucide-react"
 import { LocationAwareMessage } from "@/components/sections/location-aware-message"
@@ -58,9 +59,13 @@ export function Footer() {
         <div className="xl:grid xl:grid-cols-3 xl:gap-8">
           <div className="space-y-8">
             <div>
-              <span className="text-2xl font-bold text-white">
-                Riverview Assets Recovery
-              </span>
+              <Image
+                src="/images/logo-footer.webp"
+                alt="Riverview Assets Recovery"
+                width={60}
+                height={60}
+                className="h-14 w-auto"
+              />
               <p className="mt-4 text-sm leading-6 text-gray-300">
                 Professional surplus funds recovery services. Florida-based company providing nationwide surplus funds recovery assistance from tax deed sales and foreclosures.
               </p>

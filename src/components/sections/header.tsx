@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import Image from "next/image"
 import { usePathname } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Phone, Menu, X } from "lucide-react"
@@ -147,9 +148,14 @@ export function Header() {
         <div className="flex w-full items-center justify-between border-b border-primary py-6 lg:border-none">
           <div className="flex items-center">
             <Link href="/">
-              <span className="text-2xl font-bold text-primary">
-                Riverview Assets Recovery
-              </span>
+              <Image
+                src="/images/logo.webp"
+                alt="Riverview Assets Recovery"
+                width={180}
+                height={50}
+                className="h-10 w-auto"
+                priority
+              />
             </Link>
           </div>
           <div className="ml-10 space-x-4 hidden lg:block">
@@ -231,9 +237,13 @@ export function Header() {
           <div className="flex flex-col h-full">
             <div className="flex items-center justify-between px-4 py-6 border-b border-gray-200">
               <Link href="/" onClick={closeMobileMenu}>
-                <span className="text-xl font-bold text-blue-900">
-                  Riverview Assets Recovery
-                </span>
+                <Image
+                  src="/images/logo.webp"
+                  alt="Riverview Assets Recovery"
+                  width={150}
+                  height={42}
+                  className="h-8 w-auto"
+                />
               </Link>
               <Button
                 variant="ghost"

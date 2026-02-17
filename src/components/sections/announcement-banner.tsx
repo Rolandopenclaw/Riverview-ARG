@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { X } from "lucide-react"
 
 const announcements = [
@@ -26,6 +26,16 @@ const announcements = [
 
 export function AnnouncementBanner() {
   const [isVisible, setIsVisible] = useState(true)
+  const [shouldAnimate, setShouldAnimate] = useState(false)
+
+  // Start animation 1.5 seconds after component mounts
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setShouldAnimate(true)
+    }, 1500)
+
+    return () => clearTimeout(timer)
+  }, [])
 
   if (!isVisible) return null
 
@@ -37,7 +47,7 @@ export function AnnouncementBanner() {
 
       {/* Scrolling Marquee Container */}
       <div className="relative h-11 sm:h-13 flex items-center">
-        <div className="flex animate-marquee whitespace-nowrap">
+        <div className={`flex whitespace-nowrap ${shouldAnimate ? 'animate-marquee' : ''}`}>
           {/* Display announcements twice for seamless infinite loop */}
           {announcements.map((announcement) => (
             <div

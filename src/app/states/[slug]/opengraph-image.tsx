@@ -38,21 +38,6 @@ export default async function StateOpenGraphImage({
           position: 'relative',
         }}
       >
-        {/* Background pattern */}
-        <div
-          style={{
-            position: 'absolute',
-            top: 0,
-            left: 0,
-            right: 0,
-            bottom: 0,
-            opacity: 0.1,
-            backgroundImage:
-              'repeating-linear-gradient(45deg, #F8FF00 0, #F8FF00 1px, transparent 0, transparent 50%)',
-            backgroundSize: '20px 20px',
-          }}
-        />
-
         {/* Logo/Brand */}
         <div
           style={{

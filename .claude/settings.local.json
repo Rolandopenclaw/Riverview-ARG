@@ -27,7 +27,8 @@
       "Bash(bash:*)",
       "Bash(npx sharp-cli:*)",
       "Bash(node:*)",
-      "Bash(ls:*)"
+      "Bash(ls:*)",
+      "mcp__web-reader__webReader"
     ],
     "deny": [],
     "ask": []

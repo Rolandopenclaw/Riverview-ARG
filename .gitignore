@@ -31,6 +31,14 @@ yarn-error.log*
 # vercel
 .vercel
 
+# AI tools and agents
+.claude/
+.autoforge/
+.claudeignore/
+.claude_settings.json
+.claude_assistant_settings.json
+CLAUDE.md
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
